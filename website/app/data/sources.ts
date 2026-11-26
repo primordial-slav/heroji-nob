@@ -3305,6 +3305,141 @@ export const sources: PdfSource[] = [
     description: 'U poglavlju „Grabovica u NOR-u 1941–1945” (str. 123–131) ljudi sela Grabovice kod Šavnika koji su učestvovali u NOB-u, po porodicama Janjić i Janković, sa kratkom biografijom: učešćem u Trinaestojulskom ustanku, jedinicama, dužnostima i pogibijom. Uneti su borci i, označeni kao aktivisti, odbornici i oni koji su pomagali NOP. Knjiga nije vezana za jednu jedinicu. Gde je sigurno da je reč o borcu koji je već na sajtu, ono što knjiga piše o njemu dodali smo njegovom zapisu. Ostali su među Borcima drugih jedinica.'
   },
   {
+    id: 'velika-mostanica',
+    title: 'Velika Moštanica',
+    author: 'Duhomir Cvetković',
+    pdfPath: 'poreklo:velika-mostanica',
+    thumbnail: '/images/pdf-thumbs/velika-mostanica.jpg',
+    brigadeName: '',
+    description: 'Hronika sela Velike Moštanice kod Beograda: prvoborci sela, osam koji su u oktobru 1941. stupili u Ostružničku četu i četvorica koji su kasnije otišli u Drugi posavski bataljon (str. 166), i pali borci sela od 1941. do 1945. godine, s godinom rođenja i pogibije (str. 185–187). Prvoborac koji stoji i među palima jedan je zapis. Meštani poginuli kod Lapova u Aprilskom ratu nisu uneti. Knjiga nije vezana za jednu jedinicu. Gde je sigurno da je reč o borcu koji je već na sajtu, ono što knjiga piše o njemu dodali smo njegovom zapisu. Ostali su među Borcima drugih jedinica.'
+  },
+  {
+    id: 'ovsiste',
+    title: 'Ovsište do 2000.',
+    author: 'Vera Grujić-Sotirović',
+    pdfPath: 'poreklo:ovsiste',
+    thumbnail: '/images/pdf-thumbs/ovsiste.jpg',
+    brigadeName: '',
+    description: 'U poglavlju „Ovsištani u ratu od 1941–1945” (str. 354–364) ljudi sela Ovsišta kod Topole po vojsci u kojoj su bili: dobrovoljci koji su 1941. otišli u partizane, mobilisani u partizane 1942–1944, mobilisani i u četnike i u partizane, Ovsištani u Drugoj krajiškoj brigadi i oni koji su otišli u partizane na kraju rata, sa imenom oca i godinom rođenja, i spisak poginulih po zaseocima, koji kaže kako je ko stradao. Čovek koji stoji u više spiskova jedan je zapis. Spiskovi vojske Kraljevine, Srpske državne straže i četnika nisu uneti, kao ni oni koji su poginuli u četnicima. Knjiga nije vezana za jednu jedinicu. Gde je sigurno da je reč o borcu koji je već na sajtu, ono što knjiga piše o njemu dodali smo njegovom zapisu. Ostali su među Borcima drugih jedinica.'
+  },
+  {
+    id: 'bocar',
+    title: 'Bočar kroz seobe',
+    author: '',
+    pdfPath: 'poreklo:bocar',
+    thumbnail: '/images/pdf-thumbs/bocar.jpg',
+    brigadeName: '',
+    description: 'Monografija banatskog sela Bočara, koje su 1945–1946. naselile porodice iz kraja oko Bosanske Krupe. Iz priloga: spisak prvoboraca nosilaca Partizanske spomenice 1941, svaki s kratkom biografijom (str. 294–298), i spisak poginulih boraca u Drugom svetskom ratu, iz kolonizovanih porodica i iz Bočara, s početnim slovom imena oca (str. 299–300). Spisak žrtava rata nije unet. Knjiga nije vezana za jednu jedinicu. Gde je sigurno da je reč o borcu koji je već na sajtu, ono što knjiga piše o njemu dodali smo njegovom zapisu. Ostali su među Borcima drugih jedinica.'
+  },
+  {
+    id: 'ducina',
+    title: 'Dučina - hronika sela',
+    author: 'Miloje M. Radojević',
+    pdfPath: 'poreklo:ducina',
+    thumbnail: '/images/pdf-thumbs/ducina.jpg',
+    brigadeName: '',
+    description: 'Hronika sela Dučine kod Sopota: tabela onih koji su 1941. i 1942. stupili u Kosmajski i Požarevački partizanski odred, s godinom rođenja, stupanja i smrti (str. 47), saradnici NOP-a koji su stradali u ratu i borci mobilisani 1944. koji su poginuli (str. 50), i priča o prvoborcu Stevanu Milijanoviću Badžaku (str. 51–52). Imena iz tabele 1941–1942, koja su na skenu nečitka, pročitana su prema drugim tabelama knjige. Saradnici NOP-a i terenci uneti su kao aktivisti. Poginuli u četnicima nisu uneti. Knjiga nije vezana za jednu jedinicu. Gde je sigurno da je reč o borcu koji je već na sajtu, ono što knjiga piše o njemu dodali smo njegovom zapisu. Ostali su među Borcima drugih jedinica.'
+  },
+  {
+    id: 'rakova',
+    title: 'Rakova - selo kraj Morave',
+    author: 'Žarko Krupež',
+    pdfPath: 'poreklo:rakova',
+    thumbnail: '/images/pdf-thumbs/rakova.jpg',
+    brigadeName: '',
+    description: 'Hronika sela Rakove kod Čačka: aktivni borci koji su preživeli rat, među njima dva nosioca Spomenice 1941, i poginuli čija su imena na spomeniku ispred seoskog doma, s imenom oca, mestom i danom pogibije (str. 251–254). Od imena sa spomenika uneti su borci koji su pali u borbi ili umrli od rana; taoci koje su Nemci streljali u Čačku, umrli u logorima i oni koje su ubili u selu nisu uneti. Knjiga nije vezana za jednu jedinicu. Gde je sigurno da je reč o borcu koji je već na sajtu, ono što knjiga piše o njemu dodali smo njegovom zapisu. Ostali su među Borcima drugih jedinica.'
+  },
+  {
+    id: 'zarkovac',
+    title: 'Žarkovac (Solnok)',
+    author: '',
+    pdfPath: 'poreklo:zarkovac',
+    thumbnail: '/images/pdf-thumbs/zarkovac.jpg',
+    brigadeName: '',
+    description: 'Monografija sela Žarkovca kod Rume, koje su između dva rata naselile porodice s Korduna i Banije i čiji su Srbi 1941. proterani u Mačvu i sremska sela. Iz poglavlja o ratu: borci NOR-a iz Žarkovca od 1941. do 1943. i od 1944. do 1945. godine, i poginuli borci, svaki s kratkom biografijom (str. 307–309). Poginuli borac koji stoji i u spisku jedan je zapis. Žrtve fašističkog terora nisu unete. Knjiga nije vezana za jednu jedinicu. Gde je sigurno da je reč o borcu koji je već na sajtu, ono što knjiga piše o njemu dodali smo njegovom zapisu. Ostali su među Borcima drugih jedinica.'
+  },
+  {
+    id: 'bajkove-krusevice',
+    title: 'Bajkove Kruševice',
+    author: 'Milan R. Milanović',
+    pdfPath: 'poreklo:bajkove-krusevice',
+    thumbnail: '/images/pdf-thumbs/bajkove-krusevice.jpg',
+    brigadeName: '',
+    description: 'Monografija sela Kruševica kod Herceg Novog: Kruševičani poginuli kao borci u ratu 1941–1945, s početnim slovom imena oca, mestom i vremenom pogibije (str. 241). Žrtve fašističkog terora iz istog priloga nisu unete. Spisak Kruševičke čete 1941–1942 iz ove knjige je na sajtu već iz knjige Kruševice. Knjiga nije vezana za jednu jedinicu. Gde je sigurno da je reč o borcu koji je već na sajtu, ono što knjiga piše o njemu dodali smo njegovom zapisu. Ostali su među Borcima drugih jedinica.'
+  },
+  {
+    id: 'secanja-bombasi',
+    title: 'Sećanja na ljude i događaje',
+    author: '',
+    pdfPath: 'poreklo:secanja-bombasi',
+    thumbnail: '/images/pdf-thumbs/secanja-bombasi.jpg',
+    brigadeName: '',
+    description: 'Sećanja starešine Druge proleterske divizije. U poglavlju „Legenda o bombašima Druge proleterske brigade i pogibija Boška Buhe” (str. 205) imena 44 mlada bombaša i kurira Druge proleterske brigade, od 15 do 17 godina, „većina su junački poginuli u toku NOR-a”. Ko je od njih poginuo, stranica ne kaže; za dvojicu poslednjih kaže da su doživeli oslobođenje. Knjiga nije vezana za jednu jedinicu. Gde je sigurno da je reč o borcu koji je već na sajtu, ono što knjiga piše o njemu dodali smo njegovom zapisu. Ostali su među Borcima drugih jedinica.'
+  },
+  {
+    id: 'budimlja',
+    title: 'Budimlja',
+    author: 'Radomir P. Guberinić',
+    pdfPath: 'poreklo:budimlja',
+    thumbnail: '/images/pdf-thumbs/budimlja.jpg',
+    brigadeName: '',
+    description: 'Hronika sela Budimlje kod Berana. Iz „Rekapitulacije pogibija” (str. 230–232): poginuli u ustanku protiv okupatora jula 1941. i poginuli pod zastavom KPJ i Tita, s imenom oca, godinama rođenja i smrti, mestom pogibije i brigadom. Poginuli na strani četnika nisu uneti. Knjiga nije vezana za jednu jedinicu. Gde je sigurno da je reč o borcu koji je već na sajtu, ono što knjiga piše o njemu dodali smo njegovom zapisu. Ostali su među Borcima drugih jedinica.'
+  },
+  {
+    id: 'vucetici',
+    title: 'Vučetići kroz vjekove',
+    author: '',
+    pdfPath: 'poreklo:vucetici',
+    thumbnail: '/images/pdf-thumbs/vucetici.jpg',
+    brigadeName: '',
+    description: 'Rodoslov bratstva Vučetića iz Grahovskog kraja: Vučetići iz Viluse koji su u Drugom svetskom ratu poginuli kao borci NOR-a, s imenom oca (str. 131). Knjiga nije vezana za jednu jedinicu. Gde je sigurno da je reč o borcu koji je već na sajtu, ono što knjiga piše o njemu dodali smo njegovom zapisu. Ostali su među Borcima drugih jedinica.'
+  },
+  {
+    id: 'perusic',
+    title: 'Genocid nad srpskim narodom sreza Perušić (Lika) 1941–1945. i 1991.–?',
+    author: 'Dane Lastavica',
+    pdfPath: 'poreklo:perusic',
+    thumbnail: '/images/pdf-thumbs/perusic.jpg',
+    brigadeName: '',
+    description: 'Iz popisa Srba opštine Kosinj stradalih u ratu, većinom civila: poginuli kao pripadnici Narodnooslobodilačkog pokreta (partizani) 1941–1945, po selima (Duboki, Studenci, Krš-Gradina, Mlakva, Docina Draga, Lipovo Polje), svaki s kratkom biografijom (str. 572–590), i borci NOV i POJ rođeni van Kosinja koji su poginuli u Kosinju (str. 610–612). Žrtve rata, vojnici Kraljevine i četnici nisu uneti. Knjiga nije vezana za jednu jedinicu. Gde je sigurno da je reč o borcu koji je već na sajtu, ono što knjiga piše o njemu dodali smo njegovom zapisu. Ostali su među Borcima drugih jedinica.'
+  },
+  {
+    id: 'bistrica',
+    title: 'Bistrica kroz vreme',
+    author: '',
+    pdfPath: 'poreklo:bistrica',
+    thumbnail: '/images/pdf-thumbs/bistrica.jpg',
+    brigadeName: '',
+    description: 'Hronika sela Bistrice kod Nove Varoši: Bistričani poginuli u partizanima u Drugom svetskom ratu, s tim kako je ko poginuo (str. 132–133). Spiskovi poginulih u četnicima i žrtava rata nisu uneti. Knjiga nije vezana za jednu jedinicu. Gde je sigurno da je reč o borcu koji je već na sajtu, ono što knjiga piše o njemu dodali smo njegovom zapisu. Ostali su među Borcima drugih jedinica.'
+  },
+  {
+    id: 'setka',
+    title: 'Selo Šetka kod Ražnja',
+    author: 'Stanimir Nikolić i saradnici',
+    pdfPath: 'poreklo:setka',
+    thumbnail: '/images/pdf-thumbs/setka.jpg',
+    brigadeName: '',
+    description: 'Hronika sela Šetke kod Ražnja. Iz sedamnaeste glave (str. 201–205): sastav Ražanjske grupe Ozrenskog partizanskog odreda 1942, s nadimcima, zanimanjima i mestima odakle su borci, Šetkarci po jedinicama u koje su stupili (brigade 23. i 45. srpske divizije, artiljerijska brigada, brigada veze 45. divizije i komande mesta) i žrtve rata. Od žrtava su uneti oni koje knjiga broji među poginulim partizanima; četnički komandant sela i dvojica koji su stradali u četnicima nisu uneti, a učitelj kog su četnici ubili zato što je pozivao u partizane unet je kao aktivista. Čovek koji stoji u više spiskova jedan je zapis. Knjiga nije vezana za jednu jedinicu. Gde je sigurno da je reč o borcu koji je već na sajtu, ono što knjiga piše o njemu dodali smo njegovom zapisu. Ostali su među Borcima drugih jedinica.'
+  },
+  {
+    id: 'vasojevici',
+    title: 'Vasojevići od Komova do Tifrana i od Nožica do Lješnice',
+    author: 'Novo B. Delević',
+    pdfPath: 'poreklo:vasojevici',
+    thumbnail: '/images/pdf-thumbs/vasojevici.jpg',
+    brigadeName: '',
+    description: 'Knjiga o plemenu Vasojevića kod Berana i Andrijevice: partizanski narodni heroji iz Vasojevića, s godinom i mestom rođenja i pogibije (str. 48–49), i spisak generala NOVJ iz Vasojevića, Andrijevice, Berana i Lijeve Rijeke (str. 50). Heroj koji je i u spisku generala jedan je zapis. Knjiga nije vezana za jednu jedinicu. Gde je sigurno da je reč o borcu koji je već na sajtu, ono što knjiga piše o njemu dodali smo njegovom zapisu. Ostali su među Borcima drugih jedinica.'
+  },
+  {
+    id: 'jasenica',
+    title: 'Odlikovanja i odlikovani u Donjoj Jasenici',
+    author: 'Nikola Vladisavljević',
+    pdfPath: 'poreklo:jasenica',
+    thumbnail: '/images/pdf-thumbs/jasenica.jpg',
+    brigadeName: '',
+    description: 'Leksikon odlikovanih iz Donje Jasenice (Smederevska Palanka i Velika Plana). Iz njega: nosioci Ordena narodnog heroja iz bivšeg Sreza jaseničkog i nosioci Partizanske spomenice 1941, svaki s kratkom biografijom (str. 41–61). Nosioci Spomenice čija biografija ne govori o borbi uneti su kao aktivisti ili učesnici NOP-a. Spiskovi odlikovanih u ratovima do 1918. i nosilaca ostalih odlikovanja SFRJ nisu uneti. Knjiga nije vezana za jednu jedinicu. Gde je sigurno da je reč o borcu koji je već na sajtu, ono što knjiga piše o njemu dodali smo njegovom zapisu. Ostali su među Borcima drugih jedinica.'
+  },
+  {
     id: 'porodicna-arhiva',
     title: 'Porodična arhiva',
     author: '',
