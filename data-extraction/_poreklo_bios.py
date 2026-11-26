@@ -143,7 +143,7 @@ def kind(text: str) -> str | None:
 
 
 VERB = re.compile(r'(?:погин|умр|страда|стрељан|убијен|утопи|pogin|umr|strada|streljan|ubijen|utopi)\w*', re.I)
-AT = re.compile(r'(?:^|\s)(?:код|у|на|близу|kod|u|na|blizu)\s+((?:[А-ЯЂЈЉЊЋЏA-ZČĆŽŠĐ][^\s,.;()]+)'
+AT = re.compile(r'(?:^|\s)(?:код|у|на|близу|kod|u|na|blizu)\s+(?!НО[БРВ]|NO[BRV])((?:[А-ЯЂЈЉЊЋЏA-ZČĆŽŠĐ][^\s,.;()]+)'
                 r'(?:\s+(?:код\s+|kod\s+)?[А-ЯЂЈЉЊЋЏA-ZČĆŽŠĐ][^\s,.;()]+)?)')
 VILLAGE_AT = re.compile(r'(?:у|u)\s+(?:атару\s+|ataru\s+)?(?:сел[ау]|sel[au])\s+([А-ЯЂЈЉЊЋЏA-ZČĆŽŠĐ][^\s,.;()]+(?:\s+[А-ЯЂЈЉЊЋЏA-ZČĆŽŠĐ][^\s,.;()]+)?)')
 DASH = re.compile(r'\s[-–]\s+([А-ЯЂЈЉЊЋЏA-ZČĆŽŠĐ][^\s,.;()]+)')
@@ -171,6 +171,8 @@ def record(sid: str, p: dict, *, book: dict, page: int, offset: int, title: str,
          'death_year': death.get('year', ''), 'survived': survived and not death, 'units':
          list(units) if units is not None else V.units_of(re.sub(r'\b\d{1,2}\.\s*proletersk\w*\s+(?:divizij|korpus)\w*', 'divizije', latin(info))), 'additional_info': info, 'list': list_title,
          'book_title': title, 'source_url': viewer_url(book, page), 'source_page': page - offset}
+    if re.match(r'NO[BRV]\b|NO[BR][–-]', death.get('place', '') or ''):
+        death = {**death, 'place': ''}
     for k, f in (('date', 'death_date'), ('place', 'death_place'), ('type', 'death_type')):
         if death.get(k):
             e[f] = death[k]
