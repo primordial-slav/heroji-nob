@@ -59,6 +59,8 @@ def paragraphs(book: dict, pages, start=NAME, *, cols: int = 1, begin: str | Non
                 if not on:
                     if begin and begin in t:
                         on = True
+                        if head and head.search(t):                 # the list's own heading opens it
+                            cur_head = head.search(t).group(head.groups and 1 or 0).strip()
                     continue
                 if end and end in t:
                     return out
@@ -89,7 +91,7 @@ def person(text: str) -> dict | None:
     t = re.sub(r'(?<![А-Яа-яЂЈЉЊЋЏђјљњћџ])Њ(?=у[бб])', 'Љ', t).replace('Њубо', 'Љубо')    # "Њубомир" (the OCR's Њ for Љ)
     t = re.sub(r'^[•·.\s]+', '', t)
     m = re.match(rf"^(?P<last>[{CU}{LU}][{CL}{LL}]+(?:[–-][{CU}{LU}][{CL}{LL}]+)?)\s*,?\s+"
-                 rf"(?:(?P<init>[{CU}{LU}](?:[љњЉЊj])?)\.\s*|(?P<gen>[{CU}{LU}][{CL}{LL}]+)\s+(?=[{CU}{LU}][{CL}{LL}]+))?"
+                 rf"(?:(?P<init>[{CU}{LU}](?:[љњЉЊj])?)(?:\.\s*|\s+(?=[{CU}{LU}][{CL}{LL}]))|(?P<gen>[{CU}{LU}][{CL}{LL}]+)\s+(?=[{CU}{LU}][{CL}{LL}]+))?"
                  rf"(?P<given>[{CU}{LU}][{CL}{LL}]+)(?:\s*[–-]\s*(?P<nick>[{CU}{LU}][{CL}{LL}]+))?(?P<rest>.*)$", t)
     if not m:
         return None
