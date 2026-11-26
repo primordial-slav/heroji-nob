@@ -116,7 +116,9 @@ REAR = re.compile(r'позадин|pozadin|илегал|ilegal|одборни|od
 OUT = re.compile(r'солун|solun|заробљеништв|zarobljeništv|логораш|logoraš|ратова 1912|ratova 1912|'
                  r'у четни|u četni|четничк\w* (?:бригад|корпус|одред|команд)|četničk\w* (?:brigad|korpus|odred|komand)|'
                  r'равногор|ravnogor|недићев\w* страж|nedićev\w* straž|љотић|ljotić|у домобран|u domobran|'
-                 r'у усташ|u ustaš', re.I)        # of the other side: served there, not killed by it
+                 r'у усташ|u ustaš|командир\w* .{0,30}четни|komandir\w* .{0,30}četni|специјалн\w* полициј|'
+                 r'specijaln\w* policij|сарадњ\w* са (?:Немцима|окупатор)|saradnj\w* sa (?:Nemcima|okupator)|'
+                 r'убили га партизани|ubili ga partizani', re.I)        # of the other side: served there, not killed by it
 MONTH = r'(?:јан|феб|мар|апр|мај|јун|јул|авг|сеп|окт|нов|дец|jan|feb|mar|apr|maj|jun|jul|avg|sep|okt|nov|dec)\w*'
 JOINED = re.compile(r'\b(?:од|od)\s+(?:\d{1,2}\.\s*)?(?:\w+\s+)?(?:194[1-5]|1042)\b|\bу\s+НОР|\bu\s+NOR|\bНОР-?у?\b|\bNOR-?u?\b'
                     r'|,\s*' + MONTH + r'\s+194[1-5],|мобилисан\w* у јесен 1944|mobilisan\w* u jesen 1944|милициј|milicij'
