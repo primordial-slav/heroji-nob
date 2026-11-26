@@ -145,6 +145,7 @@ def kind(text: str) -> str | None:
 VERB = re.compile(r'(?:погин|умр|страда|стрељан|убијен|утопи|pogin|umr|strada|streljan|ubijen|utopi)\w*', re.I)
 AT = re.compile(r'(?:^|\s)(?:код|у|на|близу|kod|u|na|blizu)\s+((?:[А-ЯЂЈЉЊЋЏA-ZČĆŽŠĐ][^\s,.;()]+)'
                 r'(?:\s+(?:код\s+|kod\s+)?[А-ЯЂЈЉЊЋЏA-ZČĆŽŠĐ][^\s,.;()]+)?)')
+VILLAGE_AT = re.compile(r'(?:у|u)\s+(?:атару\s+|ataru\s+)?(?:сел[ау]|sel[au])\s+([А-ЯЂЈЉЊЋЏA-ZČĆŽŠĐ][^\s,.;()]+(?:\s+[А-ЯЂЈЉЊЋЏA-ZČĆŽŠĐ][^\s,.;()]+)?)')
 DASH = re.compile(r'\s[-–]\s+([А-ЯЂЈЉЊЋЏA-ZČĆŽŠĐ][^\s,.;()]+)')
 
 
@@ -155,7 +156,7 @@ def died_at(text: str) -> str:
     if not v:
         return ''
     span = text[v.end():v.end() + 140]
-    m = AT.search(span) or DASH.search(span)
+    m = VILLAGE_AT.search(span) or AT.search(span) or DASH.search(span)
     return latin(m.group(1)) if m else ''
 
 
