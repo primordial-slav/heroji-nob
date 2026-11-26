@@ -114,7 +114,9 @@ def person(text: str) -> dict | None:
 REAR = re.compile(r'позадин|pozadin|илегал|ilegal|одборни|odborni|скојев|skojev|курир|kurir|сарадни|saradni|'
                   r'активист|aktivist|НОО|NOO|АФЖ|AFŽ|теренск|terensk', re.I)
 OUT = re.compile(r'солун|solun|заробљеништв|zarobljeništv|логораш|logoraš|ратова 1912|ratova 1912|'
-                 r'четни|četni|равногор|ravnogor|недић|nedić|љотић|ljotić|домобран|domobran|усташ(?!к\w* заседи)|ustaš(?!k\w* zasedi)', re.I)
+                 r'у четни|u četni|четничк\w* (?:бригад|корпус|одред|команд)|četničk\w* (?:brigad|korpus|odred|komand)|'
+                 r'равногор|ravnogor|недићев\w* страж|nedićev\w* straž|љотић|ljotić|у домобран|u domobran|'
+                 r'у усташ|u ustaš', re.I)        # of the other side: served there, not killed by it
 MONTH = r'(?:јан|феб|мар|апр|мај|јун|јул|авг|сеп|окт|нов|дец|jan|feb|mar|apr|maj|jun|jul|avg|sep|okt|nov|dec)\w*'
 JOINED = re.compile(r'\b(?:од|od)\s+(?:\d{1,2}\.\s*)?(?:\w+\s+)?(?:194[1-5]|1042)\b|\bу\s+НОР|\bu\s+NOR|\bНОР-?у?\b|\bNOR-?u?\b'
                     r'|,\s*' + MONTH + r'\s+194[1-5],|мобилисан\w* у јесен 1944|mobilisan\w* u jesen 1944|милициј|milicij'
