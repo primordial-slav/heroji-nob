@@ -114,9 +114,9 @@ def person(text: str) -> dict | None:
 REAR = re.compile(r'позадин|pozadin|илегал|ilegal|одборни|odborni|скојев|skojev|курир|kurir|сарадни|saradni|'
                   r'активист|aktivist|НОО|NOO|АФЖ|AFŽ|теренск|terensk', re.I)
 OUT = re.compile(r'солун|solun|заробљеништв|zarobljeništv|логораш|logoraš|ратова 1912|ratova 1912|'
-                 r'у четни|u četni|четничк\w* (?:бригад|корпус|одред|команд)|četničk\w* (?:brigad|korpus|odred|komand)|'
-                 r'равногор|ravnogor|недићев\w* страж|nedićev\w* straž|љотић|ljotić|у домобран|u domobran|'
-                 r'у усташ|u ustaš|командир\w* .{0,30}четни|komandir\w* .{0,30}četni|специјалн\w* полициј|'
+                 r'\bу четни|\bu četni|четничк\w* (?:бригад|корпус|одред|команд)|četničk\w* (?:brigad|korpus|odred|komand)|'
+                 r'равногор|ravnogor|недићев\w* страж|nedićev\w* straž|љотић|ljotić|\bу домобран|\bu domobran|'
+                 r'\bу усташ|\bu ustaš|командир\w* .{0,30}четни|komandir\w* .{0,30}četni|специјалн\w* полициј|'
                  r'specijaln\w* policij|сарадњ\w* са (?:Немцима|окупатор)|saradnj\w* sa (?:Nemcima|okupator)|'
                  r'убили га партизани|ubili ga partizani', re.I)        # of the other side: served there, not killed by it
 MONTH = r'(?:јан|феб|мар|апр|мај|јун|јул|авг|сеп|окт|нов|дец|jan|feb|mar|apr|maj|jun|jul|avg|sep|okt|nov|dec)\w*'

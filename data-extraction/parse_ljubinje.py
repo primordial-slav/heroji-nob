@@ -96,7 +96,7 @@ def main():
         last = '-'.join(kl.spelled(w, 'last') for w in sur.split('-'))
         first = kl.spelled(given, 'first')
         parts = [x.strip(" '-") for x in re.split(r'[,;]', rest)]
-        when = re.sub(r'll', '11', parts[0].replace('П', 'II'))
+        when = re.sub(r'\bll\b', '11', parts[0].replace('П', 'II'))
         when = re.sub(r'(?<=\d)\s+(?=[IVX1]+\s+19)', '. ', when)                    # "18 X 1943"
         when = re.sub(r'(?<=\. )(1{1,3})(?= 19)', lambda m: 'I' * len(m.group(1)), when)   # the Roman months read as 1, 11
         when = re.sub(r'^(?:u\s+)?(?:maju)\s+', 'V ', when)

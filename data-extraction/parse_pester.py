@@ -66,7 +66,7 @@ def main():
              'nick': '', 'born': ''}
         village = latin(m.group('village')).strip(' ,')
         village = re.sub(r'^\)?\s*iz\s+', '', village)
-        village = re.sub(r'^([A-ZČĆŽŠĐ]) (?=[a-zčćžšđ])', r'', village)          # "G ujića"
+        village = re.sub(r'^([A-ZČĆŽŠĐ]) (?=[a-zčćžšđ])', r'\1', village)          # "G ujića"
         village = re.sub(r'^–\w+\s+', '', village)                                    # a nickname before it
         if not re.fullmatch(r'(?:[DG]\. )?[A-ZČĆŽŠĐ][a-zčćžšđ]+(?: [A-ZČĆŽŠĐ][a-zčćžšđ]+)?', village):
             village = re.sub(r',.*', '', village) if re.match(r'[A-ZČĆŽŠĐ][a-zčćžšđ]+,', village) else ''

@@ -46,7 +46,7 @@ def rows(book: dict) -> list[dict]:
     out, on = [], False
     for p in range(55, 60):
         for ln in page_lines(book, p)[0]:
-            t = re.sub(r'([а-я])-(19\d\d)', r'- ', ln.text.strip())
+            t = re.sub(r'([а-я])-(19\d\d)', r'\1- \2', ln.text.strip())
             if 'ПОГИНУЛИ БОРЦИ' in t:
                 on = True
                 continue

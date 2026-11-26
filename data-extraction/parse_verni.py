@@ -92,7 +92,7 @@ def main():
                 continue
             if 'Накнадно сам' in t:
                 on = False
-            m = re.match(r'^(\S{4,})\s+(?:(\S)\.\s*)?(\S+(?:\s\S{1,2})?)\s*\((\d{4})\)\.?$', t)
+            m = re.match(r'^(\S{4,})\s+(?:(\S)\.\s*)?(\S+(?:\s\S{1,2}\b)?)\s*\((\d{4})\)\.?$', t)
             if on and m:
                 supp.append({'page': p, 'text': f'{m.group(1).upper()} {(m.group(2) or "").upper()}{"." if m.group(2) else ""} '
                                                  f'{m.group(3).upper().replace(" ", "")} ({m.group(4)})'.replace('  ', ' ')})
