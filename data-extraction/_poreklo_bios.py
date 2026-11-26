@@ -169,7 +169,7 @@ def record(sid: str, p: dict, *, book: dict, page: int, offset: int, title: str,
     e = {'soldier_id': sid, 'name': name, 'last_name': p['last'], 'also': [], 'first_name': p['given'],
          'nick': p.get('nick', ''), 'fathers_name': p['father'], 'birth_year': p.get('born', ''), 'born_in': born_in,
          'death_year': death.get('year', ''), 'survived': survived and not death, 'units':
-         list(units) if units is not None else V.units_of(latin(info)), 'additional_info': info, 'list': list_title,
+         list(units) if units is not None else V.units_of(re.sub(r'\b\d{1,2}\.\s*proletersk\w*\s+(?:divizij|korpus)\w*', 'divizije', latin(info))), 'additional_info': info, 'list': list_title,
          'book_title': title, 'source_url': viewer_url(book, page), 'source_page': page - offset}
     for k, f in (('date', 'death_date'), ('place', 'death_place'), ('type', 'death_type')):
         if death.get(k):
