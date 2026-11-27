@@ -457,7 +457,7 @@ export const familyContributions: FamilyContribution[] = [
     // below (the user, 2026-11-23: the family's apart from the rest); his reply of 2026-11-27 17:31 added the orders and
     // Zemun (his brothers' stories and the talk of a film left out: other men, hearsay)
     photo: '0138008216-1.jpg',
-    text: 'Bio je komesar i ađutant Peka Dapčevića na rejonu sremskog fronta kod Bingule. Ranjavan je tri puta: prvi put kod Aranđelovca, zatim kod Šarengrada i treći put kod Sesveta kod Zagreba. Odlikovan je Ordenom za hrabrost i Ordenom zasluga za narod III reda. Bio je u pokretu otpora u Zemunu, ubačen na zemunski aerodrom: radio je za Lufthansu, gde su vršili sabotaže na avionima i prikupljali materijal za NOP. Za nepunih osam meseci od običnog borca postao je poručnik i politički komesar.',
+    text: 'Bio je komesar i ađutant Peka Dapčevića na rejonu sremskog fronta kod Bingule. Ranjavan je tri puta: prvi put kod Aranđelovca, zatim kod Šarengrada i treći put kod Sesveta kod Zagreba. Odlikovan je Ordenom za hrabrost i Ordenom zasluga za narod III reda. Bio je u pokretu otpora u Zemunu, infiltriran na zemunski aerodrom: radio je za Lufthansu, gde su vršili sabotaže na avionima i prikupljali materijal za NOP. Za nepunih osam meseci od običnog borca postao je poručnik i politički komesar.',
     from: 'B. Kanja, pranećak',
     date: '2026-11',
   },
