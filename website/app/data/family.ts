@@ -454,9 +454,10 @@ export const familyContributions: FamilyContribution[] = [
   {
     soldierId: '0138008216', // Ćosić Ilije Bogdan of Bingula, census part Vojvodina: his brother's grandson's form of
     // 2026-11-22 18:54 with a wartime portrait, in his words; the error report of 18:50 (no sender) is the visitors' note
-    // below (the user, 2026-11-23: the family's apart from the rest)
+    // below (the user, 2026-11-23: the family's apart from the rest); his reply of 2026-11-27 17:31 added the orders and
+    // Zemun (his brothers' stories and the talk of a film left out: other men, hearsay)
     photo: '0138008216-1.jpg',
-    text: 'Bio je komesar i ađutant Peka Dapčevića na rejonu sremskog fronta kod Bingule. Ranjavan je tri puta: prvi put kod Aranđelovca, zatim kod Šarengrada i treći put kod Sesveta kod Zagreba.',
+    text: 'Bio je komesar i ađutant Peka Dapčevića na rejonu sremskog fronta kod Bingule. Ranjavan je tri puta: prvi put kod Aranđelovca, zatim kod Šarengrada i treći put kod Sesveta kod Zagreba. Odlikovan je Ordenom za hrabrost i Ordenom zasluga za narod III reda. Bio je u pokretu otpora u Zemunu, ubačen na zemunski aerodrom: radio je za Lufthansu, gde su vršili sabotaže na avionima i prikupljali materijal za NOP. Za nepunih osam meseci od običnog borca postao je poručnik i politički komesar.',
     from: 'B. Kanja, pranećak',
     date: '2026-11',
   },
@@ -1304,6 +1305,25 @@ export const familyContributions: FamilyContribution[] = [
     // her wartime photo (cut from a group photo); no text, name no
     photo: '0101000060-1.jpg',
     from: 'iz porodične arhive', // the sender did not allow a name: no name, no relation (the user's rule, 2026-11-23)
+    date: '2026-11',
+  },
+  {
+    soldierId: '0013010199', // Ciganović Milan, 6. krajiška: N. Ciganović's group photo of 2026-11-27 20:54 (by mail), in his words; whole,
+    // in the album, since which face is whose he gives by rows only ('verovatno' for Branko); the same photo on Branko's and Trivo's cards
+    pieces: [{ kind: 'photo', file: '0013010199-1.jpg', caption: 'Prvi sa desne strane u drugom redu je Milan Ciganović, drugi (dete) je verovatno Branko Ciganović, treći, najviši, je Trivo Divjak' }],
+    from: 'N. Ciganović, rođak',
+    date: '2026-11',
+  },
+  {
+    soldierId: '0013900109', // Ciganović Nikole Branko, 6. krajiška (9990000099): the same group photo, his son's mail of 2026-11-27 20:54
+    pieces: [{ kind: 'photo', file: '0013010199-1.jpg', caption: 'Prvi sa desne strane u drugom redu je Milan Ciganović, drugi (dete) je verovatno Branko Ciganović, treći, najviši, je Trivo Divjak' }],
+    from: 'N. Ciganović, sin',
+    date: '2026-11',
+  },
+  {
+    soldierId: '0013900110', // Divjak Nikole Trivo, 6. krajiška (9990000100): the same group photo, N. Ciganović's mail of 2026-11-27 20:54
+    pieces: [{ kind: 'photo', file: '0013010199-1.jpg', caption: 'Prvi sa desne strane u drugom redu je Milan Ciganović, drugi (dete) je verovatno Branko Ciganović, treći, najviši, je Trivo Divjak' }],
+    from: 'N. Ciganović, rođak',
     date: '2026-11',
   },
   {
