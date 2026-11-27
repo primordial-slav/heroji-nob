@@ -3800,6 +3800,17 @@ export const sources: PdfSource[] = [
     description: 'Hronika sela Brusnica kod Gornjeg Milanovca. Iz nje: poginuli, umrli i nestali građani Brusnice u Drugom svetskom ratu. Uneti su borci NOVJ; civili, ratni zarobljenici, četnici i vojnici Aprilskog rata nisu uneti. Knjiga nije vezana za jednu jedinicu. Gde je sigurno da je reč o borcu koji je već na sajtu, ono što knjiga piše o njemu dodali smo njegovom zapisu. Ostali su među Borcima drugih jedinica.'
   },
   {
+    // Trajkovski's survey of Macedonia's memorials (archive.org, CC BY-NC-ND 4.0): its second part's names, read from
+    // archive.org's scan, which stays there (nothing derived from it on the site but the entries)
+    id: 'trajkovski-1986',
+    title: 'Pregled na spomenicite i spomen-obeležjata vo SR Makedonija',
+    author: 'Đorgi Trajkovski',
+    pdfPath: 'https://archive.org/details/1986_20240821',
+    thumbnail: '/images/pdf-thumbs/trajkovski-1986.jpg',
+    brigadeName: '',
+    description: 'Pregled spomenika i spomen-obeležja u Makedoniji iz 1986, s opisom svakog od njih. Iz drugog dela knjige, „Spisak palih boraca u NOR-u i revoluciji napisanih na spomen-obeležjima” (str. 135–181): imena palih boraca sa spomenika, spomen-ploča, česama i kosturnica, po krajevima, kako su na njima napisana, često s očevim inicijalom, selom i godinama rođenja i smrti. Žrtve fašističkog terora, poginuli u Ilindenskom ustanku, balkanskim ratovima i Prvom svetskom ratu i piloti poginuli u Aprilskom ratu nisu uneti; streljani aktivisti uneti su kao aktivisti. Imena sa spomenika koji borce i žrtve terora navode zajedno, ne razlikujući ih, za sada nisu uneta, kao ni oni koji su umrli posle rata, a sahranjeni su u partizanskim grobljima. Knjiga nije vezana za jednu jedinicu. Gde je sigurno da je reč o borcu koji je već na sajtu, ono što knjiga piše o njemu dodali smo njegovom zapisu. Ostali su među Borcima drugih jedinica. Knjiga je na archive.org, pod licencom CC BY-NC-ND 4.0.'
+  },
+  {
     id: 'porodicna-arhiva',
     title: 'Porodična arhiva',
     author: '',
