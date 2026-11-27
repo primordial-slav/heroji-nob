@@ -1221,7 +1221,9 @@ export const familyContributions: FamilyContribution[] = [
   },
   {
     soldierId: '0122908678', // Mrkonjić Jovana Ilija of Gaćeša Selo: his grandson's form of 2026-11-24 20:09 (Porodična arhiva 9990000075
-    // joined; the family wins over the book's "komesar voda ... nehotično ubijen od bratića Save Mrkonjića")
+    // joined; the family wins over the book's "komesar voda ... nehotično ubijen od bratića Save Mrkonjića"); his photo by the
+    // same sender's form of 2026-11-27 21:19 (no caption; the credit stays as his first form allowed)
+    photo: '0122908678-1.jpg',
     text: 'Bio je komandir odreda „Gaćeša Selo”. Od februara 1942. bio je komandir voda u 3. četi 2. bataljona 1. kordunaškog partizanskog odreda, a od početka aprila 1942. komandir iste čete. Poginuo je nesrećnim slučajem 10. aprila 1942, od rafala vlastitog puškomitraljesca, na Ruju kod Plaškog.',
     from: 'M. Mrkonjić, unuk',
     date: '2026-11',
@@ -1283,9 +1285,25 @@ export const familyContributions: FamilyContribution[] = [
     date: '2026-11',
   },
   {
-    soldierId: '0122961410', // Grujić Vase Đuro of Brdo Utinjsko: a relative's missing-fighter form of 2026-11-24 19:42 (9990000080)
+    soldierId: '0122961410', // Grujić Vase Đuro of Brdo Utinjsko: a relative's missing-fighter form of 2026-11-24 19:42 (9990000080);
+    // his photo (a printed portrait, "Grujić Đuro" under it) by the same sender's form of 2026-11-27 21:18
+    photo: '0122961410-1.jpg',
     text: 'Borac od 1941. godine, u odredu „Gaćeša Selo”, a kasnije u 3. kordunaškoj brigadi.',
     from: 'M. Mrkonjić, rođak',
+    date: '2026-11',
+  },
+  {
+    soldierId: '0060900391', // Grujić Vase Filip, 3. kordunaška: a relative's form of 2026-11-27 21:16 with his photo (a printed
+    // portrait, "Grujić Filip" under it); no text, name no
+    photo: '0060900391-1.jpg',
+    from: 'iz porodične arhive', // the sender did not allow a name: no name, no relation (the user's rule, 2026-11-23)
+    date: '2026-11',
+  },
+  {
+    soldierId: '0101000060', // Grkavac S Zorka of Grkavci, 12. hercegovačka: her brother's grandson's form of 2026-11-27 15:27 with
+    // her wartime photo (cut from a group photo); no text, name no
+    photo: '0101000060-1.jpg',
+    from: 'iz porodične arhive', // the sender did not allow a name: no name, no relation (the user's rule, 2026-11-23)
     date: '2026-11',
   },
   {
