@@ -13,7 +13,8 @@ April war of 1941 and the men who died in the prisoner-of-war camps; two prisone
 the camps (one chose the NOB and was tortured for it, one was among the organizers of the resistance and joined the
 JA in 1945) are activists.
 
-Output: data-extraction/poreklo/verni-entries.json (IDs 9148xxxxxx: the bios from 1, the supplement from 501).
+Output: data-extraction/poreklo/verni-entries.json (IDs 9148xxxxxx: the bios from 1, the nine split off a bio before
+them (GLUED) from 87, the supplement from 501).
 Usage: python data-extraction/parse_verni.py [--sample N]
 """
 from __future__ import annotations
@@ -47,10 +48,20 @@ SKIP = re.compile(r'Иван МА ?ТОВИ|ПОГИНУЛИ НА РАТНИМ|�
 PERSON = re.compile(rf'^>?\s*(?P<last>[{CU}]{{3,}}(?:[–-][{CU}]{{3,}})?)\s+(?:(?P<init>[{CU}{CL}])\.\s*)?'
                     rf'(?P<given>[{CU}]{{2,}}(?:\s+[{CU}]{{2,}})?)(?:\s+(?P<father>[{CU}][{CL}]+))?\s*'
                     rf'(?:\((?P<born>\d{{4}})\))?\s*,?\s*(?P<rest>.*)$')
-APRIL_ONLY = re.compile(r'Априлском рату|априла 1941|logor|логор|заробљени|заробљен')
+APRIL_ONLY = re.compile(r'[Аа]прилском рату|априла 1941|logor|логор|заробљени|заробљен|^РАДОВИБ ДУШАН')
+# (Radović Dušan "погинуо 11. априла" at Topola against the German tanks: the April war, its year unprinted)
 # prisoners of war the bio names the movement's men in the camps (chose the NOB; among the resistance's organizers)
 CAMP_ACTIVISTS = ('МИЛОВИБ МИЛИБ', 'МИЛОШЕВИБ МОМЧИПО')
-FOUGHT = re.compile(r'НОР|НОВ|НОП|партизан|одред|бригад|устаник|Устаник|батаљон|дивизиј|корпус|штаб|илегал')
+# (whole words: not the "НОВ" of ИВАНОВИЋ, the "бригадни генерал" or the prewar army's divisions and staffs, "Зетске
+# дивизије", "Штабу Друге групе армија": Bećir Jovo, killed in Jasenovac; Ivanović V. Radomir, fallen at Skadar in April 1941)
+FOUGHT = re.compile(r'\bНО[РВП]\b|\bНОВЈ\b|партизан|одред|бригад(?!н)|устан|Устан|батаљон|корпус|илегал')
+# bios that begin inside the one before, their capitals set by the OCR in Latin letters and apostrophes, so that no
+# line starts with them (2026-11-27: read off the page): each one is split off and numbered after the last bio
+GLUED = (('BEBI/IP JOBO (1870)', 'БЕЋИР ЈОВО (1870)'), ('HOBI/IT) МИЛАН (1911)', 'НОВИЋ МИЛАН (1911)'),
+         ('БУЛАЈИБ Ј ОШАН (1894)', 'БУЛАЈИЋ ЈОШАН (1894)'), ('ИВАНОВИТт B. РАДОМИР (1919)', 'ИВАНОВИЋ В. РАДОМИР (1919)'),
+         ("ПЕРОВИ'В РИСГ О (1880)", 'ПЕРОВИЋ РИСТО (1880)'), ("РАДУНОВИ'Б МИЛО (1903)", 'РАДУНОВИЋ МИЛО (1903)'),
+         ('РАИЧЕВИБ Ј ОВАН (1885)', 'РАИЧЕВИЋ ЈОВАН (1885)'), ('РАОСАВЊЕВИБ "HYPO (1886)', 'РАОСАВЉЕВИЋ ЂУРО (1886)'),
+         ("ТОМОВИ'Б МИЛИВОЈЕ (1911)", 'ТОМОВИЋ МИЛИВОЈЕ (1911)'))
 
 
 def variant(w: str, part: str) -> str:
@@ -82,6 +93,16 @@ def main():
     V.corpus()
     book = load(BOOK)
     bios = B.paragraphs(book, range(180, 203), START, end='Ево тог', skip=SKIP, any_line=True)
+    glued = []
+    for r in bios:
+        for raw, name in GLUED:
+            at = r['text'].find(raw)
+            if at > 0:
+                glued.append({'page': r['page'], 'text': name + r['text'][at + len(raw):]})
+                r['text'] = r['text'][:at].rstrip()
+    if len(glued) != len(GLUED):
+        sys.exit(f'GLUED: found {len(glued)} of {len(GLUED)}')
+    bios += glued
     supp = []
     on = False
     for p in range(202, 204):                       # the supplement: one name a line, the OCR's case at random
@@ -113,7 +134,7 @@ def main():
             if lst == LIST and text.startswith(CAMP_ACTIVISTS):
                 role = 'activist'
             elif lst == LIST:
-                if APRIL_ONLY.search(rest) and not FOUGHT.search(rest):
+                if APRIL_ONLY.search(text) and not FOUGHT.search(rest):
                     counts['out'] += 1
                     continue
                 role = B.kind(rest)
