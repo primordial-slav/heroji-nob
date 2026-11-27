@@ -12,17 +12,19 @@ given name with the years under it ("Аврамоски Лазаров Петр�
 ("Наумов В. Стеван-Стив 1920--1942"), a place after a dash ("Деков Илија -- Конско"), a bio of two lines ("роден во
 Битола 1922 г. -- борец"), and Kičevo's fighters from other places with the place under the name.
 
-Who is taken (the mixed lists' rule): the fallen fighters; the activists the memorial names as such (Kumanovo's and
+Who is taken (the mixed lists' rule): the fallen fighters; the activists the memorial names as such (Gradište's and
 Bogomila's shot activists, the youths of Vataša shot in 1943) marked 'activist'. Not taken: the victims of terror
 (a memorial or a section of one that names only them: Kičevo's columns 5 and 6, the "ЖФТ" of Mavrovo), the shot
-villagers of a memorial to them, and the family members in the Partisan graves of Gostivar ("мајка на Чеде", or a
-death after the war in a list of the fallen and their families). The memorials that name fallen fighters and victims
-of terror together without telling them apart are held out (MIXED) until the user decides.
+villagers of a memorial to them and the survivors of a shooting, the dead of the earlier wars, Kumanovo's airmen of the
+April war, and the family members in the Partisan graves of Gostivar ("мајка на Чеде"). References only, by the user's
+decision of 2026-11-27 (`reference_only`, no record of their own: build_ostali_borci.py): the names of the memorials
+that list fallen fighters and victims of terror together without telling them apart ('mixed'), and the dead after the
+war, mostly veterans and their families buried later in the Partisan graves ('postwar').
 
-Output: data-extraction/znaci/trajkovski-1986-entries.json (IDs 9184 + memorial's place in the book (3 digits) +
-the entry's number on it (3 digits)). The words of the PDF are cached in data-extraction/.cache/trajkovski-1986-words.json
-(read one page at a time; the PDF is downloaded data, out of git).
-Usage: python -I data-extraction/parse_trajkovski.py [--pdf PATH] [--sample N] [--memorials]
+Output: data-extraction/znaci/trajkovski-1986-entries.json (IDs 9184 + the memorial's place among the headings
+(3 digits) + the entry's number on it (3 digits), the references only from 901). The words of the PDF are cached in
+data-extraction/.cache/trajkovski-1986-words.json (read one page at a time; the PDF is downloaded data, out of git).
+Usage: python -I data-extraction/parse_trajkovski.py [--pdf PATH] [--sample N] [--memorials] [--held]
 """
 from __future__ import annotations
 
@@ -545,9 +547,9 @@ def read_memorial(mem: dict, given: Counter) -> tuple[list[dict], Counter]:
             skipped['victims of terror'] += 1
             continue
         if it['mode'] == 'mixed':
-            skipped['mixed (held)'] += 1
+            skipped['mixed (references only)'] += 1
             HELD.append((mem['key'], ' / '.join([it['text']] + it['cont'])))
-            continue
+            it['ref_only'] = 'mixed'
         if it['mode'] == 'other war' or (mem['key'] in YEARS_ONLY and not re.search(r'1[89]\d\d\s*[-—–]+\s*194\d', it['text'])):
             skipped['other wars'] += 1
             continue
@@ -607,17 +609,17 @@ def read_memorial(mem: dict, given: Counter) -> tuple[list[dict], Counter]:
                 p['hero'] = True
         if p['born'] and int(p['born']) < 1850:
             p['born'] = str(int(p['born']) + 100)  # "1821—1945": the OCR's 8 for 9
-        if p['died'] and int(p['died']) > 1945:
+        if p['died'] and int(p['died']) > 1945 and not it.get('ref_only'):
             # a death after the war: the veterans and their families buried later in the Partisan graves (Bitola's third
-            # plot, Tetovo, Gostivar), or a year misread; held for the user with the mixed lists
-            skipped['died after the war (held)'] += 1
+            # plot, Tetovo, Gostivar), or a year misread; references only, as the mixed lists' names
+            skipped['died after the war (references only)'] += 1
             HELD.append((mem['key'], it['text']))
-            continue
+            it['ref_only'] = 'postwar'
         if p.pop('ditto', False):
             p['place'] = p['place'] or above
         above = p['place']
         res.append({'p': p, 'text': ' / '.join([it['text']] + it['cont']), 'role': 'activist' if it['mode'] == 'activist' else None,
-                    'page': it['ln']['page']})
+                    'page': it['ln']['page'], 'ref_only': it.get('ref_only')})
     return res, skipped, intro, mode
 
 
@@ -644,7 +646,10 @@ def main():
         place = latin(re.sub(r'^[мс]\.\s*', '', mem['place']))
         if '--memorials' in sys.argv:
             print(f"{k:3} {mem['key']:8} {place:22} {mode:8} {len(people):4} {dict(skipped)} | {list_title[:90]}")
-        for i, it in enumerate(people, 1):
+        numbers = iter(range(1, 900))
+        held = iter(range(901, 1000))   # the names taken as references only, after the memorial's others: their IDs stay
+        for it in people:
+            i = next(held if it.get('ref_only') else numbers)
             p = it['p']
             conv = (lambda s: s) if it.get('latin_done') else latin
             last, given_name = cap(conv(p['last'])), cap(conv(p['given']))
@@ -678,8 +683,15 @@ def main():
                 e['hero'] = True
             if it['role']:
                 e['role'] = it['role']
+            if e['death_year'] > '1945':
+                e['death_type'] = 'umro'
+            if it.get('ref_only'):
+                # the user's decision of 2026-11-27: a name of a memorial that lists fighters and victims of terror together
+                # ('mixed') or of one who died after the war ('postwar') is a reference to a record already on the site,
+                # never a record of its own (build_ostali_borci.py)
+                e['reference_only'] = it['ref_only']
             entries.append(e)
-            counts['activist' if it['role'] else 'fighter'] += 1
+            counts['reference only' if it.get('ref_only') else 'activist' if it['role'] else 'fighter'] += 1
     OUT.write_text(json.dumps(entries, ensure_ascii=False, indent=1), encoding='utf-8')
     print(len(entries), 'entries ->', OUT.name, 'from', len(mems), 'memorials', dict(counts))
     if '--held' in sys.argv:
