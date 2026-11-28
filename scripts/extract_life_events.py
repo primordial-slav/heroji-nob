@@ -411,17 +411,23 @@ def after(st: dict, other: dict) -> bool:
 
 after_death = after
 
+# entries of books across units whose text the line reads as the record's own: a family's papers and a visitor's
+READ_REFS = ('porodicna-arhiva', 'poruke-posetilaca')
+
 
 def life_events(s: dict, code: int) -> list[dict]:
     entries = [s] + list(s.get('other_sources') or [])
     steps: list[dict] = []
     for i, e in enumerate(entries):
-        if (e.get('ref_book') and e['ref_book'] != 'porodicna-arhiva') or parser_set(code, e):
+        if (e.get('ref_book') and e['ref_book'] not in READ_REFS) or parser_set(code, e):
             continue                        # a book across units (a hero's portrait): its summary is not read here;
                                             # a parser's unit's own list: its text is written from its fields. A
                                             # family's papers (Porodična arhiva) are read: their entry is written in
                                             # the reader's phrasing so the card's line carries them (Radenković Živan's
-                                            # autobiography on his 4. srpska record, 2026-11-21)
+                                            # autobiography on his 4. srpska record, 2026-11-21), and so is a book's
+                                            # passage a visitor sends (Poruke posetilaca: Eror Nada's wounds, the
+                                            # user's rule of 2026-11-28), which does not win over the books as the
+                                            # family's does
         for step in read_entry(e.get('additional_info') or ''):
             step['s'] = i
             steps.append(step)
@@ -475,7 +481,7 @@ def life_events(s: dict, code: int) -> list[dict]:
     if bound:
         fits = [st for st in steps if st['k'] == 'nob' and (st['s'] in family or not after(st, bound))]
         if not fits:
-            fits = [dict(st, s=i) for i, e in enumerate(entries) if e.get('ref_book') and e['ref_book'] != 'porodicna-arhiva'
+            fits = [dict(st, s=i) for i, e in enumerate(entries) if e.get('ref_book') and e['ref_book'] not in READ_REFS
                     for st in read_entry(e.get('additional_info') or '') if st['k'] == 'nob' and not after(st, bound)][:1]
         steps = [st for st in steps if st['k'] != 'nob'] + fits
     # a joining (nob, skoj, kpj) dated after the death gives way to another entry's that fits, and when no entry read
@@ -490,7 +496,7 @@ def life_events(s: dict, code: int) -> list[dict]:
         if len(fits) == len(mine):
             continue
         if not fits:
-            fits = [dict(st, s=i) for i, e in enumerate(entries) if e.get('ref_book') and e['ref_book'] != 'porodicna-arhiva'
+            fits = [dict(st, s=i) for i, e in enumerate(entries) if e.get('ref_book') and e['ref_book'] not in READ_REFS
                     for st in read_entry(e.get('additional_info') or '') if st['k'] == k and not after_death(st, death)][:1]
         if fits:
             steps = [st for st in steps if st['k'] != k] + fits
