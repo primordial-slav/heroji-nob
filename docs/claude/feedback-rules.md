@@ -57,6 +57,11 @@ A new rule the user gives goes here, with its date and the user's words.
 - **Places.** A report fixing a birthplace changes the village only; općina and srez stay as at birth.
 - **Rows match the text.** Every fact a card's text or papers give shows in its rows and life line (joined the NOB, unit,
   wounds, SKOJ, KPJ); life after the war stays in the note; no rows the site doesn't use.
+  **On every card, a unit's too**: a wound or a battle a family tells, or a book's passage a reader sends, goes in as an
+  entry the readers read (a Porodična arhiva entry referenced on the record, as Radenković Živan's 316893; for a reader's
+  book passage the entry names the book), never in the note alone. The user, 2026-11-28, on Eror Nada's wounds at
+  Bežanijska kosa and Dašić Risto's Srem front: "I'd add the wounds and the battles to their unit rows. Family reports here
+  should absolutely be important in their zivotni put and their card rows".
 - **A family-named unit** on the site: the record moves into it (a census record too); not on the site: under the name.
 - **Relatives** a form names who fought get a record if they have none (Perkov Mladin, Ujević Antica); civilians,
   deserters and traitors get none.
