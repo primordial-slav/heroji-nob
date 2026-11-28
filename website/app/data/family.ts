@@ -1230,7 +1230,7 @@ export const familyContributions: FamilyContribution[] = [
     // same sender's form of 2026-11-27 21:19 (no caption; the credit stays as his first form allowed)
     photo: '0122908678-1.jpg',
     text: 'Bio je komandir odreda „Gaćeša Selo”. Od februara 1942. bio je komandir voda u 3. četi 2. bataljona 1. kordunaškog partizanskog odreda, a od početka aprila 1942. komandir iste čete. Poginuo je nesrećnim slučajem 10. aprila 1942, od rafala vlastitog puškomitraljesca, na Ruju kod Plaškog.',
-    from: 'M. Mrkonjić, unuk',
+    from: 'iz porodične arhive', // his latest forms (2026-11-27 21:18-21:19) say name no; no answer to the question by Saturday's window (the lead)
     date: '2026-11',
   },
   {
@@ -1297,7 +1297,7 @@ export const familyContributions: FamilyContribution[] = [
     // his photo (a printed portrait, "Grujić Đuro" under it) by the same sender's form of 2026-11-27 21:18
     photo: '0122961410-1.jpg',
     text: 'Borac od 1941. godine, u odredu „Gaćeša Selo”, a kasnije u 3. kordunaškoj brigadi.',
-    from: 'M. Mrkonjić, rođak',
+    from: 'iz porodične arhive', // his latest forms (2026-11-27 21:18-21:19) say name no; no answer to the question by Saturday's window (the lead)
     date: '2026-11',
   },
   {
