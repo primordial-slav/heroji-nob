@@ -1274,8 +1274,11 @@ export const familyContributions: FamilyContribution[] = [
     date: '2026-11',
   },
   {
-    soldierId: '0122961408', // Kanazir Špire Nedjeljka (married Barić): her nephew's mail of 2026-11-24 19:42 (9990000078)
-    text: 'Sestra Maksima Kanazira; s njim i sestrom Jasnom bila je u ilegali i u partizanima.',
+    soldierId: '0122961408', // Kanazir Špire Nedjeljka (married Barić): her nephew's mail of 2026-11-24 19:42 (9990000078); his mail
+    // of 2026-11-27 22:05 with her wartime photo, the prison, the hygienist, her days (rows by patch_record); her children and
+    // grandchildren, named in it, are living people and stay off the card
+    photo: '0122961408-1.jpg',
+    text: 'Sestra Maksima Kanazira; s njim i sestrom Jasnom bila je u ilegali i u partizanima. Kao ilegalka bila je i zatvorena u ustaškom zatvoru. Higijeničarka je bila u borbi. Rođena je 7. 9. 1922. u Splitu (Varoš), a umrla 11. 11. 1993. u Splitu (Bačvice).',
     from: 'J. Kanazir, nećak',
     date: '2026-11',
   },
@@ -1305,6 +1308,34 @@ export const familyContributions: FamilyContribution[] = [
     // her wartime photo (cut from a group photo); no text, name no
     photo: '0101000060-1.jpg',
     from: 'iz porodične arhive', // the sender did not allow a name: no name, no relation (the user's rule, 2026-11-23)
+    date: '2026-11',
+  },
+  {
+    soldierId: '0010000286', // Dašić Đure Risto of Ulcinj, 3. krajiška: his sister's son N. Ciganović's form of 2026-11-27 23:13 with a
+    // printed photo (he is third from the left, with Russians, at the liberation of Belgrade: his face cut out, the whole photo
+    // in the album); "all three Ristos are one man": the census's and the Lovćenski odred's entries referenced (318571-318573)
+    photo: '0010000286-1.jpg',
+    pieces: [{ kind: 'photo', file: '0010000286-2.jpg', caption: 'Risto (treći sa leve strane) u društvu Rusa, prilikom oslobađanja Beograda' }],
+    text: 'Rođen je 27. 7. 1926. u Ulcinju. Kad je završio osmoletku, otišao je na školovanje u Beograd, kod neke beogradske porodice koja je leto provodila u babinoj kući u Ulcinju. Mobilisan je 1944, nakon oslobođenja Beograda, i poslat na sremski front, koji je preživeo. Poginuo je nakon oslobođenja Zagreba, a grob mu se ne zna, jer je prvobitna zajednička grobnica palih partizana u Šestinama kod Zagreba, pod izgovorom da se pravi monumentalni spomenik, raskopana.',
+    from: 'N. Ciganović, sestrić',
+    date: '2026-11',
+  },
+  {
+    soldierId: '0002009826', // Eror Nikole Nada (married Ćanković), Prva lička: J. Eror's form of 2026-11-28 02:44 (a namesake, not of her
+    // family: a visitor's note) with her wartime photo and two passages of Jovo Popović's monograph of the brigade (1988), told
+    // here in short, not quoted
+    photo: '0002009826-1.jpg',
+    text: 'Prema monografiji Jove Popovića o Prvoj ličkoj proleterskoj brigadi (Beograd, 1988): 20. oktobra 1944. u Beogradu nosila je, s kuririma Milanom Tankosićem i Mićom Obradovićem, teško ranjenog komandanta 1. bataljona Jandru Žunića do brigadnog previjališta. Sutradan, 21. oktobra 1944, u borbi za Bežanijsku kosu, kao referent saniteta dva puta je pokušala da izvuče smrtno ranjenog komesara 2. bataljona Jovu Ćopića i oba puta je ranjena, u ruku i u nogu.',
+    from: 'J. Eror',
+    origin: 'visitor',
+    date: '2026-11',
+  },
+  {
+    soldierId: '0036030061', // Kronja Ante, political commissar of the 1. dalmatinska: S. Brešić's mail of 2026-11-28 01:12, who knew him
+    // (name allowed); the books print "Cenčo" and stay so
+    text: 'Ratno ime mu je ipak Čenčo (ponegdje u literaturi stoji Cenčo).',
+    from: 'S. Brešić',
+    origin: 'visitor',
     date: '2026-11',
   },
   {
