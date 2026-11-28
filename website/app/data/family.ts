@@ -23,6 +23,8 @@ export interface FamilyContribution {
   origin?: 'facebook'   // not from the family but from a public Facebook page: the heading says so, `from` names the page
     | 'visitor'         // or from a visitor who is not of the family (a researcher, an anonymous report): "Od posetilaca"
   wikipedia?: string    // his article on Wikipedia, linked under the note ("Članak na Vikipediji"; the user, 2026-11-20)
+  video?: string        // a video that tells of him (an interview, a film) the sender points to, linked under the note
+                        // ("Video"), set to start where it speaks of him (&t=...s; the user, 2026-11-28, Vuletić Bruno)
 }
 
 export const familyContributions: FamilyContribution[] = [
@@ -1509,9 +1511,13 @@ export const familyContributions: FamilyContribution[] = [
     date: '2026-11',
   },
   {
-    soldierId: '0007005706', // Vuletić Petra Bruno, 2. dalmatinska: his neighbour's form of 2026-11-25 11:29 (text yes, name no; not family)
+    soldierId: '0007005706', // Vuletić Petra Bruno, 2. dalmatinska: his neighbour's form of 2026-11-25 11:29 (text yes, name no; not family);
+    // the interview by the same neighbour's mail of 2026-11-27 13:49: "evo ovdje na 2,56 počinje pričati o Brunu Vuletiću vezano
+    // za most na Neretvi" (Jovo Kapičić on the Neretva, 6 March 1943)
     text: 'Pamtimo ga po tome što je prvi prešao most na Neretvi; o tom događaju govori Jovo Kapičić u jednom intervjuu.',
+    video: 'https://www.youtube.com/watch?v=Mwq1Kq5FjFk&t=176s',
     from: 'sused',
+    origin: 'visitor',
     date: '2026-11',
   },
   {

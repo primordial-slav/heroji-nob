@@ -426,6 +426,8 @@ export const sr = {
     titleMixed: 'Od porodice i posetilaca',
     /** The link under a note to the fighter's article on Wikipedia (FamilyContribution.wikipedia) */
     wikipedia: 'Članak na Vikipediji',
+    /** The link under a note to a video that tells of him, set to start where it does (FamilyContribution.video) */
+    video: 'Video',
     sent: (year: number, month?: number) => (month ? `${MONTHS[month - 1]} ${year}.` : `${year}.`),
     /** A family's photos and documents (components/FamilyStory.tsx) */
     kind: { photo: 'fotografija', document: 'dokument' },

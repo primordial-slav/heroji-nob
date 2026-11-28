@@ -395,6 +395,7 @@ export const mk: Messages = {
     titleVisitor: 'Од посетители',
     titleMixed: 'Од семејството и посетители',
     wikipedia: 'Статија на Википедија',
+    video: 'Видео',
     sent: (year: number, month?: number) => (month ? `${MONTHS[month - 1]} ${year}` : `${year}`),
     /** A family's photos and documents (components/FamilyStory.tsx) */
     kind: { photo: 'фотографија', document: 'документ' },

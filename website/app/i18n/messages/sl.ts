@@ -380,6 +380,7 @@ export const sl: Messages = {
     titleVisitor: 'Od obiskovalcev',
     titleMixed: 'Iz družine in od obiskovalcev',
     wikipedia: 'Članek na Wikipediji',
+    video: 'Video',
     sent: (year: number, month?: number) => (month ? `${MONTHS[month - 1]} ${year}` : `${year}`),
     /** A family's photos and documents (components/FamilyStory.tsx) */
     kind: { photo: 'fotografija', document: 'dokument' },

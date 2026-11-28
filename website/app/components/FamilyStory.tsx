@@ -69,6 +69,7 @@ export default function FamilyStory({ items, earlier }: {
             <p className="family-from">
               {item.from && `${item.from} · `}{sentOn(item.date)}
               {item.wikipedia && <>{' · '}<a href={item.wikipedia} target="_blank" rel="noopener noreferrer">{t.wikipedia}</a></>}
+              {item.video && <>{' · '}<a href={item.video} target="_blank" rel="noopener noreferrer">{t.video}</a></>}
             </p>
           </figcaption>
         </figure>
