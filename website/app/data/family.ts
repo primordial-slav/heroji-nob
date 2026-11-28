@@ -1753,7 +1753,7 @@ export const familyContributions: FamilyContribution[] = [
   },
   {
     soldierId: '0148000820', // Goldstein Emil of Sarajevo, Mosorski odred: his great-niece's form of 2026-11-28 17:14 (text and name
-    // allowed); her words; the death in Zagreb 1959 reaches the rows through Porodična arhiva 9990000126 (correction 318585)
+    // allowed); her words; the death in Zagreb 1959 in the note and the entry only (Porodična arhiva 9990000126, 318585)
     text: 'Živio je sa ženom u Beogradu neko vrijeme. Na mjestu rane iz 1943. dobio je rak. Umro je od raka u Zagrebu, na svoj 39. rođendan, 1959. Pokopan je na Mirogoju, uz strica Telemaha i brata Marija.',
     from: 'S. Goldstein, pranećakinja',
     date: '2026-11',

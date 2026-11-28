@@ -35,8 +35,10 @@ MALE_ALWAYS = {'Jaka', 'Miha', 'Mitja'}
 WOMEN = {'0007001569',      # Filipi-Vedrina Dolores: her bio's forms are even, her name ends in -s
          '0004000242',      # Boštjančič Mija - Olga (Ljubljanska): Mija is a Slovene woman's name, a man's in the
                             # units from Serbia and Vojvodina, whose bios teach it as one
-         '0048014036'}      # Štrbac Pantelije Lelija (7. krajiška): "rođena ... Srpkinja, domaćica"; the bios teach
+         '0048014036',      # Štrbac Pantelije Lelija (7. krajiška): "rođena ... Srpkinja, domaćica"; the bios teach
                             # Lelija as a man's name
+         '0148001371'}      # Kružicević Ivana File (Mosorski): "Rođena ... Hrvatica ... Poginula"; her linked entries (the
+                            # 2. dalmatinska, Borci Sutjeske) print her "Hrvat ... Poginuo" (the lead, 2026-11-28; board 78)
 MEN = {'0009001168'}         # Stotjanović "Nilkola" (OCR for Nikola)
 
 ALIAS = re.compile(r'(^|; )zvani(?= )')
