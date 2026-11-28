@@ -1315,6 +1315,15 @@ export const familyContributions: FamilyContribution[] = [
     date: '2026-11',
   },
   {
+    soldierId: '0041000831', // Milović Petra Lazar "Lazo", 5. proleterska: Z. Rutešić's form of 2026-11-20 11:32 (text no, name no) and his
+    // mail of 2026-11-21 02:13 ("Naravno da mozete da objavite ... napravite neki tekst"), no name; written up by 13 in his words and
+    // ijekavica, the user's go of 2026-11-28 (board 12). Left out: his living daughter, his wife and sister, postwar life, the
+    // quarrels and rumours about named men, the prisoners, the "Handžar"/Albanians he himself was unsure of
+    text: 'Sa Savom Kovačevićem, koji mu je bio ujak, iako svega nekoliko godina stariji, bio je ko nokat i meso. Prije rata svi su tamo bili komunisti, a Lazo je u Partiju primljen 1937. U ratu su on i Sava bili među vodećima u velikoj zasjedi kod Klobuka, na samoj granici Hercegovine i Crne Gore, u kojoj je izginulo mnogo Talijana; tamo je poslije stajao spomenik toj pobjedi partizana. Lazo je tvrdio da su Savu ubili Nijemci, bez ikakvog dvoumljenja, i da je bio svjedok njegove pogibije. Iz rata je izašao kao pukovnik. Tri puta je predlagan za narodnog heroja i sva tri puta odbijen. U porodici se pamti kako su on i Sava došli u jednu kantinu gdje su se prodavale kobasice, a kad ih je prodavac pitao koliko komada žele, naručili su tri-četiri metra. Nikad u životu nije probao ni narandžu, ni limun, ni bananu, ni morsku ribu: jeo je samo ono što ima na Grahovu.',
+    from: 'iz porodične arhive', // the sender did not allow a name: no name, no relation (the user's rule, 2026-11-23)
+    date: '2026-11',
+  },
+  {
     soldierId: '0010000286', // Dašić Đure Risto of Ulcinj, 3. krajiška: his sister's son N. Ciganović's form of 2026-11-27 23:13 with a
     // printed photo (he is third from the left, with Russians, at the liberation of Belgrade: his face cut out, the whole photo
     // in the album); "all three Ristos are one man": the census's and the Lovćenski odred's entries referenced (318571-318573)
@@ -1458,6 +1467,7 @@ export const familyContributions: FamilyContribution[] = [
     // the two screenshots from Borci Sutjeske he announced never arrived; his Vrhovni štab entry there is linked (317475-317476)
     text: 'Bio je kurir Vrhovnog štaba tijekom bitke na Sutjesci. Njegovo ime nalazi se na spomeniku borcima 1. dalmatinske brigade na otoku Šolti.',
     from: 'A. Krstulović',
+    origin: 'visitor', // a reader, no relation given (the lead, 2026-11-28: non-family notes carry origin 'visitor')
     date: '2026-11',
   },
   {
@@ -1465,12 +1475,14 @@ export const familyContributions: FamilyContribution[] = [
     photo: '0148002261-1.jpg',
     photoCaption: 'Iz knjige „Dva rođenja 9. dalmatinske divizije”',
     from: 'A. Krstulović',
+    origin: 'visitor', // a reader, no relation given (the lead, 2026-11-28: non-family notes carry origin 'visitor')
     date: '2026-11',
   },
   {
     soldierId: '0036900010', // Perera-Matić Davida Izidor, 1. dalmatinska: a reader's form of 2026-11-25 08:24 (A. Krstulović) with his photo
     photo: '0036900010-1.jpg',
     from: 'A. Krstulović',
+    origin: 'visitor', // a reader, no relation given (the lead, 2026-11-28: non-family notes carry origin 'visitor')
     date: '2026-11',
   },
   {
@@ -1508,6 +1520,16 @@ export const familyContributions: FamilyContribution[] = [
     // (text yes, name no; surname by 317485)
     text: 'Prezime mu nije Bukin, nego Đukić; zvali su ga Bugar. Bio je mlađi brat mog dede po majci, rođenog 1900.',
     from: 'iz porodične arhive',
+    date: '2026-11',
+  },
+  {
+    soldierId: '0007003807', // Opačić Luke Glišo of Plavno, 2. dalmatinska: the user's word of 2026-11-28 on Jovo Kapičić's interview
+    // (the one under Vuletić's note), at 3:30 "desetara Opačića, Glišo Opačića": his odeljenje among the first across the Neretva
+    // (entry 9992000006 referenced, 318581)
+    text: 'U vreme bitke na Neretvi, marta 1943, bio je desetar. Jovo Kapičić u intervjuu priča da je njegovo odeljenje, „desetara Opačića, Glišo Opačića”, bilo među prvima koji su prešli Neretvu.',
+    video: 'https://www.youtube.com/watch?v=Mwq1Kq5FjFk&t=210s',
+    from: 'iz intervjua Jova Kapičića',
+    origin: 'visitor',
     date: '2026-11',
   },
   {

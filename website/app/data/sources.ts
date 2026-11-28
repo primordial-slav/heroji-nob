@@ -3333,5 +3333,16 @@ export const sources: PdfSource[] = [
     thumbnail: '/images/pdf-thumbs/vikipedija.jpg',
     brigadeName: '',
     description: 'Članci o borcima i aktivistima na Vikipediji na srpskom jeziku. Iz članka smo preneli podatke o rođenju, radu u pokretu, borbi i smrti; svaki zapis vodi na svoj članak. Gde je sigurno da je reč o borcu koji je već na sajtu, dodali smo ih njegovom zapisu. Ostali se nalaze među Borcima drugih jedinica.'
+  },
+  {
+    // a man's article in the Hrvatski biografski leksikon, as a visitor pointed us to it (2026-11-28, the user's word: Ante
+    // Marković): each entry links its article
+    id: 'hrvatski-biografski-leksikon',
+    title: 'Hrvatski biografski leksikon',
+    author: 'Leksikografski zavod „Miroslav Krleža”',
+    pdfPath: 'https://hbl.lzmk.hr/clanak/',
+    thumbnail: '/images/pdf-thumbs/hrvatski-biografski-leksikon.jpg',
+    brigadeName: '',
+    description: 'Članci Hrvatskog biografskog leksikona, mrežnog izdanja Leksikografskog zavoda „Miroslav Krleža”, o borcima i aktivistima. Iz članka smo preneli podatke o rođenju, radu u pokretu, borbi i smrti; svaki zapis vodi na svoj članak. Gde je sigurno da je reč o borcu koji je već na sajtu, dodali smo ih njegovom zapisu. Ostali se nalaze među Borcima drugih jedinica.'
   }
 ]
