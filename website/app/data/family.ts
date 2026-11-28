@@ -1500,6 +1500,14 @@ export const familyContributions: FamilyContribution[] = [
     date: '2026-11',
   },
   {
+    soldierId: '0138003640', // the same man: an error report of 2026-11-28 12:27, no sender (in Cyrillic: "Душанова мајка се звала
+    // Христина, надимак Тина."); the note above quotes the niece's "baba Kristini" and stays as she wrote it
+    text: 'Dušanova majka se zvala Hristina, nadimak Tina.',
+    from: 'Ispravka po prijavi',
+    origin: 'visitor',
+    date: '2026-11',
+  },
+  {
     soldierId: '0007003292', // Matković Mate Stipe, 2. dalmatinska: his nephew's form of 2026-11-25 11:03 with two photos (no name): his
     // face as the nephew cut it, and the whole photo of veterans at the Sutjeska memorial on Tjentište
     photo: '0007003292-1.jpg',
@@ -1523,10 +1531,10 @@ export const familyContributions: FamilyContribution[] = [
     date: '2026-11',
   },
   {
-    soldierId: '0007003807', // Opačić Luke Glišo of Plavno, 2. dalmatinska: the user's word of 2026-11-28 on Jovo Kapičić's interview
-    // (the one under Vuletić's note), at 3:30 "desetara Opačića, Glišo Opačića": his odeljenje among the first across the Neretva
-    // (entry 9992000006 referenced, 318581)
-    text: 'U vreme bitke na Neretvi, marta 1943, bio je desetar. Jovo Kapičić u intervjuu priča da je njegovo odeljenje, „desetara Opačića, Glišo Opačića”, bilo među prvima koji su prešli Neretvu.',
+    soldierId: '0007003818', // Opačić Jandrije Stevo of Biovičino Selo, narodni heroj, 2. dalmatinska: Jovo Kapičić's interview (the one under
+    // Vuletić's note) from 3:30 and the video's description; sr.wikipedia agrees (entry 9992000006 referenced, 318581; settled on Stevo,
+    // not Glišo, by the lead on the sources, 2026-11-28)
+    text: 'U bici na Neretvi, kao desetar, prvi je prešao porušeni most u Jablanici, u noći 6/7. marta 1943. O tome govori Jovo Kapičić u intervjuu, a isto piše i u opisu tog videa.',
     video: 'https://www.youtube.com/watch?v=Mwq1Kq5FjFk&t=210s',
     from: 'iz intervjua Jova Kapičića',
     origin: 'visitor',
