@@ -1743,6 +1743,29 @@ export const familyContributions: FamilyContribution[] = [
     from: 'N. Vojvodić Parojčić, unuka',
     date: '2026-11',
   },
+  {
+    soldierId: '0053001028', // Hausović Pere Martin of Luka, Ston, 11. dalmatinska: his grandson's form of 2026-11-28 16:05 with his
+    // photo (text and photos allowed, name not); him in a partizanka with the star, cropped to head and shoulders
+    photo: '0053001028-1.jpg',
+    photoCaption: 'U partizanskoj uniformi',
+    from: 'iz porodične arhive',
+    date: '2026-11',
+  },
+  {
+    soldierId: '0148000820', // Goldstein Emil of Sarajevo, Mosorski odred: his great-niece's form of 2026-11-28 17:14 (text and name
+    // allowed); her words; the death in Zagreb 1959 reaches the rows through Porodična arhiva 9990000126 (correction 318585)
+    text: 'Živio je sa ženom u Beogradu neko vrijeme. Na mjestu rane iz 1943. dobio je rak. Umro je od raka u Zagrebu, na svoj 39. rođendan, 1959. Pokopan je na Mirogoju, uz strica Telemaha i brata Marija.',
+    from: 'S. Goldstein, pranećakinja',
+    date: '2026-11',
+  },
+  {
+    soldierId: '0132011862', // the same Sarapa Rade Ilija: his granddaughter's form of 2026-11-28 18:49 (text and name allowed); her
+    // words, the marks put in; Ljuban is 0132011863 and Ljuba likely Ljubica (0132011859, Drvar 1943); where the
+    // living grandchildren live is left out
+    text: 'Deda Ilija je imao petoro dece, dva sina i tri ćerke. Za njim su u rat otišli Ljuban i Ljuba, najstariji sin i ćerka (16 i 17 godina). Poginuli su. Ostala deca su živela, sin u Šidskim Banovcima, a ćerke u Osijeku i Tenji.',
+    from: 'B. Brkljač, unuka',
+    date: '2026-11',
+  },
 ]
 
 export function contributionsFor(soldierId: string, otherIds: (string | undefined)[] = []): FamilyContribution[] {

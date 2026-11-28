@@ -102,7 +102,10 @@ GIVEN_FIXES = {'9010000849': 'Milan', '9013000684': 'Mihailo', '9010000551': 'Mi
                '9009000207': 'Velimir', '9010000622': 'Petar', '9007000140': 'Nikola', '9005001914': 'Miodrag',
                '9010000363': 'Dmitar', '9038001274': 'Đorđe',
                '9095002088': 'Rifat',       # Bijelo Polje's "Rifattršo": the narodni heroj Rifat Burdžović Tršo
-               '9016001012': 'Dušan'}       # Čačak's "Dutttač", Ш read as ttt
+               '9016001012': 'Dušan',       # Čačak's "Dutttač", Ш read as ttt
+               '9001000921': 'Ivo',         # the hero book's "Ivolola": Ivo Lola Ribar, his nickname glued on
+               '9021051920': 'Kata'}        # the census's "Mrkonjić (Milić) Koto" of Gaćeša Selo, Vojnić: Kata, by an
+                                            # error report of 2026-11-28 15:34 ("Ime nije Koto nego Kata")
 # books that print the father in the nominative, as the census does: his name goes to fathers_name, not middle_name
 NOMINATIVE_FATHERS = {'tuzla-spomen-knjiga', 'ostrvica',      # (Ostrvica's census names the head, the father)
                       'lezimir',                            # (Ležimir's list: "Babić (Radovan) Petar")
@@ -331,6 +334,10 @@ ONE_MAN = [
     # uncle Volf Antun Bogdan of Tršće (census Croatia) held the Spomenica, by his family's entry
     ('9052000013', '9021003892', 'Brozović Jurja Katarina of Selce, b. 1925, killed 4. 1. 1944 at Selce: her nephew\'s form'),
     ('9021002962', '9990000113', 'Volf Antuna Bogdan of Tršće, b. 1917, fell 1941: his nephew\'s form (the Spomenica)'),
+    # the user, 2026-11-28: Ivo Lola Ribar, narodni heroj (b. 23. 4. 1916 Zagreb, fell 27. 11. 1943 at Glamočko Polje), is
+    # one man in the two hero books (the first's "Ivolola" by GIVEN_FIXES) and the census's "Ribar (Ivan) Lola" of Belgrade
+    ('9001000921', '9002001009', 'Ribar Ivana Ivo "Lola", narodni heroj: the two hero books (the user)'),
+    ('9002001009', '9025005353', 'Ribar Ivana Ivo "Lola": the census\'s Ribar (Ivan) Lola, b. 1916, fell 1943, BiH (the user)'),
 ]
 ONE_MAN_PAIRS = {frozenset(p[:2]) for p in ONE_MAN}
 # the IDs two records of 122 had before ONE_MAN joined them: the one that went still opens the man's card (old 122 ID
@@ -387,6 +394,9 @@ MERGED_IDS = {
     # 2026-11-26); joined before redirects_122 read the registry as it was, so by hand
     '0122941038': '0122930327',
     '0132003892': '0122938109',   # Brozović Jurja Katarina: the census's record, joined to the Selce list's (2026-11-26)
+    # Ivo Lola Ribar (ONE_MAN, the user, 2026-11-28): the 1957 hero book's record and the census's, joined to the 1982 hero
+    # book's (its entry loads first; his portrait is keyed on it)
+    '0122010921': '0122021009', '0136005353': '0122021009',
 }
 # entries checked by hand to be two men, where the rules would join them (a hero and an entry that names no father,
 # of one name and birth year)
