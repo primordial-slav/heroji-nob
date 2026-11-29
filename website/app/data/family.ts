@@ -1780,7 +1780,7 @@ export const familyContributions: FamilyContribution[] = [
     // others are book pages: not shown); the death of 1946 at Brajići in the rows by correction (the family's report)
     photo: '0040000799-1.jpg',
     text: 'Organizator i učesnik 13-julskog ustanka i slavne bitke na Košćelama (15. jula 1941), gdje je 58 partizana onesposobilo fašistički motorizovani bataljon od 800 vojnika, na putnom pravcu Rijeka Crnojevića – Cetinje. Učestvovao je u borbama kod Pljevalja, Livna, Bugojna, Kupresa, na Neretvi, Manjači, Sutjesci, kod Kolašina i u mnogim drugim mjestima. Sa svojim borcima učestvovao je u oslobođenju Sarajeva, Karlovca i velikog broja hrvatskih i slovenačkih mjesta i gradova, sve do Zidanog Mosta. Dva puta je ranjavan, kod Pljevalja 1. decembra 1941. i na Sutjesci juna 1943. Posebno se proslavio prilikom zarobljavanja i razoružavanja 7. njemačke divizije „Princ Eugen“ i njenog komandanta general-majora Šmithubera. Bio je zamjenik komandira samostalne Lovćenske udarne čete, zatim komandir voda Druge čete u Četvrtoj crnogorskoj proleterskoj brigadi, komandant Drugog bataljona Sedme crnogorske brigade od njenog osnivanja, a potom i komandant te brigade. Poginuo je u borbi sa četnicima, kao komandant Prve crnogorske brigade KNOJ-a, 20. februara 1946. u mjestu Brajići, između Budve i Cetinja. Nosilac je Partizanske spomenice 1941. i mnogih drugih odlikovanja.',
-    pieces: [{ kind: 'photo', file: '0040000799-2.jpg', caption: 'Sa kuririma' }],
+    pieces: [{ kind: 'photo', file: '0040000799-2.jpg', caption: 'Kao komandant Drugog bataljona (sjedi), s kuririma' }],
     from: 'V. Mašanović, unuk',
     date: '2026-11',
   },
