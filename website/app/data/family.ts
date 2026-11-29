@@ -1840,6 +1840,15 @@ export const familyContributions: FamilyContribution[] = [
     from: 'G. Derado, unuk',
     date: '2026-11',
   },
+  {
+    soldierId: '0122961427', // Marković Ante, predsjednik SIV-a (Hrvatski biografski leksikon 9993000001): S. Brešić's mail of
+    // 2026-11-28 01:12 (name given as before), his words; his Spomenica, the NOB from 1941 and "Hrvat" stay in the note only,
+    // not in the rows or the life line (the user: no Spomenica without a source; the lead, 11-29)
+    text: 'Predsjednik SIV-a SFRJ. Rođen je 1924. u Konjicu, Hrvat, u SKOJ-u od 1940., a u KPJ od 1943. Nosilac Partizanske spomenice 1941., u NOB od 1941.',
+    from: 'S. Brešić',
+    origin: 'visitor',
+    date: '2026-11',
+  },
 ]
 
 export function contributionsFor(soldierId: string, otherIds: (string | undefined)[] = []): FamilyContribution[] {
