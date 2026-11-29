@@ -371,11 +371,18 @@ def apply_references(refs, units, fills=None):
             s['other_sources'] = [o for o in s['other_sources'] if not o.get('ref_book')]
             if not s['other_sources']:
                 del s['other_sources']
-    applied = 0
+    # an entry data-extraction/build_ostali_borci.py already gave this record (unit_record_ids.json: a man it put in a
+    # unit's range) is not added again by a reference (board 80 (4), 2026-11-29; the builder keeps the record too)
+    reg_path = Path(__file__).resolve().parents[1] / 'data-extraction' / 'unit_record_ids.json'
+    built = json.loads(reg_path.read_text(encoding='utf-8')) if reg_path.exists() else {}
+    applied, already = 0, []
     for c in refs:
         s = by_id.get(c['soldier_id'])
         if s is None:
             continue                                                  # a unit not processed in this run
+        if built.get(c['ref_id']) == c['soldier_id']:
+            already.append(c)
+            continue
         book = books.get(c['ref_book'])
         if book is None:
             path = entries_path(c['ref_book'])
@@ -394,6 +401,10 @@ def apply_references(refs, units, fills=None):
         if fills is not None:
             fills.append((s, c['ref_book'], e))
         applied += 1
+    if already:
+        print(f"    {len(already)} references skipped: the builder already gave the record that entry")
+        for c in already:
+            print(f"      reference {c.get('id')}: {c['ref_id']} on {c['soldier_id']}")
     return applied
 
 

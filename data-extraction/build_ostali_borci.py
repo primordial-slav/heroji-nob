@@ -1288,17 +1288,51 @@ def redirects_122(old_ids: set[str], new_ids: set[str], previous: dict[str, str]
     joined to another record. Those on disk less those written now, and the 122 IDs the redirects had before (followed
     to the entry's record of today; dropped where the record is back or no record holds an entry of it). 2026-11-26:
     the Slovene run's references took 41 records of 122 (Belehar Janko, 0122957334, to the Jeseniško-bohinjski odred's
-    0171010007), whose addresses had gone nowhere; until then such records were redirected by hand in MERGED_IDS."""
+    0171010007), whose addresses had gone nowhere; until then such records were redirected by hand in MERGED_IDS.
+    A redirect of before whose ID no entry maps to any more (a join re-keyed its entries to the record that kept them)
+    is kept as it was, and main follows it through today's redirects to a record that exists (board 80, 2026-11-29:
+    any run after board 79's joins dropped 161 of its 303 redirects, Brguljan's 0122010128 and 0122020142 among them).
+    Returns the redirects and the IDs of those kept so."""
     code = f'{CODE:04d}'
     entries_of = defaultdict(list)
     for e, rid in ids_before.items():
         entries_of[rid].append(e)
-    out = {}
+    out, kept = {}, set()
     for rid in sorted((old_ids - new_ids) | {k for k in previous if k[:4] == code}):
         if rid in new_ids or rid in MERGED_IDS:
             continue
+        if not entries_of.get(rid):
+            if previous.get(rid):
+                out[rid] = previous[rid]
+                kept.add(rid)
+            continue
         to = next((t for e in sorted(entries_of.get(rid, ())) for t in [holder_of(e)] if t and t != rid), None)
         if to:
+            out[rid] = to
+    return out, kept
+
+
+def redirects_unit_range(old_moved: set[str], new_moved: set[str], previous: dict[str, str],
+                         unit_ids_before: dict[str, str], holder_of) -> dict[str, str]:
+    """Old record of a unit's range from UNIT_FIRST (a man this script gave the unit) -> the record that holds his
+    entries now, for each such record on disk that is not written again: its entries taken by the unit's own record (a
+    reference) or joined to a record of 122 or of another unit. The unit-range IDs the redirects had before are kept
+    while no record has the ID again (followed by main to today's record). Board 80, 2026-11-29: 0091900020,
+    0041900102, 0126900044 and 0001900026 left with board 79 and their addresses went nowhere."""
+    entries_of = defaultdict(list)
+    for e, rid in unit_ids_before.items():
+        entries_of[rid].append(e)
+    ostali = {f'{c:04d}' for c in OSTALI_CODES}
+    out = {}
+    # the registry keeps every ID it ever gave (move_to_units only adds), so a record that left in an earlier run is
+    # found too: the four of board 80 had left with board 79's chain, before this was written
+    for rid in sorted((old_moved | set(entries_of)) - new_moved):
+        to = next((t for e in sorted(entries_of.get(rid, ())) for t in [holder_of(e)] if t and t != rid), None)
+        if to:
+            out[rid] = to
+    for rid, to in previous.items():
+        if rid[:4] not in ostali and int(rid[4:]) >= UNIT_FIRST \
+                and rid not in out and rid not in new_moved:
             out[rid] = to
     return out
 
@@ -1422,8 +1456,16 @@ def main():
     # an entry a record of a unit took (not one of this unit's: those come and go with this script)
     ostali = {f'{c:04d}' for c in OSTALI_CODES}
     holders = defaultdict(set)                                # the entry -> the records of units that hold it
+    # a reference onto a record of a unit's range from UNIT_FIRST that already holds the entry (unit_record_ids.json)
+    # takes nothing from this script's group: the group keeps its record (board 80 (4), 2026-11-29: 08's three
+    # references of Brguljan Mata Mašo's hero entries onto 0040900237, made while they were records of 122, took them
+    # from his group and the record went with all four entries); scripts/apply_corrections.py skips such a reference
+    unit_ids_before = unit_registry()
     for c in corrections:
         if c['action'] == 'reference' and c['soldier_id'][:4] not in ostali:
+            if int(c['soldier_id'][4:]) >= UNIT_FIRST and unit_ids_before.get(c['ref_id']) == c['soldier_id']:
+                print(f"  reference {c.get('id')}: {c['ref_id']} is already {c['soldier_id']}'s entry, not taken")
+                continue
             holders[c['ref_id']].add(c['soldier_id'])
     taken = set(holders)
     entries = []
@@ -1801,12 +1843,23 @@ def main():
             census_entry={f"{CENSUS_VOLUMES[m['_vol']]:04d}{m['soldier_id'][4:]}": m['soldier_id'] for m in entries if m['_vol']},
             holder_of=holder_of)
         print(f'{len(census_moved)} census records that left their part redirect to the record holding the man')
-        moved_122 = redirects_122(
+        previous = json.loads(MOVED.read_text(encoding='utf-8')) if MOVED.exists() else {}
+        moved_122, kept_122 = redirects_122(
             old_ids=set(re.findall(r'"soldier_id": "(\d{10})"', OUT.read_text(encoding='utf-8'))) if OUT.exists() else set(),
             new_ids=present | moved_now,
-            previous=json.loads(MOVED.read_text(encoding='utf-8')) if MOVED.exists() else {},
+            previous=previous,
             ids_before=ids_before, holder_of=holder_of)
-        print(f'{len(moved_122)} records of {CODE} that left it redirect to the record holding the man')
+        print(f'{len(moved_122)} records of {CODE} that left it redirect to the record holding the man '
+              f'({len(kept_122)} kept from before: no entry maps to them now)')
+        old_moved = {r['soldier_id'] for code in unit_codes()
+                     for r in json.loads(unit_file(code).read_text(encoding='utf-8')) if is_moved(r)}
+        moved_units = redirects_unit_range(old_moved=old_moved, new_moved=moved_now, previous=previous,
+                                           unit_ids_before=unit_ids_before, holder_of=holder_of)
+        print(f"{len(moved_units)} records of a unit's range from {UNIT_FIRST} that left it redirect to the record "
+              f"holding the man")
+        # the records there are once the files are written: a redirect kept from before must end on one of them
+        census_now = {r['soldier_id'] for code in CENSUS_VOLUMES.values() for r in parts.get(code, [])}
+        records_now = (unit_ids_on_disk() - (old_moved - moved_now)) | moved_now | present | census_now
         for code in [CODE, *CENSUS_VOLUMES.values()]:
             path = ROOT / 'website' / 'public' / BRIGADE_CONFIGS[code]['json_file']
             write_text(path, json.dumps(parts.get(code, []), ensure_ascii=False, indent=2))
@@ -1824,7 +1877,7 @@ def main():
         print('Written', UNIT_IDS)
         # his old address still finds him: old 122 or census ID -> his record's (website/scripts/prepare-data.ts writes
         # each into the where-files of the part that had it, and /borac/<old> answers with the new one)
-        moved = {**moved_122, **census_moved, **MERGED_IDS,
+        moved = {**moved_units, **moved_122, **census_moved, **MERGED_IDS,
                  **{r['former_ids'][0]: r['soldier_id'] for recs in to_units.values() for r in recs}}
         # an old ID goes straight to the man's record of today: a chain (old -> an ID that moved on -> today's) is followed
         # to its end, and an entry that would lead back to itself is dropped (2026-11-25, the lead's check of the live site)
@@ -1834,6 +1887,9 @@ def main():
                 seen.add(v); v = moved[v]
             return None if v in seen else v
         moved = {k: t for k in moved for t in [follow(k)] if t and t != k}
+        # a redirect kept from before (no entry maps to its ID now) that ends on no record of today is dropped, named
+        for k in sorted(k for k in moved if (k in kept_122 or k in moved_units) and moved[k] not in records_now):
+            print(f'  redirect {k} -> {moved.pop(k)} dropped: no such record now')
         write_text(MOVED, json.dumps(moved, ensure_ascii=False, indent=0, sort_keys=True) + '\n')
         print('Written', MOVED)
         # the entries left out, with the entries on the site they go with: scripts/attach_left_out.py gives each to the
