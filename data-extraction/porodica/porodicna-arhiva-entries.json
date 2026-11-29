@@ -406,14 +406,20 @@
   "first_name": "Dušan",
   "nick": "",
   "fathers_name": "Milan",
-  "birth_year": "",
-  "born_in": "",
-  "death_year": "",
+  "birth_year": "1927",
+  "born_in": "Ljeskovica, Drvar",
+  "death_year": "1943",
   "survived": false,
-  "additional_info": "Učesnik NOB-a; poginuo na Šatoru ili u Podgrmeču.",
+  "additional_info": "rođen 23. 10. 1927, Ljeskovica, Drvar. Učesnik NOB-a; poginuo 1943, Predac.",
   "list": "Porodična arhiva",
   "book_title": "Porodična arhiva",
-  "source_url": "porodica:9990000024"
+  "source_url": "porodica:9990000024",
+  "fields": {
+   "birth_date": "23.10.1927",
+   "death_type": "poginuo",
+   "death_date": "1943",
+   "death_place": "Predac"
+  }
  },
  {
   "soldier_id": "9990000025",
@@ -422,14 +428,20 @@
   "first_name": "Zorka",
   "nick": "",
   "fathers_name": "Milan",
-  "birth_year": "",
-  "born_in": "",
-  "death_year": "",
+  "birth_year": "1930",
+  "born_in": "Ljeskovica, Drvar",
+  "death_year": "1943",
   "survived": false,
-  "additional_info": "Učesnica NOB-a; poginula na Šatoru ili u Podgrmeču.",
+  "additional_info": "rođena 7. 7. 1930, Ljeskovica, Drvar. Učesnica NOB-a; poginula 1943, Šator.",
   "list": "Porodična arhiva",
   "book_title": "Porodična arhiva",
-  "source_url": "porodica:9990000025"
+  "source_url": "porodica:9990000025",
+  "fields": {
+   "birth_date": "07.07.1930",
+   "death_type": "poginuo",
+   "death_date": "1943",
+   "death_place": "Šator"
+  }
  },
  {
   "soldier_id": "9990000026",
@@ -2020,7 +2032,7 @@
   "born_in": "Tršće, Čabar",
   "death_year": "",
   "survived": false,
-  "additional_info": "Nosilac Partizanske spomenice.",
+  "additional_info": "U NOB-u od 1941.",
   "list": "Porodična arhiva",
   "book_title": "Porodična arhiva",
   "source_url": "porodica:9990000113"
@@ -2036,7 +2048,7 @@
   "born_in": "Tršće, Čabar",
   "death_year": "",
   "survived": false,
-  "additional_info": "Nosilac Partizanske spomenice.",
+  "additional_info": "U NOB-u od 1941.",
   "list": "Porodična arhiva",
   "book_title": "Porodična arhiva",
   "source_url": "porodica:9990000114"
@@ -2052,7 +2064,7 @@
   "born_in": "",
   "death_year": "1944",
   "survived": false,
-  "additional_info": "Poginuo 1. 1. 1944, Mrkonjić, Bosna. Nosilac Partizanske spomenice.",
+  "additional_info": "Poginuo 1. 1. 1944, Mrkonjić, Bosna. U NOB-u od 1941.",
   "list": "Porodična arhiva",
   "book_title": "Porodična arhiva",
   "source_url": "porodica:9990000115"
@@ -2317,5 +2329,27 @@
   "list": "Porodična arhiva",
   "book_title": "Porodična arhiva",
   "source_url": "porodica:9990000129"
+ },
+ {
+  "soldier_id": "9990000130",
+  "name": "Oblak Franc",
+  "last_name": "Oblak",
+  "first_name": "Franc",
+  "nick": "",
+  "fathers_name": "",
+  "birth_year": "1912",
+  "born_in": "Bukov Vrh",
+  "death_year": "1945",
+  "survived": false,
+  "additional_info": "rođen 23. 11. 1912, Bukov Vrh. Kovački pomoćnik. Učesnik Poljanskog ustanka i bitke na Dražgošama. Ranjen 13. 1. 1942. na Mošenjskoj planini. Kod Perka u Kremeniku zarobili su ga Nemci i zatvorili u zatvor u Begunjama. 6. 1. 1945. uhapsili su ga domobrani iz Črnog Vrha nad Polhovim Gradcem i streljali. Sahranjen u Poljanama nad Škofjom Lokom.",
+  "fields": {
+   "birth_date": "23.11.1912",
+   "occupation": "kovački pomoćnik",
+   "death_type": "streljan",
+   "death_date": "06.01.1945"
+  },
+  "list": "Porodična arhiva",
+  "book_title": "Porodična arhiva",
+  "source_url": "porodica:9990000130"
  }
 ]

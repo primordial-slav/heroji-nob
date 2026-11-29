@@ -1094,13 +1094,13 @@ export const familyContributions: FamilyContribution[] = [
     date: '2026-11',
   },
   {
-    soldierId: '0138007908', // Petrenj Stevan Adam of Bosut, census part Vojvodina: form of 2026-11-24 10:06; the death by override
+    soldierId: '0122961707', // Petrenj Stevan Adam of Bosut (census 9027007908 with the Bosut book's entry, in 122): form of 2026-11-24 10:06; the death by override
     text: 'Pobegao je iz Jasenovca. Nije poginuo: umro je od tifusa u Birču.',
     from: 'V. Petrenj, rođak',
     date: '2026-11',
   },
   {
-    soldierId: '0138007910', // Petrenj Stevan Stevan of Bosut, census part Vojvodina: form of 2026-11-24 10:07; the death by override
+    soldierId: '0122961784', // Petrenj Stevan Stevan of Bosut (census 9027007910 with the Bosut book's entry, in 122): form of 2026-11-24 10:07; the death by override
     text: 'Poginuo je na Sremskom frontu.',
     from: 'V. Petrenj, unuk',
     date: '2026-11',
@@ -1698,20 +1698,20 @@ export const familyContributions: FamilyContribution[] = [
   },
   {
     soldierId: '0122961426', // Volf Antun Bogdan of Tršće: his mother's brother; the census's record (0132002962) and his family's
-    // entry (9990000113, the Spomenica) joined by ONE_MAN at the chain of 2026-11-28 night (board 79's), re-keyed to its 0122 ID
+    // entry (9990000113; not the Partizanska spomenica but a fighter of 1941: his mail of 2026-11-29 12:02) joined by ONE_MAN at the chain of 2026-11-28 night (board 79's), re-keyed to its 0122 ID
     photo: '9990000113-1.jpg',
     from: 'S. Brozović, nećak',
     date: '2026-11',
   },
   {
-    soldierId: '0095000644', // Volf Antuna Branko of Tršće, 14. primorsko-goranska: his mother's brother (the Spomenica, 318557)
+    soldierId: '0095000644', // Volf Antuna Branko of Tršće, 14. primorsko-goranska: his mother's brother (318557; a fighter of 1941, not the Spomenica)
     photo: '0095000644-1.jpg',
     from: 'S. Brozović, nećak',
     date: '2026-11',
   },
   {
-    soldierId: '0006007422', // Volf Antona Zvonimir of Tršće, 13. proleterska: his mother's brother, form of 2026-11-26 20:22 (the
-    // Spomenica, his death on 1. 1. 1944 at Mrkonjić: 318559-318560; the census's Zvonko joined by 318558). His sister Nevenka
+    soldierId: '0006007422', // Volf Antona Zvonimir of Tršće, 13. proleterska: his mother's brother, form of 2026-11-26 20:22 (a
+    // fighter of 1941, not the Spomenica: his mail of 2026-11-29; his death on 1. 1. 1944 at Mrkonjić: 318559-318560; the census's Zvonko joined by 318558). His sister Nevenka
     // Volf's form (20:32) made a new record at the chain of 2026-11-28 night (board 79's; 9990000116): the next item
     photo: '0006007422-1.jpg',
     from: 'S. Brozović, nećak',
@@ -1846,6 +1846,52 @@ export const familyContributions: FamilyContribution[] = [
     // not in the rows or the life line (the user: no Spomenica without a source; the lead, 11-29)
     text: 'Predsjednik SIV-a SFRJ. Rođen je 1924. u Konjicu, Hrvat, u SKOJ-u od 1940., a u KPJ od 1943. Nosilac Partizanske spomenice 1941., u NOB od 1941.',
     from: 'S. Brešić',
+    origin: 'visitor',
+    date: '2026-11',
+  },
+  {
+    soldierId: '0170000121', // Oblak Franc of Bukov Vrh, Cankarjev bataljon: the form of 2026-11-29 11:20 of his niece's child
+    // (text and name allowed), his words in Slovene; the birth, trade and death by correction, the rest in the Porodična
+    // arhiva entry 9990000130 (wound, Begunje); the burial in the note only
+    text: 'Franc Oblak, rojen 23. novembra 1912 v Bukovem Vrhu, kovaški pomočnik, udeležil se je poljanske vstaje, dražgoške bitke, ranjen na Mošenjski planini 13. januarja 1942, pri Perku v Kremeniku so ga Nemci zajeli in zaprli v begunjske zapore. 6. januarja 1945 so ga aretirali domobranci iz Črnega Vrha nad Polhovim Gradcem in ga ustrelili. Pokopan v Poljanah nad Škofjo Loko.',
+    from: 'M. Valič, pranećak',
+    date: '2026-11',
+  },
+  {
+    soldierId: '0122930277', // Milenović Jeftimije Sinadin of Mlačište, narodni heroj: his great-granddaughter's form of
+    // 2026-11-29 10:24 (text and name allowed); she vouches for his Wikipedia page (its infobox's death date, 26. 4. 1943,
+    // is Ćićko's: not taken); the place of death from his books by override
+    text: 'Na njegovoj kući u selu Mlačište danas stoji tabla da je to kuća narodnog heroja Sinadina Milenovića.',
+    from: 'A. Ćirković, praunuka',
+    date: '2026-11',
+  },
+  {
+    soldierId: '0132023262', // Torkar Ante of Makarska, census part Hrvatska (printed "Forkar (Josip) Ante"): a visitor's form of
+    // 2026-11-29 11:02 (text, photo and name allowed; no kinship given) with a post of the Facebook page „Bitka na Sutjesci”
+    // (24. 8. 2024): the youngest fighter of the 1. splitski odred, shot by the fascists in Sinj on 26. 8. 1941; his portrait
+    // cut from its photo of 1940 (Makarska, him in the middle). N. Đapić of Makarska wrote of him on 11-28. Name and death
+    // by override
+    photo: '0132023262-1.jpg',
+    photoFrom: '„Bitka na Sutjesci”',
+    photoCaption: 'Makarska, 1940',
+    text: 'Borac Prvog splitskog partizanskog odreda u kolovozu 1941. godine, strijeljan nakon zarobljavanja u akciji kod Košuta.',
+    from: 'I. Jović',
+    origin: 'visitor',
+    date: '2026-11',
+  },
+  {
+    soldierId: '0057002362', // Ćosić Pere Jovan of Irig, 3. vojvođanska (linked to the 5. vojvođanska's 0082003930): his
+    // granddaughter's form of 2026-11-29 14:50 (photo and name allowed; sent twice, the first without the name), his portrait
+    photo: '0057002362-1.jpg',
+    from: 'E. Gorjanović, unuka',
+    date: '2026-11',
+  },
+  {
+    soldierId: '0136014812', // Pavlović Radomir Tijosav of Mataruge (Kraljevo), census part Srbija: a visitor's form of
+    // 2026-11-29 15:51 (text and name allowed; no kinship); his death's day by override. The photo of his grave he sent, a
+    // picture printed in a book, waits for the user
+    text: 'Njegovo mesto počivanja naziva se Usamljeni grob u Žiči, i nalazi se na levoj strani puta za Matarušku Banju blizu manastira Žiča. Poginuo je 7. oktobra 1941. kada je, noseći poštu Žičkoj/Kruševičkoj partizanskoj četi, zatekao nemačko artiljerijsko bombardovanje manastira Žiča. Pobegao je u obližnju šumu, gde su ga Nemci ubili mitraljezom. Narod je pronašao njegovo telo nakon 40 dana, sahranio ga i podigao mu spomenik na mestu njegove smrti.',
+    from: 'F. Adžić',
     origin: 'visitor',
     date: '2026-11',
   },
