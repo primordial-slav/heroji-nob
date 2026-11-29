@@ -92943,7 +92943,11 @@
         "source_page": 185
       }
     ],
-    "rank": "borec"
+    "rank": "borec",
+    "death_place": "Voglje",
+    "manual_fields": [
+      "death_place"
+    ]
   },
   {
     "soldier_id": "0122939146",
@@ -106481,11 +106485,10 @@
     "birth_place": "Voglje, Kranj",
     "ethnicity": "Slovenac",
     "death_type": "poginuo",
-    "death_date": "1944",
+    "death_date": "28.08.1944",
     "death_place": "Rašica",
     "from_columns": [
       "death_type",
-      "death_date",
       "death_place"
     ],
     "other_sources": [
@@ -106498,7 +106501,10 @@
       }
     ],
     "occupation": "kmečki delavec",
-    "rank": "kurir"
+    "rank": "kurir",
+    "manual_fields": [
+      "death_date"
+    ]
   },
   {
     "soldier_id": "0122930029",
@@ -274970,10 +274976,9 @@
     "birth_place": "Tupaliče, Kranj",
     "ethnicity": "Slovenac",
     "death_type": "poginuo",
-    "death_date": "1944",
+    "death_date": "29.01.1944",
     "from_columns": [
-      "death_type",
-      "death_date"
+      "death_type"
     ],
     "other_sources": [
       {
@@ -274984,7 +274989,12 @@
         "source_page": 184
       }
     ],
-    "rank": "borec"
+    "rank": "borec",
+    "death_place": "Kozjek pod Storžičem",
+    "manual_fields": [
+      "death_date",
+      "death_place"
+    ]
   },
   {
     "soldier_id": "0122930047",
@@ -343380,12 +343390,10 @@
     "birth_place": "Visoko, Kranj",
     "ethnicity": "Slovenac",
     "death_type": "poginuo",
-    "death_date": "1945",
-    "death_place": "Pod staržičam",
+    "death_date": "09.01.1945",
+    "death_place": "Bašelj",
     "from_columns": [
-      "death_type",
-      "death_date",
-      "death_place"
+      "death_type"
     ],
     "other_sources": [
       {
@@ -343396,7 +343404,11 @@
         "source_page": 185
       }
     ],
-    "occupation": "zidarski delavec"
+    "occupation": "zidarski delavec",
+    "manual_fields": [
+      "death_date",
+      "death_place"
+    ]
   },
   {
     "soldier_id": "0122922612",
@@ -445951,10 +445963,9 @@
     "birth_place": "Voklo, Kranj",
     "ethnicity": "Slovenac",
     "death_type": "poginuo",
-    "death_date": "1944",
+    "death_date": "01.07.1944",
     "from_columns": [
-      "death_type",
-      "death_date"
+      "death_type"
     ],
     "other_sources": [
       {
@@ -445966,8 +445977,12 @@
       }
     ],
     "occupation": "mesar",
-    "death_place": "v Hotederščici pri Logatcu",
-    "rank": "borec"
+    "death_place": "Hotederščica",
+    "rank": "borec",
+    "manual_fields": [
+      "death_date",
+      "death_place"
+    ]
   },
   {
     "soldier_id": "0122952367",
