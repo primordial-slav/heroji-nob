@@ -150815,6 +150815,14 @@
         "ref_book": "krbavica"
       },
       {
+        "soldier_id": "9002001159",
+        "name": "Šurkalo Mirjana Dinko",
+        "additional_info": "Rođen je 13. jula 1920. u siromašnoj radnićkoj porodici u Doou, Šibenik, Hrvatska. … Narodnim herojem proglašen je 27. novembra 1953. godine.",
+        "source_url": "https://biblioteka.poreklo.rs/ResCarta/jsp/RcWebImageViewer.jsp?doc_id=6b106046-9636-495b-a1d2-ee797e7c60e3/00000001/00000001/00007645&pg_seq=273",
+        "source_page": 269,
+        "ref_book": "narodni-heroji-1982"
+      },
+      {
         "soldier_id": "0120000480",
         "name": "Šurkalo Marijana Dinko",
         "additional_info": "1920, Šibenik.",
@@ -150822,7 +150830,8 @@
         "source_page": 275,
         "unit_file": "1-proleterski-bataljon-soldiers.json"
       }
-    ]
+    ],
+    "birth_date": "13.07.1920"
   },
   {
     "last_name": "Šuškov",
@@ -158425,7 +158434,7 @@
       },
       {
         "soldier_id": "0097001200",
-        "name": "Valečić Mije Mijo",
+        "name": "Valečić Mijo",
         "additional_info": "borac, ŽB, 1919. Purgarija, Jastrebarsko, poginuo Goli Vrh, 1943",
         "pdf_file": "34-divizija.pdf",
         "pdf_page": 28,
@@ -164133,6 +164142,11 @@
     "pdf_x_end": 466.0,
     "death_date": "01.01.1944",
     "death_place": "Mrkonjić Grad",
+    "family_fields": [
+      "death_date",
+      "death_place",
+      "death_type"
+    ],
     "other_sources": [
       {
         "soldier_id": "9021002965",
@@ -164158,12 +164172,7 @@
       "born": [
         "1924"
       ]
-    },
-    "family_fields": [
-      "death_date",
-      "death_place",
-      "death_type"
-    ]
+    }
   },
   {
     "last_name": "Volk",
@@ -165474,7 +165483,40 @@
     "death_date": "24.08.1992",
     "death_place": "Beograd",
     "party": "KPJ 1941",
+    "occupation": "podoficir bjv",
+    "borrowed": [
+      "occupation"
+    ],
     "other_sources": [
+      {
+        "soldier_id": "0001013347",
+        "name": "Vučković Ivana Miloš",
+        "additional_info": "zvani Vučko; 1914, Ulcinj, Crna Gora, Crnogorac, podoficir BJV, član KPJ od 1942, u NOB od 1941, u brigadi od decembra 1941, IV bataljon, obaveštajni oficir Armije, narodni heroj",
+        "pdf_file": "prva-proleterska-3.pdf",
+        "pdf_page": 346,
+        "pdf_x": 60.0,
+        "pdf_y": 59.3,
+        "pdf_x_end": 373.4,
+        "pdf_y_end": 103.2,
+        "pdf_x_left": 65.7,
+        "unit_detail": "4. bataljon",
+        "rank": "obaveštajni oficir Armije",
+        "since": "1941-12",
+        "unit_file": "prva-proleterska-soldiers.json"
+      },
+      {
+        "soldier_id": "0001201079",
+        "name": "Vučković Miloš",
+        "additional_info": "na raspolaganju pri štabu bataljona, rođen 1914. u Ulcinju, SRCG, muzički podoficir bivše jugoslovenske vojske. Narodni heroj.",
+        "pdf_file": "prva-proleterska-stroj-u-rudom.pdf",
+        "pdf_page": 20,
+        "pdf_x": 275.2,
+        "pdf_y": 677.1,
+        "pdf_x_end": 584.4,
+        "pdf_y_end": 709.2,
+        "pdf_x_left": 251.2,
+        "unit_file": "prva-proleterska-soldiers.json"
+      },
       {
         "soldier_id": "0005101042",
         "name": "Vučković Iva Miloš",

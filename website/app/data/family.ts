@@ -1697,8 +1697,8 @@ export const familyContributions: FamilyContribution[] = [
     date: '2026-11',
   },
   {
-    soldierId: '0132002962', // Volf Antun Bogdan of Tršće (census Croatia): his mother's brother; his family's entry (9990000113, the
-    // Spomenica) joins this record at the next chain (ONE_MAN), which gives it a new 0122 ID: re-key this item to it then
+    soldierId: '0122961426', // Volf Antun Bogdan of Tršće: his mother's brother; the census's record (0132002962) and his family's
+    // entry (9990000113, the Spomenica) joined by ONE_MAN at the chain of 2026-11-28 night (board 79's), re-keyed to its 0122 ID
     photo: '9990000113-1.jpg',
     from: 'S. Brozović, nećak',
     date: '2026-11',

@@ -66,6 +66,21 @@ def clean_summary(text: str) -> str:
     return text.strip()
 
 
+# headings "IME-NADIMAK" whose hyphen the scan lost ("IVOLOLA", "SULEJMANCAR") or kept ("VOJISLAV-VOJA"): the given name
+# and the nickname, read beside Narodni heroji Jugoslavije (1982), which prints them apart ("Ribar Ivana Ivo (Lola)"); a
+# glued name matched neither that book's entry nor the unit's record, and the hero stood on two or three cards
+# (board 79, 2026-11-28: the user found Ivo Lola Ribar's three); "Katarinai" is Katarina with a stray letter
+NICK_SPLITS = {
+    '9001000057': ('Mateo', 'Cio'), '9001000061': ('Angel', 'Don'), '9001000090': ('Vid', 'Vicuka'),
+    '9001000110': ('Nikola', 'Jug'), '9001000119': ('Edi', 'Štefan'), '9001000141': ('Vladimir', 'Pop Mićo'),
+    '9001000162': ('Andrej', 'Lev'), '9001000202': ('Stjepan', 'Bil'), '9001000273': ('Veselin', 'Aga'),
+    '9001000447': ('Fric', 'Gal'), '9001000514': ('Dušan', 'Jug'), '9001000598': ('Ivo', 'Slavko'),
+    '9001000599': ('Jovan', 'Ivo'), '9001000640': ('Ivo', 'Dugi'), '9001000722': ('Dušan', 'Duć'),
+    '9001000763': ('Sulejman', 'Car'), '9001000787': ('Katarina', ''), '9001000881': ('Vojislav', 'Voja'),
+    '9001000890': ('Dragoljub', 'Toplica'), '9001000921': ('Ivo', 'Lola'), '9001000957': ('Ivo', 'Jokl'),
+    '9001001053': ('Franc', 'Rok'), '9001001069': ('Jandrija', 'Cic'), '9001001080': ('Mitar', 'Učo')}
+
+
 def parse_head(head: str) -> dict | None:
     """"BALETIĆ Lazara MARKO", "BAJIĆ B. SLOBODAN _ PAJA", "ACEVA Dona VERA — DOSTA", "ACEV MIRČE" """
     head = head.translate(LOOKALIKE).replace("'", '').replace('"', '')
@@ -152,6 +167,11 @@ def main():
             'additional_info': e['summary'], 'source_url': viewer_url(book, e['page']),
             'source_page': printed_page(book, e['page']),
         })
+    for e in out:
+        if e['soldier_id'] in NICK_SPLITS:
+            e['first_name'], e['nick'] = NICK_SPLITS[e['soldier_id']]
+            e['name'] = ' '.join(x for x in (e['last_name'], e['fathers_name'], e['first_name']) if x) + (
+                f" ({e['nick']})" if e['nick'] else '')
     json.dump(out, open(OUT, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
     print(f'{len(out)} heroes; {len(missed)} headings not read: {missed[:15]}')
 

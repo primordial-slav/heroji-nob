@@ -5286,7 +5286,6 @@
     "fathers_name": "Stevan",
     "full_name": "Opačić Stevanov Stevan",
     "additional_info": "",
-    "birth_year": "",
     "pdf_page": 4,
     "pdf_y": 280.3460000000001,
     "pdf_x": 318.2,
@@ -5302,12 +5301,53 @@
         "source_url": "https://biblioteka.poreklo.rs/ResCarta/jsp/RcWebImageViewer.jsp?doc_id=6b106046-9636-495b-a1d2-ee797e7c60e3/00000001/00000001/00001279&pg_seq=598",
         "source_page": 576,
         "ref_book": "zbornik-heroja-1957"
+      },
+      {
+        "soldier_id": "0148001987",
+        "name": "Opačić Stevana Stevo",
+        "additional_info": "komandant T udarnog mosorskog bataljona. Rođen 17. 4. 1923, Golubić, Knin, student, Srbin, član KPJ od 1941. U NOB-u stupio 1941. U Mosorski bataljon došao 27. listopada 1942. i 12. studenog ušao u sastav 3. đalmatinske brigade. Poginuo 22. veljače 1943. na Kapini — Klobuk, kod Ljubuškog, kao komandant 3. bataljona 3. dalmatinske brigade. Proglašen za narodnog heroja 27. studenog 1952.",
+        "pdf_file": "mosorski-odred.pdf",
+        "pdf_page": 129,
+        "pdf_x": 275.3,
+        "pdf_y": 845.7,
+        "pdf_x_end": 615.4,
+        "pdf_y_end": 870.5,
+        "unit_detail": "3. bataljon",
+        "rank": "komandant bataljona",
+        "unit_file": "mosorski-odred-soldiers.json"
+      },
+      {
+        "soldier_id": "0148020246",
+        "name": "Opačić Stevo",
+        "additional_info": "Pregled rukovodećeg kadra Mosorskog PO 1942—1944.: komandanti bataljona.",
+        "pdf_file": "mosorski-odred-kader.pdf",
+        "pdf_page": 2,
+        "pdf_x": 458.3,
+        "pdf_y": 418.4,
+        "pdf_x_end": 512.5,
+        "pdf_y_end": 426.4,
+        "unit_file": "mosorski-odred-soldiers.json"
       }
     ],
-    "birth_place": "Golubić, Knin",
+    "birth_year": "1923",
     "borrowed": [
-      "birth_place"
-    ]
+      "birth_place",
+      "birth_year",
+      "death_date",
+      "death_place",
+      "death_type",
+      "ethnicity",
+      "occupation",
+      "party"
+    ],
+    "birth_place": "Golubić, Knin",
+    "ethnicity": "Srbin",
+    "occupation": "student",
+    "death_type": "poginuo",
+    "death_date": "22.02.1943",
+    "death_place": "na Kapini — Klobuk, kod Ljubuškog",
+    "party": "KPJ 1941",
+    "birth_date": "17.04.1923"
   },
   {
     "last_name": "Opuva",

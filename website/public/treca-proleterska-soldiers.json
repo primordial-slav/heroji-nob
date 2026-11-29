@@ -187,6 +187,14 @@
         "source_url": "https://biblioteka.poreklo.rs/ResCarta/jsp/RcWebImageViewer.jsp?doc_id=6b106046-9636-495b-a1d2-ee797e7c60e3/00000001/00000001/00007644&pg_seq=457",
         "source_page": 453,
         "ref_book": "narodni-heroji-1982"
+      },
+      {
+        "soldier_id": "9001000550",
+        "name": "Leković Mila Voja",
+        "additional_info": "Rođen 15-II-1912 u Radoinji. Nora Varoš. Srbija. Radnik. Član KPJ od septembra 1939. U NOB stupio 1941. Danas: potpretsednik IzvršnOg veča Narodne skupštine Srbije. Za narodnog heroja proglašen 27-XI-1953.",
+        "source_url": "https://biblioteka.poreklo.rs/ResCarta/jsp/RcWebImageViewer.jsp?doc_id=6b106046-9636-495b-a1d2-ee797e7c60e3/00000001/00000001/00001279&pg_seq=435",
+        "source_page": 413,
+        "ref_book": "zbornik-heroja-1957"
       }
     ],
     "ethnicity": "Srbin",
@@ -22381,6 +22389,14 @@
         "pdf_y_end": 284.5,
         "pdf_x_left": 54.7,
         "ref_book": "prilog-u-krvi-pali-borci"
+      },
+      {
+        "soldier_id": "9001000275",
+        "name": "Džuver Milana Živko",
+        "additional_info": "Rođen 1912 u Bobovu, Pljevlja. Crna Gora, Nesvršeni gimnazijalac. Član KPJ od 1941. U NOB stupio 1941_ Poginuo novembra 1944 kod Prijepolja. Za narodnog heroja proglašen 13-VII-1953.",
+        "source_url": "https://biblioteka.poreklo.rs/ResCarta/jsp/RcWebImageViewer.jsp?doc_id=6b106046-9636-495b-a1d2-ee797e7c60e3/00000001/00000001/00001279&pg_seq=231",
+        "source_page": 209,
+        "ref_book": "zbornik-heroja-1957"
       }
     ],
     "unit_detail": "5. bataljon",
@@ -34042,10 +34058,10 @@
     "ethnicity": "Crnogorac",
     "party": "KPJ 1942",
     "death_date": "13.04.1944",
+    "death_place": "Grončarevska kosa, Bijelo Polje",
     "birth_place": "Mioče",
     "occupation": "zemljoradnik",
     "death_type": "poginuo",
-    "death_place": "Grončarevska kosa, Bijelo Polje",
     "rank": "borac",
     "variants": {
       "born": [
@@ -101727,6 +101743,35 @@
         "ref_book": "narodni-heroji-1982"
       },
       {
+        "soldier_id": "0001013347",
+        "name": "Vučković Ivana Miloš",
+        "additional_info": "zvani Vučko; 1914, Ulcinj, Crna Gora, Crnogorac, podoficir BJV, član KPJ od 1942, u NOB od 1941, u brigadi od decembra 1941, IV bataljon, obaveštajni oficir Armije, narodni heroj",
+        "pdf_file": "prva-proleterska-3.pdf",
+        "pdf_page": 346,
+        "pdf_x": 60.0,
+        "pdf_y": 59.3,
+        "pdf_x_end": 373.4,
+        "pdf_y_end": 103.2,
+        "pdf_x_left": 65.7,
+        "unit_detail": "4. bataljon",
+        "rank": "obaveštajni oficir Armije",
+        "since": "1941-12",
+        "unit_file": "prva-proleterska-soldiers.json"
+      },
+      {
+        "soldier_id": "0001201079",
+        "name": "Vučković Miloš",
+        "additional_info": "na raspolaganju pri štabu bataljona, rođen 1914. u Ulcinju, SRCG, muzički podoficir bivše jugoslovenske vojske. Narodni heroj.",
+        "pdf_file": "prva-proleterska-stroj-u-rudom.pdf",
+        "pdf_page": 20,
+        "pdf_x": 275.2,
+        "pdf_y": 677.1,
+        "pdf_x_end": 584.4,
+        "pdf_y_end": 709.2,
+        "pdf_x_left": 251.2,
+        "unit_file": "prva-proleterska-soldiers.json"
+      },
+      {
         "soldier_id": "0006007496",
         "name": "Vučković Ive Miloš",
         "additional_info": "1914. Ulcinj.",
@@ -101747,6 +101792,10 @@
     "unit_detail": "2. bataljon",
     "rank": "komandant bataljona",
     "party": "KPJ 1941",
+    "occupation": "podoficir bjv",
+    "borrowed": [
+      "occupation"
+    ],
     "birth_date": "04.09.1914"
   },
   {

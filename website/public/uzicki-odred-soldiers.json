@@ -2412,6 +2412,22 @@
         "ref_book": "narodni-heroji-1982"
       },
       {
+        "soldier_id": "9001000102",
+        "name": "Bondžulić Milorad",
+        "additional_info": "Rođen 1919 u Omju, Titovo Užice (Užice). Srbija. Kelner. Član KPJ od sredine 1941. U NOB stupio 1941. Poginuo 10-VIII-1943 kod Krivaje. Za narodnog heroja proglašen 13-III-1945.",
+        "source_url": "https://biblioteka.poreklo.rs/ResCarta/jsp/RcWebImageViewer.jsp?doc_id=6b106046-9636-495b-a1d2-ee797e7c60e3/00000001/00000001/00001279&pg_seq=100",
+        "source_page": 78,
+        "ref_book": "zbornik-heroja-1957"
+      },
+      {
+        "soldier_id": "9025025637",
+        "name": "Bondžulić (Spasoje) Milorad",
+        "additional_info": "rođen 1919, Otanj (Požega). Srbin, poginuo 1943. u NOBu, Bih",
+        "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/Srb.pdf#page=987",
+        "source_page": 987,
+        "ref_book": "zrtve-rata-1964-srb"
+      },
+      {
         "soldier_id": "0039000077",
         "name": "Bondžulić Milorad",
         "additional_info": "poginuo 10. avgusta 1943, Ribnica (dolina Krivaje); Istočna Bosna (24. jun — 31. avgust 1943)",
@@ -12878,7 +12894,58 @@
     "death_type": "poginuo",
     "death_date": "05.1944",
     "rank": "borac",
-    "unit_detail": "1. četa, 4. bataljon"
+    "unit_detail": "1. četa, 4. bataljon",
+    "ethnicity": "Srbin",
+    "borrowed": [
+      "death_place",
+      "ethnicity",
+      "party"
+    ],
+    "death_place": "Mravinci",
+    "party": "KPJ 1943",
+    "other_sources": [
+      {
+        "soldier_id": "0039000301",
+        "name": "Jovanović Ljubisava Sava",
+        "additional_info": "zvani Sirogojno; poginuo 1. i 2. maja 1944, Mravinci (Valjevo); Zapadna Srbija (23. decembar 1943 — 30. maj 1944)",
+        "pdf_file": "druga-proleterska.pdf",
+        "pdf_page": 4,
+        "pdf_x": 388.8,
+        "pdf_y": 761.0,
+        "pdf_x_end": 502.5,
+        "pdf_y_end": 782.0,
+        "pdf_x_left": 324.3,
+        "pdf_rects": [
+          [
+            388.8,
+            761.0,
+            502.5,
+            771.2
+          ],
+          [
+            324.3,
+            771.8,
+            337.3,
+            782.0
+          ]
+        ],
+        "unit_detail": "1. četa, 4. bataljon",
+        "rank": "bombaš",
+        "unit_file": "druga-proleterska-soldiers.json"
+      },
+      {
+        "soldier_id": "0039100355",
+        "name": "Jovanović Ljubisava Sava",
+        "additional_info": "zvani Sirogo.tno; borac-bombaš 1. čete 4. bataljona, rođen 1926, Trnava, Čajetina, radnik, Srbin, u NOB od 194 i, član KPJ od 1943, poginuo u selu Mravinjci, kod Valjeva, 1. maja 1944. Odlikovan Ordenom narodnog heroja.",
+        "pdf_file": "borci-sutjeske-druga-proleterska.pdf",
+        "pdf_page": 24,
+        "pdf_x": 287.5,
+        "pdf_y": 628.1,
+        "pdf_x_end": 458.3,
+        "pdf_y_end": 703.6,
+        "unit_file": "druga-proleterska-soldiers.json"
+      }
+    ]
   },
   {
     "last_name": "Jovanović",
@@ -16528,6 +16595,14 @@
         "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/Srb.pdf#page=453",
         "source_page": 453,
         "ref_book": "zrtve-rata-1964-srb"
+      },
+      {
+        "soldier_id": "9002000588",
+        "name": "Kušić Radovana Milinko",
+        "additional_info": "Narodnim herojem proglašen je 9. maja 1945. godine.",
+        "source_url": "https://biblioteka.poreklo.rs/ResCarta/jsp/RcWebImageViewer.jsp?doc_id=6b106046-9636-495b-a1d2-ee797e7c60e3/00000001/00000001/00007644&pg_seq=443",
+        "source_page": 439,
+        "ref_book": "narodni-heroji-1982"
       }
     ],
     "ethnicity": "Srbin",
@@ -17457,6 +17532,14 @@
         "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/Srb.pdf#page=990",
         "source_page": 990,
         "ref_book": "zrtve-rata-1964-srb"
+      },
+      {
+        "soldier_id": "9002000605",
+        "name": "Leković Petar",
+        "additional_info": "Rođen je 23. novembra 1993. godine u selu b\\lračkovo, kod Užičke Požege, Srbija.",
+        "source_url": "https://biblioteka.poreklo.rs/ResCarta/jsp/RcWebImageViewer.jsp?doc_id=6b106046-9636-495b-a1d2-ee797e7c60e3/00000001/00000001/00007644&pg_seq=457",
+        "source_page": 453,
+        "ref_book": "narodni-heroji-1982"
       },
       {
         "soldier_id": "0039010021",
@@ -20600,10 +20683,6 @@
     "death_place": "Mojkovac",
     "pdf_x_end": 463.3,
     "rank": "omladinski rukovodilac, zamjenik političkog komesara",
-    "birth_place": "Bajina Bašta",
-    "death_type": "umro",
-    "death_date": "30.05.1944",
-    "unit_detail": "3. četa, 4. bataljon",
     "other_sources": [
       {
         "soldier_id": "9114001132",
@@ -20613,8 +20692,44 @@
         "source_page": 309,
         "role": "participant",
         "ref_book": "uzicka-gimnazija"
+      },
+      {
+        "soldier_id": "0039000481",
+        "name": "Matić Vukašina Nada",
+        "additional_info": "poginula 30. maja 1944, Mojkovac (Crna Gora); Zapadna Srbija (23. decembar 1943 — 30. maj 1944)",
+        "pdf_file": "druga-proleterska.pdf",
+        "pdf_page": 4,
+        "pdf_x": 325.0,
+        "pdf_y": 967.4,
+        "pdf_x_end": 382.8,
+        "pdf_y_end": 977.6,
+        "unit_detail": "3. četa, 4. bataljon",
+        "rank": "zamenik političkog komesara čete",
+        "unit_file": "druga-proleterska-soldiers.json"
+      },
+      {
+        "soldier_id": "0039100554",
+        "name": "Matić Vukašina Nada",
+        "additional_info": "sekretar aktiva SKOJ-a 3. čete 4. bataljona, rođena 1924, Bajina Bašta, učenica učiteljske škole, Srpkinja, predratni član SKOJ-a, član KPJ od 1941, teško ranjena početkom aprila 1944. u borbi sa Bugarima na Ibru i drugovi je nosili dva meseca na nosilima, umrla u Mojkovcu 30. maja 1944. kao zamenik političkog komesara čete. Odlikovana Ordenom narodnog heroja.",
+        "pdf_file": "borci-sutjeske-druga-proleterska.pdf",
+        "pdf_page": 38,
+        "pdf_x": 287.6,
+        "pdf_y": 444.8,
+        "pdf_x_end": 458.4,
+        "pdf_y_end": 564.4,
+        "unit_file": "druga-proleterska-soldiers.json"
       }
-    ]
+    ],
+    "birth_place": "Bajina Bašta",
+    "death_type": "umro",
+    "death_date": "30.05.1944",
+    "unit_detail": "3. četa, 4. bataljon",
+    "ethnicity": "Srpkinja",
+    "borrowed": [
+      "ethnicity",
+      "party"
+    ],
+    "party": "SKOJ, KPJ 1941"
   },
   {
     "last_name": "Matić",

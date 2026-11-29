@@ -518,7 +518,6 @@ export const WARTIME_PORTRAITS: string[] = [
   '0001013613',
   // the portrait pass of 2026-10-28: the fallen whose portraits came from the 1982 hero book, the Kruševac gallery, the Karlovac
   // volumes' biographies, Ludbreg and the znaci gallery (one id a person; faded prints left out)
-  '0001200790',
   '0001300875',
   '0002000815',
   '0002003620',
@@ -566,13 +565,12 @@ export const WARTIME_PORTRAITS: string[] = [
   '0163000163',
   '0001002114',
   '0002000619',
-  '0003021047',
   '0007002986',
   '0011000539',
   '0023000542',
   '0024000814',
   '0024001510',
-  '0044010544',
+  '0044000452',
   '0060000028',
   '0148000682',
   '0012000267',

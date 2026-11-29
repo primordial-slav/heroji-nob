@@ -103,7 +103,6 @@ GIVEN_FIXES = {'9010000849': 'Milan', '9013000684': 'Mihailo', '9010000551': 'Mi
                '9010000363': 'Dmitar', '9038001274': 'Đorđe',
                '9095002088': 'Rifat',       # Bijelo Polje's "Rifattršo": the narodni heroj Rifat Burdžović Tršo
                '9016001012': 'Dušan',       # Čačak's "Dutttač", Ш read as ttt
-               '9001000921': 'Ivo',         # the hero book's "Ivolola": Ivo Lola Ribar, his nickname glued on
                '9021051920': 'Kata'}        # the census's "Mrkonjić (Milić) Koto" of Gaćeša Selo, Vojnić: Kata, by an
                                             # error report of 2026-11-28 15:34 ("Ime nije Koto nego Kata")
 # books that print the father in the nominative, as the census does: his name goes to fathers_name, not middle_name
@@ -338,6 +337,107 @@ ONE_MAN = [
     # one man in the two hero books (the first's "Ivolola" by GIVEN_FIXES) and the census's "Ribar (Ivan) Lola" of Belgrade
     ('9001000921', '9002001009', 'Ribar Ivana Ivo "Lola", narodni heroj: the two hero books (the user)'),
     ('9002001009', '9025005353', 'Ribar Ivana Ivo "Lola": the census\'s Ribar (Ivan) Lola, b. 1916, fell 1943, BiH (the user)'),
+    # board 79: hero-book pairs the rule can't see, each read: the years apart (Radić 1902 and 1909, Tomić 1888 and 1889)
+    # or the father ("Trifunović Pera" and "Ilije Mitar Učo", b. 1880 Brvnik, the 1982 year "1990" a slip; Marinković
+    # "I." and "Josipa Ivan Slavko", b. 13. XII 1905 Sutivan)
+    ('9001000881', '9002000968', 'Radić Riste Vojislav "Voja" of Donje Konjuvce (Leskovac), narodni heroj (board 79)'),
+    ('9001001069', '9002001181', 'Tomić Pere Jandrija "Ćić" of Bastasi (Drvar), narodni heroj (board 79)'),
+    ('9001001080', '9002001191', 'Trifunović Mitar "Učo" of Brvnik (Šamac), narodni heroj (board 79)'),
+    ('9001000598', '9002000658', 'Marinković Ivan "Slavko" of Sutivan (Brač), narodni heroj (board 79)'),
+    ('9001000640', '9002000706', 'Mečar M. Ivo "Dugi" / Ivan of Zagreb, b. 27. X 1909, fell there 1943 (board 79)'),
+    # the books print the father otherwise, each read: proclaimed the same day, of one village or town
+    ('9001000564', '9002000620', 'Lozovina Josip "Mosor" of Donji Seget (Trogir), b. 20. V 1919 ("Joža" / Luke) (board 79)'),
+    ('9001000449', '9002000496', 'Kerošević Mijo "Guja" of Husino (Tuzla), b. 1920: the 1957 father "Husima" is his village'),
+    ('9001000723', '9002000793', 'Mugoša Rako of Lješkopolje, b. XI 1920, proclaimed 15. IV 1947 ("M. Kako" / Neša) (board 79)'),
+    ('9001000739', '9002000813', 'Nešić D. Đorđe of Belgrade, b. 12. V 1924 (the 1957 "Borbe" a scan slip) (board 79)'),
+    ('9001001014', '9002001125', 'Šerić Fadil of Bosanska Dubica, b. 1914 (father Mustafa, Mujo) (board 79)'),
+    ('9001001050', '9002001157', 'Šuran Josip "Jozo" of Šurani, b. 5. IV 1890, hanged at Višnjan 1944 (board 79)'),
+    ('9001001170', '9002001296', 'Zidanšek Miloš (Mihael) of the Šentjur country, proclaimed 20. XII 1951 (board 79)'),
+    ('9001000031', '9002000042', 'Bajović Miloš of Baljci (Bileća), fell there 1944, proclaimed 24. VII 1953 (board 79)'),
+    # a book that prints the hero twice, each line his: tied, or the second line taken by a pair below splits his record
+    ('9026001456', '9026001457', 'Burić (Jovan) Stanko of Peć, the census twice side by side (1919 and 1920) (board 79)'),
+    ('9025011204', '9025002405', 'Labudović (Jagoš) Milorad, b. 1911, fell 1943 at Bareševac: the census twice (board 79)'),
+    ('9023004291', '9024002078', 'Kovačević (Obren) Radovan, b. 1919, fell 1943 at Radan: the census\'s two volumes (board 79)'),
+    ('9035006615', '9035005455', 'Đukić Mijajlov Vuksan, b. 1916: the Spomenica under Mojkovac and Kolašin (board 79)'),
+    ('9021042720', '9021042721', 'Senjug (Petar) Ivan of Slobodnica, b. 1920: the census twice side by side (board 79)'),
+    ('9022021417', '9022016217', 'Salihagić (Bećir) Himzo, b. 1917, fell at Kifino Selo: the census twice (board 79)'),
+    ('9025029712', '9027001483', 'Muker (Ivan) Ivan of Smederevska Palanka, b. 1914: the census\'s two volumes (board 79)'),
+    ('9035015525', '9035007939', 'Lakčević Velišin Vojislav, b. 1913: the Spomenica under Danilovgrad and Nikšić (board 79)'),
+    ('9035004087', '9035007939', 'Lakčević Velišin Vojislav: the Spomenica\'s third entry of him (board 79)'),
+    ('9035001094', '9035017299', 'Orlandić Blažo of Gornji Seoci, b. 1912: the Spomenica under Bar and Šavnik (board 79)'),
+    ('9035001222', '9035017646', 'Rolović Toma Niko of Brčeli, b. 1908: the Spomenica under Bar and Šavnik (board 79)'),
+    ('9035006610', '9035002415', 'Đilas Nikolin Aleksa, b. 1906, fell at Slijepač Most: the Spomenica\'s entries (board 79)'),
+    ('9084001778', '9002000142', 'Brguljan Mata Mašo (Mato) of Škaljari, b. 1911, fell at Kupres 1942 (board 79)'),
+    # the 1957 and 1982 hero books' entries of one hero whose fathers the books print otherwise (board 79, each read:
+    # one village and day of birth, or one nickname)
+    ('9001000070', '9002000085', 'Bizjak Ivan / Janez "Vid" of Otlica, b. 31. XII 1911 (board 79)'),
+    ('9001000153', '9002000171', 'Car Nikola "Crni" of Crikvenica, b. 1. I 1910 ("Karla" / Dragutina) (board 79)'),
+    ('9001000306', '9002000340', 'Golem Mate of Bisko (Sinj), b. 1923 ("Mata" / Natala) (board 79)'),
+    ('9001000320', '9002000355', 'Grmuša Rade "Rara" of Bojna (Glina), b. 22. III (1917 / 1907) (board 79)'),
+    ('9001000356', '9002000394', 'Ivetić Vojislav of the Livno country, b. 1920 ("Ivice" / Ilije) (board 79)'),
+    ('9001000460', '9021041028', 'Kljaić Milanka of Staro Selo (Sunja), b. 1924, fell near Mlinoga (board 79)'),
+    ('9001000544', '9002000595', 'Lang Drago (Dragutin) of Banja Luka, b. 1921 (board 79)'),
+    ('9001000550', '9002000606', 'Leković Voja of Radojinja (Nova Varoš), b. 15. II 1912 ("Mila" / Miće) (board 79)'),
+    ('9001000575', '9002000635', 'Maglajlić Vahida, narodni heroj (the books\' Mostar 1919 and Banja Luka 1907) (board 79)'),
+    ('9001000596', '9002000655', 'Marin Lazar of Marini (Prijedor), b. 1921 ("K." / Teše) (board 79)'),
+    ('9001000607', '9002000667', 'Marković Ivan "Irac" of Kožuhe (Doboj), b. 3. IV 1909 (board 79)'),
+    ('9001000695', '9002000757', 'Miljević Veljko of Sanski Most, b. 1916 ("Mije" / Mileta) (board 79)'),
+    ('9001000804', '9002000884', 'Pejović Andrija "Škrnjete" of Gornji Ceklin, b. VIII 1911 (board 79)'),
+    ('9001000954', '9002001043', 'Servo Mihalj (Mihail) of Zrenjanin, b. 1900 (board 79)'),
+    ('9001000975', '9002001071', 'Stanić Đure Dragutin "Dragan" of Gornje Vodičevo, b. 13. II 1913 (board 79)'),
+    ('9001000985', '9002001084', 'Stevović Rodoljub "Rodo" of Nova Varoš, b. 1916/1917 ("Vese" / Velimira) (board 79)'),
+    ('9001001040', '9002001149', 'Šteković Lazar "Lazo" of Petrinja (Bosanski Novi), b. X 1924 (board 79)'),
+    ('9001001110', '9002001225', 'Višić Miro, b. 1919, narodni heroj ("Ivana" / Stipana; Šibenik / Knin) (board 79)'),
+    # board 79, the user's sweep ("fix ALL of them", 2026-11-28): a narodni heroj's entries the rules keep apart, each pair read
+    # (the census's nominative father against a hero book's genitive, the Spomenica's two municipalities, a short name)
+    ('9035006588', '9035005398', 'Dedeić Stevana Boško = Dedeić Stevanov Boško: Dedeić Boško, b. 1907, died at Idrija (board 79)'),
+    ('9090000522', '9002000292', 'Đukić Mijajlov Vuksan = Đukić Mijajlov Vuksan: Đukić Vuksan, b. 1916 Bjelojevići, the Spomenica under Kolašin and Mojkovac (board 79)'),
+    ('9001000399', '9025009394', 'Jovanović Ljubisava Sava = Jovanović Ljubisav Savo: Jovanović Sava Sirogojno of Trnava (Čajetina), fell at Mravinjci 1944 (board 79)'),
+    ('9001000259', '9023006732', 'Đuranović Velizara Vladan = Đuranović Velizar Vlajko: Đuranović Vladan Vlajko, b. 1924, died at Grumo, Italy 1944 (board 79)'),
+    ('9021041028', '9021041029', 'Kljaić Milanka = Kljaić Mirko Milanka: Kljaić Milanka of Staro Selo, Mlinoga (board 79)'),
+    ('9002000394', '9021058154', 'Ivetić Ilije Vojislav = Ivetić Ilija Vojislav: Ivetić Vojislav, b. 1920 (board 79)'),
+    ('9001000078', '9007001877', 'Blažević Juraja Jakov = Blazević Jure Jakov: Blažević Jakov, b. 1912, pravnik, Spomenica of Smiljan (board 79)'),
+    ('9002000636', '9020006529', 'Mahnič Rudolfa Rudolf = Mahnič Rudolf Rudolf: Mahnič Rudolf Brkinc, b. 1917, fell 1943 in Benečija (board 79)'),
+    ('9002000636', '9025035097', 'Mahnič Rudolfa Rudolf = Mahnić Rudolf Rudolf: Mahnič Rudolf Brkinc, the census of Serbia\'s entry, fell 1943 at Kobarid (board 79)'),
+    ('9001000538', '9035007939', 'Lakčević Velišin Vojislav = Lakčević Velišin Vojislav: Lakčević Vojislav, the Spomenica under Danilovgrad and Nikšić (board 79)'),
+    ('9001000772', '9035017299', 'Orlandić Joša Blažo = Orlandić Jošov Blažo: Orlandić Blažo, the Spomenica under Bar and Šavnik (board 79)'),
+    ('9001000928', '9025002431', 'Rolović Toma Niko = Rolović Tomov Niko: Rolović Niko, the Spomenica under Bar and Šavnik (board 79)'),
+    ('9001000502', '9024002078', 'Kovačević Obrenov Radovan = Kovačević Obren Radovan: Kovačević Radovan, b. 1919, fell 1943 at Radan (board 79)'),
+    ('9002000205', '9026000903', 'Ćetković Đura Vladimir = Ćetković Đura Vlado: Ćetković Vlado, b. 1911, fell 1944 (board 79)'),
+    ('9001001002', '9025003701', 'Surla Vida Branko = Surla Vid Branko: Surla Branko of Vrtoče, fell 1944 at Mionica (board 79)'),
+    ('9001000556', '9022008201', 'Ličina Borivoja Milan = Ličina Borko Milan: Ličina Milan (Borko) of Čađavica, b. 1917 (board 79)'),
+    ('9001000671', '9081000025', 'Milatović Milosava Veljko = Milatović Milisava Veljko: Milatović Veljko of Nikšić, b. 1921 (board 79)'),
+    ('9001000717', '9035003314', 'Mitrović Iva Vukica = Mitrović Ivova Vukica: Mitrović Vukica of Sveti Stefan, b. 1912 (board 79)'),
+    ('9001000783', '9027003975', 'Palkovljević Miloša Boško = Palkovljević Miloš Boško-pink: Palkovljević Boško Pinki of Novi Sad, b. 1920 (board 79)'),
+    ('9001000854', '9024000896', 'Popovski Lazara Panče = Popovski Lazo Panče: Popovski Panče of Gostivar, b. 1924 (board 79)'),
+    ('9001000911', '9025002429', 'Raspopović Iva Milan = Raspopović Ivov Milan: Raspopović Milan, b. 1915 (board 79)'),
+    ('9001000981', '9025013345', 'Stanojlović Spire Milorad = Stanojlović Spiridon Milorad: Stanojlović Milorad of Družetić, fell at Mlinište (board 79)'),
+    ('9001001129', '9022003578', 'Vučinić Gajina Vlado = Vučinić Gajun Vlado: Vučinić Vlado of Panik (Bileća), b. 1907 (board 79)'),
+    ('9001000067', '9022014081', 'Bešlagić Agana Refik = Bešlagić Agan Refik: Bešlagić Refik of Doboj, b. 1919 (board 79)'),
+    ('9002000101', '9022003573', 'Bobot Krste Jovan = Bobot Krsto Jovan: Bobot Jovan of Panik (Bileća), b. 1910 (board 79)'),
+    ('9002000448', '9023004130', 'Jovanović Milinka Petar = Jovanović Milenko Petar: Jovanović Petar of Liverovići, fell at Bosanski Petrovac 1943 (board 79)'),
+    ('9001000725', '9027001483', 'Muker Ivana Ivan = Muker Ivan Ivan: Muker Ivan of Smederevska Palanka, b. 1914 (board 79)'),
+    ('9002000967', '9022005335', 'Radić Svetozara Lepa = Radić Sveto Lepa: Radić Lepa of Bosanska Gradiška, b. 1925 (board 79)'),
+    ('9002001042', '9021042720', 'Senjug Ivan = Senjug Petar Ivan: Senjug Ivan of Slobodnica, fell at Grubišno Polje (board 79)'),
+    ('9002001148', '9061003996', 'Štajnberger Mavra Drago = Štajnberger Mavra Adolf-Drago: Štajnberger Drago of Zagreb, b. 1916 (board 79)'),
+    ('9001000940', '9022021417', 'Salihagić Bećira Himzo = Salihagić Bećir Himzo: Salihagić Himzo of Šuica (Duvno), b. 1917 (board 79)'),
+    ('9001000148', '9026001457', 'Burić Jovanov Stanko = Burić Jovan Stanko: Burić Stanko of Peć, b. 1920 (board 79)'),
+    ('9035002415', '9001000247', 'Đilas Nikolić Aleksa = Đilas Nikolin Aleksa: Đilas Aleksa, b. 1906 (board 79)'),
+    ('9035005449', '9001000247', 'Đilas Nikolii Aleksa = Đilas Nikolin Aleksa: Đilas Aleksa, the Spomenica\'s other entry (board 79)'),
+    ('9061003154', '9001000780', 'Pap Henrika Pavle-Šilja = Pap Henriha Pavle: Pap Pavle Šilja, b. 1914 (board 79)'),
+    ('9001000746', '9024002095', 'Nikolov Antuna Jordan = Nikolov Anton Orce: Nikolov Jordan Orce of Skopje, b. 1916 (board 79)'),
+    ('9001000539', '9025002405', 'Labudović Jagošev Milorad = Labudović Jagoš Milorad: Labudović Milorad, b. 1911, fell at Bareševac (board 79)'),
+    ('9001000559', '9022016300', 'Lojo Halima Šerif = Lojo Halim Šerif: Lojo Šerif of Foča, b. 1920 (board 79)'),
+    ('9001000559', '9022017446', 'Lojo Halima Šerif = Lojo Halim Šerif: Lojo Šerif, the census\'s other entry (board 79)'),
+    ('9001001065', '9113000111', 'Tomašević Vladislava Dušan = Tomašević Vladisava Dušan: Tomašević Dušan of Velika Župa, b. 1920 (board 79)'),
+    ('9001000079', '9083000009', 'Blažek Emila Edo = Blažek Emila Eduard: Blažek Edo of Teslić, b. 1920 (board 79)'),
+    ('9072000002', '9001000855', 'Potočar Stane of Mirna Peč, narodni heroj: the Gubčeva\'s card and the hero book (board 79)'),
+    ('9001000307', '9061001508', 'Goranin Pavle "Ilija", b. 1915, narodni heroj (board 79)'),
+    ('9021019267', '9002001044', 'Severović Jove Nikola of Belanovo (Ludbreg), narodni heroj (board 79)'),
+    ('9001000825', '9061003344', 'Pijade Samuila Moša "Čika", b. 1890 (board 79)'),
+    ('9002000665', '9001000602', 'Marković Branislav "Brana", b. 1913, fell on the Spreča 1944 (board 79)'),
+    ('9016000232', '9002000421', 'Ječmenić Arsenija Dušan "Ječmenica" of Guberevci, b. 1911, fell at Prijepolje 1943 (board 79)'),
+    ('9038000984', '9001000674', 'Milošević Jeremije Branko "Metalac" of Knjaževac, b. 1923, narodni heroj (board 79)'),
 ]
 ONE_MAN_PAIRS = {frozenset(p[:2]) for p in ONE_MAN}
 # the IDs two records of 122 had before ONE_MAN joined them: the one that went still opens the man's card (old 122 ID
@@ -394,9 +494,9 @@ MERGED_IDS = {
     # 2026-11-26); joined before redirects_122 read the registry as it was, so by hand
     '0122941038': '0122930327',
     '0132003892': '0122938109',   # Brozović Jurja Katarina: the census's record, joined to the Selce list's (2026-11-26)
-    # Ivo Lola Ribar (ONE_MAN, the user, 2026-11-28): the 1957 hero book's record and the census's, joined to the 1982 hero
-    # book's (its entry loads first; his portrait is keyed on it)
-    '0122010921': '0122021009', '0136005353': '0122021009',
+    # Ivo Lola Ribar (ONE_MAN and the hero books' rule, the user, 2026-11-28): the 1982 hero book's record and the census's,
+    # joined to the 1957 book's (its entry loads first; his portrait re-keyed to it)
+    '0122021009': '0122010921', '0136005353': '0122010921',
 }
 # entries checked by hand to be two men, where the rules would join them (a hero and an entry that names no father,
 # of one name and birth year)
@@ -845,6 +945,120 @@ def census_twice(a: dict, b: dict) -> bool:
     return overlap(village(a), village(b)) and (side_by_side or no_place)
 
 
+# The two hero books (the Zbornik of 1957 and Narodni heroji Jugoslavije of 1982) portray the same men, so their entries
+# of one surname, birth year and father are one man whatever the given name: a glued nickname ("Ivolola"), a short form
+# or a full one (Joža and Josip, Vera and Olivera, Toza and Svetozar), a scan's slip (board 79, 2026-11-28: the user
+# found Ivo Lola Ribar on three cards; 698 pairs, 75 of them on two cards, every flagged one read). The year is the
+# entry's, or the 1957 entry's own text's where the scan spoiled the field ("Rođen 15-X-192v1"); the fathers agree after
+# the case ending, as a prefix (Lazara, Laze), a letter apart (Srđana, Srđena) or a letter in front (Jandrije, Andrije),
+# or as an initial where the given names agree (Kapičić M. Jovo); two candidates of one name and father (the Jovanović
+# Miloša brothers Radoje and Stevan) are settled by the given name. Only these two books.
+HERO_PAIRS: set[frozenset] = set()
+
+
+def hero_year(e: dict) -> int | None:
+    y = year(e, 'birth_year')
+    if y:
+        return y
+    t = e.get('additional_info') or ''
+    m = re.search(r'Ro[dđ]en\w*[^.]{0,30}?(1[89]\d\d)', t)
+    if m:
+        return int(m.group(1))
+    m = re.match(r"Ro[dđ]en\w*\W*(?:\d{1,2}\W*[IVXivx]{1,4}\W*)?([0-9IlOQqovy?'’\]}:% ]{3,10}?)\s*(?:u|n|v|„|\")\s", t)
+    if m:
+        d = re.sub(r'[^0-9]', '', m.group(1).translate(str.maketrans('IlOQqo', '110000')))
+        if re.fullmatch(r'19[0-4]\d', d):
+            return int(d)
+    return None
+
+
+def _edits1(a: str, b: str) -> bool:
+    """a and b one letter apart (changed, added or dropped)"""
+    if a == b or abs(len(a) - len(b)) > 1:
+        return a == b
+    if len(a) == len(b):
+        return sum(x != y for x, y in zip(a, b)) == 1
+    s, l = (a, b) if len(a) < len(b) else (b, a)
+    return any(l[:i] + l[i + 1:] == s for i in range(len(l)))
+
+
+def hero_fathers(x: str, y: str) -> bool:
+    def st(f):
+        return re.sub(r'(ova|eva|ov|ev|in|a|e|i|o|u)$', '', fold(f).replace(' ', ''))
+    a, b = st(x), st(y)
+    if len(a) < 2 or len(b) < 2:
+        return False
+    return (a == b or (min(len(a), len(b)) >= 3 and (a.startswith(b) or b.startswith(a)))
+            or (min(len(a), len(b)) >= 4 and _edits1(a, b)) or a[1:] == b or b[1:] == a)
+
+
+def hero_given(a: dict, b: dict) -> bool:
+    x, y = fold(a.get('first_name')), fold(b.get('first_name'))
+    nicks = {fold(n) for n in (a.get('nick'), b.get('nick')) if n}
+    return bool(x and y) and (x == y or x.startswith(y) or y.startswith(x) or x in nicks or y in nicks
+                              or (len(x) >= 4 and len(y) >= 4 and _edits1(x, y)))
+
+
+def hero_book_pairs(entries: list[dict]) -> set[frozenset]:
+    old = [e for e in entries if e['_book'] == 'zbornik-heroja-1957']
+    new = defaultdict(list)
+    for e in entries:
+        if e['_book'] == 'narodni-heroji-1982':
+            new[(fold(e.get('last_name')), hero_year(e))].append(e)
+    pairs = set()
+    for a in old:
+        y = hero_year(a)
+        if not y:
+            continue
+        fa = a.get('fathers_name') or ''
+
+        def initial(fb):
+            p, q = fold(fa).replace(' ', ''), fold(fb).replace(' ', '')
+            return bool(p and q) and (len(p) == 1 or len(q) == 1) and p[0] == q[0]
+        cands = [b for b in new[(fold(a.get('last_name')), y)]
+                 if hero_fathers(fa, b.get('fathers_name') or '')
+                 or (initial(b.get('fathers_name') or '') and hero_given(a, b))]
+        if len(cands) > 1:
+            same = [b for b in cands if fold(b.get('first_name')) == fold(a.get('first_name'))]
+            cands = same if len(same) == 1 else cands
+        if len(cands) == 1 and frozenset((a['soldier_id'], cands[0]['soldier_id'])) not in TWO_MEN_PAIRS:
+            pairs.add(frozenset((a['soldier_id'], cands[0]['soldier_id'])))
+    # then, whatever the years (the books differ by a few, and the scans print "1996" for 1896): the surname, the given
+    # name (or one's nickname for the other's name: "Kesić Mila Bićo" and "Kesić Mile Petar (Bićo)") and a father who
+    # agrees, is an initial, is a letter apart ("Boke" Đoke, "Mila" Mima) or is printed by one book only; one candidate
+    # each way (391 pairs on 2026-11-28, every one whose given names or years and birthplaces differ read: 21, all one man)
+    paired = {x for p in pairs for x in p}
+    by_surname = defaultdict(list)
+    for e in entries:
+        if e['_book'] == 'narodni-heroji-1982' and e['soldier_id'] not in paired:
+            by_surname[fold(e.get('last_name'))].append(e)
+
+    def father_ok(x, y):
+        p, q = fold(x).replace(' ', ''), fold(y).replace(' ', '')
+        if not p or not q:
+            return True
+        if len(p) == 1 or len(q) == 1:
+            return p[0] == q[0]
+        return hero_fathers(x, y) or _edits1(p, q)
+
+    def given_ok(a, b):
+        x, y = fold(a.get('first_name')), fold(b.get('first_name'))
+        na, nb = fold(a.get('nick')), fold(b.get('nick'))
+        return hero_given(a, b) or bool(na and (na == y or na in nb.split())) or bool(nb and (x == nb or x in nb.split()))
+    claims = defaultdict(list)
+    for a in old:
+        if a['soldier_id'] in paired:
+            continue
+        cands = [b for b in by_surname[fold(a.get('last_name'))]
+                 if given_ok(a, b) and father_ok(a.get('fathers_name') or '', b.get('fathers_name') or '')]
+        if len(cands) == 1:
+            claims[cands[0]['soldier_id']].append(a['soldier_id'])
+    for b, As in claims.items():
+        if len(As) == 1 and frozenset((As[0], b)) not in TWO_MEN_PAIRS:
+            pairs.add(frozenset((As[0], b)))
+    return pairs
+
+
 def tied(members: list[dict]) -> list[list[dict]]:
     """A cluster's entries with each book's entries of one man (printed_twice) together, and a narodni heroj's entries
     of the hero books ("Rolović Niko": the Zbornik's of 1910 and Narodni heroji's of 1909, whom the Spomenica and the
@@ -857,8 +1071,11 @@ def tied(members: list[dict]) -> list[list[dict]]:
         return x
     for i, a in enumerate(members):
         for b in members[i + 1:]:
-            if printed_twice(a, b) or (a['_book'] != b['_book'] and a['_book'] in HERO_BOOKS and
-                                       b['_book'] in HERO_BOOKS and same_man(a, b)):
+            pair = frozenset((a['soldier_id'], b['soldier_id']))
+            # a pair checked by hand (ONE_MAN) stays together too: a census line joined to a hero's record that holds
+            # his line of another volume was split off again with it (board 79: Kovačević Radovan, Mahnič Rudolf)
+            if printed_twice(a, b) or pair in HERO_PAIRS or pair in ONE_MAN_PAIRS or (
+                    a['_book'] != b['_book'] and a['_book'] in HERO_BOOKS and b['_book'] in HERO_BOOKS and same_man(a, b)):
                 parent[find(a['soldier_id'])] = find(b['soldier_id'])
     out = defaultdict(list)
     for m in members:
@@ -1261,6 +1478,11 @@ def main():
     for x, y, _ in ONE_MAN:
         if x in parent and y in parent:
             parent[find(x)] = find(y)
+    HERO_PAIRS.clear()
+    HERO_PAIRS.update(hero_book_pairs(entries))
+    for pair in HERO_PAIRS:
+        x, y = tuple(pair)
+        parent[find(x)] = find(y)
     clusters = defaultdict(list)
     for e in entries:
         clusters[find(e['soldier_id'])].append(e)
