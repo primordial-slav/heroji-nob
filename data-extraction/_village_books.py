@@ -182,7 +182,8 @@ ODREDI = [(r'Toplič\w*\s+(?:partizansk\w*\s+|NOP\s+)?odred', 93), (r'Užič\w*\
           (r'Tuzlansk\w*\s+(?:partizansk\w*\s+|NOP\s+)?odred', 25), (r'Požarevačk\w*\s+(?:partizansk\w*\s+|NOP\s+)?odred', 119),
           (r'Mačvansk\w*\s+(?:partizansk\w*\s+|NOP\s+)?odred', 109), (r'Vrhovn\w*\s+štab', 112),
           (r'Centraln\w*\s+(?:partizansk\w*\s+)?bolnic', 117)]
-NUMBER = rf"(\d{{1,2}})\.?|\b({'|'.join(sorted(ROMAN, key=len, reverse=True))})\b\.?|\b({'|'.join(ORDINALS)})\w*"
+# (the Roman numerals in capitals only: UNIT is read ignoring case, and "i borac Druge proleterske" was the 1. proleterska)
+NUMBER = rf"(\d{{1,2}})\.?|(?-i:\b({'|'.join(sorted(ROMAN, key=len, reverse=True))})\b)\.?|\b({'|'.join(ORDINALS)})\w*"
 UNIT = re.compile(rf"(?:{NUMBER})\s+(?:[\w()«»„“\"–-]+\s+){{0,3}}?\(?({'|'.join(BRIGADES)})\w*", re.I)
 
 

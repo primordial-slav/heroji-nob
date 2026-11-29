@@ -4823,14 +4823,23 @@
     "soldier_id": "0018000213",
     "pdf_x_end": 380.1,
     "pdf_x_left": 98.2,
-    "birth_place": "Bosut",
-    "ethnicity": "Srbin",
-    "occupation": "krojač",
-    "death_type": "poginuo",
-    "death_date": "1944",
-    "death_place": "kod Šekovića u istočnoj Bosni",
-    "rank": "intendant",
     "other_sources": [
+      {
+        "soldier_id": "9151000013",
+        "name": "Budimirović Stanko Proka",
+        "additional_info": "Borci Bosutske čete: Budimirović (Stanko) Proka (1914-1944) iz Bosuta, po zanimanju krojač. Bio je zamenik komesara čete u Petoj vojvođanskoj brigadi. Takođe, bio je i borac Druge vojvođanske brigade. Stupio u NOVJ 1943. godine, intendant. Poginuo 1944, kod Šekovića u istočnoj Bosni.",
+        "source_url": "https://biblioteka.poreklo.rs/ResCarta/jsp/RcWebImageViewer.jsp?doc_id=55e279d0-448d-4fab-84e8-84b9d0c27681/00000001/00000001/00001716&pg_seq=135",
+        "source_page": 134,
+        "ref_book": "bosut"
+      },
+      {
+        "soldier_id": "9027007886",
+        "name": "Budimirović (Stanko) Proka",
+        "additional_info": "rođen 1914, Bosut (Sremska Mitrovica). Srbin, poginuo 1943. u NOBu, Petrovača",
+        "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/Voj.pdf#page=411",
+        "source_page": 411,
+        "ref_book": "zrtve-rata-1964-voj"
+      },
       {
         "soldier_id": "0082000435",
         "name": "Budimirović Stanka Proka",
@@ -4845,9 +4854,22 @@
         "unit_file": "5-vojvodjanska-soldiers.json"
       }
     ],
+    "birth_place": "Bosut",
+    "ethnicity": "Srbin",
+    "occupation": "krojač",
+    "death_type": "poginuo",
+    "death_date": "1944",
+    "death_place": "kod Šekovića u istočnoj Bosni",
+    "rank": "intendant",
     "variants": {
       "born": [
         "1913"
+      ],
+      "death": [
+        {
+          "date": "1943",
+          "place": "Petrovača"
+        }
       ]
     }
   },
@@ -17019,7 +17041,21 @@
     "occupation": "radnik",
     "rank": "vodnik",
     "pdf_x_end": 365.9,
-    "pdf_x_left": 84.2
+    "pdf_x_left": 84.2,
+    "other_sources": [
+      {
+        "soldier_id": "9151000015",
+        "name": "Kvas Miloš Milenko",
+        "additional_info": "Borci Druge vojvođanske brigade: Kvas (Miloš) Milenko – Brata, rođen 1907, Srbin, radnik, stupio u NOVJ 1944, vodnik. Umro 1991. godine.",
+        "source_url": "https://biblioteka.poreklo.rs/ResCarta/jsp/RcWebImageViewer.jsp?doc_id=55e279d0-448d-4fab-84e8-84b9d0c27681/00000001/00000001/00001716&pg_seq=136",
+        "source_page": 135,
+        "ref_book": "bosut"
+      }
+    ],
+    "birth_place": "Bosut, Sremska Mitrovica",
+    "borrowed": [
+      "birth_place"
+    ]
   },
   {
     "last_name": "Kvas",
@@ -17039,7 +17075,17 @@
     "occupation": "trgovački pomoćnik",
     "rank": "poručnik",
     "pdf_x_end": 365.4,
-    "pdf_x_left": 84.2
+    "pdf_x_left": 84.2,
+    "other_sources": [
+      {
+        "soldier_id": "9151000016",
+        "name": "Kvas Miloš Slavko",
+        "additional_info": "Borci Druge vojvođanske brigade: Kvas (Miloš) Slavko, rođen 1919, Bosut, trgovački pomoćnik, stupio u NOVJ 1943, major.",
+        "source_url": "https://biblioteka.poreklo.rs/ResCarta/jsp/RcWebImageViewer.jsp?doc_id=55e279d0-448d-4fab-84e8-84b9d0c27681/00000001/00000001/00001716&pg_seq=136",
+        "source_page": 135,
+        "ref_book": "bosut"
+      }
+    ]
   },
   {
     "last_name": "Laci",
@@ -17827,7 +17873,17 @@
     "death_place": "na Kosovači kod Zvornika",
     "rank": "borac",
     "pdf_x_end": 371.9,
-    "pdf_x_left": 89.1
+    "pdf_x_left": 89.1,
+    "other_sources": [
+      {
+        "soldier_id": "9151000017",
+        "name": "Lazović Radovan Živka",
+        "additional_info": "Borci Druge vojvođanske brigade: Lazović (Radovan) Živka, rođena 1925, Bosut, Srpkinja, domaćica, stupila u NOVJ 1943, borac, poginula 1943. na Kosovači kod Zvornika.",
+        "source_url": "https://biblioteka.poreklo.rs/ResCarta/jsp/RcWebImageViewer.jsp?doc_id=55e279d0-448d-4fab-84e8-84b9d0c27681/00000001/00000001/00001716&pg_seq=136",
+        "source_page": 135,
+        "ref_book": "bosut"
+      }
+    ]
   },
   {
     "last_name": "Lemajić",
@@ -23298,7 +23354,17 @@
     "death_type": "umro",
     "death_place": "Bosut",
     "pdf_x_end": 394.9,
-    "pdf_x_left": 113.7
+    "pdf_x_left": 113.7,
+    "other_sources": [
+      {
+        "soldier_id": "9151000019",
+        "name": "Miražić Dušan",
+        "additional_info": "Borci Druge vojvođanske brigade: Miražić Dušan, rođen 1904, Bosut, Srbin, zemljoradnik, stupio u NOVJ 1943, borac, umro u Bosutu.",
+        "source_url": "https://biblioteka.poreklo.rs/ResCarta/jsp/RcWebImageViewer.jsp?doc_id=55e279d0-448d-4fab-84e8-84b9d0c27681/00000001/00000001/00001716&pg_seq=136",
+        "source_page": 135,
+        "ref_book": "bosut"
+      }
+    ]
   },
   {
     "last_name": "Miražić",
@@ -23331,6 +23397,14 @@
         "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/Voj.pdf#page=413",
         "source_page": 413,
         "ref_book": "zrtve-rata-1964-voj"
+      },
+      {
+        "soldier_id": "9151000008",
+        "name": "Miražić Živan Petar",
+        "additional_info": "Borci Bosutske čete: Miražić (Živan) Petar, Bosut, 1921, zemljoradnik. U drugoj polovini jula 113-115; Zbornik dokumenata dž. podataka o naradnaaspabadš'ščkam ratu jugoslovenskih naroda, tom 1, knjiga 21, Beograd, 1965, 623-624; Lagator š, Četvrta vojvođanska brigada, Beograd, 1973, 82-86 1942. stupio u Bosutsku četu, a napustio je 10. avgusta I prešao u Srbiju. Nešto kasnije se vratio u Srem i 1943. otišao u Drugu vojvođansku brigadu. Borac. Poginuo 1944. u Bosni.",
+        "source_url": "https://biblioteka.poreklo.rs/ResCarta/jsp/RcWebImageViewer.jsp?doc_id=55e279d0-448d-4fab-84e8-84b9d0c27681/00000001/00000001/00001716&pg_seq=134",
+        "source_page": 133,
+        "ref_book": "bosut"
       }
     ]
   },
@@ -23365,6 +23439,14 @@
         "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/Voj.pdf#page=413",
         "source_page": 413,
         "ref_book": "zrtve-rata-1964-voj"
+      },
+      {
+        "soldier_id": "9151000023",
+        "name": "Miražić Strahinja Strahinja",
+        "additional_info": "Borci Druge vojvođanske brigade: Miražić (Strahinja) Strahinja, rođen 1925, Bosut, Srbin, zemljoradnik, stupio u NOVJ 1943, borac, umro posle rata u Bosutu.",
+        "source_url": "https://biblioteka.poreklo.rs/ResCarta/jsp/RcWebImageViewer.jsp?doc_id=55e279d0-448d-4fab-84e8-84b9d0c27681/00000001/00000001/00001716&pg_seq=136",
+        "source_page": 135,
+        "ref_book": "bosut"
       }
     ]
   },
@@ -23387,7 +23469,17 @@
     "occupation": "zemljoradnik",
     "rank": "borac",
     "pdf_x_end": 395.1,
-    "pdf_x_left": 113.7
+    "pdf_x_left": 113.7,
+    "other_sources": [
+      {
+        "soldier_id": "9151000018",
+        "name": "Miražić Milan Vatroslav",
+        "additional_info": "Borci Druge vojvođanske brigade: Miražić (Milan) Vatroslav, rođen 1917, Bosut, Srbin, zemljoradnik, stupio u NOVJ 1943, kapetan1 klase.",
+        "source_url": "https://biblioteka.poreklo.rs/ResCarta/jsp/RcWebImageViewer.jsp?doc_id=55e279d0-448d-4fab-84e8-84b9d0c27681/00000001/00000001/00001716&pg_seq=136",
+        "source_page": 135,
+        "ref_book": "bosut"
+      }
+    ]
   },
   {
     "last_name": "Miražić",
@@ -23430,7 +23522,17 @@
     "death_place": "Bosut",
     "rank": "vodnik",
     "pdf_x_end": 394.9,
-    "pdf_x_left": 113.8
+    "pdf_x_left": 113.8,
+    "other_sources": [
+      {
+        "soldier_id": "9151000021",
+        "name": "Miražić Dušan Žarko",
+        "additional_info": "Borci Druge vojvođanske brigade: Miražić (Dušan) Žarko, rođen 1905, Bosut, Srbin, zemljoradnik, stupio u NOVJ 1943, vodnik, umro u Bosutu.",
+        "source_url": "https://biblioteka.poreklo.rs/ResCarta/jsp/RcWebImageViewer.jsp?doc_id=55e279d0-448d-4fab-84e8-84b9d0c27681/00000001/00000001/00001716&pg_seq=136",
+        "source_page": 135,
+        "ref_book": "bosut"
+      }
+    ]
   },
   {
     "last_name": "Miražić",
@@ -23462,6 +23564,14 @@
         "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/Voj.pdf#page=413",
         "source_page": 413,
         "ref_book": "zrtve-rata-1964-voj"
+      },
+      {
+        "soldier_id": "9151000022",
+        "name": "Miražić Mileta Živka",
+        "additional_info": "Borci Druge vojvođanske brigade: Miražić (Mileta) Živka, rođena 1920, Bosut, Srpkinja, domaćica, stupila u NOVJ 1943, bolničarka, poginula 1944. u Bosni.",
+        "source_url": "https://biblioteka.poreklo.rs/ResCarta/jsp/RcWebImageViewer.jsp?doc_id=55e279d0-448d-4fab-84e8-84b9d0c27681/00000001/00000001/00001716&pg_seq=136",
+        "source_page": 135,
+        "ref_book": "bosut"
       }
     ],
     "ethnicity": "Srpkinja",
@@ -24200,7 +24310,17 @@
     "death_place": "u Boeni",
     "rank": "borac",
     "pdf_x_end": 392.3,
-    "pdf_x_left": 110.6
+    "pdf_x_left": 110.6,
+    "other_sources": [
+      {
+        "soldier_id": "9151000024",
+        "name": "Momirović Rajko Živko",
+        "additional_info": "Borci Druge vojvođanske brigade: Momirović (Rajko) Živko, rođen 1924, Bosut, Srbin, radnik, stupio u NOVJ 1942, borac, poginuo 1942. u Bosni.",
+        "source_url": "https://biblioteka.poreklo.rs/ResCarta/jsp/RcWebImageViewer.jsp?doc_id=55e279d0-448d-4fab-84e8-84b9d0c27681/00000001/00000001/00001716&pg_seq=136",
+        "source_page": 135,
+        "ref_book": "bosut"
+      }
+    ]
   },
   {
     "last_name": "Monjin",
@@ -26102,6 +26222,14 @@
         "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/Voj.pdf#page=422",
         "source_page": 422,
         "ref_book": "zrtve-rata-1964-voj"
+      },
+      {
+        "soldier_id": "9151000009",
+        "name": "Nikolić Živko",
+        "additional_info": "Borci Bosutske čete: Nikolić Živko, Bosut, 1925. Stupio u Bosutsku četu u Drugoj polovini jula 1942., a 1944. poginuo u Bosni.",
+        "source_url": "https://biblioteka.poreklo.rs/ResCarta/jsp/RcWebImageViewer.jsp?doc_id=55e279d0-448d-4fab-84e8-84b9d0c27681/00000001/00000001/00001716&pg_seq=135",
+        "source_page": 134,
+        "ref_book": "bosut"
       }
     ]
   },
@@ -26827,7 +26955,17 @@
     "rank": "borac",
     "pdf_x_end": 386.4,
     "pdf_x_left": 104.6,
-    "occupation": "opštinski službenik"
+    "occupation": "opštinski službenik",
+    "other_sources": [
+      {
+        "soldier_id": "9151000025",
+        "name": "Obradović Marko Stevan",
+        "additional_info": "Borci Druge vojvođanske brigade: Obradović (Marko) Stevan, rođen 1916, Bosut, Srbin, opštinski službenik, stupio u NOVJ 1944, borac.",
+        "source_url": "https://biblioteka.poreklo.rs/ResCarta/jsp/RcWebImageViewer.jsp?doc_id=55e279d0-448d-4fab-84e8-84b9d0c27681/00000001/00000001/00001716&pg_seq=136",
+        "source_page": 135,
+        "ref_book": "bosut"
+      }
+    ]
   },
   {
     "last_name": "Obradović",
@@ -33902,6 +34040,14 @@
         "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/Voj.pdf#page=415",
         "source_page": 415,
         "ref_book": "zrtve-rata-1964-voj"
+      },
+      {
+        "soldier_id": "9151000026",
+        "name": "Rauš Milivoje Ivan",
+        "additional_info": "Borci Druge vojvođanske brigade: Rauš (Milivoje) Ivan, rođen 1912, Bosut, Srbin, trgovac, stupio u NOVJ 1943, borac, poginuo 1944. u Bosutu.",
+        "source_url": "https://biblioteka.poreklo.rs/ResCarta/jsp/RcWebImageViewer.jsp?doc_id=55e279d0-448d-4fab-84e8-84b9d0c27681/00000001/00000001/00001716&pg_seq=136",
+        "source_page": 135,
+        "ref_book": "bosut"
       }
     ],
     "variants": {
@@ -35542,6 +35688,14 @@
         "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/Voj.pdf#page=323",
         "source_page": 323,
         "ref_book": "zrtve-rata-1964-voj"
+      },
+      {
+        "soldier_id": "9134000017",
+        "name": "Sekulić M Sava",
+        "additional_info": "Borci NOR-a iz Žarkovca od 1941—1943. godine: Sava Sekulić. Poginuli borci NOR-a iz Žarkovca: Sava M. Sekulić, rođen 1922. godine u Dobrincima, opština Ruma, zemljoradnik, borac u Trećoj vojvođanskoj brigadi od januara 1943. godine, komandant prateće (zaštitne) čete Štaba XVI vojvođanske divizije. Poginuo 3. maja 1945. godine (šest dana pre kapitulacije Nemačke) kod sela Drlanovaca u severozapadnoj Hrvatskoj.",
+        "source_url": "https://biblioteka.poreklo.rs/ResCarta/jsp/RcWebImageViewer.jsp?doc_id=55e279d0-448d-4fab-84e8-84b9d0c27681/00000001/00000001/00007269&pg_seq=313",
+        "source_page": 309,
+        "ref_book": "zarkovac"
       }
     ],
     "ethnicity": "Srbin",
@@ -38152,7 +38306,17 @@
     "occupation": "zemljoradnik",
     "rank": "vodnik",
     "pdf_x_end": 360.4,
-    "pdf_x_left": 80.2
+    "pdf_x_left": 80.2,
+    "other_sources": [
+      {
+        "soldier_id": "9151000030",
+        "name": "Starčević Živan Živko",
+        "additional_info": "Borci Druge vojvođanske brigade: Starčević (Živan) Živko, rođen 1911, Bosut, Srbin, zemljoradnik, stupio u NOVJ 1943, vodnik. Umro je 1980. godine.",
+        "source_url": "https://biblioteka.poreklo.rs/ResCarta/jsp/RcWebImageViewer.jsp?doc_id=55e279d0-448d-4fab-84e8-84b9d0c27681/00000001/00000001/00001716&pg_seq=136",
+        "source_page": 135,
+        "ref_book": "bosut"
+      }
+    ]
   },
   {
     "last_name": "Stefanov",
@@ -38560,7 +38724,17 @@
     "death_place": "Brčko",
     "rank": "bolničarka",
     "pdf_x_end": 387.1,
-    "pdf_x_left": 105.6
+    "pdf_x_left": 105.6,
+    "other_sources": [
+      {
+        "soldier_id": "9151000031",
+        "name": "Stojaković Uroš Saveta",
+        "additional_info": "Borci Druge vojvođanske brigade: Stojaković (Uroš) Saveta, rođena 1925, Bosut, Srpkinja, domaćica, stupila u NOVJ 1943, bolničarka, poginula 1943. godine ujurišu za oslobođenje Gunje, kod Brčkog.",
+        "source_url": "https://biblioteka.poreklo.rs/ResCarta/jsp/RcWebImageViewer.jsp?doc_id=55e279d0-448d-4fab-84e8-84b9d0c27681/00000001/00000001/00001716&pg_seq=136",
+        "source_page": 135,
+        "ref_book": "bosut"
+      }
+    ]
   },
   {
     "last_name": "Stojaković",
@@ -41343,7 +41517,17 @@
     "occupation": "radnik",
     "rank": "intendant",
     "pdf_x_end": 388.3,
-    "pdf_x_left": 107.7
+    "pdf_x_left": 107.7,
+    "other_sources": [
+      {
+        "soldier_id": "9151000032",
+        "name": "Užvar Đuro Ivan",
+        "additional_info": "Borci Druge vojvođanske brigade: Užvar (Buro) Ivan, rođen 1920, Bosut, Srbin, radnik, stupio u NOVJ 1943, borac, intendant.",
+        "source_url": "https://biblioteka.poreklo.rs/ResCarta/jsp/RcWebImageViewer.jsp?doc_id=55e279d0-448d-4fab-84e8-84b9d0c27681/00000001/00000001/00001716&pg_seq=136",
+        "source_page": 135,
+        "ref_book": "bosut"
+      }
+    ]
   },
   {
     "last_name": "Valentić",
@@ -49784,6 +49968,60 @@
     "pdf_x_left": 97.4
   },
   {
+    "soldier_id": "0018900006",
+    "last_name": "Anđelković",
+    "middle_name": "Steve",
+    "first_name": "Jovan",
+    "fathers_name": "Stevo",
+    "full_name": "Anđelković Steve Jovan",
+    "additional_info": "Spisak poginulih boraca u Surduku (1941.-1945.): Anđelković Steve Jovan, 1919. u Surduku, obućar, 2. vojvođanska brigada, poručnik, komesar, poginuo 6. V 1945. Čađavica.",
+    "birth_year": "1919",
+    "source_url": "https://biblioteka.poreklo.rs/ResCarta/jsp/RcWebImageViewer.jsp?doc_id=55e279d0-448d-4fab-84e8-84b9d0c27681/00000001/00000001/00008376&pg_seq=249",
+    "source_page": 245,
+    "former_ids": [
+      "0122964601"
+    ],
+    "occupation": "obućar",
+    "death_type": "poginuo",
+    "death_date": "06.05.1945",
+    "rank": "poručnik",
+    "birth_place": "Surduk, Stara Pazova"
+  },
+  {
+    "soldier_id": "0018900008",
+    "last_name": "Dobrojević",
+    "middle_name": "Boška",
+    "first_name": "Lazar",
+    "fathers_name": "Boško",
+    "full_name": "Dobrojević Boška Lazar",
+    "additional_info": "Spisak poginulih boraca u Surduku (1941.-1945.): Dobrojević Boška Lazar, 1921. u Surduku, 2. vojvođanska brigada, poginuo 7. VII 1943. u Bosni, Vlasenica.",
+    "birth_year": "1921",
+    "source_url": "https://biblioteka.poreklo.rs/ResCarta/jsp/RcWebImageViewer.jsp?doc_id=55e279d0-448d-4fab-84e8-84b9d0c27681/00000001/00000001/00008376&pg_seq=250",
+    "source_page": 246,
+    "birth_place": "Surduk, Stara Pazova",
+    "ethnicity": "Srbin",
+    "death_type": "poginuo",
+    "death_date": "07.07.1943",
+    "death_place": "Bosna, Vlasenica",
+    "from_columns": [
+      "death_type",
+      "death_date",
+      "death_place"
+    ],
+    "other_sources": [
+      {
+        "soldier_id": "9027009536",
+        "name": "Dobrojević (Boško) Lazar",
+        "additional_info": "rođen 1921, Surduk (Stara Pazova). Srbin, poginuo 1943. u NOBu, Vlasenica",
+        "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/Voj.pdf#page=496",
+        "source_page": 496
+      }
+    ],
+    "former_ids": [
+      "0122964615"
+    ]
+  },
+  {
     "soldier_id": "0018900003",
     "last_name": "Jašarević",
     "middle_name": "",
@@ -49830,6 +50068,170 @@
     "death_date": "sredinom oktobra 1943"
   },
   {
+    "soldier_id": "0018900013",
+    "last_name": "Mandić",
+    "middle_name": "M",
+    "first_name": "Miladin",
+    "fathers_name": "Milan",
+    "full_name": "Mandić M Miladin",
+    "additional_info": "Poginuli borci NOR-a iz Žarkovca: Miladin M. Mandić, rođen 21. septembra 1923. godine u selu Furjanu, opština Slunj, borac u Drugoj vojvođanskoj brigadi od 8. februara 1943. godine, poginuo u istočnoj Bosni u IV neprijateljskoj ofanzivi.",
+    "birth_year": "1923",
+    "source_url": "https://biblioteka.poreklo.rs/ResCarta/jsp/RcWebImageViewer.jsp?doc_id=55e279d0-448d-4fab-84e8-84b9d0c27681/00000001/00000001/00007269&pg_seq=313",
+    "source_page": 309,
+    "birth_place": "Žarkovac, Ruma",
+    "ethnicity": "Srbin",
+    "death_type": "poginuo",
+    "death_date": "1943",
+    "death_place": "Sicilija italija",
+    "from_columns": [
+      "death_type",
+      "death_date",
+      "death_place"
+    ],
+    "other_sources": [
+      {
+        "soldier_id": "9027006574",
+        "name": "Mandić (Milan) Miladin",
+        "additional_info": "rođen 1923, Žarkovac (Ruma). Srbin, umro od Italijana 1943. u NOBu, Sicilija italija",
+        "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/Voj.pdf#page=322",
+        "source_page": 322
+      }
+    ],
+    "former_ids": [
+      "0122965168"
+    ],
+    "rank": "borac",
+    "birth_date": "21.09.1923"
+  },
+  {
+    "soldier_id": "0018900009",
+    "last_name": "Miljuš",
+    "middle_name": "Milana",
+    "first_name": "Vasa",
+    "fathers_name": "Milan",
+    "full_name": "Miljuš Milana Vasa",
+    "additional_info": "Spisak poginulih boraca u Surduku (1941.-1945.): Miljuš Milana Vasa, 1922. u Surduku, 2. vojvođanska brigada, poginuo 21. V 1943. u Bosni, V1asenica.",
+    "birth_year": "1922",
+    "source_url": "https://biblioteka.poreklo.rs/ResCarta/jsp/RcWebImageViewer.jsp?doc_id=55e279d0-448d-4fab-84e8-84b9d0c27681/00000001/00000001/00008376&pg_seq=252",
+    "source_page": 248,
+    "birth_place": "Surduk, Stara Pazova",
+    "ethnicity": "Srbin",
+    "death_type": "poginuo",
+    "death_date": "21.05.1943",
+    "death_place": "Vlasenica",
+    "from_columns": [
+      "death_type",
+      "death_date",
+      "death_place"
+    ],
+    "other_sources": [
+      {
+        "soldier_id": "9027009555",
+        "name": "Miljuš (Milan) Vasa",
+        "additional_info": "rođen 1922, Surduk (Stara Pazova). Srbin, poginuo 1943. u NOBu, Vlasenica",
+        "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/Voj.pdf#page=497",
+        "source_page": 497
+      }
+    ],
+    "former_ids": [
+      "0122964630"
+    ]
+  },
+  {
+    "soldier_id": "0018900010",
+    "last_name": "Mrdalj",
+    "middle_name": "",
+    "first_name": "Milena",
+    "fathers_name": "",
+    "full_name": "Mrdalj Milena",
+    "additional_info": "Spisak poginulih boraca u Surduku (1941.-1945.): Mrdalj Milena, 1926. u Surduku, 2. vojvođanska brigada, 16. divizija, poginula 30. X 1944. \"kod Putinaca.",
+    "birth_year": "1926",
+    "source_url": "https://biblioteka.poreklo.rs/ResCarta/jsp/RcWebImageViewer.jsp?doc_id=55e279d0-448d-4fab-84e8-84b9d0c27681/00000001/00000001/00008376&pg_seq=252",
+    "source_page": 248,
+    "former_ids": [
+      "0122964632"
+    ],
+    "death_type": "poginuo",
+    "death_date": "30.10.1944",
+    "death_place": "Putinci",
+    "birth_place": "Surduk, Stara Pazova"
+  },
+  {
+    "soldier_id": "0018900005",
+    "last_name": "Obradović",
+    "middle_name": "",
+    "first_name": "Kanin",
+    "fathers_name": "",
+    "full_name": "Obradović Kanin",
+    "additional_info": "Borci Bosutske čete: Obradović Kanin (Cvetina) Miroslav – Miloš, Bosut, 1905, zemljoradnik. U drugoj polovini jula 1942. stupio u Bosutsku četu, a 10. avgusta je napustio i prešao u Srbiju. Vratio se u proleće 1943. i stupio u Drugi sremski odred. Bio je komandir čete u Drugoj vojvođanskoj brigadi. Umro 1984. u Bosutu.",
+    "birth_year": "1905",
+    "source_url": "https://biblioteka.poreklo.rs/ResCarta/jsp/RcWebImageViewer.jsp?doc_id=55e279d0-448d-4fab-84e8-84b9d0c27681/00000001/00000001/00001716&pg_seq=135",
+    "source_page": 134,
+    "former_ids": [
+      "0122961695"
+    ],
+    "occupation": "zemljoradnik",
+    "death_type": "umro",
+    "death_date": "1984",
+    "death_place": "Bosut",
+    "rank": "komandir čete",
+    "birth_place": "Bosut, Sremska Mitrovica"
+  },
+  {
+    "soldier_id": "0018900011",
+    "last_name": "Orelj",
+    "middle_name": "Srete",
+    "first_name": "Živan",
+    "fathers_name": "Srete",
+    "full_name": "Orelj Srete Živan",
+    "additional_info": "Spisak poginulih boraca u Surduku (1941.-1945.): Orelj Srete Živan, 1926. u Surduku, mesar, 2. vojvođanska brigada, poginuo 2. VI 1944. u Bosni, Šehovići.",
+    "birth_year": "1926",
+    "source_url": "https://biblioteka.poreklo.rs/ResCarta/jsp/RcWebImageViewer.jsp?doc_id=55e279d0-448d-4fab-84e8-84b9d0c27681/00000001/00000001/00008376&pg_seq=252",
+    "source_page": 248,
+    "birth_place": "Beograd",
+    "ethnicity": "Srbin",
+    "death_type": "poginuo",
+    "death_date": "02.06.1944",
+    "death_place": "Bosna, Šehovići",
+    "from_columns": [
+      "death_type",
+      "death_date",
+      "death_place"
+    ],
+    "other_sources": [
+      {
+        "soldier_id": "9025003508",
+        "name": "Orelj (Sreta) Živan",
+        "additional_info": "rođen 1926, Beograd-Čukarica i Rakovi (Beograd Čukarica). Srbin, poginuo 1944. u NOBu, Šehovići",
+        "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/Srb.pdf#page=105",
+        "source_page": 105
+      }
+    ],
+    "former_ids": [
+      "0122964637"
+    ],
+    "occupation": "mesar"
+  },
+  {
+    "soldier_id": "0018900012",
+    "last_name": "Sandić",
+    "middle_name": "",
+    "first_name": "Rajfko",
+    "fathers_name": "",
+    "full_name": "Sandić Rajfko",
+    "additional_info": "Spisak poginulih boraca u Surduku (1941.-1945.): Sandić Rajfko, 1922. u Surduku, 2. vojvođanska brigada, 16. divizija, poginuo 14. I 1945. kod Čađavice.",
+    "birth_year": "1922",
+    "source_url": "https://biblioteka.poreklo.rs/ResCarta/jsp/RcWebImageViewer.jsp?doc_id=55e279d0-448d-4fab-84e8-84b9d0c27681/00000001/00000001/00008376&pg_seq=254",
+    "source_page": 250,
+    "former_ids": [
+      "0122964652"
+    ],
+    "death_type": "poginuo",
+    "death_date": "14.01.1945",
+    "death_place": "Čađavica",
+    "birth_place": "Surduk, Stara Pazova"
+  },
+  {
     "soldier_id": "0018900001",
     "last_name": "Tešanović",
     "middle_name": "Jove",
@@ -49868,5 +50270,39 @@
     "death_date": "14.03.1945",
     "death_place": "Donji Miholjac, Osijek",
     "rank": "borac"
+  },
+  {
+    "soldier_id": "0018900007",
+    "last_name": "Vuletić",
+    "middle_name": "Lazara",
+    "first_name": "Nebojša",
+    "fathers_name": "Lazar",
+    "full_name": "Vuletić Lazara Nebojša",
+    "additional_info": "Spisak poginulih boraca u Surduku (1941.-1945.): Vuletić Lazara Nebojša, 1923. u Surduku, 2. vojvođanska brigada, poginuo oktobra 1943. Vlasemica.",
+    "birth_year": "1923",
+    "source_url": "https://biblioteka.poreklo.rs/ResCarta/jsp/RcWebImageViewer.jsp?doc_id=55e279d0-448d-4fab-84e8-84b9d0c27681/00000001/00000001/00008376&pg_seq=250",
+    "source_page": 246,
+    "birth_place": "Surduk, Stara Pazova",
+    "ethnicity": "Srbin",
+    "death_type": "poginuo",
+    "death_date": "10.1943",
+    "death_place": "Vlasenice",
+    "from_columns": [
+      "death_type",
+      "death_date",
+      "death_place"
+    ],
+    "other_sources": [
+      {
+        "soldier_id": "9027009573",
+        "name": "Vuletić (Lazar) Nebojša",
+        "additional_info": "rođen 1923, Surduk (Stara Pazova). Srbin, poginuo 1943. u NOBu, Vlasenice",
+        "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/Voj.pdf#page=498",
+        "source_page": 498
+      }
+    ],
+    "former_ids": [
+      "0122964609"
+    ]
   }
 ]
