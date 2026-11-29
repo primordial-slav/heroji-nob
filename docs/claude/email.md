@@ -21,6 +21,46 @@ Names of senders appear here only as initial + surname. Their addresses never ap
 
 The connector cannot see the contact account's Sent folder or anything from before the forward. The user's own replies from the contact account show only where an answer quotes them.
 
+**Labels** (the user's request, 2026-11-23). They live in the contact account itself ("i meant to do this on our nob email account"). Each thread there carries one status label:
+- `Ustanove`: an institution's or historian's answer to the outreach letters (one label whatever its state; their state is in the outreach files);
+- `1 Nije još na sajtu`: a form or report whose fix is written but not live, or not yet handled;
+- `2 Na sajtu, nije odgovoreno`: live, or nothing to change, and the sender has an address and no reply yet; also people's own mails waiting for an answer;
+- `3 Na sajtu, odgovoreno`: live and the user has replied from the contact account;
+- `4 Na sajtu, nema adrese`: live, but the sender left no address (anonymous reports, forms without an email).
+
+Tests and FormSubmit's activation mails get none.
+
+Since 2026-11-27 (the user's request) two more labels can sit beside the status label:
+- `Za Borisa`: what is not about an entry and waits on the user: people offering material or help, institutions' answers, proposals. The page `outreach/za-borisa.html` in the ops repo (`make_za_borisa.py`) lists them, each with how to answer.
+- `Traže pretke`: people looking for their ancestors, kept apart from entry work as research ("odvojeno od entryja, baš kao research stvari"). The letters page gives them the status "Traže pretke".
+
+The connector can't reach the contact account, so its labels are set in Gmail through Claude in Chrome (nob is `/mail/u/1/`). The method:
+1. Open a search URL.
+2. Switch "Showing most relevant" to "Most recent", which gives exact matches. "Most relevant" mixes in fuzzy hits: a long query once matched 125 instead of 97.
+3. Check the count against the expected one.
+4. Select all, and above 50 click "Select all conversations that match this search".
+5. Open More (the three dots), then "Label as" (press the Right arrow key if the submenu doesn't open), then click the label. A bulk action asks for confirmation.
+
+Find controls by `find` refs, not by screen coordinates: a stray click opens a mail and marks it read. Searches by record id (`from:submissions@formsubmit.co {0122907839 ...}`) are exact. The searches used on 2026-11-23 and their counts (Ustanove 10, 1: 20, 2: 46, 3: 23, 4: 97) are in `quality/mail-labels.json` (local), under "nob".
+
+The personal Gmail's forwarded copies were labelled first, by mistake, under KnjigaBoracaBugs/... (same names). The user kept them ("Keep them", 2026-11-23). When a thread moves in nob, also move its personal copy: its thread id and label ids are in the map file, and the connector's `label_thread` and `unlabel_thread` do it in two calls. The personal account has no arrival filters, so its new copies get no status label.
+
+Two filters in the contact account label new mail on arrival. They were created on 2026-11-23 on the user's yes ("Yes, create them"), with "apply to matching conversations" left off:
+- from `submissions@formsubmit.co`, minus "Action Required" in the subject, gets `1`;
+- the letters' subject words (pretraživa baza, iskalna zbirka, spiskovi boraca, kartoteka, fotografije boraca and their Cyrillic forms), minus FormSubmit, get `Ustanove`.
+
+A copy is in `quality/gmail-filtri.xml`. Changing or adding a filter is a standing rule, so do it only on the user's yes. A filter page opens prefilled from `#create-filter/from=...&subject=...&hasnot=...`; when Gmail runs a search instead, the advanced-search button opens the dialog with the fields filled in.
+
+**Releases** (the user, 2026-11-23; `docs/claude/releases.md`). Only the lead pushes. The site goes live once a day at 21:00 (an app scheduled task), large runs on Sundays, and at once only for emergencies or on the user's word. A fix committed during the day is live after 21:00, so a family's reply waits for the release's "it's live" message and a check of the card. The first such release is v1.1.0 on 2026-11-23, with the forms of that day, Dejanović, Bjeljac and the error form's email field.
+
+The moves between 1, 2, 3 and 4 are this session's job on each mail pass:
+- `1` to `2` or `4` when 05 reports the fix live (check the card first);
+- `2` to `3` when the reply shows in the contact account's Sent folder.
+
+To move a thread, search it, "Label as" the new label, then remove the old one: in the open thread, click the x on the label chip, or untick it in "Label as". Note each move in the map file.
+
+Since 2026-11-23 (05, 6ad9721b and b5ef3ca6, live with the next push) the error form has an optional email field. An address under "Email pošiljaoca" always means the sender may be answered, since the form drops the address when the tick is off; "Dozvola za odgovor: Ne" alone means no reply.
+
 **Never send through the connector**, decided by the user on 2026-11-19. Its drafts:
 - are From the personal account's name and address, and it has no From field;
 - turn every link, in plain text and in an HTML `href` alike, into a `google.com/url?...&ust=...` redirect that expires;
