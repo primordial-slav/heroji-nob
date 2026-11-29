@@ -5,8 +5,8 @@ answer is written at once to identity_decisions.json; find_identities.py --write
 
 Usage:
     python scripts/find_identities.py              # first: find the pairs (writes the queue)
-    python scripts/review_identities.py            # then open http://localhost:8765
-    python scripts/review_identities.py --port 8766 --by Boris
+    python scripts/review_identities.py            # then open http://localhost:8767
+    python scripts/review_identities.py --port 8768 --by Boris
 Keys: S same, D different, U not sure, arrows or J/K to move, Z to take an answer back.
 """
 from __future__ import annotations
@@ -140,7 +140,7 @@ class Handler(BaseHTTPRequestHandler):
 
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    ap.add_argument('--port', type=int, default=8765)
+    ap.add_argument('--port', type=int, default=8767)  # 8765 is AnkiConnect's (Anki), 8766 review_fields.py's
     ap.add_argument('--by', default='Boris', help='whose answers these are (kept with each)')
     args = ap.parse_args()
     Handler.by = args.by
