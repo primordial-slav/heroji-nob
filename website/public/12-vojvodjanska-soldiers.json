@@ -15234,6 +15234,14 @@
     "death_date": "05.05.1945",
     "other_sources": [
       {
+        "soldier_id": "9027000161",
+        "name": "Išpanov (Mato) Antun",
+        "additional_info": "rođen 1925, Sonta (Apatin). Hrvat, poginuo 1945. u NOBu, Koprivnica",
+        "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/Voj.pdf#page=14",
+        "source_page": 14,
+        "ref_book": "zrtve-rata-1964-voj"
+      },
+      {
         "soldier_id": "0111010479",
         "name": "Ispanov Anton",
         "additional_info": "1926, Sonta, Apatin, borac, poginuo 5. 5. 1945. u Koprivnici.",
@@ -15247,7 +15255,16 @@
         "rank": "borac",
         "unit_file": "51-divizija-soldiers.json"
       }
-    ]
+    ],
+    "ethnicity": "Hrvat",
+    "borrowed": [
+      "ethnicity"
+    ],
+    "variants": {
+      "born": [
+        "1925"
+      ]
+    }
   },
   {
     "last_name": "Jager",
@@ -48578,6 +48595,14 @@
     "death_date": "25.01.1945",
     "other_sources": [
       {
+        "soldier_id": "9021050289",
+        "name": "Vismeg (Ivan) Antun",
+        "additional_info": "rođen 1923, Cerić (Vinkovci). Mađar, poginuo 1945. u NOBu, Bezdan",
+        "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/Hrv.pdf#page=2391",
+        "source_page": 2391,
+        "ref_book": "zrtve-rata-1964-hrv"
+      },
+      {
         "soldier_id": "0111011439",
         "name": "Vismeg Anton",
         "additional_info": "1923, Cerić, Vukovar, borac, poginuo 25. 1. 1945. u Čađavici.",
@@ -48591,7 +48616,19 @@
         "rank": "borac",
         "unit_file": "51-divizija-soldiers.json"
       }
-    ]
+    ],
+    "ethnicity": "Mađar",
+    "borrowed": [
+      "ethnicity"
+    ],
+    "variants": {
+      "death": [
+        {
+          "date": "1945",
+          "place": "Bezdan"
+        }
+      ]
+    }
   },
   {
     "last_name": "Vitorio",

@@ -2614,9 +2614,21 @@
         "pdf_y": 448.5,
         "pdf_x_end": 122.7,
         "pdf_y_end": 457.0
+      },
+      {
+        "soldier_id": "9022032138",
+        "name": "Bešo (Ahmet) Omer",
+        "additional_info": "rođen 1914, Barane (Stolac). Musliman, poginuo 1944. u NOBu, Aladinići-stolac",
+        "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/BiH.pdf#page=2577",
+        "source_page": 2577,
+        "ref_book": "zrtve-rata-1964-bih"
       }
     ],
-    "rank": "komandir čete"
+    "rank": "komandir čete",
+    "ethnicity": "Musliman",
+    "borrowed": [
+      "ethnicity"
+    ]
   },
   {
     "last_name": "Bijavica",
@@ -7202,7 +7214,21 @@
     "pdf_file": "13-hercegovacka.pdf",
     "soldier_id": "0100000358",
     "unit_detail": "4. bataljon",
-    "pdf_x_end": 357.1
+    "pdf_x_end": 357.1,
+    "other_sources": [
+      {
+        "soldier_id": "9022029612",
+        "name": "Dursun (Lazar) Stevo",
+        "additional_info": "rođen 1919, Sarajevo (Sarajevo Centar). Srbin, ubijen 1944. u NOBu, Trusina",
+        "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/BiH.pdf#page=2332",
+        "source_page": 2332,
+        "ref_book": "zrtve-rata-1964-bih"
+      }
+    ],
+    "ethnicity": "Srbin",
+    "borrowed": [
+      "ethnicity"
+    ]
   },
   {
     "last_name": "Dutina",
@@ -12539,7 +12565,6 @@
     "fathers_name": "Jure",
     "full_name": "Jelčić Jure Stjepan",
     "additional_info": "Desne, Opuzen, 4. 3. 1945, Konjic, 1. bat.",
-    "birth_year": "",
     "birth_place": "Desne, Opuzen",
     "death_date": "04.03.1945",
     "death_place": "Konjic",
@@ -12551,7 +12576,23 @@
     "pdf_file": "13-hercegovacka.pdf",
     "soldier_id": "0100000629",
     "unit_detail": "1. bataljon",
-    "pdf_x_end": 351.3
+    "pdf_x_end": 351.3,
+    "other_sources": [
+      {
+        "soldier_id": "9021023626",
+        "name": "Jelčić (Jure) Stipe",
+        "additional_info": "rođen 1912, Desne (Metković). Hrvat, poginuo od ustaša 1945. u NOBu, Jablanica",
+        "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/Hrv.pdf#page=1091",
+        "source_page": 1091,
+        "ref_book": "zrtve-rata-1964-hrv"
+      }
+    ],
+    "ethnicity": "Hrvat",
+    "borrowed": [
+      "birth_year",
+      "ethnicity"
+    ],
+    "birth_year": "1912"
   },
   {
     "last_name": "Jendišaćak",
@@ -41232,7 +41273,6 @@
     "fathers_name": "",
     "full_name": "Kalajdžić Risto",
     "additional_info": "rođen u selu Ivici, Ljubinje. borac u XIII hercegovačkoj brigadi. Poginuo u borbi protiv njemačkih i četničkih snaga na brdu Kravici iznad Trebinja, 2. X 1944. godine.",
-    "birth_year": "",
     "source_url": "https://biblioteka.poreklo.rs/ResCarta/jsp/RcWebImageViewer.jsp?doc_id=a6202620-b210-4465-8bdc-5bcf4cbe8c24/00000001/00000001/00009701&pg_seq=188",
     "source_page": 165,
     "former_ids": [
@@ -41241,7 +41281,25 @@
     "birth_place": "Ivici",
     "death_type": "poginuo",
     "death_date": "02.10.1944",
-    "rank": "borac"
+    "rank": "borac",
+    "other_sources": [
+      {
+        "soldier_id": "9022021706",
+        "name": "Kalajđžić (Rista) Risto",
+        "additional_info": "rođen 1911, Ivica (Ljubinje). Srbin, poginuo 1944. u NOBu, Vrbica,bileća",
+        "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/BiH.pdf#page=1779",
+        "source_page": 1779,
+        "ref_book": "zrtve-rata-1964-bih"
+      }
+    ],
+    "ethnicity": "Srbin",
+    "borrowed": [
+      "birth_year",
+      "death_place",
+      "ethnicity"
+    ],
+    "birth_year": "1911",
+    "death_place": "Vrbica, Bileća"
   },
   {
     "soldier_id": "0100900010",

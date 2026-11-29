@@ -85950,7 +85950,6 @@
     "fathers_name": "",
     "full_name": "Balog Stjepan",
     "additional_info": "s. Čvrstec, Križevci, Hrvat, poljopriv., NOV 1944, poginuo 1945.",
-    "birth_year": "",
     "unit_detail": "brigada Matija Gubec",
     "pdf_file": "32-divizija-borci.pdf",
     "pdf_page": 90,
@@ -85974,8 +85973,22 @@
         "pdf_y": 221.8,
         "pdf_x_end": 439.4,
         "pdf_y_end": 231.3
+      },
+      {
+        "soldier_id": "9021021454",
+        "name": "Balog (Martin) Stjepo",
+        "additional_info": "rođen 1920, Čvrstec (Križevci). Hrvat, poginuo 1945. u NOBu, Dinjevac",
+        "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/Hrv.pdf#page=1022",
+        "source_page": 1022,
+        "ref_book": "zrtve-rata-1964-hrv"
       }
-    ]
+    ],
+    "birth_year": "1920",
+    "borrowed": [
+      "birth_year",
+      "death_place"
+    ],
+    "death_place": "Dinjevac"
   },
   {
     "soldier_id": "0035113507",
@@ -94176,7 +94189,35 @@
     "death_type": "poginuo",
     "death_date": "1944",
     "pdf_x_end": 275.9,
-    "birth_place": "Krušelj Selo, Donja Stubica"
+    "birth_place": "Krušelj Selo, Donja Stubica",
+    "death_place": "Lepoglava",
+    "borrowed": [
+      "death_place"
+    ],
+    "other_sources": [
+      {
+        "soldier_id": "0016900001",
+        "name": "Bertol Ote Stjepan",
+        "additional_info": "rođen 29. 10. 1922. u Krušljevom Selu, poginuo 12. 12. 1943. u Lepoglavi kao borac XVII slavonske brigade.",
+        "pdf_file": "hrvatsko-zagorje-1981.pdf",
+        "pdf_page": 4,
+        "pdf_x": 14.1,
+        "pdf_y": 180.9,
+        "pdf_x_end": 369.3,
+        "pdf_y_end": 198.5,
+        "rank": "borac",
+        "unit_file": "17-slavonska-soldiers.json"
+      }
+    ],
+    "birth_date": "29.10.1922",
+    "variants": {
+      "death": [
+        {
+          "date": "12.12.1943",
+          "place": "Lepoglava"
+        }
+      ]
+    }
   },
   {
     "last_name": "Bertović",
@@ -190686,13 +190727,29 @@
         "pdf_y_end": 379.5,
         "source_page": 85,
         "ref_book": "ludbreg-poginuli"
+      },
+      {
+        "soldier_id": "9021023067",
+        "name": "Jagić (Ivan) Vlado",
+        "additional_info": "rođen 1926, Sesvete Ludbreške (Ludbreg). Hrvat, umro 1944. u NOBu, Mačej",
+        "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/Hrv.pdf#page=1077",
+        "source_page": 1077,
+        "ref_book": "zrtve-rata-1964-hrv"
       }
     ],
     "death_place": "Šemovec",
     "borrowed": [
       "death_date",
       "death_place"
-    ]
+    ],
+    "variants": {
+      "death": [
+        {
+          "date": "1944",
+          "place": "Mačej"
+        }
+      ]
+    }
   },
   {
     "last_name": "Jagić",
@@ -225517,7 +225574,29 @@
     "death_type": "poginuo",
     "death_date": "1944",
     "pdf_x_end": 446.7,
-    "birth_place": "Bočadir, Zlatar Bistrica"
+    "birth_place": "Bočadir, Zlatar Bistrica",
+    "other_sources": [
+      {
+        "soldier_id": "0147900010",
+        "name": "Kosovec Josipa Stjepan",
+        "additional_info": "rođen 1918. u Bočadiru—Konjščina, poginuo 1943. kao borac Zagrebačkog odreda.",
+        "pdf_file": "hrvatsko-zagorje-1981.pdf",
+        "pdf_page": 34,
+        "pdf_x": 15.3,
+        "pdf_y": 499.8,
+        "pdf_x_end": 370.0,
+        "pdf_y_end": 516.8,
+        "rank": "borac",
+        "unit_file": "zagrebacki-odred-soldiers.json"
+      }
+    ],
+    "variants": {
+      "death": [
+        {
+          "date": "1943"
+        }
+      ]
+    }
   },
   {
     "last_name": "Kosović",
@@ -396770,7 +396849,41 @@
     "soldier_id": "0035111239",
     "ethnicity": "Srbin",
     "occupation": "radnik",
-    "pdf_x_end": 261.9
+    "pdf_x_end": 261.9,
+    "birth_place": "Počitelj",
+    "borrowed": [
+      "birth_place",
+      "death_date",
+      "death_place",
+      "death_type"
+    ],
+    "death_type": "poginuo",
+    "death_date": "1943",
+    "death_place": "kod Glamoča u Bosni",
+    "other_sources": [
+      {
+        "soldier_id": "0118900050",
+        "name": "Uzelac Milana Nikola",
+        "additional_info": "Počitelj, općina Medak: 1922, seljak, Srbin. Stupio u NOV 1942, borac Omladinske čete 2. bat. 3. brig. 6. div. Poginuo kod Glamoča u Bosni 1943.",
+        "pdf_file": "hak-20-gospic-perusic.pdf",
+        "pdf_page": 42,
+        "pdf_x": 233.3,
+        "pdf_y": 482.1,
+        "pdf_x_end": 407.6,
+        "pdf_y_end": 525.1,
+        "unit_detail": "2. bataljon, omladinska četa",
+        "rank": "borac",
+        "unit_file": "3-licka-soldiers.json"
+      },
+      {
+        "soldier_id": "9005000116",
+        "name": "Uzelac Milana Nikola",
+        "additional_info": "1922, seljak, Srbin. Stupio u NOV 1942, borac Omladinske čete 2. bat. 3. brig. 6. div. Poginuo kod Glamoča u Bosni 1943.",
+        "source_url": "https://biblioteka.poreklo.rs/ResCarta/jsp/RcWebImageViewer.jsp?doc_id=0fa57049-5775-4da5-a8e6-fb3d1a4ecdad/00000001/00000001/00000261&pg_seq=451",
+        "source_page": 441,
+        "unit_file": "3-licka-soldiers.json"
+      }
+    ]
   },
   {
     "last_name": "Uzelac",
@@ -398700,6 +398813,14 @@
     "party": "SKOJ",
     "other_sources": [
       {
+        "soldier_id": "9021049865",
+        "name": "Vanderer (Hubert) Marjan",
+        "additional_info": "rođen 1922, Varadžin. Hrvat, poginuo 1944. u NOBu, Sremski front",
+        "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/Hrv.pdf#page=2377",
+        "source_page": 2377,
+        "ref_book": "zrtve-rata-1964-hrv"
+      },
+      {
         "soldier_id": "0058002744",
         "name": "Vanderer Huberta Marijan",
         "additional_info": "r. 1923; Varaždin; član SKOJ-a; u KPO od ljeta 1943; poginuo 1944. na Kalniku kao borac u brigadi \"Braća Radić\".",
@@ -398713,7 +398834,12 @@
         "since": "1943",
         "unit_file": "kalnicki-odred-soldiers.json"
       }
-    ]
+    ],
+    "variants": {
+      "born": [
+        "1922"
+      ]
+    }
   },
   {
     "last_name": "Vantović",
@@ -427007,7 +427133,6 @@
     "fathers_name": "",
     "full_name": "Čavlov Antun",
     "additional_info": "Hrvat, NOV 1943, poginuo 1944.",
-    "birth_year": "",
     "unit_detail": "udarna brigada Braća Radić",
     "pdf_page": 25,
     "pdf_y": 587.0,
@@ -427018,7 +427143,25 @@
     "ethnicity": "Hrvat",
     "death_type": "poginuo",
     "death_date": "1944",
-    "pdf_x_end": 274.9
+    "pdf_x_end": 274.9,
+    "other_sources": [
+      {
+        "soldier_id": "9021001039",
+        "name": "Čavlov (Metod) Ante",
+        "additional_info": "rođen 1921, Dobropoljana (Biograd). Hrvat, poginuo 1944. u NOBu, Hrvat.zagorje",
+        "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/Hrv.pdf#page=28",
+        "source_page": 28,
+        "ref_book": "zrtve-rata-1964-hrv"
+      }
+    ],
+    "birth_place": "Dobropoljana, Biograd",
+    "borrowed": [
+      "birth_place",
+      "birth_year",
+      "death_place"
+    ],
+    "birth_year": "1921",
+    "death_place": "Hrvat. Zagorje"
   },
   {
     "last_name": "Čać",
@@ -437974,6 +438117,14 @@
         "pdf_y_end": 253.7
       },
       {
+        "soldier_id": "9021025133",
+        "name": "Šavor (Filip) Stipan",
+        "additional_info": "rođen 1920, Ključ (Novi Marof). Hrvat, poginuo 1944. u NOBu, Koprivnica",
+        "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/Hrv.pdf#page=1195",
+        "source_page": 1195,
+        "ref_book": "zrtve-rata-1964-hrv"
+      },
+      {
         "soldier_id": "0058003083",
         "name": "Šavor Filipa Stjepan",
         "additional_info": "r.1920; Ključ, Novi Marof; član KP; u KPO od srpnja 1943; poginuo u Koprivnici 18. siječnja 1944. kao zamjenik komandanta bataljona u brigadi \"Braća Radić\".",
@@ -448122,7 +448273,6 @@
     "fathers_name": "",
     "full_name": "Šoštarič Antun",
     "additional_info": "Rajmonda, Krapina, Hrvat, radnik, NOV 1943, poginuo 1944.",
-    "birth_year": "",
     "unit_detail": "udarna brigada Braća Radić",
     "pdf_page": 77,
     "pdf_y": 488.0,
@@ -448148,8 +448298,22 @@
         "pdf_x_end": 385.6,
         "pdf_y_end": 226.3,
         "ref_book": "hrvatsko-zagorje-1981"
+      },
+      {
+        "soldier_id": "9021021274",
+        "name": "Šoštarić (Rajmund) Anton",
+        "additional_info": "rođen 1908, Krapina. Hrvat, poginuo 1944. u NOBu, Mućna rijeka",
+        "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/Hrv.pdf#page=1014",
+        "source_page": 1014,
+        "ref_book": "zrtve-rata-1964-hrv"
       }
-    ]
+    ],
+    "birth_year": "1908",
+    "borrowed": [
+      "birth_year",
+      "death_place"
+    ],
+    "death_place": "Mućna rijeka"
   },
   {
     "last_name": "Šoštarič",

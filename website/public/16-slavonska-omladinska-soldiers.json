@@ -2360,7 +2360,21 @@
     "birth_place": "Punitovci, Đakovo",
     "death_type": "poginuo",
     "death_date": "10.04.1945",
-    "death_place": "Vetovo"
+    "death_place": "Vetovo",
+    "other_sources": [
+      {
+        "soldier_id": "9021005699",
+        "name": "Brodar (Luka) Pero",
+        "additional_info": "rođen 1913, Punitovci (Djakovo). Hrvat, poginuo 1945. u NOBu, Vetovo-požega",
+        "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/Hrv.pdf#page=256",
+        "source_page": 256,
+        "ref_book": "zrtve-rata-1964-hrv"
+      }
+    ],
+    "ethnicity": "Hrvat",
+    "borrowed": [
+      "ethnicity"
+    ]
   },
   {
     "last_name": "Broz",
@@ -6192,7 +6206,6 @@
     "fathers_name": "",
     "full_name": "Garvanović Ivan",
     "additional_info": "rođen u Semeljcima, Đakovo, poginuo 20. kolovoza 1944. u Hercegovcu, sahranjen u Velikoj Dapčevici.",
-    "birth_year": "",
     "pdf_page": 11,
     "pdf_y": 574.1,
     "pdf_x": 131.1,
@@ -6203,7 +6216,23 @@
     "birth_place": "Semeljci, Đakovo",
     "death_type": "poginuo",
     "death_date": "20.08.1944",
-    "death_place": "Hercegovac"
+    "death_place": "Hercegovac",
+    "other_sources": [
+      {
+        "soldier_id": "9021005722",
+        "name": "Garvanović (Mato) Ivo",
+        "additional_info": "rođen 1922, Semeljci (Djakovo). Hrvat, poginuo 1944. u NOBu, Hercegovac",
+        "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/Hrv.pdf#page=258",
+        "source_page": 258,
+        "ref_book": "zrtve-rata-1964-hrv"
+      }
+    ],
+    "ethnicity": "Hrvat",
+    "borrowed": [
+      "birth_year",
+      "ethnicity"
+    ],
+    "birth_year": "1922"
   },
   {
     "last_name": "Gavari",
@@ -11431,7 +11460,6 @@
     "fathers_name": "",
     "full_name": "Koporčić Ivo",
     "additional_info": "rođen u Starom Slatniku, Slavonski Brod, poginuo kao desetar 1944. u šumi Bukvik.",
-    "birth_year": "",
     "pdf_page": 19,
     "pdf_y": 411.3,
     "pdf_x": 131.5,
@@ -11442,7 +11470,25 @@
     "birth_place": "Stari Slatnik, Slavonski Brod",
     "death_type": "poginuo",
     "death_date": "1944",
-    "rank": "desetar"
+    "rank": "desetar",
+    "other_sources": [
+      {
+        "soldier_id": "9021042752",
+        "name": "Koporčić (Mate) Ivan",
+        "additional_info": "rođen 1923, Stari Slatinik (Slavonski Brod). Hrvat, poginuo 1944. u NOBu, Slavonski brod",
+        "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/Hrv.pdf#page=2056",
+        "source_page": 2056,
+        "ref_book": "zrtve-rata-1964-hrv"
+      }
+    ],
+    "ethnicity": "Hrvat",
+    "borrowed": [
+      "birth_year",
+      "death_place",
+      "ethnicity"
+    ],
+    "birth_year": "1923",
+    "death_place": "Slavonski Brod"
   },
   {
     "last_name": "Koprivnjak",
@@ -21377,7 +21423,21 @@
     "birth_place": "Svilaj, Slavonski Brod",
     "death_type": "poginuo",
     "death_date": "20.08.1944",
-    "death_place": "Hercegovac"
+    "death_place": "Hercegovac",
+    "other_sources": [
+      {
+        "soldier_id": "9021042736",
+        "name": "Živić (Ivan) Jakob",
+        "additional_info": "rođen 1919, Sredanci (Slavonski Brod). Hrvat, poginuo 1944. u NOBu, Podr. hercegova",
+        "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/Hrv.pdf#page=2055",
+        "source_page": 2055,
+        "ref_book": "zrtve-rata-1964-hrv"
+      }
+    ],
+    "ethnicity": "Hrvat",
+    "borrowed": [
+      "ethnicity"
+    ]
   },
   {
     "last_name": "Zjalić",
@@ -22814,6 +22874,14 @@
         "pdf_x_left": 157.5
       },
       {
+        "soldier_id": "9021038169",
+        "name": "Šuškov (Ivan) Frane",
+        "additional_info": "rođen 1913, Tijesno (Šibenik). Hrvat, poginuo 1945. u NOBu, Petrova gora",
+        "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/Hrv.pdf#page=1831",
+        "source_page": 1831,
+        "ref_book": "zrtve-rata-1964-hrv"
+      },
+      {
         "soldier_id": "0104001864",
         "name": "Šuškov Ivana Franjo",
         "additional_info": "rođen 1913. u s. Tijesno, Šibenik, umro 27. 1. 1945.",
@@ -22839,7 +22907,13 @@
         "unit_file": "osjecka-soldiers.json"
       }
     ],
-    "death_date": "27.01.1945"
+    "death_date": "27.01.1945",
+    "ethnicity": "Hrvat",
+    "borrowed": [
+      "death_place",
+      "ethnicity"
+    ],
+    "death_place": "Petrova gora"
   },
   {
     "last_name": "Ščani",

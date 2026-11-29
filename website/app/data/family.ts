@@ -1712,9 +1712,17 @@ export const familyContributions: FamilyContribution[] = [
   {
     soldierId: '0006007422', // Volf Antona Zvonimir of Tršće, 13. proleterska: his mother's brother, form of 2026-11-26 20:22 (the
     // Spomenica, his death on 1. 1. 1944 at Mrkonjić: 318559-318560; the census's Zvonko joined by 318558). His sister Nevenka
-    // Volf's form (20:32) makes a new record at Sunday's chain (9990000116): her photo waits in quality/held-photos
+    // Volf's form (20:32) made a new record at the chain of 2026-11-28 night (board 79's; 9990000116): the next item
     photo: '0006007422-1.jpg',
     from: 'S. Brozović, nećak',
+    date: '2026-11',
+  },
+  {
+    soldierId: '0122961432', // Volf Antuna Nevenka of Tršće (Porodična arhiva 9990000116; married Brozović): his mother, form
+    // of 2026-11-26 20:32 (text, photo and name allowed); in no book under either name, a new record of Borci drugih
+    // jedinica at the chain of 2026-11-28 night (board 79's); her photo held until board 68's
+    photo: '9990000116-1.jpg',
+    from: 'S. Brozović, sin',
     date: '2026-11',
   },
   {

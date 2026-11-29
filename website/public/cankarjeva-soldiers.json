@@ -31374,11 +31374,15 @@
     "pdf_file": "cankarjeva.pdf",
     "soldier_id": "0061001460",
     "pdf_x_end": 302.5,
-    "death_place": "Kočevje",
-    "borrowed": [
-      "death_place"
-    ],
     "other_sources": [
+      {
+        "soldier_id": "9020003168",
+        "name": "Mavrič (Jožef) Ivan",
+        "additional_info": "rođen 1905, Plužnje (Idrija). Slovenac, poginuo 1943. u NOBu, Kočevje",
+        "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/Slo.pdf#page=115",
+        "source_page": 115,
+        "ref_book": "zrtve-rata-1964-slo"
+      },
       {
         "soldier_id": "0070000814",
         "name": "Mavrič Ivan",
@@ -31391,7 +31395,13 @@
         "pdf_y_end": 630.8,
         "unit_file": "tomsiceva-soldiers.json"
       }
-    ]
+    ],
+    "death_place": "Kočevje",
+    "borrowed": [
+      "death_place",
+      "ethnicity"
+    ],
+    "ethnicity": "Slovenac"
   },
   {
     "last_name": "Mavsar",

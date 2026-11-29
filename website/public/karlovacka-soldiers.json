@@ -14091,6 +14091,14 @@
     "unit_detail": "2. bataljon",
     "other_sources": [
       {
+        "soldier_id": "9021033208",
+        "name": "Lanča (Ivan) Anton",
+        "additional_info": "rođen 1925, Peroj (Pula). Hrvat, poginuo 1944. u NOBu, Cerovlje",
+        "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/Hrv.pdf#page=1694",
+        "source_page": 1694,
+        "ref_book": "zrtve-rata-1964-hrv"
+      },
+      {
         "soldier_id": "0097000627",
         "name": "Lanca I Antun",
         "additional_info": "borac, KB, 1925. Peroj, Pula, u NOB 1944, poginuo Crna Mlaka, 01.09.44",
@@ -14104,7 +14112,19 @@
         "rank": "borac",
         "unit_file": "34-divizija-soldiers.json"
       }
-    ]
+    ],
+    "ethnicity": "Hrvat",
+    "borrowed": [
+      "ethnicity"
+    ],
+    "variants": {
+      "death": [
+        {
+          "date": "1944",
+          "place": "Cerovlje"
+        }
+      ]
+    }
   },
   {
     "last_name": "Lapčević",
@@ -17809,6 +17829,14 @@
         "pdf_y_end": 361.0
       },
       {
+        "soldier_id": "9022008165",
+        "name": "Molek (Franjo) Frano",
+        "additional_info": "rođen 1914, Bosanski Novi. Hrvat, poginuo 1944. u NOBu, Jastrebarsko",
+        "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/BiH.pdf#page=852",
+        "source_page": 852,
+        "ref_book": "zrtve-rata-1964-bih"
+      },
+      {
         "soldier_id": "0060010094",
         "name": "Molek Franje Franjo",
         "additional_info": "Pregled komandnog kadra Osme udarne divizije: Štab Karlovačke brigade, komandant. Poginuo kao komandant brigade 1944. godine.",
@@ -17852,7 +17880,13 @@
     "death_date": "02.07.1944",
     "pdf_x_end": 447.6,
     "rank": "komandant brigade",
-    "unit_detail": "štab brigade"
+    "unit_detail": "štab brigade",
+    "ethnicity": "Hrvat",
+    "borrowed": [
+      "death_place",
+      "ethnicity"
+    ],
+    "death_place": "Jastrebarsko"
   },
   {
     "last_name": "Moškun",

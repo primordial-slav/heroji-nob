@@ -1171,7 +1171,6 @@
     "fathers_name": "",
     "full_name": "Bundalo Savo",
     "additional_info": "iz 2egara. poginuo u borbi za Padane 3. XII 1944. god.",
-    "birth_year": "",
     "death_type": "poginuo",
     "death_date": "03.12.1944",
     "pdf_page": 3,
@@ -1182,11 +1181,15 @@
     "death_place": "Padani",
     "soldier_id": "0103000048",
     "pdf_x_end": 198.8,
-    "birth_place": "Žegar",
-    "borrowed": [
-      "birth_place"
-    ],
     "other_sources": [
+      {
+        "soldier_id": "9021025589",
+        "name": "Bundalo (Vasilije) Sava",
+        "additional_info": "rođen 1918, Kaštel Žegarski (Obrovac). Srbin, poginuo 1944. u NOBu, Pađanci",
+        "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/Hrv.pdf#page=1263",
+        "source_page": 1263,
+        "ref_book": "zrtve-rata-1964-hrv"
+      },
       {
         "soldier_id": "0079000172",
         "name": "Bundalo Savo",
@@ -1200,6 +1203,14 @@
         "unit_file": "19-sjevernodalmatinska-soldiers.json"
       }
     ],
+    "birth_place": "Žegar",
+    "borrowed": [
+      "birth_place",
+      "birth_year",
+      "ethnicity"
+    ],
+    "ethnicity": "Srbin",
+    "birth_year": "1918",
     "variants": {
       "death": [
         {
@@ -3146,7 +3157,6 @@
     "fathers_name": "",
     "full_name": "Kabić Jovo",
     "additional_info": "iz Ervenika, poginuo u borbi na Pađenima Ž9. XI 1944. god.",
-    "birth_year": "",
     "death_type": "poginuo",
     "pdf_page": 6,
     "pdf_y": 83.7,
@@ -3160,6 +3170,14 @@
     "death_place": "Pađeni",
     "other_sources": [
       {
+        "soldier_id": "9021018336",
+        "name": "Kabić (Blagoje) Jovan",
+        "additional_info": "rođen 1920, Gornji ervenik (Knin). Srbin, poginuo 1944. u NOBu, Pađene",
+        "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/Hrv.pdf#page=888",
+        "source_page": 888,
+        "ref_book": "zrtve-rata-1964-hrv"
+      },
+      {
         "soldier_id": "0079000419",
         "name": "Kabić Jovo",
         "additional_info": "iz Ervenika, u borbi na Pađenima, 29. XI 1944.",
@@ -3171,7 +3189,13 @@
         "pdf_y_end": 480.2,
         "unit_file": "19-sjevernodalmatinska-soldiers.json"
       }
-    ]
+    ],
+    "ethnicity": "Srbin",
+    "borrowed": [
+      "birth_year",
+      "ethnicity"
+    ],
+    "birth_year": "1920"
   },
   {
     "last_name": "Kackovskij",
@@ -5522,7 +5546,6 @@
     "fathers_name": "",
     "full_name": "Mikin Pero",
     "additional_info": "iz Betine. poginuo u borbi za Knin 3. XII 1944. god.",
-    "birth_year": "",
     "death_type": "poginuo",
     "death_date": "03.12.1944",
     "pdf_page": 8,
@@ -5533,7 +5556,23 @@
     "death_place": "Knin",
     "birth_place": "Betina",
     "soldier_id": "0103000212",
-    "pdf_x_end": 339.0
+    "pdf_x_end": 339.0,
+    "other_sources": [
+      {
+        "soldier_id": "9021035919",
+        "name": "Mikin (Ljubo) Petar",
+        "additional_info": "rođen 1921, Betina (Šibenik). Hrvat, poginuo 1944. u NOBu, Radunčić",
+        "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/Hrv.pdf#page=1781",
+        "source_page": 1781,
+        "ref_book": "zrtve-rata-1964-hrv"
+      }
+    ],
+    "ethnicity": "Hrvat",
+    "borrowed": [
+      "birth_year",
+      "ethnicity"
+    ],
+    "birth_year": "1921"
   },
   {
     "last_name": "Musić",
@@ -5787,7 +5826,6 @@
     "fathers_name": "",
     "full_name": "Olivari Jozo",
     "additional_info": "iz Tijesnog, poginuo u borbi za Senj 9. IV 1945. god.",
-    "birth_year": "",
     "death_type": "poginuo",
     "death_date": "09.04.1945",
     "pdf_page": 9,
@@ -5798,7 +5836,31 @@
     "death_place": "Senj",
     "birth_place": "Tijesno",
     "soldier_id": "0103000222",
-    "pdf_x_end": 202.7
+    "pdf_x_end": 202.7,
+    "other_sources": [
+      {
+        "soldier_id": "9021038155",
+        "name": "Olivari (Ante) Joso",
+        "additional_info": "rođen 1910, Tijesno (Šibenik). Hrvat, poginuo 1945. u NOBu, Pag",
+        "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/Hrv.pdf#page=1831",
+        "source_page": 1831,
+        "ref_book": "zrtve-rata-1964-hrv"
+      }
+    ],
+    "ethnicity": "Hrvat",
+    "borrowed": [
+      "birth_year",
+      "ethnicity"
+    ],
+    "birth_year": "1910",
+    "variants": {
+      "death": [
+        {
+          "date": "1945",
+          "place": "Pag"
+        }
+      ]
+    }
   },
   {
     "last_name": "Olujić",
@@ -5929,7 +5991,6 @@
     "fathers_name": "",
     "full_name": "Pantelić Jovan",
     "additional_info": "iz Grčkog Islama, poginuo u borbi za Benkovac 5. X 1944.'god.",
-    "birth_year": "",
     "death_type": "poginuo",
     "death_date": "05.10.1944",
     "pdf_page": 9,
@@ -5940,7 +6001,23 @@
     "death_place": "Benkovac",
     "soldier_id": "0103000228",
     "pdf_x_end": 355.7,
-    "birth_place": "Grčki Islam"
+    "birth_place": "Grčki Islam",
+    "other_sources": [
+      {
+        "soldier_id": "9021000505",
+        "name": "Pantelić (Tanasije) Jovo",
+        "additional_info": "rođen 1920, Islam Grčki (Benkovac). Srbin, poginuo 1944. u NOBu, Benkovac",
+        "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/Hrv.pdf#page=16",
+        "source_page": 16,
+        "ref_book": "zrtve-rata-1964-hrv"
+      }
+    ],
+    "ethnicity": "Srbin",
+    "borrowed": [
+      "birth_year",
+      "ethnicity"
+    ],
+    "birth_year": "1920"
   },
   {
     "last_name": "Parađin",
@@ -8719,7 +8796,6 @@
     "fathers_name": "",
     "full_name": "Uroda Petar",
     "additional_info": "iz Pirovca, poginuo u borbi kod Vodica Ž8. XI 1944. god.",
-    "birth_year": "",
     "death_type": "poginuo",
     "pdf_page": 13,
     "pdf_y": 325.1,
@@ -8730,7 +8806,23 @@
     "soldier_id": "0103000336",
     "pdf_x_end": 352.2,
     "death_date": "28.11.1944",
-    "death_place": "Vodice"
+    "death_place": "Vodice",
+    "other_sources": [
+      {
+        "soldier_id": "9021036989",
+        "name": "Uroda (Niko) Pero",
+        "additional_info": "rođen 1919, Pirovac (Šibenik). Hrvat, poginuo 1944. u NOBu, Nepoznato",
+        "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/Hrv.pdf#page=1805",
+        "source_page": 1805,
+        "ref_book": "zrtve-rata-1964-hrv"
+      }
+    ],
+    "ethnicity": "Hrvat",
+    "borrowed": [
+      "birth_year",
+      "ethnicity"
+    ],
+    "birth_year": "1919"
   },
   {
     "last_name": "Uzelac",
@@ -9812,6 +9904,12 @@
     "death_date": "05.1945",
     "death_place": "Rijeka",
     "rank": "komandant brigade",
+    "ethnicity": "Srbin",
+    "borrowed": [
+      "ethnicity",
+      "occupation"
+    ],
+    "occupation": "seljak",
     "other_sources": [
       {
         "soldier_id": "0002000856",
@@ -9852,8 +9950,44 @@
         "pdf_x_end": 174.6,
         "pdf_y_end": 256.3,
         "unit_file": "19-sjevernodalmatinska-soldiers.json"
+      },
+      {
+        "soldier_id": "0079900173",
+        "name": "Bursać Petra Dušan",
+        "additional_info": "Lička Kaldrma — Zavlaka, općina Srb: 1914, seljak, Srbin. Stupio u NOB 27. 7. 1941, od maja do juna 1942. komandant mjesta Srb, kasnije komandant 3. bat. 3. LPO, pa operativni oficir 19. div. Poginuo kao načelnik štaba 19. div. na Trsatu kod Rijeke 29. 4. 1945.",
+        "pdf_file": "hak-14-donji-lapac.pdf",
+        "pdf_page": 46,
+        "pdf_x": 413.5,
+        "pdf_y": 718.4,
+        "pdf_x_end": 582.9,
+        "pdf_y_end": 777.0,
+        "rank": "načelnik štaba",
+        "unit_file": "19-sjevernodalmatinska-soldiers.json"
+      },
+      {
+        "soldier_id": "9021007172",
+        "name": "Bursać (Petar) Dušan",
+        "additional_info": "rođen 1914, Kaldrma (Donji Lapac). Srbin, poginuo 1945. u NOBu, Sušak",
+        "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/Hrv.pdf#page=315",
+        "source_page": 315,
+        "unit_file": "19-sjevernodalmatinska-soldiers.json"
       }
-    ]
+    ],
+    "variants": {
+      "born": [
+        "1914"
+      ],
+      "death": [
+        {
+          "date": "29.04.1945",
+          "place": "Rijeka"
+        },
+        {
+          "date": "1945",
+          "place": "Sušak"
+        }
+      ]
+    }
   },
   {
     "last_name": "Carić",

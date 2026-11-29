@@ -5613,7 +5613,6 @@
     "fathers_name": "",
     "full_name": "Brsanović Nikola",
     "additional_info": "rođen u Dubokoj, Kučevo, borac 19. srpske brigade, poginuo u Tuzli.",
-    "birth_year": "",
     "pdf_page": 49,
     "pdf_y": 166.1,
     "pdf_x": 53.1,
@@ -5624,7 +5623,33 @@
     "pdf_x_end": 357.9,
     "death_type": "poginuo",
     "death_place": "Tuzla",
-    "rank": "borac"
+    "rank": "borac",
+    "other_sources": [
+      {
+        "soldier_id": "9025015978",
+        "name": "Brsanović (Jovan) Nikola",
+        "additional_info": "rođen 1921, Duboka (Kučevo). Srbin, poginuo 1945. u NOBu, Gradačac",
+        "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/Srb.pdf#page=657",
+        "source_page": 657,
+        "ref_book": "zrtve-rata-1964-srb"
+      }
+    ],
+    "ethnicity": "Srbin",
+    "borrowed": [
+      "birth_year",
+      "death_date",
+      "ethnicity"
+    ],
+    "birth_year": "1921",
+    "death_date": "1945",
+    "variants": {
+      "death": [
+        {
+          "date": "1945",
+          "place": "Gradačac"
+        }
+      ]
+    }
   },
   {
     "last_name": "Brsanović",
@@ -5670,7 +5695,6 @@
     "fathers_name": "",
     "full_name": "Brsanović Radulj",
     "additional_info": "rođen u Dubokoj, Kučevo, borac 19. brigade, poginuo kod Gračanice.",
-    "birth_year": "",
     "pdf_page": 49,
     "pdf_y": 188.4,
     "pdf_x": 53.1,
@@ -5681,7 +5705,25 @@
     "pdf_x_end": 357.4,
     "death_type": "poginuo",
     "death_place": "Gračanica",
-    "rank": "borac"
+    "rank": "borac",
+    "other_sources": [
+      {
+        "soldier_id": "9025015979",
+        "name": "Brsanović (Jovan) Radulj",
+        "additional_info": "rođen 1920, Duboka (Kučevo). Srbin, poginuo 1944. u NOBu, Gradačac",
+        "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/Srb.pdf#page=657",
+        "source_page": 657,
+        "ref_book": "zrtve-rata-1964-srb"
+      }
+    ],
+    "ethnicity": "Srbin",
+    "borrowed": [
+      "birth_year",
+      "death_date",
+      "ethnicity"
+    ],
+    "birth_year": "1920",
+    "death_date": "1944"
   },
   {
     "last_name": "Bubpeš",
@@ -65133,7 +65175,6 @@
     "fathers_name": "",
     "full_name": "Stanisavljević Sava",
     "additional_info": "politički delegat voda u 1. četi 3. bataljona, poginuo 19. januara 1945. na Gradini kod Vlasenice u borbi protiv Nemaca.",
-    "birth_year": "",
     "pdf_page": 32,
     "pdf_y": 231.4,
     "pdf_x": 78.6,
@@ -65147,6 +65188,14 @@
     "rank": "politički delegat voda",
     "unit_detail": "1. četa, 3. bataljon",
     "other_sources": [
+      {
+        "soldier_id": "9021031874",
+        "name": "Stanisavljević (Dane) Savo",
+        "additional_info": "rođen 1925, Aleksandrovac Mikleuški (Podravska Slatina). Srbin, poginuo 1945. u NOBu, Vlasenica",
+        "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/Hrv.pdf#page=1625",
+        "source_page": 1625,
+        "ref_book": "zrtve-rata-1964-hrv"
+      },
       {
         "soldier_id": "0019000674",
         "name": "Stanisavljević Sava",
@@ -65162,7 +65211,15 @@
         "rank": "politički delegat voda",
         "unit_file": "25-srpska-divizija-soldiers.json"
       }
-    ]
+    ],
+    "birth_place": "Aleksandrovac Mikleuški, Podravska Slatina",
+    "borrowed": [
+      "birth_place",
+      "birth_year",
+      "ethnicity"
+    ],
+    "ethnicity": "Srbin",
+    "birth_year": "1925"
   },
   {
     "last_name": "Stanisavljević",

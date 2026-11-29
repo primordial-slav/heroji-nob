@@ -21555,7 +21555,22 @@
     "pdf_file": "14-srednjobosanska.pdf",
     "soldier_id": "0056000973",
     "pdf_x_end": 454.9,
-    "birth_place": "Dubrave, Teslic"
+    "birth_place": "Dubrave, Teslic",
+    "other_sources": [
+      {
+        "soldier_id": "9082000465",
+        "name": "Kovačević Ilije Marijan",
+        "additional_info": "Spisak boraca narodnooslobodilačkog rata opštine Teslić: r. 1928, Dubrave, Teslić, Hrvat, u NOVJ od 7. 1. 1945",
+        "pdf_file": "teslic-u-nob-borci.pdf",
+        "pdf_page": 18,
+        "pdf_x": 60.2,
+        "pdf_y": 186.9,
+        "pdf_x_end": 417.6,
+        "pdf_y_end": 209.6,
+        "pdf_x_left": 60.2,
+        "ref_book": "teslic-u-nob-borci"
+      }
+    ]
   },
   {
     "last_name": "Kovaćević",
@@ -28050,6 +28065,14 @@
         "pdf_x_end": 259.5,
         "pdf_y_end": 175.8,
         "ref_book": "derventa-pali-borci"
+      },
+      {
+        "soldier_id": "9022013823",
+        "name": "Mihić (Gojko) Maksim",
+        "additional_info": "rođen 1926, Derventa. Srbin, poginuo 1945. u NOBu, Ritešić -doboj",
+        "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/BiH.pdf#page=1221",
+        "source_page": 1221,
+        "ref_book": "zrtve-rata-1964-bih"
       },
       {
         "soldier_id": "0001007129",
@@ -47943,6 +47966,14 @@
     "unit_detail": "2. četa, 4. bataljon",
     "other_sources": [
       {
+        "soldier_id": "9021042849",
+        "name": "Tomljenović (Dane) Stipe",
+        "additional_info": "rođen 1921, Velika Kopanica (Slavonski Brod). Hrvat, poginuo 1945. u NOBu, Prnjavor",
+        "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/Hrv.pdf#page=2060",
+        "source_page": 2060,
+        "ref_book": "zrtve-rata-1964-hrv"
+      },
+      {
         "soldier_id": "0033000665",
         "name": "Tomljenović Dane Stjepan",
         "additional_info": "rođen 1921, V. Kapela Đakovo, 2. č. 4. bat. 14. brigade, poginuo, 5. V 1945, Vlaška Mala, sahranjen: Vlaška Mala",
@@ -47956,6 +47987,10 @@
         "unit_detail": "2. četa, 4. bataljon, 14. brigada",
         "unit_file": "53-srednjobosanska-soldiers.json"
       }
+    ],
+    "ethnicity": "Hrvat",
+    "borrowed": [
+      "ethnicity"
     ]
   },
   {
@@ -48355,7 +48390,23 @@
     "birth_place": "Otpočivaljka, Prnjavor",
     "death_type": "poginuo",
     "death_date": "1944",
-    "rank": "borac"
+    "rank": "borac",
+    "other_sources": [
+      {
+        "soldier_id": "9022027203",
+        "name": "Tošić (Đurađ) Petar",
+        "additional_info": "rođen 1924, Otpočivaljka (Prnjavor). Srbin, poginuo 1944. u NOBu, Miškovci",
+        "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/BiH.pdf#page=2115",
+        "source_page": 2115,
+        "ref_book": "zrtve-rata-1964-bih"
+      }
+    ],
+    "ethnicity": "Srbin",
+    "borrowed": [
+      "death_place",
+      "ethnicity"
+    ],
+    "death_place": "Miškovci"
   },
   {
     "last_name": "Tovilović",
@@ -57016,7 +57067,29 @@
     "birth_place": "Radahova, Dunića",
     "death_type": "poginuo",
     "death_date": "jesen 1944",
-    "rank": "borac"
+    "rank": "borac",
+    "other_sources": [
+      {
+        "soldier_id": "9022020259",
+        "name": "Glamočak (Savo) Mile",
+        "additional_info": "rođen 1920, Radohova (Kotor Varoš). Srbin, poginuo 1945. u NOBu, Banja luka",
+        "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/BiH.pdf#page=1685",
+        "source_page": 1685,
+        "ref_book": "zrtve-rata-1964-bih"
+      }
+    ],
+    "ethnicity": "Srbin",
+    "borrowed": [
+      "ethnicity"
+    ],
+    "variants": {
+      "death": [
+        {
+          "date": "1945",
+          "place": "Banja Luka"
+        }
+      ]
+    }
   },
   {
     "soldier_id": "0056900007",
@@ -57185,7 +57258,17 @@
     "death_date": "09.1944",
     "death_place": "Trapisti, Banjaluka",
     "rank": "borac",
-    "birth_place": "Ljeb"
+    "birth_place": "Ljeb",
+    "other_sources": [
+      {
+        "soldier_id": "9022014300",
+        "name": "Janjilović (Lazo) Mirko",
+        "additional_info": "rođen 1918, Ljeb (Doboj). Srbin, poginuo 1944. u NOBu, Banja luka",
+        "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/BiH.pdf#page=1248",
+        "source_page": 1248,
+        "ref_book": "zrtve-rata-1964-bih"
+      }
+    ]
   },
   {
     "soldier_id": "0056900011",
@@ -57252,7 +57335,27 @@
     "death_place": "Cer, Derventa",
     "rank": "borac",
     "birth_place": "Ljeb",
-    "unit_detail": "Tešanjsko-teslićki NOP odred"
+    "unit_detail": "Tešanjsko-teslićki NOP odred",
+    "other_sources": [
+      {
+        "soldier_id": "0033000304",
+        "name": "Kovačević Riste Stojan",
+        "additional_info": "rođen 1926, Hljeb Tešanj, 4. bataljon 19. brigade, poginuo, 25. III 1945, Kladari, sahranjen: Velika Sočanica",
+        "pdf_file": "53-srednjobosanska-divizija.pdf",
+        "pdf_page": 25,
+        "pdf_x": 8.4,
+        "pdf_y": 222.7,
+        "pdf_x_end": 636.4,
+        "pdf_y_end": 247.4,
+        "unit_detail": "4. bataljon, 19. brigada",
+        "unit_file": "53-srednjobosanska-soldiers.json"
+      }
+    ],
+    "variants": {
+      "born": [
+        "1926"
+      ]
+    }
   },
   {
     "soldier_id": "0056900043",
@@ -57372,7 +57475,29 @@
     "death_type": "poginuo",
     "death_date": "1943",
     "death_place": "na Perković-Henu",
-    "rank": "borac"
+    "rank": "borac",
+    "other_sources": [
+      {
+        "soldier_id": "9022020156",
+        "name": "Marić (Gosto) Dimitrije",
+        "additional_info": "rođen 1911, Imljani (Kotor Varoš). Srbin, poginuo 1945. u NOBu, Perković",
+        "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/BiH.pdf#page=1682",
+        "source_page": 1682,
+        "ref_book": "zrtve-rata-1964-bih"
+      }
+    ],
+    "ethnicity": "Srbin",
+    "borrowed": [
+      "ethnicity"
+    ],
+    "variants": {
+      "death": [
+        {
+          "date": "1945",
+          "place": "na Perković-Henu"
+        }
+      ]
+    }
   },
   {
     "soldier_id": "0056900044",

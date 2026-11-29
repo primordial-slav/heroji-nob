@@ -398,13 +398,35 @@
         "pdf_x_end": 467.0,
         "pdf_y_end": 422.0,
         "ref_book": "spomenica-crnogorskim-antifasistima"
+      },
+      {
+        "soldier_id": "9080001241",
+        "name": "Bijelić Pero",
+        "additional_info": "Imena palih boraca u toku NOR-a, sa teritorije opštine Herceg-Novi: rođen, Mokrine; poginuo 1944, Titograd",
+        "pdf_file": "niksicki-odred-pali-borci.pdf",
+        "pdf_page": 26,
+        "pdf_x": 2.2,
+        "pdf_y": 114.0,
+        "pdf_x_end": 373.2,
+        "pdf_y_end": 125.8,
+        "ref_book": "niksicki-odred-pali-borci"
+      },
+      {
+        "soldier_id": "9023002117",
+        "name": "Bijelić (Luka) Pero",
+        "additional_info": "rođen 1923, Mokrine (Hercegnovi). Crnogorac, poginuo 1944. u NOBu, Podgorica",
+        "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/Crg.pdf#page=67",
+        "source_page": 67,
+        "ref_book": "zrtve-rata-1964-crg"
       }
     ],
     "rank": "desetar",
     "birth_year": "1923",
     "borrowed": [
-      "birth_year"
+      "birth_year",
+      "ethnicity"
     ],
+    "ethnicity": "Crnogorac",
     "birth_date": "28.06.1923"
   },
   {
@@ -3389,7 +3411,6 @@
     "fathers_name": "S",
     "full_name": "Lalošević S Pero",
     "additional_info": "2. bataljon, rođen u Orahovcu — Kotor, poginuo na Grkavcu 27. 10. 1944. godine.",
-    "birth_year": "",
     "death_type": "poginuo",
     "pdf_page": 4,
     "pdf_y": 180.3,
@@ -3413,9 +3434,48 @@
         "pdf_y": 420.2,
         "pdf_x_end": 270.5,
         "pdf_y_end": 429.4
+      },
+      {
+        "soldier_id": "9035006226",
+        "name": "Lalošević Savov Petar",
+        "additional_info": "Spomenica crnogorskim antifašistima 1941-1945, Kotor: godina rođenja 1924; mjesto rođenja Orahovac; godina smrti 1944; mjesto pogibije Ledenice",
+        "pdf_file": "spomenica-crnogorskim-antifasistima.pdf",
+        "pdf_page": 157,
+        "pdf_x": 61.2,
+        "pdf_y": 242.6,
+        "pdf_x_end": 461.6,
+        "pdf_y_end": 252.6,
+        "ref_book": "spomenica-crnogorskim-antifasistima"
+      },
+      {
+        "soldier_id": "9023003252",
+        "name": "Lalošević (Savo) Petar",
+        "additional_info": "rođen 1924, Gornji Orahovac (Kotor). Crnogorac, poginuo 1944. u NOBu, Ledenice-kotor",
+        "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/Crg.pdf#page=99",
+        "source_page": 99,
+        "ref_book": "zrtve-rata-1964-crg"
+      },
+      {
+        "soldier_id": "9084001815",
+        "name": "Lalošević Sava Petar",
+        "additional_info": "Poginuli, strijeljani i umrli borci NOR-a 1941-1945. sa teritorije Lovćenskog NOP odreda, Kotorski srez, Kotor: rođen 1. marta 1924. u Gornjem Ora3 hoBCu, Kotor, pekar, poginuo 3. 38 novembra 1944. na Veljem vrhu kod E DI Gornjeg Orahovca. E",
+        "pdf_file": "lovcenski-odred-pali-borci.pdf",
+        "pdf_page": 89,
+        "pdf_x": 178.8,
+        "pdf_y": 414.9,
+        "pdf_x_end": 367.7,
+        "pdf_y_end": 452.0,
+        "pdf_x_left": 178.8,
+        "ref_book": "lovcenski-odred-pali-borci"
       }
     ],
-    "rank": "borac"
+    "rank": "borac",
+    "birth_year": "1924",
+    "borrowed": [
+      "birth_year",
+      "ethnicity"
+    ],
+    "ethnicity": "Crnogorac"
   },
   {
     "last_name": "Lalošević",
@@ -3815,12 +3875,27 @@
         "pdf_y_end": 377.1,
         "pdf_x_left": 170.6,
         "ref_book": "lovcenski-odred-pali-borci"
+      },
+      {
+        "soldier_id": "9023006955",
+        "name": "Lukšić (Ivan) Jozo",
+        "additional_info": "rođen 1924, Gornja Lastva (Tivat). Hrvat, poginuo 1944. kao zarobljenik prip. NOV i POJ, Nepoznato",
+        "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/Crg.pdf#page=238",
+        "source_page": 238,
+        "ref_book": "zrtve-rata-1964-crg"
       }
     ],
     "birth_year": "1923",
     "borrowed": [
-      "birth_year"
-    ]
+      "birth_year",
+      "ethnicity"
+    ],
+    "ethnicity": "Hrvat",
+    "variants": {
+      "born": [
+        "1924"
+      ]
+    }
   },
   {
     "last_name": "Lučić",
@@ -4416,13 +4491,23 @@
         "pdf_y_end": 115.2,
         "pdf_x_left": 45.6,
         "ref_book": "lovcenski-odred-pali-borci"
+      },
+      {
+        "soldier_id": "9023003388",
+        "name": "Marković (Josip) Anton",
+        "additional_info": "rođen 1925, Prčanj (Kotor). Crnogorac, poginuo 1944. u NOBu, Kotor-trojica",
+        "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/Crg.pdf#page=103",
+        "source_page": 103,
+        "ref_book": "zrtve-rata-1964-crg"
       }
     ],
     "rank": "borac",
     "birth_year": "1925",
     "borrowed": [
-      "birth_year"
-    ]
+      "birth_year",
+      "ethnicity"
+    ],
+    "ethnicity": "Crnogorac"
   },
   {
     "last_name": "Marković",
@@ -5981,6 +6066,18 @@
         "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/Crg.pdf#page=67",
         "source_page": 67,
         "ref_book": "zrtve-rata-1964-crg"
+      },
+      {
+        "soldier_id": "9035015886",
+        "name": "Novak Petrov Jovan",
+        "additional_info": "Spomenica crnogorskim antifašistima 1941-1945, Cetinje: godina rođenja 1907; mjesto rođenja Podi; godina smrti 1944; mjesto pogibije Ledenice-Risan",
+        "pdf_file": "spomenica-crnogorskim-antifasistima.pdf",
+        "pdf_page": 393,
+        "pdf_x": 60.7,
+        "pdf_y": 188.8,
+        "pdf_x_end": 489.3,
+        "pdf_y_end": 200.0,
+        "ref_book": "spomenica-crnogorskim-antifasistima"
       }
     ],
     "rank": "borac",
@@ -9531,6 +9628,30 @@
         "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/Crg.pdf#page=68",
         "source_page": 68,
         "ref_book": "zrtve-rata-1964-crg"
+      },
+      {
+        "soldier_id": "9080001255",
+        "name": "Đurović Stevan",
+        "additional_info": "Imena palih boraca u toku NOR-a, sa teritorije opštine Herceg-Novi: rođen, Žlijebi; poginuo 1944, Ledenice",
+        "pdf_file": "niksicki-odred-pali-borci.pdf",
+        "pdf_page": 26,
+        "pdf_x": 1.0,
+        "pdf_y": 270.7,
+        "pdf_x_end": 374.2,
+        "pdf_y_end": 281.6,
+        "ref_book": "niksicki-odred-pali-borci"
+      },
+      {
+        "soldier_id": "9035015756",
+        "name": "Đurović Dragov Stevan",
+        "additional_info": "Spomenica crnogorskim antifašistima 1941-1945, Cetinje: godina rođenja 1906; mjesto rođenja Žlijebi; godina smrti 1944; mjesto pogibije Ledenice-Risan",
+        "pdf_file": "spomenica-crnogorskim-antifasistima.pdf",
+        "pdf_page": 390,
+        "pdf_x": 101.2,
+        "pdf_y": 183.6,
+        "pdf_x_end": 527.5,
+        "pdf_y_end": 192.8,
+        "ref_book": "spomenica-crnogorskim-antifasistima"
       }
     ],
     "rank": "borac",
@@ -67201,7 +67322,39 @@
       "0122940928"
     ],
     "birth_place": "Tivat",
-    "occupation": "učenik"
+    "occupation": "učenik",
+    "other_sources": [
+      {
+        "soldier_id": "9035015374",
+        "name": "Lazarić Lukin Mate",
+        "additional_info": "Spomenica crnogorskim antifašistima 1941-1945, Ulcinj: godina rođenja 1927; mjesto rođenja Tivat; godina smrti 1944; mjesto pogibije Ledenice",
+        "pdf_file": "spomenica-crnogorskim-antifasistima.pdf",
+        "pdf_page": 377,
+        "pdf_x": 97.7,
+        "pdf_y": 358.2,
+        "pdf_x_end": 497.1,
+        "pdf_y_end": 368.4,
+        "ref_book": "spomenica-crnogorskim-antifasistima"
+      },
+      {
+        "soldier_id": "9023006981",
+        "name": "Lazarić (Luka) Mate",
+        "additional_info": "rođen 1927, Tivat. Hrvat, poginuo 1944. u NOBu, Boka kotorska",
+        "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/Crg.pdf#page=239",
+        "source_page": 239,
+        "ref_book": "zrtve-rata-1964-crg"
+      }
+    ],
+    "ethnicity": "Hrvat",
+    "borrowed": [
+      "death_date",
+      "death_place",
+      "death_type",
+      "ethnicity"
+    ],
+    "death_type": "poginuo",
+    "death_date": "1944",
+    "death_place": "Ledenice"
   },
   {
     "soldier_id": "0102900005",
@@ -67396,7 +67549,21 @@
     "occupation": "učenik",
     "death_type": "poginuo",
     "death_date": "31.01.1945",
-    "death_place": "Kosovo"
+    "death_place": "Kosovo",
+    "other_sources": [
+      {
+        "soldier_id": "9035015401",
+        "name": "Nikolić Antov Vinko",
+        "additional_info": "Spomenica crnogorskim antifašistima 1941-1945, Ulcinj: godina rođenja 1924; mjesto rođenja Tivat; godina smrti 1945; mjesto pogibije Split",
+        "pdf_file": "spomenica-crnogorskim-antifasistima.pdf",
+        "pdf_page": 378,
+        "pdf_x": 63.1,
+        "pdf_y": 172.8,
+        "pdf_x_end": 449.4,
+        "pdf_y_end": 182.0,
+        "ref_book": "spomenica-crnogorskim-antifasistima"
+      }
+    ]
   },
   {
     "soldier_id": "0102900003",

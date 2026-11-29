@@ -595,7 +595,6 @@
     "fathers_name": "Vicenco",
     "full_name": "Baras Vicenca Lovre",
     "additional_info": "..., K. gtafilić, Split, ..., borac, poginuo 20. 10. 1943, Zavelin, Imotski",
-    "birth_year": "",
     "soldier_id": "0008000023",
     "pdf_page": 5,
     "pdf_y": 62.0,
@@ -607,7 +606,23 @@
     "death_type": "poginuo",
     "rank": "borac",
     "pdf_x_end": 362.5,
-    "birth_place": "K. gtafilić, Split"
+    "birth_place": "K. gtafilić, Split",
+    "birth_year": "1926",
+    "other_sources": [
+      {
+        "soldier_id": "9021044924",
+        "name": "Baras (Vicenco) Lovro",
+        "additional_info": "rođen 1926, Kaštel Štafilić (Split). Hrvat, poginuo 1943. u NOBu, Nepoznato",
+        "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/Hrv.pdf#page=2188",
+        "source_page": 2188,
+        "ref_book": "zrtve-rata-1964-hrv"
+      }
+    ],
+    "ethnicity": "Hrvat",
+    "borrowed": [
+      "birth_year",
+      "ethnicity"
+    ]
   },
   {
     "last_name": "Bareta",
@@ -1036,11 +1051,10 @@
   {
     "last_name": "Bekavac",
     "first_name": "Dinko",
-    "middle_name": "",
-    "fathers_name": "",
-    "full_name": "Bekavac Dinko",
+    "middle_name": "Matin",
+    "fathers_name": "Matin",
+    "full_name": "Bekavac Matin Dinko",
     "additional_info": "..., borac, poginuo 9. 4. 1944, Golubić, Knin",
-    "birth_year": "",
     "soldier_id": "0008000039",
     "pdf_page": 5,
     "pdf_y": 337.7,
@@ -1051,7 +1065,35 @@
     "death_type": "poginuo",
     "death_date": "09.04.1944",
     "death_place": "Golubić, Knin",
-    "rank": "borac"
+    "rank": "borac",
+    "birth_year": "1924",
+    "borrowed": [
+      "birth_place",
+      "birth_year",
+      "ethnicity",
+      "occupation",
+      "party"
+    ],
+    "birth_place": "Studenci",
+    "ethnicity": "Hrvat",
+    "occupation": "zemljoradnik",
+    "party": "SKOJ",
+    "other_sources": [
+      {
+        "soldier_id": "0145900046",
+        "name": "Bekavac Matin Dinko",
+        "additional_info": "Studenci: rođen je 1924. godine u Studencima. Zemljoradnik. Hrvat. U NOV je stupio 1944. godine. Bio je borac 13. dalmatinske brigade 9. divizije i članom SKOJ-a. Poginuo je u borbama kraj Knina u prosincu 1944. godine.",
+        "pdf_file": "imotska-krajina-pali-borci.pdf",
+        "pdf_page": 110,
+        "pdf_x": 237.2,
+        "pdf_y": 800.1,
+        "pdf_x_end": 593.2,
+        "pdf_y_end": 824.7,
+        "unit_detail": "13. dalmatinska brigada",
+        "rank": "borac",
+        "unit_file": "9-dalmatinska-divizija-soldiers.json"
+      }
+    ]
   },
   {
     "last_name": "Belić",
@@ -1249,7 +1291,6 @@
     "fathers_name": "Mate",
     "full_name": "Bilić Mate Ivo",
     "additional_info": "..., Vranjic, Split, . .., borac, poginuo 1944. — umro od tifusa",
-    "birth_year": "",
     "soldier_id": "0008000048",
     "pdf_page": 5,
     "pdf_y": 498.8,
@@ -1260,7 +1301,25 @@
     "birth_place": "Vranjic, Split",
     "death_type": "poginuo",
     "death_date": "1944",
-    "rank": "borac"
+    "rank": "borac",
+    "birth_year": "1907",
+    "other_sources": [
+      {
+        "soldier_id": "9021045540",
+        "name": "Bilić (Mato) Ivan",
+        "additional_info": "rođen 1907, Split. Hrvat, umro 1944. u NOBu, Livno",
+        "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/Hrv.pdf#page=2202",
+        "source_page": 2202,
+        "ref_book": "zrtve-rata-1964-hrv"
+      }
+    ],
+    "ethnicity": "Hrvat",
+    "borrowed": [
+      "birth_year",
+      "death_place",
+      "ethnicity"
+    ],
+    "death_place": "Livno"
   },
   {
     "last_name": "Bilić",
@@ -1370,7 +1429,6 @@
     "fathers_name": "",
     "full_name": "Biuk Marjan",
     "additional_info": "..., Split borac, poginuo ..., ...",
-    "birth_year": "",
     "soldier_id": "0008000053",
     "pdf_page": 6,
     "pdf_y": 81.8,
@@ -1380,7 +1438,27 @@
     "birth_place": "Split",
     "rank": "borac",
     "death_type": "poginuo",
-    "pdf_x_end": 287.6
+    "pdf_x_end": 287.6,
+    "other_sources": [
+      {
+        "soldier_id": "9021045554",
+        "name": "Biuk (Grgo) Marijan",
+        "additional_info": "rođen 1906, Split. Hrvat, poginuo 1944. u NOBu, Kod knina",
+        "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/Hrv.pdf#page=2202",
+        "source_page": 2202,
+        "ref_book": "zrtve-rata-1964-hrv"
+      }
+    ],
+    "ethnicity": "Hrvat",
+    "borrowed": [
+      "birth_year",
+      "death_date",
+      "death_place",
+      "ethnicity"
+    ],
+    "birth_year": "1906",
+    "death_date": "1944",
+    "death_place": "Kod knina"
   },
   {
     "last_name": "Blašić",
@@ -1871,7 +1949,32 @@
     "birth_place": "K. Lukšić, Split",
     "rank": "borac",
     "unit_detail": "1. četa, 3. bataljon",
-    "pdf_x_end": 378.9
+    "pdf_x_end": 378.9,
+    "other_sources": [
+      {
+        "soldier_id": "9021044844",
+        "name": "Botušić (Ivan) Ivo",
+        "additional_info": "rođen 1927, Kaštel Lukšić (Split). Hrvat, umro 1944. u NOBu, Mostar",
+        "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/Hrv.pdf#page=2186",
+        "source_page": 2186,
+        "ref_book": "zrtve-rata-1964-hrv"
+      }
+    ],
+    "ethnicity": "Hrvat",
+    "borrowed": [
+      "death_date",
+      "death_place",
+      "death_type",
+      "ethnicity"
+    ],
+    "death_type": "umro",
+    "death_date": "1944",
+    "death_place": "Mostar",
+    "variants": {
+      "born": [
+        "1927"
+      ]
+    }
   },
   {
     "last_name": "Botušić",
@@ -2448,7 +2551,6 @@
     "fathers_name": "Pave",
     "full_name": "Butir Pave Ivo",
     "additional_info": "zvani Cican; ..., K. Lukšić, Split, 1. č., 3. bat., komesar čete, poginuo 18. 11. 1943, Tandarići, Imotski",
-    "birth_year": "",
     "soldier_id": "0008000095",
     "pdf_page": 7,
     "pdf_y": 269.1,
@@ -2461,7 +2563,23 @@
     "death_place": "Tandarići, Imotski",
     "rank": "komesar čete",
     "unit_detail": "1. četa, 3. bataljon",
-    "pdf_x_end": 364.4
+    "pdf_x_end": 364.4,
+    "birth_year": "1925",
+    "other_sources": [
+      {
+        "soldier_id": "9021044851",
+        "name": "Butir (Pavo) Ivan",
+        "additional_info": "rođen 1925, Kaštel Lukšić (Split). Hrvat, poginuo 1943. u NOBu, Imotski",
+        "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/Hrv.pdf#page=2186",
+        "source_page": 2186,
+        "ref_book": "zrtve-rata-1964-hrv"
+      }
+    ],
+    "ethnicity": "Hrvat",
+    "borrowed": [
+      "birth_year",
+      "ethnicity"
+    ]
   },
   {
     "last_name": "Caktas",
@@ -2491,7 +2609,6 @@
     "fathers_name": "",
     "full_name": "Civadelič Jozo",
     "additional_info": "..., Mali Drvenik, Trogir, 1. bat., vodnik, poginuo 9. 3. 1944, Mračaj, Grahovo",
-    "birth_year": "",
     "soldier_id": "0008000097",
     "pdf_page": 7,
     "pdf_y": 303.6,
@@ -2504,7 +2621,23 @@
     "death_date": "09.03.1944",
     "death_place": "Mračaj, Grahovo",
     "rank": "vodnik",
-    "unit_detail": "1. bataljon"
+    "unit_detail": "1. bataljon",
+    "other_sources": [
+      {
+        "soldier_id": "9021049152",
+        "name": "Civadelić (Jerko) Josip",
+        "additional_info": "rođen 1923, Mali Drvenik (Trogir). Hrvat, poginuo 1944. u NOBu, Strmica - knin",
+        "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/Hrv.pdf#page=2342",
+        "source_page": 2342,
+        "ref_book": "zrtve-rata-1964-hrv"
+      }
+    ],
+    "ethnicity": "Hrvat",
+    "borrowed": [
+      "birth_year",
+      "ethnicity"
+    ],
+    "birth_year": "1923"
   },
   {
     "last_name": "Crljen",
@@ -3210,7 +3343,6 @@
     "fathers_name": "Kajo",
     "full_name": "Duplančić Kaje Ivan",
     "additional_info": "..., Split, 2. bat., borac, poginuo 23. 7. 1944, Kijevo, Sinj",
-    "birth_year": "",
     "soldier_id": "0008000122",
     "pdf_page": 8,
     "pdf_y": 234.0,
@@ -3223,7 +3355,23 @@
     "death_date": "23.07.1944",
     "death_place": "Kijevo, Sinj",
     "rank": "borac",
-    "unit_detail": "2. bataljon"
+    "unit_detail": "2. bataljon",
+    "birth_year": "1929",
+    "other_sources": [
+      {
+        "soldier_id": "9021045850",
+        "name": "Duplančić (Kajo) Ivo",
+        "additional_info": "rođen 1929, Split. Hrvat, poginuo 1944. u NOBu, 9. dalmatinska",
+        "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/Hrv.pdf#page=2209",
+        "source_page": 2209,
+        "ref_book": "zrtve-rata-1964-hrv"
+      }
+    ],
+    "ethnicity": "Hrvat",
+    "borrowed": [
+      "birth_year",
+      "ethnicity"
+    ]
   },
   {
     "last_name": "Duplančić",
@@ -5021,7 +5169,6 @@
     "fathers_name": "Mate",
     "full_name": "Jerkunica Mate Ivo",
     "additional_info": "..., K. Sućurac, Split, 3. č., 1. bat., borac, poginuo 8. 9. 1944, Ljubina poljana, Gračac",
-    "birth_year": "",
     "soldier_id": "0008000192",
     "pdf_page": 10,
     "pdf_y": 397.2,
@@ -5033,8 +5180,24 @@
     "death_place": "Ljubina poljana, Gračac",
     "rank": "borac",
     "unit_detail": "3. četa, 1. bataljon",
+    "birth_year": "1928",
     "pdf_x_end": 379.4,
-    "pdf_y_end": 414.6
+    "pdf_y_end": 414.6,
+    "other_sources": [
+      {
+        "soldier_id": "9021046054",
+        "name": "Jerkunica (Mato) Ivan",
+        "additional_info": "rođen 1928, Split. Hrvat, poginuo 1944. u NOBu, Gračac lika",
+        "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/Hrv.pdf#page=2214",
+        "source_page": 2214,
+        "ref_book": "zrtve-rata-1964-hrv"
+      }
+    ],
+    "ethnicity": "Hrvat",
+    "borrowed": [
+      "birth_year",
+      "ethnicity"
+    ]
   },
   {
     "last_name": "Ježina",
@@ -5685,7 +5848,6 @@
     "fathers_name": "Ivan",
     "full_name": "Katič Ivana Frane",
     "additional_info": "zvani Mornarev; ..., Solin, Split, borac, poginuo 1. mj. 1945, Čitluk, Mostar",
-    "birth_year": "",
     "soldier_id": "0008000216",
     "pdf_page": 11,
     "pdf_y": 306.9,
@@ -5693,10 +5855,28 @@
     "pdf_y_end": 324.6,
     "pdf_file": "4-splitska-brigada.pdf",
     "pdf_x_end": 369.4,
+    "birth_year": "1909",
     "birth_place": "Solin, Split",
     "death_type": "poginuo",
     "death_date": "1945",
-    "rank": "borac"
+    "rank": "borac",
+    "other_sources": [
+      {
+        "soldier_id": "9021046128",
+        "name": "Katić (Ivan) Franjo",
+        "additional_info": "rođen 1909, Split. Hrvat, poginuo 1945. u NOBu, Mostar",
+        "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/Hrv.pdf#page=2216",
+        "source_page": 2216,
+        "ref_book": "zrtve-rata-1964-hrv"
+      }
+    ],
+    "ethnicity": "Hrvat",
+    "borrowed": [
+      "birth_year",
+      "death_place",
+      "ethnicity"
+    ],
+    "death_place": "Mostar"
   },
   {
     "last_name": "Katič",
@@ -9343,7 +9523,6 @@
     "fathers_name": "Jozo",
     "full_name": "Mustapić Joze Stipe",
     "additional_info": ". . , Lovreć, Imotski, 3. č, 2. bat, borac, poginuo 6. 12. 1944, Otrić, Gračac",
-    "birth_year": "",
     "soldier_id": "0008000344",
     "pdf_page": 15,
     "pdf_y": 483.4,
@@ -9356,7 +9535,23 @@
     "death_date": "06.12.1944",
     "death_place": "Otrić, Gračac",
     "rank": "borac",
-    "unit_detail": "3. četa, 2. bataljon"
+    "unit_detail": "3. četa, 2. bataljon",
+    "birth_year": "1914",
+    "other_sources": [
+      {
+        "soldier_id": "9021016050",
+        "name": "Mustapić (Jozo) Stipan",
+        "additional_info": "rođen 1914, Lovreć (Imotski). Hrvat, poginuo 1944. u NOBu, Knin",
+        "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/Hrv.pdf#page=774",
+        "source_page": 774,
+        "ref_book": "zrtve-rata-1964-hrv"
+      }
+    ],
+    "ethnicity": "Hrvat",
+    "borrowed": [
+      "birth_year",
+      "ethnicity"
+    ]
   },
   {
     "last_name": "Mužinić",
@@ -9688,7 +9883,6 @@
     "fathers_name": "Ivan",
     "full_name": "Orosnjak Ivana Mate",
     "additional_info": ". .., K. Sućurac, Split, ..., borac, poginuo 17. 12. 1943, Livno",
-    "birth_year": "",
     "soldier_id": "0008000355",
     "pdf_page": 16,
     "pdf_y": 167.3,
@@ -9700,7 +9894,23 @@
     "death_type": "poginuo",
     "death_date": "17.12.1943",
     "death_place": "Livno",
-    "rank": "borac"
+    "rank": "borac",
+    "birth_year": "1922",
+    "other_sources": [
+      {
+        "soldier_id": "9021046554",
+        "name": "Orošnjak (Ivan) Mato",
+        "additional_info": "rođen 1922, Split. Hrvat, poginuo 1943. u NOBu, Nepoznato",
+        "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/Hrv.pdf#page=2226",
+        "source_page": 2226,
+        "ref_book": "zrtve-rata-1964-hrv"
+      }
+    ],
+    "ethnicity": "Hrvat",
+    "borrowed": [
+      "birth_year",
+      "ethnicity"
+    ]
   },
   {
     "last_name": "Orosnjak",
@@ -10155,7 +10365,6 @@
     "fathers_name": "Ivan",
     "full_name": "Pera Ivana Jozo",
     "additional_info": ". . ., K. Stafilić, Split, ..., borac, poginuo 16. 11. 1943, Studenci, Imotski",
-    "birth_year": "",
     "soldier_id": "0008000374",
     "pdf_page": 16,
     "pdf_y": 470.2,
@@ -10167,7 +10376,23 @@
     "death_type": "poginuo",
     "death_date": "16.11.1943",
     "death_place": "Studenci, Imotski",
-    "rank": "borac"
+    "rank": "borac",
+    "birth_year": "1921",
+    "other_sources": [
+      {
+        "soldier_id": "9021044943",
+        "name": "Pera (Ivan) Josip",
+        "additional_info": "rođen 1921, Kaštel Štafilić (Split). Hrvat, poginuo 1943. u NOBu, Subrica kod vrl",
+        "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/Hrv.pdf#page=2188",
+        "source_page": 2188,
+        "ref_book": "zrtve-rata-1964-hrv"
+      }
+    ],
+    "ethnicity": "Hrvat",
+    "borrowed": [
+      "birth_year",
+      "ethnicity"
+    ]
   },
   {
     "last_name": "Perić",
@@ -10666,11 +10891,15 @@
     "death_place": "Studenci, Imotski",
     "rank": "borac",
     "unit_detail": "4. bataljon",
-    "birth_year": "1905",
-    "borrowed": [
-      "birth_year"
-    ],
     "other_sources": [
+      {
+        "soldier_id": "9021046686",
+        "name": "Pletikosić (Mato) Anto",
+        "additional_info": "rođen 1905, Split. Hrvat, poginuo 1943. u NOBu, Kod imotskog",
+        "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/Hrv.pdf#page=2230",
+        "source_page": 2230,
+        "ref_book": "zrtve-rata-1964-hrv"
+      },
       {
         "soldier_id": "0036001530",
         "name": "Pletikosić Mate Ante",
@@ -10693,7 +10922,13 @@
         "pdf_x_left": 59.2,
         "unit_file": "1-dalmatinska-soldiers.json"
       }
-    ]
+    ],
+    "birth_year": "1905",
+    "borrowed": [
+      "birth_year",
+      "ethnicity"
+    ],
+    "ethnicity": "Hrvat"
   },
   {
     "last_name": "Podrug",
@@ -10789,7 +11024,6 @@
     "fathers_name": "",
     "full_name": "Popić Jozo",
     "additional_info": ". . , Imotski, 2. č, 2. bat, vodnik, poginuo 27. 4. 1945, Nedljščina, Labin",
-    "birth_year": "",
     "soldier_id": "0008000396",
     "pdf_page": 17,
     "pdf_y": 343.6,
@@ -10802,7 +11036,23 @@
     "death_date": "27.04.1945",
     "death_place": "Nedljščina, Labin",
     "rank": "vodnik",
-    "unit_detail": "2. četa, 2. bataljon"
+    "unit_detail": "2. četa, 2. bataljon",
+    "other_sources": [
+      {
+        "soldier_id": "9021015947",
+        "name": "Popić (Josip) Josip",
+        "additional_info": "rođen 1907, Imotski. Hrvat, poginuo 1945. u NOBu, Istra",
+        "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/Hrv.pdf#page=771",
+        "source_page": 771,
+        "ref_book": "zrtve-rata-1964-hrv"
+      }
+    ],
+    "ethnicity": "Hrvat",
+    "borrowed": [
+      "birth_year",
+      "ethnicity"
+    ],
+    "birth_year": "1907"
   },
   {
     "last_name": "Pranicević",
@@ -11303,7 +11553,19 @@
         "pdf_x_end": 403.1,
         "pdf_y_end": 871.0,
         "ref_book": "imotska-krajina-pali-borci"
+      },
+      {
+        "soldier_id": "9021015877",
+        "name": "Rebić (Ivan) Anto",
+        "additional_info": "rođen 1906, Donji Vinjani (Imotski). Hrvat, poginuo 1945. u NOBu, Trst",
+        "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/Hrv.pdf#page=769",
+        "source_page": 769,
+        "ref_book": "zrtve-rata-1964-hrv"
       }
+    ],
+    "ethnicity": "Hrvat",
+    "borrowed": [
+      "ethnicity"
     ],
     "birth_date": "22.06.1906"
   },
@@ -12443,7 +12705,6 @@
     "fathers_name": "Martin",
     "full_name": "Šamija Martina Mate",
     "additional_info": ".., Lovreć, Imotski, .. , borac, poginuo ... Karlobag",
-    "birth_year": "",
     "soldier_id": "0008000460",
     "pdf_page": 19,
     "pdf_y": 451.9,
@@ -12454,7 +12715,25 @@
     "birth_place": "Lovreć, Imotski",
     "death_type": "poginuo",
     "death_place": "Karlobag",
-    "rank": "borac"
+    "rank": "borac",
+    "birth_year": "1910",
+    "other_sources": [
+      {
+        "soldier_id": "9021016058",
+        "name": "Šamija (Martin) Mato",
+        "additional_info": "rođen 1910, Lovreć (Imotski). Hrvat, poginuo 1945. u NOBu, Nepoznato",
+        "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/Hrv.pdf#page=774",
+        "source_page": 774,
+        "ref_book": "zrtve-rata-1964-hrv"
+      }
+    ],
+    "ethnicity": "Hrvat",
+    "borrowed": [
+      "birth_year",
+      "death_date",
+      "ethnicity"
+    ],
+    "death_date": "1945"
   },
   {
     "last_name": "Šantor",
@@ -20834,7 +21113,22 @@
     "unit_detail": "4. bataljon",
     "pdf_x_end": 297.6,
     "ethnicity": "",
-    "occupation": ""
+    "occupation": "",
+    "other_sources": [
+      {
+        "soldier_id": "9078000190",
+        "name": "Bralić Marina Anton",
+        "additional_info": "Mosorski partizanski odred, II dio: komande mjesta, partijsko-politički i terenski radnici Mosora: rođen 1915. u Klis-Kosi, Split, radnik, Hrvat, kandidat KPJ od 1941. Po direktivi Mjesnog komiteta KP radi na terenu od početka ustanka. Bio je član akcionog odbora za diverzije u tvornici »Majdan« 1942. i odbornik NOO Kose. 1943. odlazi u NOV. Teški je ratni vojni invalid.",
+        "pdf_file": "mosorski-odred-2.pdf",
+        "pdf_page": 11,
+        "pdf_x": 277.5,
+        "pdf_y": 418.3,
+        "pdf_x_end": 617.5,
+        "pdf_y_end": 452.2,
+        "pdf_x_left": 260.1,
+        "ref_book": "mosorski-odred-2-aktivisti"
+      }
+    ]
   },
   {
     "last_name": "Bralić",
@@ -21089,7 +21383,6 @@
     "fathers_name": "",
     "full_name": "Bratinčević Ante",
     "additional_info": "K. Sućurac, Split, 2. bat, nestao 24. 4. 1944",
-    "birth_year": "",
     "soldier_id": "0008000874",
     "pdf_page": 30,
     "pdf_y": 509.3,
@@ -21100,7 +21393,23 @@
     "unit_detail": "2. bataljon",
     "death_type": "nestao",
     "death_date": "24.04.1944",
-    "pdf_x_end": 373.7
+    "pdf_x_end": 373.7,
+    "birth_year": "1924",
+    "other_sources": [
+      {
+        "soldier_id": "9021045638",
+        "name": "Bratinčević (Roko) Anton",
+        "additional_info": "rođen 1924, Split. Hrvat, poginuo 1944. u NOBu, Nepoznato",
+        "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/Hrv.pdf#page=2204",
+        "source_page": 2204,
+        "ref_book": "zrtve-rata-1964-hrv"
+      }
+    ],
+    "ethnicity": "Hrvat",
+    "borrowed": [
+      "birth_year",
+      "ethnicity"
+    ]
   },
   {
     "last_name": "Bratinčević",
@@ -50840,7 +51149,6 @@
     "fathers_name": "",
     "full_name": "Popić Ivan",
     "additional_info": ".., ..,4. bat, borac, nestao 28. 1. 1945, Čitluk",
-    "birth_year": "",
     "soldier_id": "0008002358",
     "pdf_page": 63,
     "pdf_y": 434.2,
@@ -50852,7 +51160,25 @@
     "death_date": "28.01.1945",
     "death_place": "Čitluk",
     "rank": "borac",
-    "unit_detail": "4. bataljon"
+    "unit_detail": "4. bataljon",
+    "other_sources": [
+      {
+        "soldier_id": "9021008376",
+        "name": "Popić (Nikola) Ivo",
+        "additional_info": "rođen 1926, Brijesta (Dubrovnik). Hrvat, poginuo 1945. u NOBu, Biokovo",
+        "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/Hrv.pdf#page=363",
+        "source_page": 363,
+        "ref_book": "zrtve-rata-1964-hrv"
+      }
+    ],
+    "birth_place": "Brijesta, Dubrovnik",
+    "borrowed": [
+      "birth_place",
+      "birth_year",
+      "ethnicity"
+    ],
+    "ethnicity": "Hrvat",
+    "birth_year": "1926"
   },
   {
     "last_name": "Popić",
@@ -53877,7 +54203,6 @@
     "fathers_name": "",
     "full_name": "Rokov Jozo",
     "additional_info": ". . , K. Gomilica, Split, 4. č, 4. bat, borac, nestao 4. 11. 1943",
-    "birth_year": "",
     "soldier_id": "0008002504",
     "pdf_page": 66,
     "pdf_y": 511.0,
@@ -53889,7 +54214,25 @@
     "death_type": "nestao",
     "death_date": "04.11.1943",
     "rank": "borac",
-    "unit_detail": "4. četa, 4. bataljon"
+    "unit_detail": "4. četa, 4. bataljon",
+    "other_sources": [
+      {
+        "soldier_id": "9021046793",
+        "name": "Rokov (Ivan) Josip",
+        "additional_info": "rođen 1924, Split. Hrvat, poginuo 1943. u NOBu, Foča",
+        "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/Hrv.pdf#page=2232",
+        "source_page": 2232,
+        "ref_book": "zrtve-rata-1964-hrv"
+      }
+    ],
+    "ethnicity": "Hrvat",
+    "borrowed": [
+      "birth_year",
+      "death_place",
+      "ethnicity"
+    ],
+    "birth_year": "1924",
+    "death_place": "Foča"
   },
   {
     "last_name": "Romac",

@@ -1853,6 +1853,18 @@
         "additional_info": "rođen 1925, Šibice (Zaprešić). Srbin, poginuo 1945. u NOBu, Pleternica",
         "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/Hrv.pdf#page=2992",
         "source_page": 2992
+      },
+      {
+        "soldier_id": "0006000799",
+        "name": "Bukovina Josipa Stjepan",
+        "additional_info": "1925. Brdovec, Zagreb. Poginuo 17. IV 1945. kod Pleternice.",
+        "pdf_file": "13-proleterska-spisak.pdf",
+        "pdf_page": 14,
+        "pdf_x": 291.6,
+        "pdf_y": 158.8,
+        "pdf_x_end": 463.5,
+        "pdf_y_end": 175.1,
+        "unit_file": "13-proleterska-soldiers.json"
       }
     ],
     "former_ids": [
@@ -2037,7 +2049,37 @@
     "death_place": "Koprivnica",
     "rank": "komandir čete",
     "birth_place": "Sjenina",
-    "unit_detail": "21. slavonska brigada"
+    "unit_detail": "21. slavonska brigada",
+    "party": "KPJ",
+    "borrowed": [
+      "party"
+    ],
+    "other_sources": [
+      {
+        "soldier_id": "0034000272",
+        "name": "Hasančević Huseina Bajro",
+        "additional_info": "poručnik, komandir 3. čete 4. bataljona, rođen 10. 10. 1920. u Kotorskom, Doboj, Musliman, radnik, član KPJ, poginuo 7. 11. 1944. U koprivnici.",
+        "pdf_file": "21-slavonska.pdf",
+        "pdf_page": 16,
+        "pdf_x": 82.5,
+        "pdf_y": 312.7,
+        "pdf_x_end": 363.4,
+        "pdf_y_end": 338.5,
+        "unit_detail": "3. četa, 4. bataljon",
+        "rank": "poručnik",
+        "unit_file": "21-slavonska-soldiers.json"
+      }
+    ],
+    "variants": {
+      "born": [
+        "10.10.1920"
+      ],
+      "death": [
+        {
+          "date": "07.11.1944"
+        }
+      ]
+    }
   },
   {
     "soldier_id": "0146900017",

@@ -9451,7 +9451,30 @@
     "death_date": "25.03.1945",
     "death_place": "Kladari",
     "pdf_x_end": 636.4,
-    "unit_detail": "4. bataljon, 19. brigada"
+    "unit_detail": "4. bataljon, 19. brigada",
+    "ethnicity": "Srbin",
+    "borrowed": [
+      "ethnicity",
+      "occupation"
+    ],
+    "occupation": "zemljoradnik",
+    "other_sources": [
+      {
+        "soldier_id": "0056900057",
+        "name": "Kovačević Riste Stojan",
+        "additional_info": "Poginuli borci narodnooslobodilačkog rata, Ljeb: Kovačević Riste Stojan, 1927, Ljeb, Doboj, Srbin, zemljoradnik, u NOB-u od septembra 1943. u Tešanjsko-teslićkom NOP odredu, kao borac 14. srednjobosanske NOU brigade poginuo marta 1945. na Ceru, Derventa.",
+        "source_url": "https://biblioteka.poreklo.rs/ResCarta/jsp/RcWebImageViewer.jsp?doc_id=b6ed63f4-83a8-458b-80d7-1d3dff4a056f/00000001/00000001/00006946&pg_seq=398",
+        "source_page": 394,
+        "unit_detail": "Tešanjsko-teslićki NOP odred",
+        "rank": "borac",
+        "unit_file": "14-srednjobosanska-soldiers.json"
+      }
+    ],
+    "variants": {
+      "born": [
+        "1927"
+      ]
+    }
   },
   {
     "last_name": "Kovačević",
@@ -10622,7 +10645,6 @@
     "fathers_name": "",
     "full_name": "Lončar Petar",
     "additional_info": "rođen Papratnica Zepče, 3. bataljon 18. brigade, umro u bolnici, 30. V 1945, Derventa",
-    "birth_year": "",
     "pdf_page": 32,
     "pdf_y": 391.3,
     "pdf_x": 8.4,
@@ -10634,7 +10656,31 @@
     "death_date": "30.05.1945",
     "death_place": "Derventa",
     "pdf_x_end": 764.0,
-    "unit_detail": "3. bataljon, 18. brigada"
+    "unit_detail": "3. bataljon, 18. brigada",
+    "other_sources": [
+      {
+        "soldier_id": "9022036831",
+        "name": "Lončar (Ante) Pero",
+        "additional_info": "rođen 1924, Papratnica (Žepče). Hrvat, poginuo 1945. u NOBu, Odžak-modriča",
+        "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/BiH.pdf#page=2923",
+        "source_page": 2923,
+        "ref_book": "zrtve-rata-1964-bih"
+      }
+    ],
+    "ethnicity": "Hrvat",
+    "borrowed": [
+      "birth_year",
+      "ethnicity"
+    ],
+    "birth_year": "1924",
+    "variants": {
+      "death": [
+        {
+          "date": "1945",
+          "place": "Odžak, Modriča"
+        }
+      ]
+    }
   },
   {
     "last_name": "Lovrić",
@@ -21911,7 +21957,26 @@
     "death_date": "20.03.1945",
     "death_place": "Stanovi",
     "pdf_x_end": 529.3,
-    "unit_detail": "3. bataljon, 18. brigada"
+    "unit_detail": "3. bataljon, 18. brigada",
+    "other_sources": [
+      {
+        "soldier_id": "9022013709",
+        "name": "Vrhovac (Rade) Jovan",
+        "additional_info": "rođen 1926, Štrbe (Čelinac). Srbin, poginuo 1945. u NOBu, Teslići",
+        "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/BiH.pdf#page=1215",
+        "source_page": 1215,
+        "ref_book": "zrtve-rata-1964-bih"
+      }
+    ],
+    "ethnicity": "Srbin",
+    "borrowed": [
+      "ethnicity"
+    ],
+    "variants": {
+      "born": [
+        "1926"
+      ]
+    }
   },
   {
     "last_name": "Vrhovac",
@@ -24711,6 +24776,25 @@
     ],
     "occupation": "aktivni narednik",
     "rank": "narednik, pukovnik",
-    "birth_place": "Predojevića Glavica"
+    "birth_place": "Predojevića Glavica",
+    "other_sources": [
+      {
+        "soldier_id": "9002000943",
+        "name": "Predojević Mićuna Đurađ (Đurin)",
+        "additional_info": "Rođen je 15. aprila 1915. godine u Polklaju, selu nedaleko od Lušci-Palanke, Sanski Most, Bosna i Hercegovina. … Narodnim herojem proglašen je 20. decembra 1951. godine.",
+        "source_url": "https://biblioteka.poreklo.rs/ResCarta/jsp/RcWebImageViewer.jsp?doc_id=6b106046-9636-495b-a1d2-ee797e7c60e3/00000001/00000001/00007645&pg_seq=127",
+        "source_page": 123,
+        "ref_book": "narodni-heroji-1982"
+      },
+      {
+        "soldier_id": "9001000861",
+        "name": "Predojević Mićana Đurađ (Durin)",
+        "additional_info": "Rođen 15-1 V-1915 u selu Lušci Palanka, Bihać. Bosna i Hercegovina. Podoficir. Član KPJ od aprila 1942. U NOB stupio 1941. Danas: genera/maior JNA. Za narodnog heroja proglašen 20-X 11-1951.",
+        "source_url": "https://biblioteka.poreklo.rs/ResCarta/jsp/RcWebImageViewer.jsp?doc_id=6b106046-9636-495b-a1d2-ee797e7c60e3/00000001/00000001/00001279&pg_seq=668",
+        "source_page": 646,
+        "ref_book": "zbornik-heroja-1957"
+      }
+    ],
+    "birth_date": "15.04.1915"
   }
 ]

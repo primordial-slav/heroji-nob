@@ -5452,9 +5452,28 @@
         "pdf_y": 309.4,
         "pdf_y_end": 335.4,
         "pdf_x_end": 402.4
+      },
+      {
+        "soldier_id": "0042900181",
+        "name": "Kraus Lazara Emil",
+        "additional_info": "Jevreji Jugoslavije, učesnici NOR: Kraus Lazara Emil, automehaničar iz Zvornika, rođen 1896. U NOV od avgusta 1941. Borac u Valjevskom partizanskom odredu; komandir čete u Majevičkom partizanskom odredu i 6. prolet. istočnobosanskoj brigadi; saobraćajni oficir pri Štabu III korpusa. Nosilac Partizanske spomenice 1941.",
+        "pdf_file": "jevreji-jugoslavije-ucesnici-nor.pdf",
+        "pdf_page": 113,
+        "pdf_x": 144.9,
+        "pdf_y": 419.7,
+        "pdf_x_end": 313.4,
+        "pdf_y_end": 457.5,
+        "unit_detail": "Valjevski partizanski odred; Majevički partizanski odred",
+        "rank": "komandir čete",
+        "unit_file": "6-istocnobosanska-soldiers.json"
       }
     ],
-    "party": "KPJ"
+    "party": "KPJ",
+    "variants": {
+      "born": [
+        "1896"
+      ]
+    }
   },
   {
     "last_name": "Krstić",
@@ -51394,7 +51413,25 @@
     "death_date": "02.02.1945",
     "death_place": "Tuzla",
     "rank": "borac",
-    "pdf_x_end": 409.0
+    "pdf_x_end": 409.0,
+    "other_sources": [
+      {
+        "soldier_id": "9025023465",
+        "name": "Tomić (Matija) Jakob",
+        "additional_info": "rođen 1914, Belotić (Osečina). Srbin, poginuo 1945. u NOBu, Bijeljina bosna",
+        "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/Srb.pdf#page=929",
+        "source_page": 929,
+        "ref_book": "zrtve-rata-1964-srb"
+      }
+    ],
+    "variants": {
+      "death": [
+        {
+          "date": "1945",
+          "place": "Bijeljina, Bosna"
+        }
+      ]
+    }
   },
   {
     "last_name": "Tomić",
@@ -58194,7 +58231,23 @@
     ],
     "birth_place": "Tuzla",
     "death_type": "umro",
-    "death_date": "03.12.1943"
+    "death_date": "03.12.1943",
+    "other_sources": [
+      {
+        "soldier_id": "9022033952",
+        "name": "Đurić (Ljubomir) Melanija",
+        "additional_info": "rođena 1926, Tuzla. Srpkinja, umrla od bolesti 1943. u NOBu, Lopare",
+        "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/BiH.pdf#page=2673",
+        "source_page": 2673,
+        "ref_book": "zrtve-rata-1964-bih"
+      }
+    ],
+    "ethnicity": "Srpkinja",
+    "borrowed": [
+      "death_place",
+      "ethnicity"
+    ],
+    "death_place": "Lopare"
   },
   {
     "soldier_id": "0049900030",
@@ -58649,7 +58702,25 @@
       "0122909455"
     ],
     "death_type": "poginuo",
-    "death_date": "17.09.1944"
+    "death_date": "17.09.1944",
+    "other_sources": [
+      {
+        "soldier_id": "9022033689",
+        "name": "Miljanović (Franjo) Anto",
+        "additional_info": "rođen 1925, Husino (Tuzla). Hrvat, poginuo 1944. u NOBu, Selo brusnica",
+        "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/BiH.pdf#page=2664",
+        "source_page": 2664,
+        "ref_book": "zrtve-rata-1964-bih"
+      }
+    ],
+    "birth_place": "Husino, Tuzla",
+    "borrowed": [
+      "birth_place",
+      "death_place",
+      "ethnicity"
+    ],
+    "ethnicity": "Hrvat",
+    "death_place": "Selo brusnica"
   },
   {
     "soldier_id": "0049900027",
@@ -59029,6 +59100,22 @@
     "death_type": "umro",
     "death_place": "Šekovići",
     "birth_place": "Medulin",
+    "other_sources": [
+      {
+        "soldier_id": "9022023383",
+        "name": "Žmak (Anton) Ljerka",
+        "additional_info": "rođena 1911, Mostar. Hrvatica, umrla 1944. u NOBu, Vlasenica",
+        "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/BiH.pdf#page=1873",
+        "source_page": 1873,
+        "ref_book": "zrtve-rata-1964-bih"
+      }
+    ],
+    "ethnicity": "Hrvatica",
+    "borrowed": [
+      "death_date",
+      "ethnicity"
+    ],
+    "death_date": "1944",
     "birth_date": "24.02.1911"
   },
   {

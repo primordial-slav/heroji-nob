@@ -6014,11 +6014,14 @@
       "birth_place",
       "fathers_name"
     ],
-    "ethnicity": "Hrvat",
-    "borrowed": [
-      "ethnicity"
-    ],
     "other_sources": [
+      {
+        "soldier_id": "9990000090",
+        "name": "Bolšec Petra August",
+        "additional_info": "rođen 1927, Stari Golubovec, od oca Petra. Preživio rat.",
+        "source_url": "porodica:9990000090",
+        "ref_book": "porodicna-arhiva"
+      },
       {
         "soldier_id": "0035101007",
         "name": "Bolšec Petra August",
@@ -6044,6 +6047,10 @@
         "pdf_y_end": 371.2,
         "unit_file": "32-divizija-soldiers.json"
       }
+    ],
+    "ethnicity": "Hrvat",
+    "borrowed": [
+      "ethnicity"
     ]
   },
   {
@@ -10838,6 +10845,14 @@
         "ref_book": "narodni-heroji-1982"
       },
       {
+        "soldier_id": "9021031326",
+        "name": "Došen (Đuro) Stevan",
+        "additional_info": "rođen 1919, Kraljevčani (Petrinja). Srbin, poginuo 1944. u NOBu, Podravina",
+        "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/Hrv.pdf#page=1594",
+        "source_page": 1594,
+        "ref_book": "zrtve-rata-1964-hrv"
+      },
+      {
         "soldier_id": "0035102020",
         "name": "Došen Stevo",
         "additional_info": "S. Dodoši, Banija, Srbin, čl. KPJ, NOV 1941, poginuo 1944.",
@@ -10885,8 +10900,10 @@
     "rank": "desetar, komandant bataljona, komandant brigade",
     "occupation": "poljoprivrednik",
     "borrowed": [
+      "death_place",
       "occupation"
-    ]
+    ],
+    "death_place": "Podravina"
   },
   {
     "last_name": "Dožajić",
@@ -13324,19 +13341,15 @@
     "soldier_id": "0058000521",
     "pdf_x_end": 459.5,
     "birth_place": "Lonjica, Vrbovec",
-    "ethnicity": "Hrvat",
-    "borrowed": [
-      "death_date",
-      "death_type",
-      "ethnicity",
-      "occupation",
-      "party"
-    ],
-    "occupation": "učenik",
-    "death_type": "poginuo",
-    "death_date": "1944",
-    "party": "SKOJ, KPJ",
     "other_sources": [
+      {
+        "soldier_id": "9021053218",
+        "name": "Fintić (Ivan) Pero",
+        "additional_info": "rođen 1928, Lonjica (Vrbovec). Hrvat, poginuo 1945. u NOBu, Mala barna-bjel",
+        "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/Hrv.pdf#page=2561",
+        "source_page": 2561,
+        "ref_book": "zrtve-rata-1964-hrv"
+      },
       {
         "soldier_id": "0035102394",
         "name": "Fintić Ivana Petar",
@@ -13350,7 +13363,27 @@
         "unit_detail": "brigada Matija Gubec",
         "unit_file": "32-divizija-soldiers.json"
       }
-    ]
+    ],
+    "ethnicity": "Hrvat",
+    "borrowed": [
+      "death_date",
+      "death_type",
+      "ethnicity",
+      "occupation",
+      "party"
+    ],
+    "occupation": "učenik",
+    "death_type": "poginuo",
+    "death_date": "1944",
+    "party": "SKOJ, KPJ",
+    "variants": {
+      "death": [
+        {
+          "date": "1945",
+          "place": "Mala Barna, Bjelovar"
+        }
+      ]
+    }
   },
   {
     "last_name": "Fistrić",
@@ -43989,7 +44022,18 @@
     "soldier_id": "0058001696",
     "pdf_x_end": 458.7,
     "birth_place": "Prozor, Otočac",
-    "rank": "komandir čete"
+    "rank": "komandir čete",
+    "other_sources": [
+      {
+        "soldier_id": "9064012528",
+        "name": "Matasić Nikole Stipe",
+        "additional_info": "Preživjeli borci i aktivni učesnici NOP, Prozor: Matasić Nikole Stipe, rođen 1913. u Prozoru, stupio u NOP 1941. godine.",
+        "source_url": "https://biblioteka.poreklo.rs/ResCarta/jsp/RcWebImageViewer.jsp?doc_id=b6ed63f4-83a8-458b-80d7-1d3dff4a056f/00000001/00000001/00010246&pg_seq=523",
+        "source_page": 519,
+        "role": "activist",
+        "ref_book": "otocac-brinje"
+      }
+    ]
   },
   {
     "last_name": "Matatek",
@@ -59624,7 +59668,6 @@
     "fathers_name": "",
     "full_name": "Prusac Petar",
     "additional_info": "iz Velikog Botinovca, Koprivnica; u KPO od prosinca 1942; u svibnju 1943. oduzeo si život; razlozi nepoznati.",
-    "birth_year": "",
     "pdf_page": 65,
     "pdf_y": 134.6,
     "pdf_x": 304.0,
@@ -59632,7 +59675,29 @@
     "pdf_file": "kalnicki-odred.pdf",
     "soldier_id": "0058002290",
     "pdf_x_end": 458.8,
-    "birth_place": "Veliki Botinovac, Koprivnica"
+    "birth_place": "Veliki Botinovac, Koprivnica",
+    "other_sources": [
+      {
+        "soldier_id": "9021019584",
+        "name": "Prusac (Stevo) Pero",
+        "additional_info": "rođen 1903, Veliki Botinovac (Koprivnica). Srbin, ubijen 1943. u NOBu, Kalnik",
+        "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/Hrv.pdf#page=935",
+        "source_page": 935,
+        "ref_book": "zrtve-rata-1964-hrv"
+      }
+    ],
+    "ethnicity": "Srbin",
+    "borrowed": [
+      "birth_year",
+      "death_date",
+      "death_place",
+      "death_type",
+      "ethnicity"
+    ],
+    "birth_year": "1903",
+    "death_type": "ubijen",
+    "death_date": "1943",
+    "death_place": "Kalnik"
   },
   {
     "last_name": "Prša",
@@ -71574,6 +71639,14 @@
     "party": "SKOJ",
     "other_sources": [
       {
+        "soldier_id": "9021049865",
+        "name": "Vanderer (Hubert) Marjan",
+        "additional_info": "rođen 1922, Varadžin. Hrvat, poginuo 1944. u NOBu, Sremski front",
+        "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/Hrv.pdf#page=2377",
+        "source_page": 2377,
+        "ref_book": "zrtve-rata-1964-hrv"
+      },
+      {
         "soldier_id": "0035111314",
         "name": "Vanderer Huberta Marijan",
         "additional_info": "r. 1923, Varaždin, Hrvat, čl. SKOJ-a, NOV 1943, poginuo 1944.",
@@ -71585,7 +71658,12 @@
         "pdf_y_end": 585.0,
         "unit_file": "32-divizija-soldiers.json"
       }
-    ]
+    ],
+    "variants": {
+      "born": [
+        "1922"
+      ]
+    }
   },
   {
     "last_name": "Varda",
@@ -80610,6 +80688,14 @@
     "occupation": "radnik",
     "party": "KPJ",
     "other_sources": [
+      {
+        "soldier_id": "9021025133",
+        "name": "Šavor (Filip) Stipan",
+        "additional_info": "rođen 1920, Ključ (Novi Marof). Hrvat, poginuo 1944. u NOBu, Koprivnica",
+        "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/Hrv.pdf#page=1195",
+        "source_page": 1195,
+        "ref_book": "zrtve-rata-1964-hrv"
+      },
       {
         "soldier_id": "0035114140",
         "name": "Šavor Filipa Stjepan",

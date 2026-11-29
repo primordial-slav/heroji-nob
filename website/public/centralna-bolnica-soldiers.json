@@ -6385,7 +6385,28 @@
     "death_place": "Sutjeska",
     "pdf_x_end": 404.6,
     "rank": "borac",
-    "party": "SKOJ 1942"
+    "party": "SKOJ 1942",
+    "other_sources": [
+      {
+        "soldier_id": "9021035899",
+        "name": "Jakovčev (Miro) Pero",
+        "additional_info": "rođen 1925, Betina (Šibenik). Hrvat, poginuo 1943. u NOBu, Muč-srbija",
+        "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/Hrv.pdf#page=1780",
+        "source_page": 1780,
+        "ref_book": "zrtve-rata-1964-hrv"
+      }
+    ],
+    "variants": {
+      "born": [
+        "1925"
+      ],
+      "death": [
+        {
+          "date": "1943",
+          "place": "Muč, Srbija"
+        }
+      ]
+    }
   },
   {
     "last_name": "Jakšić",
@@ -17990,10 +18011,10 @@
   },
   {
     "last_name": "Ugarković",
-    "middle_name": "",
+    "middle_name": "Dane",
     "first_name": "Dmitar",
     "fathers_name": "",
-    "full_name": "Ugarković Dmitar",
+    "full_name": "Ugarković Dane Dmitar",
     "additional_info": "borac, rođen 1922, Komić, Korenica, zemljoradnik, Srbin, u NOB od 1942, poginuo na Sutjesci juna 1943. godine.",
     "birth_year": "1922",
     "pdf_page": 37,
@@ -18009,7 +18030,28 @@
     "death_date": "06.1943",
     "death_place": "Sutjeska",
     "rank": "borac",
-    "pdf_x_end": 398.1
+    "pdf_x_end": 398.1,
+    "other_sources": [
+      {
+        "soldier_id": "0118900173",
+        "name": "Ugarković Dane Dmitar",
+        "additional_info": "Komić i Poljice, općina Udbina: 1920. Stupio u NOB 1941. Borac 3. bat. 3. brig. 6. div. Poginuo u koloni ranjenika na Zelengori 1943.",
+        "pdf_file": "hak-10-korenica-udbina.pdf",
+        "pdf_page": 41,
+        "pdf_x": 293.8,
+        "pdf_y": 410.7,
+        "pdf_x_end": 458.6,
+        "pdf_y_end": 445.1,
+        "unit_detail": "3. bataljon",
+        "rank": "borac",
+        "unit_file": "3-licka-soldiers.json"
+      }
+    ],
+    "variants": {
+      "born": [
+        "1920"
+      ]
+    }
   },
   {
     "last_name": "Ugrin",
@@ -18366,8 +18408,33 @@
         "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/Hrv.pdf#page=2293",
         "source_page": 2293,
         "ref_book": "zrtve-rata-1964-hrv"
+      },
+      {
+        "soldier_id": "0118900183",
+        "name": "Uzelac Dane Nikica",
+        "additional_info": "Ondić, općina Udbina: 1922. Stupio u NOB 1941. Kurir 4. bat. 3. brig. 6. div. Poginuo u Petrovoj gori 1943.",
+        "pdf_file": "hak-10-korenica-udbina.pdf",
+        "pdf_page": 45,
+        "pdf_x": 295.0,
+        "pdf_y": 154.1,
+        "pdf_x_end": 465.0,
+        "pdf_y_end": 180.2,
+        "unit_detail": "4. bataljon",
+        "rank": "kurir",
+        "unit_file": "3-licka-soldiers.json"
       }
-    ]
+    ],
+    "variants": {
+      "born": [
+        "1922"
+      ],
+      "death": [
+        {
+          "date": "1943",
+          "place": "Petrova gora"
+        }
+      ]
+    }
   },
   {
     "last_name": "Vargović",

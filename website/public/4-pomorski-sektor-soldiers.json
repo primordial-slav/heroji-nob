@@ -6522,6 +6522,22 @@
     "pdf_file": "4-pomorski-sektor.pdf",
     "pdf_x_end": 406.9,
     "soldier_id": "0168000365",
+    "other_sources": [
+      {
+        "soldier_id": "9021037454",
+        "name": "Blaće (Ante) Tome",
+        "additional_info": "rođen 1921, Šibenik. Hrvat, poginuo 1945. u NOBu, Mali lošinj",
+        "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/Hrv.pdf#page=1816",
+        "source_page": 1816,
+        "ref_book": "zrtve-rata-1964-hrv"
+      }
+    ],
+    "ethnicity": "Hrvat",
+    "borrowed": [
+      "death_place",
+      "ethnicity"
+    ],
+    "death_place": "Mali Lošinj",
     "birth_date": "16.12.1921"
   },
   {
@@ -21148,7 +21164,6 @@
     "fathers_name": "",
     "full_name": "Glumac Ivan",
     "additional_info": "Lastovo, o. Lastovo",
-    "birth_year": "",
     "birth_place": "Lastovo",
     "pdf_page": 16,
     "pdf_y": 149.9,
@@ -21157,15 +21172,15 @@
     "pdf_file": "4-pomorski-sektor.pdf",
     "pdf_x_end": 192.8,
     "soldier_id": "0168001181",
-    "death_type": "poginuo",
-    "borrowed": [
-      "death_date",
-      "death_place",
-      "death_type"
-    ],
-    "death_date": "10.1944",
-    "death_place": "u Neum",
     "other_sources": [
+      {
+        "soldier_id": "9021022909",
+        "name": "Glumac (Ivan) Ivo",
+        "additional_info": "rođen 1926, Lastovo. Hrvat, poginuo 1944. u NOBu, Brač",
+        "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/Hrv.pdf#page=1071",
+        "source_page": 1071,
+        "ref_book": "zrtve-rata-1964-hrv"
+      },
       {
         "soldier_id": "0036000587",
         "name": "Glumac Ivan",
@@ -21188,7 +21203,27 @@
         "pdf_x_left": 21.3,
         "unit_file": "1-dalmatinska-soldiers.json"
       }
-    ]
+    ],
+    "death_type": "poginuo",
+    "borrowed": [
+      "birth_year",
+      "death_date",
+      "death_place",
+      "death_type",
+      "ethnicity"
+    ],
+    "death_date": "10.1944",
+    "death_place": "u Neum",
+    "ethnicity": "Hrvat",
+    "birth_year": "1926",
+    "variants": {
+      "death": [
+        {
+          "date": "1944",
+          "place": "Brač"
+        }
+      ]
+    }
   },
   {
     "last_name": "Glumac",
@@ -27165,6 +27200,22 @@
     "pdf_file": "4-pomorski-sektor.pdf",
     "pdf_x_end": 405.2,
     "soldier_id": "0168001525",
+    "other_sources": [
+      {
+        "soldier_id": "9021046052",
+        "name": "Jerkunica (Jure) Anto",
+        "additional_info": "rođen 1916, Split. Hrvat, poginuo 1945. u NOBu, Mali lošinj",
+        "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/Hrv.pdf#page=2214",
+        "source_page": 2214,
+        "ref_book": "zrtve-rata-1964-hrv"
+      }
+    ],
+    "ethnicity": "Hrvat",
+    "borrowed": [
+      "death_place",
+      "ethnicity"
+    ],
+    "death_place": "Mali Lošinj",
     "birth_date": "09.09.1916"
   },
   {
@@ -66760,7 +66811,6 @@
     "fathers_name": "",
     "full_name": "Sutlović Marjan",
     "additional_info": "Iž Veli, o. Iž",
-    "birth_year": "",
     "birth_place": "Iž Veli, Iž",
     "pdf_page": 45,
     "pdf_y": 516.3,
@@ -66768,7 +66818,29 @@
     "pdf_y_end": 525.8,
     "pdf_file": "4-pomorski-sektor.pdf",
     "pdf_x_end": 340.0,
-    "soldier_id": "0168003799"
+    "soldier_id": "0168003799",
+    "other_sources": [
+      {
+        "soldier_id": "9021057667",
+        "name": "Sutlović (Ante) Marijan",
+        "additional_info": "rođen 1911, Veli Iž (Zadar). Hrvat, poginuo od Italijana 1944. u NOBu, Malta italija",
+        "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/Hrv.pdf#page=2787",
+        "source_page": 2787,
+        "ref_book": "zrtve-rata-1964-hrv"
+      }
+    ],
+    "ethnicity": "Hrvat",
+    "borrowed": [
+      "birth_year",
+      "death_date",
+      "death_place",
+      "death_type",
+      "ethnicity"
+    ],
+    "birth_year": "1911",
+    "death_type": "poginuo",
+    "death_date": "1944",
+    "death_place": "Malta italija"
   },
   {
     "last_name": "Suzan",

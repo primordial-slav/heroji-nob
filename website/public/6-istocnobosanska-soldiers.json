@@ -14051,7 +14051,25 @@
     "death_place": "Zelengora, Stružinsko Brdo",
     "rank": "zamenik komandira čete",
     "unit_detail": "1. bataljon",
-    "party": "KPJ 1942"
+    "party": "KPJ 1942",
+    "other_sources": [
+      {
+        "soldier_id": "9093000360",
+        "name": "Paunić Jevrema Marijan",
+        "additional_info": "Spisak poginulih boraca u II svetskom ratu 1941-1945.: 360. Paunić Jevrema Marijan (1917.) iz Brejakovića Sokolac, poljoprivrednik. Stupio jula 1941. u Romanijsko partizanski odred Prva romanijska četa. Poginuo juna 1943. kao zamjenik komandira čete u Šestoj istočno–bosanskoj brigadi na Sutjesci Crna Gora u borbi protiv Nemaca u V ofanzivi, član KPJ.",
+        "source_url": "https://biblioteka.poreklo.rs/ResCarta/jsp/RcWebImageViewer.jsp?doc_id=a6066c5f-b991-4ae6-a91a-8680f563062a/00000001/00000001/00002506&pg_seq=556",
+        "source_page": 558,
+        "ref_book": "sokolac"
+      },
+      {
+        "soldier_id": "9022031190",
+        "name": "Paunić (Jevrem) Marijan",
+        "additional_info": "rođen 1917, Brejakovići (Sokolac). Srbin, poginuo 1943. u NOBu, Zelengora",
+        "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/BiH.pdf#page=2510",
+        "source_page": 2510,
+        "ref_book": "zrtve-rata-1964-bih"
+      }
+    ]
   },
   {
     "last_name": "Pavkov-Nićin",
@@ -23414,7 +23432,17 @@
     "death_place": "Zlatni Bor, Čelebić",
     "rank": "borac",
     "unit_detail": "3. četa, 2. bataljon",
-    "party": "KPJ"
+    "party": "KPJ",
+    "other_sources": [
+      {
+        "soldier_id": "9022012240",
+        "name": "Žarkić (Nedeljko) Pero",
+        "additional_info": "rođen 1924, Brčko. Srbin, poginuo 1943. u NOBu, Crna gora",
+        "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/BiH.pdf#page=1075",
+        "source_page": 1075,
+        "ref_book": "zrtve-rata-1964-bih"
+      }
+    ]
   },
   {
     "last_name": "Žindarčić",
@@ -29398,7 +29426,29 @@
     "death_type": "poginuo",
     "death_date": "1943",
     "death_place": "Majevica",
-    "rank": "bolničarka"
+    "rank": "bolničarka",
+    "ethnicity": "Jevrejka",
+    "borrowed": [
+      "ethnicity",
+      "party"
+    ],
+    "party": "KPJ",
+    "other_sources": [
+      {
+        "soldier_id": "0059000028",
+        "name": "Altarac Haima Beba",
+        "additional_info": "1923, Vlasenica, Jevrejka, đak, u NOB od 1941, u odredu od 20. 9. 1943, referent saniteta odreda, član KPJ, poginula koncem 1943. na Majevici.",
+        "pdf_file": "posavsko-trebavski-odred.pdf",
+        "pdf_page": 88,
+        "pdf_x": 105.9,
+        "pdf_y": 387.2,
+        "pdf_x_end": 387.2,
+        "pdf_y_end": 411.0,
+        "rank": "referent saniteta odreda",
+        "since": "1943-09-20",
+        "unit_file": "posavsko-trebavski-odred-soldiers.json"
+      }
+    ]
   },
   {
     "soldier_id": "0042900120",
@@ -29599,6 +29649,26 @@
       "0122909062"
     ],
     "death_type": "umro",
+    "other_sources": [
+      {
+        "soldier_id": "9022033878",
+        "name": "Azapagić (Džafer) Mustafa",
+        "additional_info": "rođen 1919, Tuzla. Musliman, umro 1945. u NOBu, Beograd",
+        "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/BiH.pdf#page=2671",
+        "source_page": 2671,
+        "ref_book": "zrtve-rata-1964-bih"
+      }
+    ],
+    "birth_place": "Tuzla",
+    "borrowed": [
+      "birth_place",
+      "death_date",
+      "death_place",
+      "ethnicity"
+    ],
+    "ethnicity": "Musliman",
+    "death_date": "1945",
+    "death_place": "Beograd",
     "birth_date": "24.08.1919"
   },
   {
@@ -29985,10 +30055,10 @@
   {
     "soldier_id": "0042900013",
     "last_name": "Ćatić",
-    "middle_name": "",
+    "middle_name": "Muharem",
     "first_name": "Ismet",
     "fathers_name": "Muharem",
-    "full_name": "Ćatić Ismet",
+    "full_name": "Ćatić Muharem Ismet",
     "additional_info": "Rođen je 1924. godine u Planama kod Tuzle. Poslije završene osnovne škole u Bukinju, upisao se u Medresu i završio ju je 1940. godine. Od prvih dana okupacije zemlje, aprila 1941, Ismet se uključio u akcije koje je organizovala KPJ u Kreki, takođe je prikupljao oružje i municiju i drugi materijal za partizane na slobodnoj teritoriji. Zbog izuzetnog doprinosa u NOP-u primljen je u članstvo KPJ u Kreki. Dobrovoljno je stupio u redove VI istočnobosanske brigade nakon prvog oslobođenja Tuzle, oktobra 1943. godine. Vršio je dužnost političkog komesara čete. Poginuo je u decembru 1944. godine nedaleko od Sokolovića kod Sokoca.",
     "birth_year": "1924",
     "pdf_file": "tuzla-spomen-knjiga.pdf",
@@ -30003,7 +30073,32 @@
     ],
     "birth_place": "Plane, Tuzla",
     "death_type": "poginuo",
-    "death_date": "1944"
+    "death_date": "1944",
+    "death_place": "Romanija",
+    "borrowed": [
+      "death_place"
+    ],
+    "other_sources": [
+      {
+        "soldier_id": "0029000850",
+        "name": "Ćatić Muharem Ismet",
+        "additional_info": "rođen 1922. godine u Plani — Tuzla. U NOB od 1943. godine. Poginuo kao komandir čete decembra 1944. godine na Romaniji u borbi sa četnicima i Nijemcima.",
+        "pdf_file": "17-majevicka.pdf",
+        "pdf_page": 8,
+        "pdf_x": 144.4,
+        "pdf_y": 624.2,
+        "pdf_x_end": 457.1,
+        "pdf_y_end": 654.8,
+        "pdf_x_left": 125.5,
+        "rank": "komandir čete",
+        "unit_file": "17-majevicka-soldiers.json"
+      }
+    ],
+    "variants": {
+      "born": [
+        "1922"
+      ]
+    }
   },
   {
     "soldier_id": "0042900081",
@@ -30289,7 +30384,21 @@
     "occupation": "zemljoradnik",
     "death_type": "poginuo",
     "death_date": "04.04.1945",
-    "rank": "borac"
+    "rank": "borac",
+    "other_sources": [
+      {
+        "soldier_id": "9014008755",
+        "name": "Dimitrijević Milovan",
+        "additional_info": "Poginuli borci Šeste istočnobosanske proleterske narodnooslobodilačke udarne brigade: 8. Dimitrijević Milovan.",
+        "pdf_file": "sremski-front-poginuli.pdf",
+        "pdf_page": 65,
+        "pdf_x": 462.7,
+        "pdf_y": 767.3,
+        "pdf_x_end": 566.3,
+        "pdf_y_end": 776.8,
+        "ref_book": "sremski-front-poginuli"
+      }
+    ]
   },
   {
     "soldier_id": "0042900015",
@@ -31055,6 +31164,26 @@
     "rank": "kurir, pomoćnik komesara čete",
     "unit_detail": "3. bataljon",
     "party": "SKOJ",
+    "other_sources": [
+      {
+        "soldier_id": "9022034027",
+        "name": "Ivanišević (Ivan) Petar",
+        "additional_info": "rođen 1924, Tuzla. Srbin, poginuo 1943. u NOBu, Crvene stijene",
+        "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/BiH.pdf#page=2675",
+        "source_page": 2675,
+        "ref_book": "zrtve-rata-1964-bih"
+      }
+    ],
+    "ethnicity": "Srbin",
+    "borrowed": [
+      "death_date",
+      "death_place",
+      "death_type",
+      "ethnicity"
+    ],
+    "death_type": "poginuo",
+    "death_date": "1943",
+    "death_place": "Crvene stijene",
     "birth_date": "05.05.1924"
   },
   {
@@ -31079,7 +31208,26 @@
     "death_type": "ubijen",
     "unit_detail": "4. bataljon; XVI muslimanska brigada",
     "birth_place": "Tušanj, Tuzla",
-    "party": "SKOJ"
+    "party": "SKOJ",
+    "other_sources": [
+      {
+        "soldier_id": "9022034034",
+        "name": "Jahić (Alija) Ševkija",
+        "additional_info": "rođen 1919, Tuzla. Musliman, poginuo 1944. u NOBu, Trnava kod bije",
+        "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/BiH.pdf#page=2675",
+        "source_page": 2675,
+        "ref_book": "zrtve-rata-1964-bih"
+      }
+    ],
+    "ethnicity": "Musliman",
+    "borrowed": [
+      "ethnicity"
+    ],
+    "variants": {
+      "born": [
+        "1919"
+      ]
+    }
   },
   {
     "soldier_id": "0042900070",
@@ -31165,6 +31313,20 @@
     "death_type": "poginuo",
     "death_date": "krajem 1943",
     "rank": "borac",
+    "other_sources": [
+      {
+        "soldier_id": "9022034041",
+        "name": "Jan (Josip) Viktor",
+        "additional_info": "rođen 1909, Tuzla. Hrvat, poginuo 1943. u NOBu, Tuzlanski odred",
+        "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/BiH.pdf#page=2676",
+        "source_page": 2676,
+        "ref_book": "zrtve-rata-1964-bih"
+      }
+    ],
+    "ethnicity": "Hrvat",
+    "borrowed": [
+      "ethnicity"
+    ],
     "birth_date": "27.07.1909"
   },
   {
@@ -31623,7 +31785,27 @@
     "death_type": "ubijen",
     "rank": "borac",
     "party": "KPJ",
-    "unit_detail": "VI istočnobosanska brigada"
+    "unit_detail": "VI istočnobosanska brigada",
+    "other_sources": [
+      {
+        "soldier_id": "9022033681",
+        "name": "Kerošević (Ilija) Ivo",
+        "additional_info": "rođen 1920, Husino (Tuzla). Hrvat, ubijen od Nemaca 1945. kao zarobljenik prip. NOV i POJ, Nemački logor",
+        "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/BiH.pdf#page=2664",
+        "source_page": 2664,
+        "ref_book": "zrtve-rata-1964-bih"
+      }
+    ],
+    "birth_place": "Husino, Tuzla",
+    "borrowed": [
+      "birth_place",
+      "death_date",
+      "death_place",
+      "ethnicity"
+    ],
+    "ethnicity": "Hrvat",
+    "death_date": "1945",
+    "death_place": "Nemački logor"
   },
   {
     "soldier_id": "0042900027",
@@ -31913,7 +32095,52 @@
     "occupation": "automehaničar",
     "birth_place": "Zvornik",
     "rank": "komandir čete",
-    "unit_detail": "Valjevski partizanski odred; Majevički partizanski odred"
+    "unit_detail": "Valjevski partizanski odred; Majevički partizanski odred",
+    "ethnicity": "Jevrej",
+    "borrowed": [
+      "death_date",
+      "death_place",
+      "death_type",
+      "ethnicity",
+      "party"
+    ],
+    "death_type": "umro",
+    "death_date": "1971",
+    "death_place": "Zvornik",
+    "party": "KPJ",
+    "other_sources": [
+      {
+        "soldier_id": "0049000161",
+        "name": "Kraus Lazara Emil",
+        "additional_info": "komandir čete u 5. bataljonu, rođen 1898, Zvornik, trgovac, Jevrejin, u NOB od 1941, član KPJ, krajem rata komandant bataljona. Umro 1971. u Zvorniku.",
+        "pdf_file": "borci-sutjeske-15-majevicka.pdf",
+        "pdf_page": 11,
+        "pdf_x": 39.6,
+        "pdf_y": 37.5,
+        "pdf_x_end": 210.9,
+        "pdf_y_end": 89.5,
+        "unit_detail": "5. bataljon",
+        "rank": "komandir čete",
+        "unit_file": "15-majevicka-soldiers.json"
+      },
+      {
+        "soldier_id": "0049010534",
+        "name": "Kraus Lazara Emil",
+        "additional_info": "1898, Zvornik, SRBiH, Srbin, u NOB od 16. 8. 1941, nosilac »Spomenice 1941«, u brigadi od 1943, komandir pratećeg bataljona. Umro u Zvorniku.",
+        "pdf_file": "15-majevicka-spisak.pdf",
+        "pdf_page": 25,
+        "pdf_x": 44.8,
+        "pdf_y": 309.4,
+        "pdf_y_end": 335.4,
+        "pdf_x_end": 402.4,
+        "unit_file": "15-majevicka-soldiers.json"
+      }
+    ],
+    "variants": {
+      "born": [
+        "1898"
+      ]
+    }
   },
   {
     "soldier_id": "0042900031",
@@ -32193,7 +32420,21 @@
     "death_type": "poginuo",
     "death_date": "03.1945",
     "death_place": "Brčko",
-    "rank": "borac"
+    "rank": "borac",
+    "other_sources": [
+      {
+        "soldier_id": "9014008775",
+        "name": "Maletković Milisav",
+        "additional_info": "Poginuli borci Šeste istočnobosanske proleterske narodnooslobodilačke udarne brigade: 28. Maletković Milisav.",
+        "pdf_file": "sremski-front-poginuli.pdf",
+        "pdf_page": 65,
+        "pdf_x": 417.2,
+        "pdf_y": 824.5,
+        "pdf_x_end": 512.6,
+        "pdf_y_end": 834.0,
+        "ref_book": "sremski-front-poginuli"
+      }
+    ]
   },
   {
     "soldier_id": "0042900035",
@@ -32385,6 +32626,24 @@
     "birth_place": "Tuzla",
     "death_type": "umro",
     "unit_detail": "izviđačka četa",
+    "other_sources": [
+      {
+        "soldier_id": "9022034139",
+        "name": "Mešanović (Osmo) Adem",
+        "additional_info": "rođen 1919, Tuzla. Musliman, poginuo 1943. u NOBu, Ilinčice tuzla",
+        "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/BiH.pdf#page=2678",
+        "source_page": 2678,
+        "ref_book": "zrtve-rata-1964-bih"
+      }
+    ],
+    "ethnicity": "Musliman",
+    "borrowed": [
+      "death_date",
+      "death_place",
+      "ethnicity"
+    ],
+    "death_date": "1943",
+    "death_place": "Ilinčice tuzla",
     "birth_date": "16.06.1920"
   },
   {
@@ -32717,7 +32976,21 @@
     ],
     "birth_place": "Derventa",
     "death_type": "poginuo",
-    "death_date": "krajem 1944"
+    "death_date": "krajem 1944",
+    "other_sources": [
+      {
+        "soldier_id": "9022034169",
+        "name": "Nakarada (Isajilo) Milorad",
+        "additional_info": "rođen 1924, Tuzla. Srbin, poginuo 1944. u NOBu, 6.bos.brigada",
+        "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/BiH.pdf#page=2679",
+        "source_page": 2679,
+        "ref_book": "zrtve-rata-1964-bih"
+      }
+    ],
+    "ethnicity": "Srbin",
+    "borrowed": [
+      "ethnicity"
+    ]
   },
   {
     "soldier_id": "0042900073",
@@ -32736,7 +33009,30 @@
     "birth_place": "Rogatica",
     "occupation": "student prava",
     "death_type": "poginuo",
-    "party": "KPJ 1941"
+    "party": "KPJ 1941",
+    "other_sources": [
+      {
+        "soldier_id": "9022027717",
+        "name": "Nalbantić (Ahmet) Ragib",
+        "additional_info": "rođen 1919, Rogatica. Musliman, poginuo 1943. u NOBu, Šejkovići",
+        "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/BiH.pdf#page=2166",
+        "source_page": 2166,
+        "ref_book": "zrtve-rata-1964-bih"
+      }
+    ],
+    "ethnicity": "Musliman",
+    "borrowed": [
+      "death_date",
+      "death_place",
+      "ethnicity"
+    ],
+    "death_date": "1943",
+    "death_place": "Šejkovići",
+    "variants": {
+      "born": [
+        "1919"
+      ]
+    }
   },
   {
     "soldier_id": "0042900145",
@@ -32888,7 +33184,21 @@
     "death_date": "04.07.1942",
     "death_place": "Brđani, Konjic",
     "rank": "borac",
-    "unit_detail": "1. proleterska brigada"
+    "unit_detail": "1. proleterska brigada",
+    "other_sources": [
+      {
+        "soldier_id": "9006000039",
+        "name": "Papo Pavle",
+        "additional_info": "poginuo u Brđanima, kod Konjica, 4. jula 1942.",
+        "pdf_file": "ofanziva-1942-poginuli.pdf",
+        "pdf_page": 3,
+        "pdf_x": 76.5,
+        "pdf_y": 73.8,
+        "pdf_x_end": 328.1,
+        "pdf_y_end": 82.8,
+        "ref_book": "ofanziva-1942-poginuli"
+      }
+    ]
   },
   {
     "soldier_id": "0042900149",
@@ -33359,7 +33669,29 @@
     "birth_place": "Pediša Sokolac",
     "death_type": "poginuo",
     "death_date": "1944",
-    "death_place": "Zvornik"
+    "death_place": "Zvornik",
+    "other_sources": [
+      {
+        "soldier_id": "9022031414",
+        "name": "Radijeljac (Milivoj) Branko",
+        "additional_info": "rođen 1924, Pediše (Sokolac). Srbin, poginuo 1944. u NOBu, Srebrenica",
+        "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/BiH.pdf#page=2528",
+        "source_page": 2528,
+        "ref_book": "zrtve-rata-1964-bih"
+      }
+    ],
+    "ethnicity": "Srbin",
+    "borrowed": [
+      "ethnicity"
+    ],
+    "variants": {
+      "death": [
+        {
+          "date": "1944",
+          "place": "Srebrenica"
+        }
+      ]
+    }
   },
   {
     "soldier_id": "0042900065",
@@ -34465,7 +34797,6 @@
     "fathers_name": "Jovan",
     "full_name": "Vukotić Milivoje",
     "additional_info": "Rođen je u 12. avgusta 1925. godine u Mostaru. Kao dijete od četiri godine došao je iz Zvornika u Tuzlu, gdje je bio premješten njegov otac Jovan, poštanski službenik. Poslije završene osnovne škole upisao se u Realnu gimnaziju i do odlaska u partizane, 1. oktobra 1943. godine, završio šest razreda. Poslije okupacije i kapitulacije Kraljevine Jugoslavije, aprila 1941. godine, zajedno sa ocem Jovanom se uključuje u ilegalnu tuzlansku organizaciju NOP-a. Decembra 1941. godine primljen je u članstvo SKOJ-a. Učestvuje u svim akcijama đaka skojevaca Tuzlanske gimnazije. Zajedno s Izom Muharemagićem, Jaroslavom Hodovskim, Slobodanom Holovcem, Laletom Milanovićem, Đorđem Pantićem i drugima, sakuplja odjeću, obuću, sanitetski materijal i novčane priloge za partizane na Majevici. Više puta i sam učestvuje u nošenju prikupljenog materijala do punkta u Solini. Po zadatku SKOJ-a, bio je član \"Hrvatskih krila\" i radio na njihovom rasturanju. Dva puta je bio hapšen kao sumnjiv gimnazijalac. Kako nije bilo konkretnih dokaza daje povezan s NOP-om, ubrzo je pušten iz zatvora. Uoči samog napada partizana na Tuzlu, 1. oktobra 1943. godine, Milivoje je napustio grad i otišao u partizane, u redove 1. čete 2. bataljona VI istočnobosanske brigade. Kao primjeran borac i sekretar četnog aktiva SKOJ-a, krajem decembra 1943. godine primljen je u članstvo KPJ. Za vrijeme 6. neprijateljske ofanzive postao je vodni delagat. Kada se VI istočnobosanska brigada vratila sa Romanije, u borbi na Betnju lakše je ranjen u lijevu ruku. U drugom napadu na neprijateljski garnizon u Tuzli, januara 1944. godine, Milivoje je učestvovao u borbama koje je njegova brigada vodila s Nijemcima i ustašama na području Kreke. Ranjen je 18. januara 1944. godine. Zadobio je prelom kosti desne noge ispod koljena i povredu lijevog stopala. Sanitetsku pomoć ukazale su mu četne bolničarke Olga Gvozdić i Vinka Dude. Sa ostalim težim ranjenicima hitno su ga uputile u korpusnu partizansku bolnicu u Šekovićima. U bolnici u selu Mihajlovićima Milivoju je poslije 3-4 dana, bez ikave narkoze, amputirana desna noga ispod koljena. Poslije operacije nastupila je gangrena i 25. januara 1944. godine je preminuo. Sahranjen je na seoskom partizanskom groblju.",
-    "birth_year": "",
     "pdf_file": "tuzla-spomen-knjiga.pdf",
     "pdf_page": 277,
     "pdf_x": 190.0,
@@ -34480,7 +34811,30 @@
     "death_type": "umro",
     "rank": "borac",
     "unit_detail": "1. četa, 2. bataljon",
-    "party": "SKOJ"
+    "party": "SKOJ",
+    "other_sources": [
+      {
+        "soldier_id": "9022034333",
+        "name": "Vukotić (Jovan) Milivoje",
+        "additional_info": "rođen 1925, Tuzla. Srbin, poginuo 1944. u NOBu, Mihajlovići-vla",
+        "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/BiH.pdf#page=2683",
+        "source_page": 2683,
+        "ref_book": "zrtve-rata-1964-bih"
+      }
+    ],
+    "birth_place": "Tuzla",
+    "borrowed": [
+      "birth_place",
+      "birth_year",
+      "death_date",
+      "death_place",
+      "ethnicity"
+    ],
+    "ethnicity": "Srbin",
+    "birth_year": "1925",
+    "death_date": "1944",
+    "death_place": "Mihajlovići, Vla",
+    "birth_date": "12.08.1925"
   },
   {
     "soldier_id": "0042900074",

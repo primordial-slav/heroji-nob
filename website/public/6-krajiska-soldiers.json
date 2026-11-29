@@ -6807,7 +6807,19 @@
         "pdf_x_end": 465.4,
         "pdf_y_end": 662.3,
         "ref_book": "sanski-most-borci"
+      },
+      {
+        "soldier_id": "9022028383",
+        "name": "Crnomarković (Aleksa) Savo",
+        "additional_info": "rođen 1922, Gornji Dabar (Sanski Most). Srbin, poginuo 1943. u NOBu, Livno",
+        "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/BiH.pdf#page=2224",
+        "source_page": 2224,
+        "ref_book": "zrtve-rata-1964-bih"
       }
+    ],
+    "ethnicity": "Srbin",
+    "borrowed": [
+      "ethnicity"
     ]
   },
   {
@@ -96576,17 +96588,14 @@
     "family_fields": [
       "birth_place"
     ],
-    "birth_year": "1921",
-    "borrowed": [
-      "birth_year",
-      "ethnicity",
-      "occupation",
-      "party"
-    ],
-    "ethnicity": "Jugosloven",
-    "occupation": "radnik",
-    "party": "KPJ",
     "other_sources": [
+      {
+        "soldier_id": "9990000069",
+        "name": "Gaković Gojka Milorad",
+        "additional_info": "U NOB od 1941. Na Neretvi bolovao od tifusa. Ranjen 1943. na Sutjesci. Borac 6. krajiške brigade, zatim 7. istočnobosanske muslimanske divizije.",
+        "source_url": "porodica:9990000069",
+        "ref_book": "porodicna-arhiva"
+      },
       {
         "soldier_id": "0042000145",
         "name": "Gaković Gojka Milorad",
@@ -96600,7 +96609,17 @@
         "rank": "desetar",
         "unit_file": "6-istocnobosanska-soldiers.json"
       }
-    ]
+    ],
+    "birth_year": "1921",
+    "borrowed": [
+      "birth_year",
+      "ethnicity",
+      "occupation",
+      "party"
+    ],
+    "ethnicity": "Jugosloven",
+    "occupation": "radnik",
+    "party": "KPJ"
   },
   {
     "last_name": "Gaković",
@@ -102348,6 +102367,14 @@
         "additional_info": "rođen 1922, Doboj. Srbin, poginuo 1943. u NOBu, Lapcu",
         "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/BiH.pdf#page=1242",
         "source_page": 1242
+      },
+      {
+        "soldier_id": "9022014129",
+        "name": "Orlović (Petar) Nikola",
+        "additional_info": "rođen 1923, Doboj. Srbin, poginuo 1943. u NOBu, Na majevici",
+        "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/BiH.pdf#page=1242",
+        "source_page": 1242,
+        "ref_book": "zrtve-rata-1964-bih"
       }
     ],
     "former_ids": [
@@ -102356,6 +102383,9 @@
     "rank": "borac",
     "occupation": "đak",
     "variants": {
+      "born": [
+        "1923"
+      ],
       "death": [
         {
           "date": "04.1943",

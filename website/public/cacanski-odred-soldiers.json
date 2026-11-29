@@ -135,7 +135,31 @@
     "birth_place": "Beograd",
     "occupation": "službenik",
     "rank": "borac",
-    "party": "KPJ"
+    "party": "KPJ",
+    "death_type": "poginuo",
+    "borrowed": [
+      "death_date",
+      "death_place",
+      "death_type"
+    ],
+    "death_date": "09.09.1942",
+    "death_place": "na planini Manjači u Bosanskoj Krajini",
+    "other_sources": [
+      {
+        "soldier_id": "0039900181",
+        "name": "Albahari Josipa Jakov",
+        "additional_info": "službenik, rođen 1917. u Beogradu; član KPJ; borac Ljubićkog bataljona i zamenik političkog komesara Četvrte ljubićke čete; borac Užičkog batal>o«a Druge proleterske brigade; poginuo u borbi na planini Manjači u Bosanskoj Krajini 9. septembra 1942.",
+        "pdf_file": "cacanski-kraj-pali.pdf",
+        "pdf_page": 278,
+        "pdf_x": 45.1,
+        "pdf_y": 304.1,
+        "pdf_x_end": 372.5,
+        "pdf_y_end": 356.3,
+        "pdf_x_left": 13.7,
+        "rank": "zamenik političkog komesara",
+        "unit_file": "druga-proleterska-soldiers.json"
+      }
+    ]
   },
   {
     "last_name": "Albić",
@@ -17379,7 +17403,23 @@
     "death_date": "07.06.1942",
     "rank": "borac",
     "death_place": "kod Dobrog Dola pod Durmitorom",
-    "party": "SKOJ"
+    "party": "SKOJ",
+    "other_sources": [
+      {
+        "soldier_id": "0039900065",
+        "name": "Kovačević Vasilila Radoslav",
+        "additional_info": "učenik gimnazile. ooćen 1924. u Ljubiću; član SKOJ-a; borac Ljubićkog bataljona i Čačan- \"kog bataljona Druge proleterske brigade; poginuo u bolbi protiv čepritztelja kod Dobrog Dola poc D\\tmitorom 7. juna 1942.",
+        "pdf_file": "cacanski-kraj-pali.pdf",
+        "pdf_page": 97,
+        "pdf_x": 49.9,
+        "pdf_y": 141.3,
+        "pdf_x_end": 376.1,
+        "pdf_y_end": 182.9,
+        "pdf_x_left": 18.0,
+        "rank": "borac",
+        "unit_file": "druga-proleterska-soldiers.json"
+      }
+    ]
   },
   {
     "last_name": "Kovačević",
@@ -55004,7 +55044,22 @@
     "death_type": "poginuo",
     "death_date": "07.1942",
     "death_place": "kod Bugojna kraJem",
-    "party": "SKOJ"
+    "party": "SKOJ",
+    "other_sources": [
+      {
+        "soldier_id": "9006000072",
+        "name": "Cirić Milenko",
+        "additional_info": "1920, Cačak, student, član Skoja, poginuo kod Bugojna, krajem jula 1942.",
+        "pdf_file": "ofanziva-1942-poginuli.pdf",
+        "pdf_page": 4,
+        "pdf_x": 69.8,
+        "pdf_y": 205.1,
+        "pdf_x_end": 349.5,
+        "pdf_y_end": 222.5,
+        "pdf_x_left": 44.3,
+        "ref_book": "ofanziva-1942-poginuli"
+      }
+    ]
   },
   {
     "soldier_id": "0126900035",
@@ -55289,6 +55344,69 @@
     "rank": "referent saniteta",
     "unit_detail": "2. bataljon; 2. proleterska brigada",
     "party": "KPJ",
+    "ethnicity": "Srpkinja",
+    "borrowed": [
+      "death_date",
+      "death_place",
+      "death_type",
+      "ethnicity"
+    ],
+    "death_type": "poginuo",
+    "death_date": "08.1943",
+    "death_place": "Foča",
+    "other_sources": [
+      {
+        "soldier_id": "0026001229",
+        "name": "Đokić Radojice Olga",
+        "additional_info": "borac Požeške čete, student medicine, rođena 1920. u Glumču, kod Požege, poginula kao referent saniteta 2. bataljona 2. proleterske brigade u borbi protiv četnika kod Foče avgusta 1943.",
+        "pdf_file": "uzicki-odred.pdf",
+        "pdf_page": 19,
+        "pdf_x": 106.7,
+        "pdf_y": 530.8,
+        "pdf_x_end": 462.4,
+        "pdf_y_end": 558.9,
+        "unit_detail": "2. bataljon",
+        "rank": "referent saniteta",
+        "unit_file": "uzicki-odred-soldiers.json"
+      },
+      {
+        "soldier_id": "0026010538",
+        "name": "Đokić Olga",
+        "additional_info": "Spisak učesnika NOR-a u jedinicama izvan požeških četa 1941., Glumač: Đokić (Radojica) Olga",
+        "pdf_file": "pozega-cete.pdf",
+        "pdf_page": 12,
+        "pdf_x": 285.5,
+        "pdf_y": 393.9,
+        "pdf_x_end": 401.4,
+        "pdf_y_end": 402.9,
+        "unit_file": "uzicki-odred-soldiers.json"
+      },
+      {
+        "soldier_id": "0039000941",
+        "name": "Đokić Radojice Olga",
+        "additional_info": "poginula avgusta 1943, Foča; Istočna Bosna (24. jun — 31. avgust 1943)",
+        "pdf_file": "druga-proleterska.pdf",
+        "pdf_page": 3,
+        "pdf_x": 144.5,
+        "pdf_y": 490.7,
+        "pdf_x_end": 200.0,
+        "pdf_y_end": 500.4,
+        "rank": "referent saniteta",
+        "unit_file": "druga-proleterska-soldiers.json"
+      },
+      {
+        "soldier_id": "0114000124",
+        "name": "Đokić Radojice Olga",
+        "additional_info": "medicinar u hirurškoj ekipi divizije, rođena 1920, Glumca, Užička Požega, studentkinja medicine, Srpkinja, u NOB od 1941, član KPJ, poginula kod Foče krajem avgusta 1943. godine.",
+        "pdf_file": "borci-sutjeske-2-proleterska-divizija.pdf",
+        "pdf_page": 3,
+        "pdf_x": 227.3,
+        "pdf_y": 386.2,
+        "pdf_x_end": 397.9,
+        "pdf_y_end": 449.4,
+        "unit_file": "2-proleterska-divizija-soldiers.json"
+      }
+    ],
     "birth_date": "07.07.1920"
   },
   {

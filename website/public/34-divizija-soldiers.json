@@ -21704,6 +21704,14 @@
     "pdf_x_end": 346.9,
     "other_sources": [
       {
+        "soldier_id": "9021033208",
+        "name": "Lanča (Ivan) Anton",
+        "additional_info": "rođen 1925, Peroj (Pula). Hrvat, poginuo 1944. u NOBu, Cerovlje",
+        "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/Hrv.pdf#page=1694",
+        "source_page": 1694,
+        "ref_book": "zrtve-rata-1964-hrv"
+      },
+      {
         "soldier_id": "0094000420",
         "name": "Lanca Ivana Antun",
         "additional_info": "1925, Peroj, Pula. Stupio u NOV 23. 3. 1944, borac 2. bat. Poginuo kod Crne Mlake 1. 9. 1944.",
@@ -21717,7 +21725,19 @@
         "rank": "borac",
         "unit_file": "karlovacka-soldiers.json"
       }
-    ]
+    ],
+    "ethnicity": "Hrvat",
+    "borrowed": [
+      "ethnicity"
+    ],
+    "variants": {
+      "death": [
+        {
+          "date": "1944",
+          "place": "Cerovlje"
+        }
+      ]
+    }
   },
   {
     "last_name": "Lapčević",
@@ -27178,6 +27198,14 @@
         "pdf_y_end": 634.7
       },
       {
+        "soldier_id": "9022008165",
+        "name": "Molek (Franjo) Frano",
+        "additional_info": "rođen 1914, Bosanski Novi. Hrvat, poginuo 1944. u NOBu, Jastrebarsko",
+        "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/BiH.pdf#page=852",
+        "source_page": 852,
+        "ref_book": "zrtve-rata-1964-bih"
+      },
+      {
         "soldier_id": "0060010094",
         "name": "Molek Franje Franjo",
         "additional_info": "Pregled komandnog kadra Osme udarne divizije: Štab Karlovačke brigade, komandant. Poginuo kao komandant brigade 1944. godine.",
@@ -27230,7 +27258,13 @@
         "unit_file": "karlovacka-soldiers.json"
       }
     ],
-    "unit_detail": "Karlovačka brigada"
+    "unit_detail": "Karlovačka brigada",
+    "ethnicity": "Hrvat",
+    "borrowed": [
+      "death_place",
+      "ethnicity"
+    ],
+    "death_place": "Jastrebarsko"
   },
   {
     "last_name": "Mraović",
@@ -32689,7 +32723,6 @@
     "fathers_name": "",
     "full_name": "Predrag Ivan",
     "additional_info": "borac, FOS, Dubravčak, Mart. Ves, Sisak, 06.04.44",
-    "birth_year": "",
     "birth_place": "Dubravčak, Mart. Ves, Sisak",
     "death_date": "06.04.1944",
     "death_type": "poginuo",
@@ -32701,7 +32734,25 @@
     "pdf_y_end": 344.9,
     "pdf_file": "34-divizija.pdf",
     "soldier_id": "0097000944",
-    "pdf_x_end": 375.6
+    "pdf_x_end": 375.6,
+    "other_sources": [
+      {
+        "soldier_id": "9021040283",
+        "name": "Predrag (Nikola) Ivo",
+        "additional_info": "rođen 1922, Desni Dubravčak (Sisak). Srbin, ubijen 1944. kao zarobljenik prip. NOV i POJ, Desno trebaljevo",
+        "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/Hrv.pdf#page=1910",
+        "source_page": 1910,
+        "ref_book": "zrtve-rata-1964-hrv"
+      }
+    ],
+    "ethnicity": "Srbin",
+    "borrowed": [
+      "birth_year",
+      "death_place",
+      "ethnicity"
+    ],
+    "birth_year": "1922",
+    "death_place": "Desno trebaljevo"
   },
   {
     "last_name": "Predrag",
@@ -35325,7 +35376,21 @@
     "pdf_y_end": 107.8,
     "pdf_file": "34-divizija.pdf",
     "soldier_id": "0097001028",
-    "pdf_x_end": 351.6
+    "pdf_x_end": 351.6,
+    "other_sources": [
+      {
+        "soldier_id": "9021049926",
+        "name": "Rožić (Franjo) Franjo",
+        "additional_info": "rođen 1926, Buševec (Velika Gorica). Hrvat, poginuo 1944. u NOBu, Zdenčina",
+        "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/Hrv.pdf#page=2379",
+        "source_page": 2379,
+        "ref_book": "zrtve-rata-1964-hrv"
+      }
+    ],
+    "ethnicity": "Hrvat",
+    "borrowed": [
+      "ethnicity"
+    ]
   },
   {
     "last_name": "Rožić",
@@ -37972,11 +38037,15 @@
     "soldier_id": "0097001115",
     "pdf_x_end": 346.5,
     "death_date": "04.1943",
-    "birth_year": "1912",
-    "borrowed": [
-      "birth_year"
-    ],
     "other_sources": [
+      {
+        "soldier_id": "9021053817",
+        "name": "Stanojević (Simo) Pero",
+        "additional_info": "rođen 1911, Cremušnica (Vrginmost). Srbin, poginuo 1943. u NOBu, Brlog",
+        "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/Hrv.pdf#page=2599",
+        "source_page": 2599,
+        "ref_book": "zrtve-rata-1964-hrv"
+      },
       {
         "soldier_id": "0060002061",
         "name": "Stanojević Sime Petar",
@@ -37990,7 +38059,18 @@
         "unit_detail": "1. brigada",
         "unit_file": "8-kordunaska-divizija-soldiers.json"
       }
-    ]
+    ],
+    "birth_year": "1912",
+    "borrowed": [
+      "birth_year",
+      "ethnicity"
+    ],
+    "ethnicity": "Srbin",
+    "variants": {
+      "born": [
+        "1911"
+      ]
+    }
   },
   {
     "last_name": "Stanojević",

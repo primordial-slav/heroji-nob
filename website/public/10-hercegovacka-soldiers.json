@@ -2472,7 +2472,17 @@
     "death_type": "poginuo",
     "death_date": "06.1943",
     "death_place": "Sutjeska",
-    "rank": "borac"
+    "rank": "borac",
+    "other_sources": [
+      {
+        "soldier_id": "9021045023",
+        "name": "Bašić (Nikola) Frano",
+        "additional_info": "rođen 1907, Klis (Split). Hrvat, poginuo 1943. u NOBu, Na sutjesci",
+        "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/Hrv.pdf#page=2190",
+        "source_page": 2190,
+        "ref_book": "zrtve-rata-1964-hrv"
+      }
+    ]
   },
   {
     "last_name": "Bašić",
@@ -5369,16 +5379,34 @@
         "pdf_x_end": 367.0,
         "pdf_y_end": 411.4,
         "ref_book": "niksicki-odred-pali-borci"
+      },
+      {
+        "soldier_id": "9023003755",
+        "name": "Bulajić (Pavle) Đoko",
+        "additional_info": "rođen 1927, Brestica (Nikšić). Crnogorac, poginuo 1943. u NOBu, Ivica-ljubinje",
+        "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/Crg.pdf#page=111",
+        "source_page": 111,
+        "ref_book": "zrtve-rata-1964-crg"
       }
     ],
-    "death_type": "poginuo",
+    "ethnicity": "Crnogorac",
     "borrowed": [
       "death_date",
       "death_place",
-      "death_type"
+      "death_type",
+      "ethnicity"
     ],
-    "death_date": "1944",
-    "death_place": "Ljubinje"
+    "death_type": "poginuo",
+    "death_date": "1943",
+    "death_place": "Ivica, Ljubinje",
+    "variants": {
+      "death": [
+        {
+          "date": "1944",
+          "place": "Ivica, Ljubinje"
+        }
+      ]
+    }
   },
   {
     "last_name": "Buljan",
@@ -13758,6 +13786,14 @@
     "party": "KPJ",
     "other_sources": [
       {
+        "soldier_id": "9021002042",
+        "name": "Jelinčić (Ivan) Franjo",
+        "additional_info": "rođen 1915, Postire (Brač). Hrvat, poginuo 1943. u NOBu, Bugojno",
+        "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/Hrv.pdf#page=76",
+        "source_page": 76,
+        "ref_book": "zrtve-rata-1964-hrv"
+      },
+      {
         "soldier_id": "0007002103",
         "name": "Jelinčić Ivana Frane",
         "additional_info": "1915. Postire, Brač. Hrvat, zemljoradnik. U NOV od početka 1943. Poginuo lipnja 1943. na Sutjesci.",
@@ -13769,7 +13805,15 @@
         "pdf_y_end": 216.6,
         "unit_file": "2-dalmatinska-soldiers.json"
       }
-    ]
+    ],
+    "variants": {
+      "death": [
+        {
+          "date": "1943",
+          "place": "Bugojno"
+        }
+      ]
+    }
   },
   {
     "last_name": "Jelčić",
@@ -21160,9 +21204,25 @@
         "pdf_y_end": 768.2,
         "pdf_x_left": 233.6,
         "ref_book": "imotska-krajina-pali-borci"
+      },
+      {
+        "soldier_id": "9021015910",
+        "name": "Matković (Pavle) Anto",
+        "additional_info": "rođen 1913, Grubine (Imotski). Hrvat, poginuo 1943. u NOBu, Kolašin",
+        "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/Hrv.pdf#page=770",
+        "source_page": 770,
+        "ref_book": "zrtve-rata-1964-hrv"
       }
     ],
-    "birth_date": "08.08.1914"
+    "birth_date": "08.08.1914",
+    "variants": {
+      "death": [
+        {
+          "date": "1943",
+          "place": "Kolašin"
+        }
+      ]
+    }
   },
   {
     "last_name": "Matrak",
@@ -25169,6 +25229,14 @@
         "ref_book": "zrtve-rata-1964-bih"
       },
       {
+        "soldier_id": "9094000097",
+        "name": "Obradović Tomin Sava",
+        "additional_info": "Borci iz Popova polja pali u NOR-u: Obradović sava, Tomin, rođen 1914. godine u Sedlarima, komandant bataljona. Poginuo na Pržinama, Stepen, Gacko, 15. maja 1944. godine.",
+        "source_url": "https://biblioteka.poreklo.rs/ResCarta/jsp/RcWebImageViewer.jsp?doc_id=a6066c5f-b991-4ae6-a91a-8680f563062a/00000001/00000001/00002554&pg_seq=429",
+        "source_page": 425,
+        "ref_book": "popovo-polje"
+      },
+      {
         "soldier_id": "0001008625",
         "name": "Obradović Tome Savo",
         "additional_info": "1914, Sedlari, Goražde, BiH, Srbin, zemljoradnik, u NOB od 1941, u brigadi od 1942, komandir čete, poginuo 1944, Pržine, Gacko",
@@ -26551,6 +26619,14 @@
         "source_url": "https://biblioteka.poreklo.rs/ResCarta/jsp/RcWebImageViewer.jsp?doc_id=a6202620-b210-4465-8bdc-5bcf4cbe8c24/00000001/00000001/00009701&pg_seq=192",
         "source_page": 169,
         "ref_book": "trebinjci-pali"
+      },
+      {
+        "soldier_id": "9022023998",
+        "name": "Pašajlić (Pero) Sava",
+        "additional_info": "rođen 1921, Gornji Lukavac (Nevesinje). Srbin, poginuo 1943. u NOBu, Kosmaš klobuk",
+        "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/BiH.pdf#page=1925",
+        "source_page": 1925,
+        "ref_book": "zrtve-rata-1964-bih"
       }
     ]
   },
@@ -31978,7 +32054,6 @@
     "fathers_name": "Đoka",
     "full_name": "Slijepčević Đoka Savo",
     "additional_info": "borac 1. bataljona, rođen u Samoboru, Gacko, zemljoradnik, Srbin, poginuo 1944.",
-    "birth_year": "",
     "pdf_page": 61,
     "pdf_y": 610.2,
     "pdf_x": 310.6,
@@ -31992,7 +32067,23 @@
     "death_type": "poginuo",
     "death_date": "1944",
     "rank": "borac",
-    "unit_detail": "1. bataljon"
+    "unit_detail": "1. bataljon",
+    "other_sources": [
+      {
+        "soldier_id": "9022016732",
+        "name": "Slijepčević (Đoko) Sava",
+        "additional_info": "rođen 1908, Samobor (Gacko). Srbin, poginuo 1944. u NOBu, Gacko",
+        "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/BiH.pdf#page=1428",
+        "source_page": 1428,
+        "ref_book": "zrtve-rata-1964-bih"
+      }
+    ],
+    "birth_year": "1908",
+    "borrowed": [
+      "birth_year",
+      "death_place"
+    ],
+    "death_place": "Gacko"
   },
   {
     "last_name": "Slijepčević-Popović",
@@ -43163,6 +43254,21 @@
         "additional_info": "rođen 1921, Grabovac (Omiš). Hrvat, poginuo 1943. u NOBu, Kod mostara",
         "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/Hrv.pdf#page=1323",
         "source_page": 1323
+      },
+      {
+        "soldier_id": "0148010031",
+        "name": "Čikeš Vice Ljubo",
+        "additional_info": "rođen 1918. u Grabovcu, Omiš, zemljoradnik, Hrvat, član KPJ od 1940. Partijsko-politički i terenski radnik. Aktivno i organizirano radio za NOP od početka ustanka do odlaska u NOV. Bio je prvi sekretar aktiva SKOJ-a u Grabovcu. Poginuo 1943. kod Nevesinja kao komandir 2. čete 4. bataljona 10. hercegovačke brigade.",
+        "pdf_file": "mosorski-odred-2.pdf",
+        "pdf_page": 16,
+        "pdf_x": 240.9,
+        "pdf_y": 404.8,
+        "pdf_x_end": 590.3,
+        "pdf_y_end": 447.1,
+        "pdf_x_left": 232.2,
+        "unit_detail": "2. četa, 4. bataljon",
+        "rank": "komandir čete",
+        "unit_file": "mosorski-odred-soldiers.json"
       }
     ],
     "former_ids": [
@@ -43170,7 +43276,12 @@
     ],
     "occupation": "zemljoradnik",
     "unit_detail": "2. četa, 4. bataljon",
-    "party": "KPJ 1940"
+    "party": "KPJ 1940",
+    "variants": {
+      "born": [
+        "1918"
+      ]
+    }
   },
   {
     "soldier_id": "0043900044",
@@ -43731,7 +43842,25 @@
     ],
     "death_type": "poginuo",
     "death_date": "24.04.1945",
-    "rank": "borac"
+    "rank": "borac",
+    "other_sources": [
+      {
+        "soldier_id": "9022003347",
+        "name": "Kapor (Lazo) Krsto",
+        "additional_info": "rođen 1925, Bileća. Srbin, umro 1945. u NOBu, Trebinje",
+        "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/BiH.pdf#page=219",
+        "source_page": 219,
+        "ref_book": "zrtve-rata-1964-bih"
+      }
+    ],
+    "birth_place": "Bileća",
+    "borrowed": [
+      "birth_place",
+      "death_place",
+      "ethnicity"
+    ],
+    "ethnicity": "Srbin",
+    "death_place": "Trebinje"
   },
   {
     "soldier_id": "0043900009",
@@ -44235,7 +44364,17 @@
     "death_type": "poginuo",
     "death_date": "06.05.1945",
     "rank": "borac",
-    "unit_detail": "2. bataljon"
+    "unit_detail": "2. bataljon",
+    "other_sources": [
+      {
+        "soldier_id": "9094000071",
+        "name": "Marić Vojislavov Milorad",
+        "additional_info": "Borci iz Popova polja pali u NOR-u: Marić Milorad, Vojislavov, rođen 1913. godine u Strujićima, borac. Poginuo :kod Brdce, Ilir-ska Bistrica, 6. maja 1945. godine.",
+        "source_url": "https://biblioteka.poreklo.rs/ResCarta/jsp/RcWebImageViewer.jsp?doc_id=a6066c5f-b991-4ae6-a91a-8680f563062a/00000001/00000001/00002554&pg_seq=428",
+        "source_page": 424,
+        "ref_book": "popovo-polje"
+      }
+    ]
   },
   {
     "soldier_id": "0043900091",
@@ -44357,6 +44496,14 @@
         "additional_info": "Borci iz Popova polja pali u NOR-u: Mičeta Čedo, Urošev, rođen 1927. godine u Čavšu, borac. Ranjen .kod Pazarića, Sarajevo. Umro 14. aprila 1945. godine.",
         "source_url": "https://biblioteka.poreklo.rs/ResCarta/jsp/RcWebImageViewer.jsp?doc_id=a6066c5f-b991-4ae6-a91a-8680f563062a/00000001/00000001/00002554&pg_seq=428",
         "source_page": 424
+      },
+      {
+        "soldier_id": "9022032990",
+        "name": "Mičeta (Uroš) Čedo",
+        "additional_info": "rođen 1927, Čavaš (Trebinje). Srbin, poginuo 1945. u NOBu, Tarčin.sarajevo",
+        "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/BiH.pdf#page=2631",
+        "source_page": 2631,
+        "ref_book": "zrtve-rata-1964-bih"
       }
     ],
     "former_ids": [
@@ -44366,7 +44513,13 @@
     "death_type": "umro",
     "death_date": "14.04.1945",
     "rank": "borac",
-    "unit_detail": "3. četa, 2. bataljon"
+    "unit_detail": "3. četa, 2. bataljon",
+    "ethnicity": "Srbin",
+    "borrowed": [
+      "death_place",
+      "ethnicity"
+    ],
+    "death_place": "Tarčin.sarajevo"
   },
   {
     "soldier_id": "0043900052",
@@ -45777,7 +45930,32 @@
     "death_date": "30.12.1944",
     "death_place": "Trebinje",
     "rank": "borac",
-    "unit_detail": "2. bataljon"
+    "unit_detail": "2. bataljon",
+    "other_sources": [
+      {
+        "soldier_id": "9022033086",
+        "name": "Spaić (Obren) Mato",
+        "additional_info": "rođen 1909, Grab (Trebinje). Srbin, umro 1945. u NOBu, Trebinje",
+        "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/BiH.pdf#page=2638",
+        "source_page": 2638,
+        "ref_book": "zrtve-rata-1964-bih"
+      }
+    ],
+    "ethnicity": "Srbin",
+    "borrowed": [
+      "ethnicity"
+    ],
+    "variants": {
+      "born": [
+        "1909"
+      ],
+      "death": [
+        {
+          "date": "1945",
+          "place": "Trebinje"
+        }
+      ]
+    }
   },
   {
     "soldier_id": "0043900006",

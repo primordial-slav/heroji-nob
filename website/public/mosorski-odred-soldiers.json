@@ -29,7 +29,6 @@
     "fathers_name": "Mate",
     "full_name": "Abram Mate Stjepan",
     "additional_info": "borac Mosorskog PO. Rođen 1, 7. 1915. Nova Sela, Omiš, zemljoradnik, Hrvat. U Mosorski PO došao 16. rujna 1944. godine. Poginuo 3. listopada 1944. kod Dobranja, Imotski, kao borac 2. čete 2. bataljona, Mosorskog PO.",
-    "birth_year": "",
     "pdf_page": 1,
     "pdf_y": 585.9,
     "pdf_x": 265.9,
@@ -44,7 +43,24 @@
     "death_date": "03.10.1944",
     "death_place": "Dobranje, Imotski",
     "rank": "borac",
-    "unit_detail": "2. četa, 2. bataljon"
+    "unit_detail": "2. četa, 2. bataljon",
+    "other_sources": [
+      {
+        "soldier_id": "9021026819",
+        "name": "Abram (Mate) Stipe",
+        "additional_info": "rođen 1915, Nova Sela (Omiš). Hrvat, poginuo 1944. u NOBu, Dobranje",
+        "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/Hrv.pdf#page=1327",
+        "source_page": 1327,
+        "ref_book": "zrtve-rata-1964-hrv"
+      }
+    ],
+    "birth_place": "Nova Sela, Omiš",
+    "borrowed": [
+      "birth_place",
+      "birth_year"
+    ],
+    "birth_year": "1915",
+    "birth_date": "01.07.1915"
   },
   {
     "last_name": "Abramović",
@@ -12515,9 +12531,22 @@
         "pdf_y": 551.6,
         "pdf_x_end": 312.1,
         "pdf_y_end": 559.6
+      },
+      {
+        "soldier_id": "9021026597",
+        "name": "Brajić (Ivan) Anto",
+        "additional_info": "rođen 1921, Gata (Omiš). Hrvat, poginuo 1943. u NOBu, Brela",
+        "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/Hrv.pdf#page=1321",
+        "source_page": 1321,
+        "ref_book": "zrtve-rata-1964-hrv"
       }
     ],
-    "party": "SKOJ"
+    "party": "SKOJ",
+    "variants": {
+      "born": [
+        "1921"
+      ]
+    }
   },
   {
     "last_name": "Brajić",
@@ -19398,7 +19427,6 @@
     "fathers_name": "Vicko",
     "full_name": "Dragičević Vicka Jure",
     "additional_info": "borac Mosorskog bataljona. Rođen u Supetru, Brac. U Mosorski bataljon stupio 6. siječnja 1943. Poginuo 10. siječnja 1943. kod Mravinca, Split, kao borac Mosorskog bataljona (Ljubićev).",
-    "birth_year": "",
     "pdf_page": 46,
     "pdf_y": 488.4,
     "pdf_x": 245.4,
@@ -19411,7 +19439,31 @@
     "death_type": "poginuo",
     "death_date": "10.01.1943",
     "death_place": "Mravince, Split",
-    "rank": "borac"
+    "rank": "borac",
+    "birth_year": "1921",
+    "other_sources": [
+      {
+        "soldier_id": "9021002245",
+        "name": "Dragičević (Vicko) Juraj",
+        "additional_info": "rođen 1921, Supetar (Brač). Hrvat, poginuo 1943. u NOBu, Lovreč",
+        "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/Hrv.pdf#page=81",
+        "source_page": 81,
+        "ref_book": "zrtve-rata-1964-hrv"
+      }
+    ],
+    "ethnicity": "Hrvat",
+    "borrowed": [
+      "birth_year",
+      "ethnicity"
+    ],
+    "variants": {
+      "death": [
+        {
+          "date": "1943",
+          "place": "Lovreč"
+        }
+      ]
+    }
   },
   {
     "last_name": "Dragičević",
@@ -19818,6 +19870,20 @@
     "death_date": "26.09.1943",
     "death_place": "kod Kučina",
     "rank": "borac",
+    "other_sources": [
+      {
+        "soldier_id": "9021045822",
+        "name": "Drnas (Božo) Jozo",
+        "additional_info": "rođen 1925, Split. Hrvat, poginuo 1943. u NOBu, Žrnovnice",
+        "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/Hrv.pdf#page=2209",
+        "source_page": 2209,
+        "ref_book": "zrtve-rata-1964-hrv"
+      }
+    ],
+    "ethnicity": "Hrvat",
+    "borrowed": [
+      "ethnicity"
+    ],
     "birth_date": "25.03.1925"
   },
   {
@@ -37669,6 +37735,14 @@
     "party": "SKOJ",
     "other_sources": [
       {
+        "soldier_id": "9021026680",
+        "name": "Klarić (Anto) Anto",
+        "additional_info": "rođen 1924, Jasenice (Omiš). Hrvat, poginuo 1943. u NOBu, Bare- sutjeska",
+        "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/Hrv.pdf#page=1324",
+        "source_page": 1324,
+        "ref_book": "zrtve-rata-1964-hrv"
+      },
+      {
         "soldier_id": "0007002376",
         "name": "Klarić Ante Ante",
         "additional_info": "1921. Krilo Jesenice, Omiš. Hrvat, zemljoradnik. U NOV od veljače 1943. Poginuo 7. 6. 1943. na Donjim Barama, Sutjeska.",
@@ -47435,6 +47509,20 @@
     "death_date": "21.02.1942",
     "rank": "borac",
     "party": "KPJ 1941",
+    "other_sources": [
+      {
+        "soldier_id": "9021026585",
+        "name": "Lozić (Roko) Anto",
+        "additional_info": "rođen 1915, Dugi Rat (Omiš). Hrvat, poginuo 1942. u NOBu, Jesenice",
+        "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/Hrv.pdf#page=1321",
+        "source_page": 1321,
+        "ref_book": "zrtve-rata-1964-hrv"
+      }
+    ],
+    "death_place": "Jesenice",
+    "borrowed": [
+      "death_place"
+    ],
     "birth_date": "17.02.1915"
   },
   {
@@ -56289,7 +56377,21 @@
     "death_type": "poginuo",
     "death_date": "1943",
     "rank": "borac",
-    "party": "KPJ"
+    "party": "KPJ",
+    "other_sources": [
+      {
+        "soldier_id": "9021046432",
+        "name": "Mihanović (Ante) Jozo",
+        "additional_info": "rođen 1906, Split. Hrvat, poginuo 1943. u NOBu, Crna gora",
+        "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/Hrv.pdf#page=2223",
+        "source_page": 2223,
+        "ref_book": "zrtve-rata-1964-hrv"
+      }
+    ],
+    "death_place": "Crna Gora",
+    "borrowed": [
+      "death_place"
+    ]
   },
   {
     "last_name": "Mihanović",
@@ -62844,6 +62946,14 @@
         "ref_book": "narodni-heroji-1982"
       },
       {
+        "soldier_id": "9001000765",
+        "name": "Opačić Stevana Stevan",
+        "additional_info": "Rođen 4-1 V-1923 u selu Golubiću, Knin. Šibenik. Hrvatska. Dak. Član KPJ verovatno od 1941. U NOB stupio 1941. Poginuo februara 1943 na Posušju. Za narodnog heroja proglašen 27-XI-1953.",
+        "source_url": "https://biblioteka.poreklo.rs/ResCarta/jsp/RcWebImageViewer.jsp?doc_id=6b106046-9636-495b-a1d2-ee797e7c60e3/00000001/00000001/00001279&pg_seq=598",
+        "source_page": 576,
+        "ref_book": "zbornik-heroja-1957"
+      },
+      {
         "soldier_id": "0145000282",
         "name": "Opačić Stevanov Stevan",
         "additional_info": "",
@@ -66190,7 +66300,17 @@
     "death_date": "1944",
     "rank": "borac",
     "death_place": "Mathausen",
-    "party": "SKOJ"
+    "party": "SKOJ",
+    "other_sources": [
+      {
+        "soldier_id": "9021046620",
+        "name": "Perasović (Petar) Ivo",
+        "additional_info": "rođen 1923, Split. Hrvat, ubijen od Nemaca 1944. kao zarobljenik prip. NOV i POJ, Nemački logor",
+        "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/Hrv.pdf#page=2228",
+        "source_page": 2228,
+        "ref_book": "zrtve-rata-1964-hrv"
+      }
+    ]
   },
   {
     "last_name": "Perasović",
@@ -72341,7 +72461,17 @@
     "death_date": "22.06.1942",
     "death_place": "Kozjak, Knin",
     "rank": "borac",
-    "party": "KPJ 1941"
+    "party": "KPJ 1941",
+    "other_sources": [
+      {
+        "soldier_id": "9021045093",
+        "name": "Pleština (Mijo) Mato",
+        "additional_info": "rođen 1909, Klis (Split). Hrvat, poginuo 1942. u NOBu, Moso. odred",
+        "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/Hrv.pdf#page=2191",
+        "source_page": 2191,
+        "ref_book": "zrtve-rata-1964-hrv"
+      }
+    ]
   },
   {
     "last_name": "Plosnić",
@@ -82697,7 +82827,17 @@
     "death_date": "18.03.1944",
     "death_place": "Podstrana, Split",
     "rank": "borac",
-    "party": "SKOJ"
+    "party": "SKOJ",
+    "other_sources": [
+      {
+        "soldier_id": "9021046907",
+        "name": "Slavodić (Slavomir) Anto",
+        "additional_info": "rođen 1924, Split. Hrvat, poginuo 1944. u NOBu, Podstrana",
+        "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/Hrv.pdf#page=2235",
+        "source_page": 2235,
+        "ref_book": "zrtve-rata-1964-hrv"
+      }
+    ]
   },
   {
     "last_name": "Slišković",
@@ -90351,6 +90491,16 @@
     "rank": "borac",
     "death_place": "Široki Brijeg, Mostar",
     "party": "SKOJ, KPJ",
+    "other_sources": [
+      {
+        "soldier_id": "9021047044",
+        "name": "Uvodić (Marin) Ivo",
+        "additional_info": "rođen 1920, Split. Hrvat, poginuo 1945. u NOBu, Široki brijeg",
+        "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/Hrv.pdf#page=2238",
+        "source_page": 2238,
+        "ref_book": "zrtve-rata-1964-hrv"
+      }
+    ],
     "birth_date": "11.02.1919"
   },
   {
@@ -91193,7 +91343,21 @@
     "death_type": "poginuo",
     "death_date": "1943",
     "rank": "borac",
-    "unit_detail": "2. četa, 3. bataljon"
+    "unit_detail": "2. četa, 3. bataljon",
+    "other_sources": [
+      {
+        "soldier_id": "9021047053",
+        "name": "Vickov (Pavle) Mato",
+        "additional_info": "rođen 1915, Split. Hrvat, poginuo 1943. u NOBu, Zelengora- c. g",
+        "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/Hrv.pdf#page=2238",
+        "source_page": 2238,
+        "ref_book": "zrtve-rata-1964-hrv"
+      }
+    ],
+    "death_place": "Zelengora, Crna Gora",
+    "borrowed": [
+      "death_place"
+    ]
   },
   {
     "last_name": "Vickov",
@@ -98233,7 +98397,6 @@
     "fathers_name": "Petar",
     "full_name": "Zuro Petra Jozo",
     "additional_info": "borac Mosorskog bataljona (Dänin). Rođen u Košutama, Sinj. U Mosorski bataljon došao lipnja 1943. iz Sinjskog bataljona. Poginuo 22. srpnja 1943. u borbi kod Lovreća, Imotski, kao borac 3. čete Mosorskog bataljona Cetinskog PO.",
-    "birth_year": "",
     "pdf_page": 208,
     "pdf_y": 370.7,
     "pdf_x": 246.8,
@@ -98247,7 +98410,23 @@
     "death_date": "22.07.1943",
     "death_place": "Lovreć, Imotski",
     "rank": "borac",
-    "unit_detail": "3. četa"
+    "unit_detail": "3. četa",
+    "other_sources": [
+      {
+        "soldier_id": "9021039301",
+        "name": "Žuro (Petar) Josip",
+        "additional_info": "rođen 1926, Košute (Sinj). Hrvat, poginuo 1943. u NOBu, Lovreć",
+        "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/Hrv.pdf#page=1857",
+        "source_page": 1857,
+        "ref_book": "zrtve-rata-1964-hrv"
+      }
+    ],
+    "ethnicity": "Hrvat",
+    "borrowed": [
+      "birth_year",
+      "ethnicity"
+    ],
+    "birth_year": "1926"
   },
   {
     "last_name": "Ćatipović",
@@ -101382,7 +101561,22 @@
     "death_date": "27.04.1944",
     "death_place": "Aržano, Imotski",
     "rank": "zamjenik komandira čete",
-    "unit_detail": "3. bataljon"
+    "unit_detail": "3. bataljon",
+    "other_sources": [
+      {
+        "soldier_id": "9021044631",
+        "name": "Čulin (Ivan) Stjepan",
+        "additional_info": "rođen 1918, Dugopolje (Split). Hrvat, poginuo 1944. u NOBu, Aržanovo-trilj",
+        "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/Hrv.pdf#page=2181",
+        "source_page": 2181,
+        "ref_book": "zrtve-rata-1964-hrv"
+      }
+    ],
+    "variants": {
+      "born": [
+        "1918"
+      ]
+    }
   },
   {
     "last_name": "Čulin",
@@ -104648,7 +104842,6 @@
     "fathers_name": "Mate",
     "full_name": "Škaro Mate Ante",
     "additional_info": "borac Mosorskog bataljona (Ljubićev). Rođen u Sutivanu, o. Brač. Došao 6. siječnja 1943. u Leteću mosorsku četu, a zatim i u Mosorski bataljon. Poginuo (podaci nepoznati).",
-    "birth_year": "",
     "pdf_page": 179,
     "pdf_y": 848.4,
     "pdf_x": 273.0,
@@ -104659,7 +104852,27 @@
     "pdf_x_left": 255.9,
     "birth_place": "Sutivan",
     "death_type": "poginuo",
-    "rank": "borac"
+    "rank": "borac",
+    "other_sources": [
+      {
+        "soldier_id": "9021002310",
+        "name": "Škaro (Mato) Anto",
+        "additional_info": "rođen 1920, Sutivan (Brač). Hrvat, poginuo 1943. u NOBu, Crna gora",
+        "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/Hrv.pdf#page=82",
+        "source_page": 82,
+        "ref_book": "zrtve-rata-1964-hrv"
+      }
+    ],
+    "ethnicity": "Hrvat",
+    "borrowed": [
+      "birth_year",
+      "death_date",
+      "death_place",
+      "ethnicity"
+    ],
+    "birth_year": "1920",
+    "death_date": "1943",
+    "death_place": "Crna Gora"
   },
   {
     "last_name": "Škarpa",
@@ -106508,8 +106721,35 @@
         "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/Hrv.pdf#page=1323",
         "source_page": 1323,
         "ref_book": "zrtve-rata-1964-hrv"
+      },
+      {
+        "soldier_id": "0043900012",
+        "name": "Čikeš Vicin Ljubo",
+        "additional_info": "Grabovac: rođen je 1921. godine u Grabovcu. Zemljoradnik. Hrvat. Bio je članom KP od 1940. godine. Aktivno je radio za NOP skupa s ostalim komunistima od samog početka 1941. godine. U NOV je stupio u lipnju 1942. godine. Poginuo je u Nevesinju 1943. godine na dužnosti komandira 2. čete 4. bataljona 10. hercegovačke brigade.",
+        "pdf_file": "imotska-krajina-pali-borci.pdf",
+        "pdf_page": 22,
+        "pdf_x": 413.6,
+        "pdf_y": 528.6,
+        "pdf_x_end": 579.0,
+        "pdf_y_end": 553.6,
+        "pdf_x_left": 223.8,
+        "unit_detail": "2. četa, 4. bataljon",
+        "unit_file": "10-hercegovacka-soldiers.json"
+      },
+      {
+        "soldier_id": "9021026637",
+        "name": "Čikeš (Vice) Ljubo",
+        "additional_info": "rođen 1921, Grabovac (Omiš). Hrvat, poginuo 1943. u NOBu, Kod mostara",
+        "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/Hrv.pdf#page=1323",
+        "source_page": 1323,
+        "unit_file": "10-hercegovacka-soldiers.json"
       }
-    ]
+    ],
+    "variants": {
+      "born": [
+        "1921"
+      ]
+    }
   },
   {
     "last_name": "Dadić",
@@ -111374,7 +111614,21 @@
     "death_date": "krajem septembra 1943",
     "death_place": "Mosor",
     "rank": "borac",
-    "party": "SKOJ"
+    "party": "SKOJ",
+    "other_sources": [
+      {
+        "soldier_id": "9021045772",
+        "name": "Danon (Nn) Jozef",
+        "additional_info": "rođen 1920, Split. Jevrej, poginuo od Nemaca 1943. u NOBu, Mosor",
+        "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/Hrv.pdf#page=2207",
+        "source_page": 2207,
+        "ref_book": "zrtve-rata-1964-hrv"
+      }
+    ],
+    "ethnicity": "Jevrej",
+    "borrowed": [
+      "ethnicity"
+    ]
   },
   {
     "soldier_id": "0148900005",

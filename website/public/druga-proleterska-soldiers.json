@@ -17600,6 +17600,14 @@
         "pdf_y_end": 444.2
       },
       {
+        "soldier_id": "9021018868",
+        "name": "Lipovina (Nn) Sava",
+        "additional_info": "rođen 1915, Orlić (Knin). Srbin, poginuo 1943. u NOBu, Danilovgrad",
+        "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/Hrv.pdf#page=902",
+        "source_page": 902,
+        "ref_book": "zrtve-rata-1964-hrv"
+      },
+      {
         "soldier_id": "0007002851",
         "name": "Lipo-Vina Nikole Savo",
         "additional_info": "Poginuo 13. 6. 1943. kod Miljevine.",
@@ -17616,7 +17624,15 @@
     "ethnicity": "Srbin",
     "occupation": "zemljoradnik",
     "rank": "borac",
-    "unit_detail": "3. bataljon"
+    "unit_detail": "3. bataljon",
+    "variants": {
+      "death": [
+        {
+          "date": "1943",
+          "place": "Danilovgrad"
+        }
+      ]
+    }
   },
   {
     "last_name": "Lisica",
@@ -33300,17 +33316,15 @@
     "pdf_x_end": 444.7,
     "pdf_y_end": 947.2,
     "soldier_id": "0039000742",
-    "birth_year": "1914",
-    "borrowed": [
-      "birth_place",
-      "birth_year",
-      "ethnicity",
-      "occupation"
-    ],
-    "birth_place": "Bilice, Šibenik",
-    "ethnicity": "Hrvat",
-    "occupation": "zemljoradnik",
     "other_sources": [
+      {
+        "soldier_id": "9021036060",
+        "name": "Slavica (Grga) Ive",
+        "additional_info": "rođen 1914, Bilice (Šibenik). Hrvat, poginuo 1943. u NOBu, Zelengora",
+        "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/Hrv.pdf#page=1784",
+        "source_page": 1784,
+        "ref_book": "zrtve-rata-1964-hrv"
+      },
       {
         "soldier_id": "0040001295",
         "name": "Slavica Grge Ivan",
@@ -33325,7 +33339,17 @@
         "rank": "borac",
         "unit_file": "4-proleterska-soldiers.json"
       }
-    ]
+    ],
+    "birth_year": "1914",
+    "borrowed": [
+      "birth_place",
+      "birth_year",
+      "ethnicity",
+      "occupation"
+    ],
+    "birth_place": "Bilice, Šibenik",
+    "ethnicity": "Hrvat",
+    "occupation": "zemljoradnik"
   },
   {
     "last_name": "Slavković",
@@ -35073,13 +35097,34 @@
         "pdf_y": 186.7,
         "pdf_x_end": 454.4,
         "pdf_y_end": 239.1
+      },
+      {
+        "soldier_id": "9064000472",
+        "name": "Stojanović Petra Stevan",
+        "additional_info": "Pali borci, Škare: Stojanović Petra Stevan, rođen 1919. u Skarama, poginuo 1943. na Sutjesci.",
+        "source_url": "https://biblioteka.poreklo.rs/ResCarta/jsp/RcWebImageViewer.jsp?doc_id=b6ed63f4-83a8-458b-80d7-1d3dff4a056f/00000001/00000001/00010246&pg_seq=426",
+        "source_page": 422,
+        "ref_book": "otocac-brinje"
+      },
+      {
+        "soldier_id": "9021028836",
+        "name": "Stojanović (Petar) Stevan",
+        "additional_info": "rođen 1921, Škare (Otočac). Srbin, poginuo 1943. u NOBu, Sutjeska",
+        "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/Hrv.pdf#page=1447",
+        "source_page": 1447,
+        "ref_book": "zrtve-rata-1964-hrv"
       }
     ],
     "birth_place": "Škare, Otočac",
     "ethnicity": "Srbin",
     "occupation": "zemljoradnik",
     "rank": "borac",
-    "unit_detail": "1. bataljon"
+    "unit_detail": "1. bataljon",
+    "variants": {
+      "born": [
+        "1921"
+      ]
+    }
   },
   {
     "last_name": "Stojković",
@@ -42122,8 +42167,24 @@
         "pdf_x_end": 397.9,
         "pdf_y_end": 449.4,
         "unit_file": "2-proleterska-divizija-soldiers.json"
+      },
+      {
+        "soldier_id": "0126900054",
+        "name": "Đokić Radojice Olga",
+        "additional_info": "rođena u Glumču, 7. jula 1920. godine, student medicine, član KPJ, borac Čačanskog NOP odreda, referent saniteta 2. bataljona 2. proleterske brigade, član hirurške ekipe 2. proleterske divizije; zarobili je četnici i streljali u blizini Foče, početkom 1944. godine.",
+        "pdf_file": "pozega-pali.pdf",
+        "pdf_page": 13,
+        "pdf_x": 50.7,
+        "pdf_y": 473.0,
+        "pdf_x_end": 355.5,
+        "pdf_y_end": 524.7,
+        "pdf_x_left": 24.0,
+        "unit_detail": "2. bataljon; 2. proleterska brigada",
+        "rank": "referent saniteta",
+        "unit_file": "cacanski-odred-soldiers.json"
       }
-    ]
+    ],
+    "birth_date": "07.07.1920"
   },
   {
     "last_name": "Đorđević",
@@ -46431,7 +46492,26 @@
     "death_type": "poginuo",
     "death_date": "22.05.1943",
     "rank": "borac",
-    "unit_detail": "4. bataljon"
+    "unit_detail": "4. bataljon",
+    "other_sources": [
+      {
+        "soldier_id": "9022021555",
+        "name": "Bikić (Pero) Sava",
+        "additional_info": "rođen 1914, Radanovci (Livno). Srbin, poginuo 1943. u NOBu, Sutjeska",
+        "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/BiH.pdf#page=1772",
+        "source_page": 1772,
+        "ref_book": "zrtve-rata-1964-bih"
+      }
+    ],
+    "death_place": "Sutjeska",
+    "borrowed": [
+      "death_place"
+    ],
+    "variants": {
+      "born": [
+        "1914"
+      ]
+    }
   },
   {
     "last_name": "Bilancivić",
@@ -46621,6 +46701,14 @@
     "unit_detail": "3. četa, 1. bataljon",
     "party": "SKOJ 1941, KPJ",
     "other_sources": [
+      {
+        "soldier_id": "9021037456",
+        "name": "Blaće (Stipo) Anto",
+        "additional_info": "rođen 1924, Šibenik. Hrvat, poginuo 1943. u NOBu, 5 ofanziva",
+        "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/Hrv.pdf#page=1816",
+        "source_page": 1816,
+        "ref_book": "zrtve-rata-1964-hrv"
+      },
       {
         "soldier_id": "0007000504",
         "name": "Blaće Stipe Ante",
@@ -52334,7 +52422,17 @@
     "death_date": "01.05.1945",
     "death_place": "Užice",
     "rank": "borac",
-    "unit_detail": "3. četa, 4. bataljon"
+    "unit_detail": "3. četa, 4. bataljon",
+    "other_sources": [
+      {
+        "soldier_id": "9025032588",
+        "name": "Jovanović (Ratomir) Ljubiša",
+        "additional_info": "rođen 1906, Titovo Užice. Srbin, umro 1945. u NOBu, T. užice",
+        "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/Srb.pdf#page=1228",
+        "source_page": 1228,
+        "ref_book": "zrtve-rata-1964-srb"
+      }
+    ]
   },
   {
     "last_name": "Jovanović",
@@ -68325,7 +68423,17 @@
     "death_type": "poginuo",
     "death_date": "06.1943",
     "death_place": "Zelengora",
-    "rank": "borac"
+    "rank": "borac",
+    "other_sources": [
+      {
+        "soldier_id": "9021036455",
+        "name": "Mandić (Krsto) Ivo",
+        "additional_info": "rođen 1920, Goriš (Šibenik). Hrvat, poginuo 1943. u NOBu, Sutjeska",
+        "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/Hrv.pdf#page=1792",
+        "source_page": 1792,
+        "ref_book": "zrtve-rata-1964-hrv"
+      }
+    ]
   },
   {
     "last_name": "Vidaković",
@@ -76227,7 +76335,23 @@
     "death_date": "09.09.1942",
     "death_place": "na planini Manjači u Bosanskoj Krajini",
     "rank": "zamenik političkog komesara",
-    "party": "KPJ"
+    "party": "KPJ",
+    "other_sources": [
+      {
+        "soldier_id": "0126000004",
+        "name": "Albahari Jasipa Jakov",
+        "additional_info": "službenik, rođen 1917. u Beogradu; član KPJ; borac Ljubićkog bataljona i zamenik političkog komeeara Četvrte ljubićke čete; borac Užičkog bataljona Druge proleterske brigade; pogršuo u borbi na planini Manjači u Bosanskoj Krajini 9. septembra 1942.",
+        "pdf_file": "cacanski-odred.pdf",
+        "pdf_page": 67,
+        "pdf_x": 64.1,
+        "pdf_y": 24.3,
+        "pdf_x_end": 396.9,
+        "pdf_y_end": 58.8,
+        "pdf_x_left": 38.5,
+        "rank": "borac",
+        "unit_file": "cacanski-odred-soldiers.json"
+      }
+    ]
   },
   {
     "soldier_id": "0039900188",
@@ -76953,7 +77077,6 @@
     "fathers_name": "Samuilo",
     "full_name": "Benvenisti Samuila Liza",
     "additional_info": "Jevreji Jugoslavije, učesnici NOR: Benvenisti Samuila Liza, domaćica iz Beograda, Stara oko 55 godina. U NOV je stupiia av gusta 1941. Na radu u partizanskoj bolnici T. Užicu, a od 1942. na radu u partizanskoj stočarskoj farmi na Vučevu (Crna Gora). Zatim je bila bolničarka u bolnici 2. prolet. brigade i u Centralnoj bolnici VŠ-a. Umrla 9. VI 1943. na Sutjesci, od pegavog tifusa u toku pete neprijateljske ofanzive. U NOV su poginuli i njen muž, dva sina i kćerka.",
-    "birth_year": "",
     "pdf_file": "jevreji-jugoslavije-ucesnici-nor.pdf",
     "pdf_page": 27,
     "pdf_x": 341.2,
@@ -76967,7 +77090,23 @@
     "birth_place": "Beograd",
     "death_type": "umro",
     "death_date": "09.06.1943",
-    "rank": "bolničarka"
+    "rank": "bolničarka",
+    "other_sources": [
+      {
+        "soldier_id": "9025006401",
+        "name": "Benvenisti (Samuilo) Liza",
+        "additional_info": "rođena 1907, Beograd-Zvezdara (Beograd Zvezdara). Jevrejka, poginula od Nemaca 1943. u NOBu, Nepoznato",
+        "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/Srb.pdf#page=263",
+        "source_page": 263,
+        "ref_book": "zrtve-rata-1964-srb"
+      }
+    ],
+    "ethnicity": "Jevrejka",
+    "borrowed": [
+      "birth_year",
+      "ethnicity"
+    ],
+    "birth_year": "1907"
   },
   {
     "soldier_id": "0039900195",
@@ -76977,7 +77116,6 @@
     "fathers_name": "",
     "full_name": "Benvenisti Mika",
     "additional_info": "Jevreji Jugoslavije, učesnici NOR: Benvenisti Mika, trgovac, rodom iz Beograda. Star oko 58 godina. U NOV je stupio avgusta 1941. Na radu u pozadini u užičkom srezu, a od 1942. upravnik stočarske partizanske farme na Vučevu (Crna Gora). Zatim je radio u intendanturi 2. prolet. brigade. Poginuo početkom juna 1943. na Sutjesci u toku pete neprijateljske ofanzive. U NOV su poginuli i njegova žena, dva sina i kćerka.",
-    "birth_year": "",
     "pdf_file": "jevreji-jugoslavije-ucesnici-nor.pdf",
     "pdf_page": 27,
     "pdf_x": 341.9,
@@ -76992,7 +77130,23 @@
     "death_type": "poginuo",
     "death_date": "početkom juna 1943",
     "death_place": "Sutjeska",
-    "unit_detail": "intendantura"
+    "unit_detail": "intendantura",
+    "other_sources": [
+      {
+        "soldier_id": "9025004755",
+        "name": "Benvenisti (Nn) Mika",
+        "additional_info": "rođen 1900, Beograd-Stari Grad (Beograd Stari Grad). ostalo, poginuo 1943. u NOBu, Sutjeska",
+        "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/Srb.pdf#page=159",
+        "source_page": 159,
+        "ref_book": "zrtve-rata-1964-srb"
+      }
+    ],
+    "ethnicity": "ostalo",
+    "borrowed": [
+      "birth_year",
+      "ethnicity"
+    ],
+    "birth_year": "1900"
   },
   {
     "soldier_id": "0039900175",
@@ -77376,7 +77530,21 @@
     "death_type": "poginuo",
     "death_date": "07.12.1944",
     "death_place": "Sremska Mitrovica",
-    "rank": "borac"
+    "rank": "borac",
+    "other_sources": [
+      {
+        "soldier_id": "9014003101",
+        "name": "Božović Milutin",
+        "additional_info": "Poginuli borci Druge proleterske narodnooslobodilačke udarne brigade: 24. Božović Milutin.",
+        "pdf_file": "sremski-front-poginuli.pdf",
+        "pdf_page": 24,
+        "pdf_x": 402.3,
+        "pdf_y": 379.0,
+        "pdf_x_end": 483.5,
+        "pdf_y_end": 388.5,
+        "ref_book": "sremski-front-poginuli"
+      }
+    ]
   },
   {
     "soldier_id": "0039900185",
@@ -79414,7 +79582,6 @@
     "fathers_name": "Miladinov",
     "full_name": "Janjić Miladinov Božidar",
     "additional_info": "Iz porodice Janjić, učestvovali u NOB-u: Božidar Miladinov, omladinac, borac Šeste crnogorske brigade od ljeta 1944. do novembra iste godine, kada je poginuo kod Danilovgrada. · Gojko Dragićev, omladinac, borac Dopunskog bataljona i Druge proleterske brigade od ljeta 1944. do kraja septembra iste godine, kada je poginuo kod Užičke Požege.",
-    "birth_year": "",
     "source_url": "https://biblioteka.poreklo.rs/ResCarta/jsp/RcWebImageViewer.jsp?doc_id=55e279d0-448d-4fab-84e8-84b9d0c27681/00000001/00000001/00009740&pg_seq=138",
     "source_page": 127,
     "former_ids": [
@@ -79424,7 +79591,25 @@
     "death_date": "ljeta 1944",
     "rank": "borac",
     "birth_place": "Grabovica, Šavnik",
-    "unit_detail": "šesta crnogorska brigada"
+    "unit_detail": "šesta crnogorska brigada",
+    "other_sources": [
+      {
+        "soldier_id": "9023005953",
+        "name": "Janjić (Miladin) Božidar",
+        "additional_info": "rođen 1927, Grabovica (Šavnik). Crnogorac, poginuo 1944. u NOBu, Danilovgrad",
+        "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/Crg.pdf#page=208",
+        "source_page": 208,
+        "ref_book": "zrtve-rata-1964-crg"
+      }
+    ],
+    "ethnicity": "Crnogorac",
+    "borrowed": [
+      "birth_year",
+      "death_place",
+      "ethnicity"
+    ],
+    "birth_year": "1927",
+    "death_place": "Danilovgrad"
   },
   {
     "soldier_id": "0039900082",
@@ -79826,7 +80011,26 @@
     "death_type": "poginuo",
     "death_date": "23.01.1945",
     "death_place": "Nova Babska",
-    "rank": "borac"
+    "rank": "borac",
+    "other_sources": [
+      {
+        "soldier_id": "9025011239",
+        "name": "Kapetanović (Mihajlo) Časlav",
+        "additional_info": "rođen 1926, Grabovica (Gornji Milanovac). Srbin, poginuo 1945. u NOBu, Novak",
+        "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/Srb.pdf#page=424",
+        "source_page": 424,
+        "ref_book": "zrtve-rata-1964-srb"
+      }
+    ],
+    "ethnicity": "Srbin",
+    "borrowed": [
+      "ethnicity"
+    ],
+    "variants": {
+      "born": [
+        "1926"
+      ]
+    }
   },
   {
     "soldier_id": "0039900017",
@@ -80029,7 +80233,6 @@
     "fathers_name": "Vasilila",
     "full_name": "Kovačević Vasilila Radoslav",
     "additional_info": "učenik gimnazile. ooćen 1924. u Ljubiću; član SKOJ-a; borac Ljubićkog bataljona i Čačan- \"kog bataljona Druge proleterske brigade; poginuo u bolbi protiv čepritztelja kod Dobrog Dola poc D\\tmitorom 7. juna 1942.",
-    "birth_year": "",
     "pdf_file": "cacanski-kraj-pali.pdf",
     "pdf_page": 97,
     "pdf_x": 49.9,
@@ -80044,7 +80247,31 @@
     "death_date": "07.06.1942",
     "rank": "borac",
     "birth_place": "Katrga",
-    "party": "SKOJ"
+    "party": "SKOJ",
+    "birth_year": "1924",
+    "borrowed": [
+      "birth_year",
+      "death_place",
+      "occupation"
+    ],
+    "occupation": "učenik gimnazije",
+    "death_place": "kod Dobrog Dola pod Durmitorom",
+    "other_sources": [
+      {
+        "soldier_id": "0126000396",
+        "name": "Kovačević Vasilija Radoslav",
+        "additional_info": "učenik gimnazije, rođen 1924. u Ljubiću; član SKOJ-a; borac Ljubićkog bataljona i Čačanskog bataljona Druge proleterske brigade; poginuo u borbi protiv neprijatelja kod Dobrog Dola pod Durmitorom 7. juna 1942.",
+        "pdf_file": "cacanski-odred.pdf",
+        "pdf_page": 20,
+        "pdf_x": 58.2,
+        "pdf_y": 32.8,
+        "pdf_x_end": 391.1,
+        "pdf_y_end": 67.8,
+        "pdf_x_left": 32.8,
+        "rank": "borac",
+        "unit_file": "cacanski-odred-soldiers.json"
+      }
+    ]
   },
   {
     "soldier_id": "0039900011",
@@ -80619,7 +80846,23 @@
     "occupation": "zemljoradnik",
     "death_type": "poginuo",
     "death_date": "10.1944",
-    "rank": "borac"
+    "rank": "borac",
+    "other_sources": [
+      {
+        "soldier_id": "9025011438",
+        "name": "Marković (Vlaja) Milun",
+        "additional_info": "rođen 1920, Semedraž (Gornji Milanovac). Srbin, poginuo 1944. u NOBu, Brčko",
+        "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/Srb.pdf#page=431",
+        "source_page": 431,
+        "ref_book": "zrtve-rata-1964-srb"
+      }
+    ],
+    "ethnicity": "Srbin",
+    "borrowed": [
+      "death_place",
+      "ethnicity"
+    ],
+    "death_place": "Brčko"
   },
   {
     "soldier_id": "0039900142",
@@ -80877,7 +81120,6 @@
     "fathers_name": "",
     "full_name": "Milić Adam",
     "additional_info": "rođen u selu Donjem Adrovcu kod Aleksinca, borac 4. bataljona 2. proleterske brigade, poginuo u borbi protiv Nemaca u Prijanovićima, 13. septembra 1944.",
-    "birth_year": "",
     "pdf_file": "pozega-pali.pdf",
     "pdf_page": 100,
     "pdf_x": 78.7,
@@ -80893,7 +81135,23 @@
     "death_date": "13.09.1944",
     "death_place": "Prijanovići",
     "rank": "borac",
-    "unit_detail": "4. bataljon"
+    "unit_detail": "4. bataljon",
+    "other_sources": [
+      {
+        "soldier_id": "9025000364",
+        "name": "Milić (Rajko) Adam",
+        "additional_info": "rođen 1920, Donji Adrovac (Aleksinac). Srbin, poginuo 1944. u NOBu, Užička Požega",
+        "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/Srb.pdf#page=10",
+        "source_page": 10,
+        "ref_book": "zrtve-rata-1964-srb"
+      }
+    ],
+    "ethnicity": "Srbin",
+    "borrowed": [
+      "birth_year",
+      "ethnicity"
+    ],
+    "birth_year": "1920"
   },
   {
     "soldier_id": "0039900090",
@@ -82042,7 +82300,43 @@
     "death_date": "11.1942",
     "death_place": "Livno",
     "rank": "borac",
-    "party": "SKOJ 1941"
+    "party": "SKOJ 1941",
+    "other_sources": [
+      {
+        "soldier_id": "0003000923",
+        "name": "Polovina Dane Nikola",
+        "additional_info": "rođen 1924. u s. Dobroselo - Donji Lapac. Borac 4. bataljona. Poginuo kod Livna i 943. godine",
+        "pdf_file": "druga-licka-spisak.pdf",
+        "pdf_page": 34,
+        "pdf_x": 118.7,
+        "pdf_y": 553.9,
+        "pdf_x_end": 477.4,
+        "pdf_y_end": 571.2,
+        "unit_detail": "4. bataljon",
+        "rank": "borac",
+        "unit_file": "druga-licka-soldiers.json"
+      },
+      {
+        "soldier_id": "0003021622",
+        "name": "Polovina Dane Nikola",
+        "additional_info": "rođen 1924. u s. Dobroselo - D. Lapac. U NOB-1941. Borac 1. bataljona. Poginuo kod Livna 1943. godine.",
+        "pdf_file": "druga-licka-sjecanja-poginuli.pdf",
+        "pdf_page": 84,
+        "pdf_x": 47.3,
+        "pdf_y": 410.8,
+        "pdf_x_end": 208.0,
+        "pdf_y_end": 449.5,
+        "unit_file": "druga-licka-soldiers.json"
+      }
+    ],
+    "variants": {
+      "death": [
+        {
+          "date": "1943",
+          "place": "Livno"
+        }
+      ]
+    }
   },
   {
     "soldier_id": "0039900091",
@@ -82768,7 +83062,29 @@
     "occupation": "zemljoradnik",
     "death_type": "umro",
     "death_date": "1944",
-    "birth_place": "Jaruga, Bosansko Grahovo"
+    "birth_place": "Jaruga, Bosansko Grahovo",
+    "other_sources": [
+      {
+        "soldier_id": "9022011837",
+        "name": "Šormaz (Rade) Dušan",
+        "additional_info": "rođen 1913, Pržine (Bosansko Grahovo). Srbin, poginuo od ustaša 1943. u NOBu, Jablanica",
+        "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/BiH.pdf#page=1047",
+        "source_page": 1047,
+        "ref_book": "zrtve-rata-1964-bih"
+      }
+    ],
+    "ethnicity": "Srbin",
+    "borrowed": [
+      "ethnicity"
+    ],
+    "variants": {
+      "death": [
+        {
+          "date": "1943",
+          "place": "Jablanica"
+        }
+      ]
+    }
   },
   {
     "soldier_id": "0039900047",
@@ -82865,7 +83181,6 @@
     "fathers_name": "",
     "full_name": "Stamenković Dragoljub",
     "additional_info": "iz Beograda, borac 2. bataljona 2. proleterske brigade, poginuo u borbi kod Požege, 13. septembra 1944.",
-    "birth_year": "",
     "pdf_file": "pozega-pali.pdf",
     "pdf_page": 97,
     "pdf_x": 52.1,
@@ -82881,7 +83196,23 @@
     "death_date": "13.09.1944",
     "death_place": "Požega",
     "rank": "borac",
-    "unit_detail": "2. bataljon"
+    "unit_detail": "2. bataljon",
+    "other_sources": [
+      {
+        "soldier_id": "9025004376",
+        "name": "Stamenković (Krsta) Dragoljub",
+        "additional_info": "rođen 1916, Beograd-Palilula i Karabu (Beograd Palilula). Srbin, poginuo 1944. u NOBu, Užička Požega",
+        "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/Srb.pdf#page=135",
+        "source_page": 135,
+        "ref_book": "zrtve-rata-1964-srb"
+      }
+    ],
+    "ethnicity": "Srbin",
+    "borrowed": [
+      "birth_year",
+      "ethnicity"
+    ],
+    "birth_year": "1916"
   },
   {
     "soldier_id": "0039900156",
@@ -83387,7 +83718,23 @@
     "occupation": "zemljoradnik",
     "death_type": "poginuo",
     "death_date": "05.04.1945",
-    "rank": "borac"
+    "rank": "borac",
+    "other_sources": [
+      {
+        "soldier_id": "9025011443",
+        "name": "Tanasković (Mile) Milenko",
+        "additional_info": "rođen 1926, Semedraž (Gornji Milanovac). Srbin, poginuo 1945. u NOBu, Brčko",
+        "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/Srb.pdf#page=431",
+        "source_page": 431,
+        "ref_book": "zrtve-rata-1964-srb"
+      }
+    ],
+    "ethnicity": "Srbin",
+    "borrowed": [
+      "death_place",
+      "ethnicity"
+    ],
+    "death_place": "Brčko"
   },
   {
     "soldier_id": "0039900086",
@@ -83506,7 +83853,32 @@
     "death_type": "umro",
     "death_date": "18.11.1944",
     "death_place": "Zemun",
-    "rank": "borac"
+    "rank": "borac",
+    "other_sources": [
+      {
+        "soldier_id": "9025011297",
+        "name": "Todorović (Milisav) Ratko",
+        "additional_info": "rođen 1918, Ljevaja (Gornji Milanovac). Srbin, poginuo 1944. u NOBu, Lađarak",
+        "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/Srb.pdf#page=427",
+        "source_page": 427,
+        "ref_book": "zrtve-rata-1964-srb"
+      }
+    ],
+    "ethnicity": "Srbin",
+    "borrowed": [
+      "ethnicity"
+    ],
+    "variants": {
+      "born": [
+        "1918"
+      ],
+      "death": [
+        {
+          "date": "1944",
+          "place": "Lađarak"
+        }
+      ]
+    }
   },
   {
     "soldier_id": "0039900087",
@@ -83925,7 +84297,27 @@
     "death_type": "poginuo",
     "death_date": "03.07.1942",
     "death_place": "na Okretaljci (Bjelašnica)",
-    "rank": "borac"
+    "rank": "borac",
+    "occupation": "radnik",
+    "borrowed": [
+      "occupation"
+    ],
+    "other_sources": [
+      {
+        "soldier_id": "0026001119",
+        "name": "Vidić-Drndarević Obrena Milomir",
+        "additional_info": "borac 2. požeške čete, radnik, rođen 1922. u Rupeljevu, kod Požege, poginuo kao borac 1. bataljona 2. proleterske brigade u borbi protiv ustaša na Okretaljci, na planini Bjelašnici, kod Sarajeva, 3. jula 1942.",
+        "pdf_file": "uzicki-odred.pdf",
+        "pdf_page": 9,
+        "pdf_x": 115.5,
+        "pdf_y": 374.8,
+        "pdf_x_end": 470.6,
+        "pdf_y_end": 412.8,
+        "unit_detail": "1. bataljon",
+        "rank": "borac",
+        "unit_file": "uzicki-odred-soldiers.json"
+      }
+    ]
   },
   {
     "soldier_id": "0039900230",

@@ -16354,14 +16354,25 @@
         "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/Srb.pdf#page=1033",
         "source_page": 1033,
         "ref_book": "zrtve-rata-1964-srb"
+      },
+      {
+        "soldier_id": "0011900086",
+        "name": "Vulović Sretena Zdravko",
+        "additional_info": "Učesnici narodnooslobodilačkog pokreta iz Mileševskog sreza poginuli u toku Drugog svetskog rata, Ivanje: Vulović Sretena Zdravko, zemljoradnik, rođen 1920. godine u Sopotnici. Stupio septembra 1943. godine u Četvrtu krajišku brigadu. Poginuo 20. novembra 1944. godine kod Pribojske Banje u borbi protiv četnika.",
+        "source_url": "https://biblioteka.poreklo.rs/ResCarta/jsp/RcWebImageViewer.jsp?doc_id=16413af8-faa0-473d-b37a-f6c31262ee55/00000001/00000001/00007006&pg_seq=159",
+        "source_page": 168,
+        "unit_file": "4-krajiska-soldiers.json"
       }
     ],
-    "ethnicity": "Srbin",
+    "occupation": "zemljoradnik",
     "borrowed": [
-      "ethnicity"
+      "ethnicity",
+      "occupation"
     ],
+    "ethnicity": "Srbin",
     "variants": {
       "born": [
+        "1920",
         "1922"
       ]
     }
@@ -19696,6 +19707,14 @@
         "pdf_y": 235.1,
         "pdf_x_end": 500.1,
         "pdf_y_end": 245.7
+      },
+      {
+        "soldier_id": "9023004947",
+        "name": "Đaković (Mileta) Vladimir",
+        "additional_info": "rođen 1913, Bujaci (Pljevlja). Crnogorac, poginuo 1944. u NOBu, Zlatibor",
+        "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/Crg.pdf#page=149",
+        "source_page": 149,
+        "ref_book": "zrtve-rata-1964-crg"
       }
     ],
     "former_ids": [
@@ -19703,7 +19722,16 @@
     ],
     "occupation": "zemljoradnik",
     "rank": "borac",
-    "unit_detail": "4. bataljon"
+    "unit_detail": "4. bataljon",
+    "ethnicity": "Crnogorac",
+    "borrowed": [
+      "ethnicity"
+    ],
+    "variants": {
+      "born": [
+        "1913"
+      ]
+    }
   },
   {
     "soldier_id": "0098900018",
@@ -20127,6 +20155,20 @@
         "pdf_y": 618.8,
         "pdf_x_end": 461.2,
         "pdf_y_end": 629.0
+      },
+      {
+        "soldier_id": "0005010278",
+        "name": "Gačević Rista Radomir",
+        "additional_info": "borac 4. bat., 1922, Ptrlica, Pljevlja, zemljoradnik, član SKOJ-a. Borac 3. brigade od 25. decembra Poginuo u borbi protiv Nijemaca, 11. marta 1945, Bemanovići, Pale, sahranjen u Carevim Vodama.",
+        "pdf_file": "treca-proleterska-poginuli-knj3.pdf",
+        "pdf_page": 93,
+        "pdf_x": 45.8,
+        "pdf_y": 375.1,
+        "pdf_x_end": 327.5,
+        "pdf_y_end": 410.5,
+        "unit_detail": "4. bataljon",
+        "rank": "borac",
+        "unit_file": "treca-proleterska-soldiers.json"
       }
     ],
     "former_ids": [
@@ -20134,7 +20176,12 @@
     ],
     "occupation": "zemljoradnik",
     "rank": "borac",
-    "party": "SKOJ"
+    "party": "SKOJ",
+    "variants": {
+      "born": [
+        "1922"
+      ]
+    }
   },
   {
     "soldier_id": "0098900015",
@@ -21907,7 +21954,23 @@
     "occupation": "zemljoradnik",
     "death_type": "poginuo",
     "death_date": "1945",
-    "rank": "borac"
+    "rank": "borac",
+    "other_sources": [
+      {
+        "soldier_id": "9023000772",
+        "name": "Sijarić (Salih) Avdulah",
+        "additional_info": "rođen 1912, Šipavica (Bijelo Polje). Crnogorac, poginuo 1945. u NOBu, Stikolina,foča",
+        "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/Crg.pdf#page=28",
+        "source_page": 28,
+        "ref_book": "zrtve-rata-1964-crg"
+      }
+    ],
+    "ethnicity": "Crnogorac",
+    "borrowed": [
+      "death_place",
+      "ethnicity"
+    ],
+    "death_place": "Stikolina, Foča"
   },
   {
     "soldier_id": "0098900103",

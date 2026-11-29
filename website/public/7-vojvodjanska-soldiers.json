@@ -893,7 +893,30 @@
     "birth_place": "Torjanci",
     "rank": "borac",
     "unit_detail": "3. bataljon",
-    "pdf_x_end": 365.4
+    "pdf_x_end": 365.4,
+    "other_sources": [
+      {
+        "soldier_id": "9021000176",
+        "name": "Antolović (Justin) Jozo",
+        "additional_info": "rođen 1923, Torjanci (Beli Manastir). Hrvat, poginuo 1945. u NOBu, Nepoznato",
+        "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/Hrv.pdf#page=8",
+        "source_page": 8,
+        "ref_book": "zrtve-rata-1964-hrv"
+      }
+    ],
+    "ethnicity": "Hrvat",
+    "borrowed": [
+      "death_date",
+      "death_type",
+      "ethnicity"
+    ],
+    "death_type": "poginuo",
+    "death_date": "1945",
+    "variants": {
+      "born": [
+        "1923"
+      ]
+    }
   },
   {
     "last_name": "Antonijević",
@@ -5679,6 +5702,14 @@
     "death_place": "u s. Novi Kaćanci",
     "other_sources": [
       {
+        "soldier_id": "9021028179",
+        "name": "Bižić (Mile) Stevo",
+        "additional_info": "rođen 1927, Silaš (Osijek). Srbin, ubijen 1945. u NOBu, Pod.slatina",
+        "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/Hrv.pdf#page=1419",
+        "source_page": 1419,
+        "ref_book": "zrtve-rata-1964-hrv"
+      },
+      {
         "soldier_id": "0111010138",
         "name": "Bižić Stevan",
         "additional_info": "1927, Silaš, Vukovar, borac — izviđač, poginuo 16. 4. 1945. u s. Novi Kaćanci.",
@@ -5692,6 +5723,10 @@
         "rank": "izviđač",
         "unit_file": "51-divizija-soldiers.json"
       }
+    ],
+    "ethnicity": "Srbin",
+    "borrowed": [
+      "ethnicity"
     ]
   },
   {
@@ -44885,6 +44920,14 @@
         "ref_book": "zrtve-rata-1964-srb"
       },
       {
+        "soldier_id": "9021000110",
+        "name": "Nikolić (Mileva) Stevo",
+        "additional_info": "rođen 1919, Duboševica (Beli Manastir). Srbin, poginuo 1945. u NOBu, Adolfovac",
+        "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/Hrv.pdf#page=4",
+        "source_page": 4,
+        "ref_book": "zrtve-rata-1964-hrv"
+      },
+      {
         "soldier_id": "0111010977",
         "name": "Nikolić Stevan",
         "additional_info": "1919, Duboševci, Batina, borac, poginuo 19. 4. 1945. u s. Brezovljani.",
@@ -61442,6 +61485,14 @@
     "unit_detail": "2. četa, 2. bataljon",
     "other_sources": [
       {
+        "soldier_id": "9021000066",
+        "name": "Stojaković (Damjan) Stevo",
+        "additional_info": "rođen 1923, Bolman (Beli Manastir). Srbin, poginuo 1945. u NOBu, Bolman",
+        "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/Hrv.pdf#page=3",
+        "source_page": 3,
+        "ref_book": "zrtve-rata-1964-hrv"
+      },
+      {
         "soldier_id": "0111011304",
         "name": "Stojaković Stevan",
         "additional_info": "1923, Bolman, Darda, desetar, poginuo 10. 3. 1945. u s. N. Bolman.",
@@ -61455,6 +61506,10 @@
         "rank": "desetar",
         "unit_file": "51-divizija-soldiers.json"
       }
+    ],
+    "ethnicity": "Srbin",
+    "borrowed": [
+      "ethnicity"
     ]
   },
   {

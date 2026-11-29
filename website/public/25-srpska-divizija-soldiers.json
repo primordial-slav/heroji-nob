@@ -23973,7 +23973,6 @@
     "fathers_name": "",
     "full_name": "Stanisavljević Sava",
     "additional_info": "politički delegat voda u 1. četi 3. bataljona 19. srpske brigade, poginuo 19. januara 1945. god. na Gradini kod Vlasenice u borbi protiv Nemaca.",
-    "birth_year": "",
     "pdf_page": 37,
     "pdf_y": 232.4,
     "pdf_x": 107.9,
@@ -23989,6 +23988,14 @@
     "unit_detail": "1. četa, 3. bataljon, 19. srpska brigada",
     "other_sources": [
       {
+        "soldier_id": "9021031874",
+        "name": "Stanisavljević (Dane) Savo",
+        "additional_info": "rođen 1925, Aleksandrovac Mikleuški (Podravska Slatina). Srbin, poginuo 1945. u NOBu, Vlasenica",
+        "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/Hrv.pdf#page=1625",
+        "source_page": 1625,
+        "ref_book": "zrtve-rata-1964-hrv"
+      },
+      {
         "soldier_id": "0073002705",
         "name": "Stanisavljević Sava",
         "additional_info": "politički delegat voda u 1. četi 3. bataljona, poginuo 19. januara 1945. na Gradini kod Vlasenice u borbi protiv Nemaca.",
@@ -24002,7 +24009,15 @@
         "rank": "politički delegat voda",
         "unit_file": "19-srpska-soldiers.json"
       }
-    ]
+    ],
+    "birth_place": "Aleksandrovac Mikleuški, Podravska Slatina",
+    "borrowed": [
+      "birth_place",
+      "birth_year",
+      "ethnicity"
+    ],
+    "ethnicity": "Srbin",
+    "birth_year": "1925"
   },
   {
     "last_name": "Stanić",
@@ -31388,10 +31403,10 @@
   {
     "soldier_id": "0019900059",
     "last_name": "Altaras",
-    "middle_name": "",
+    "middle_name": "Leona",
     "first_name": "Silvio",
-    "fathers_name": "",
-    "full_name": "Altaras Silvio",
+    "fathers_name": "Leon",
+    "full_name": "Altaras Leona Silvio",
     "additional_info": "Spisak poginulih lekara (Sanitetska služba u NOR-u, knj. IV): 2. ALTARAS SILVIO, iz Splita, rođen 1913. U NOVJ septembra 1943. Šef Sanitetskog odseka 25. divizije. Poginuo krajem maja 1945.",
     "birth_year": "1913",
     "source_url": "https://znaci.org/00001/199_15.htm",
@@ -31400,7 +31415,26 @@
     ],
     "birth_place": "Split",
     "death_type": "poginuo",
-    "death_date": "krajem maja 1945"
+    "death_date": "krajem maja 1945",
+    "occupation": "lekar",
+    "borrowed": [
+      "occupation"
+    ],
+    "other_sources": [
+      {
+        "soldier_id": "0050900001",
+        "name": "Altaras Leona Silvio",
+        "additional_info": "Jevreji Jugoslavije, učesnici NOR: Altaras Leona dr Silvio, lekar iz Splita, rođen 1913. Medicinski fakultet završio 1940. u Zagrebu, gde se uključio u napredni pokret. Od početka ustanka učesnik u NOP. Organizovao je u Splitu zdravstvenu službu za jevrejske izbeglice, kao i za porodice partizana. Bio je član »Pododbora zdravstvenih radnika« u Splitu, koji je prikupljao sanitetski materijal za NOV i delovao na mobilizaciju zdravstvenih radnika iz Splita u NOR. U NOV je stupio septembra 1943. i bio je na sledećim dužnostima: upravnik pokretne ambulante XXVI dalmatinske divizije; šef hirurške ekipe VI operativne zone; referent saniteta 12. dalmatinske brigade; šef sanitetskog odseka XXV divizije XIII korpusa. Krajem maja 1945. prilikom obilaska jedinica ubijen iz zasede. U vreme oogibije imao je čin majora.",
+        "pdf_file": "jevreji-jugoslavije-ucesnici-nor.pdf",
+        "pdf_page": 15,
+        "pdf_x": 341.3,
+        "pdf_y": 418.9,
+        "pdf_x_end": 509.8,
+        "pdf_y_end": 686.7,
+        "rank": "referent saniteta",
+        "unit_file": "12-dalmatinska-soldiers.json"
+      }
+    ]
   },
   {
     "soldier_id": "0019900010",

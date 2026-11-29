@@ -7788,21 +7788,15 @@
     "pdf_file": "9-srpska.pdf",
     "soldier_id": "0165000451",
     "pdf_x_end": 384.1,
-    "birth_year": "1920",
-    "borrowed": [
-      "birth_place",
-      "birth_year",
-      "death_date",
-      "death_type",
-      "occupation",
-      "party"
-    ],
-    "birth_place": "Grlić, Danilovgrad",
-    "occupation": "svršeni maturant",
-    "death_type": "poginuo",
-    "death_date": "05.1944",
-    "party": "SKOJ 1940, KPJ 1941",
     "other_sources": [
+      {
+        "soldier_id": "9001000271",
+        "name": "Đurović Spasoja Vasilije (Žarki)",
+        "additional_info": "Rođen 1921 u Danilovgradu. Crna Gora. Student. Član KPJ od 1941. U NOB stupio 1941. Poginuo 19-V-1944 u Ćurlinima. blizu Niša. Za narodnog heroja proglašen 6-VII-1953.",
+        "source_url": "https://biblioteka.poreklo.rs/ResCarta/jsp/RcWebImageViewer.jsp?doc_id=6b106046-9636-495b-a1d2-ee797e7c60e3/00000001/00000001/00001279&pg_seq=227",
+        "source_page": 205,
+        "ref_book": "zbornik-heroja-1957"
+      },
       {
         "soldier_id": "0093000294",
         "name": "Đurović Vasilije",
@@ -7841,6 +7835,20 @@
         "unit_file": "toplicki-odred-soldiers.json"
       }
     ],
+    "birth_year": "1920",
+    "borrowed": [
+      "birth_place",
+      "birth_year",
+      "death_date",
+      "death_type",
+      "occupation",
+      "party"
+    ],
+    "birth_place": "Grlić, Danilovgrad",
+    "occupation": "svršeni maturant",
+    "death_type": "poginuo",
+    "death_date": "05.1944",
+    "party": "SKOJ 1940, KPJ 1941",
     "variants": {
       "death": [
         {
@@ -9743,7 +9751,32 @@
     "death_type": "umro",
     "death_date": "15.05.1945",
     "death_place": "Kovin",
-    "rank": "borac"
+    "rank": "borac",
+    "other_sources": [
+      {
+        "soldier_id": "9025009110",
+        "name": "Marković (Aleksa) Milun",
+        "additional_info": "rođen 1922, Milićevci (Čačak). Srbin, umro 1944. u NOBu, Kovin",
+        "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/Srb.pdf#page=366",
+        "source_page": 366,
+        "ref_book": "zrtve-rata-1964-srb"
+      }
+    ],
+    "ethnicity": "Srbin",
+    "borrowed": [
+      "ethnicity"
+    ],
+    "variants": {
+      "born": [
+        "1922"
+      ],
+      "death": [
+        {
+          "date": "1944",
+          "place": "Kovin"
+        }
+      ]
+    }
   },
   {
     "soldier_id": "0165900081",
@@ -10787,6 +10820,14 @@
         "additional_info": "rođen 1909, Jelašnica (Minićevo). Srbin, poginuo 1944. u NOBu, Selo gusinac",
         "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/Srb.pdf#page=802",
         "source_page": 802
+      },
+      {
+        "soldier_id": "9038000828",
+        "name": "Nikolić Ljubomira Žarko",
+        "additional_info": "Jelašnica: rođen 1909. u Potrkanju, zemljoradnik. Ranjen u noći 7/8 . aprila 1944. godine, kao pripadnik 3. bataljona 6. J južnomoravske partizanske brigade, u sukobu sa Bugarima i četnicima DM, kod Jesenice}. južno od Leskovca. i ostavljen zatrpan granjem, ali su ga Butari pronašli i „potukli.",
+        "source_url": "https://biblioteka.poreklo.rs/ResCarta/jsp/RcWebImageViewer.jsp?doc_id=a6202620-b210-4465-8bdc-5bcf4cbe8c24/00000001/00000001/00002204&pg_seq=186",
+        "source_page": 183,
+        "ref_book": "knjazevac-pomenik"
       }
     ],
     "former_ids": [
@@ -12151,7 +12192,21 @@
     "occupation": "zemljoradnik",
     "death_type": "poginuo",
     "death_date": "01.1945",
-    "death_place": "kod Brčkog? Bosna"
+    "death_place": "kod Brčkog? Bosna",
+    "other_sources": [
+      {
+        "soldier_id": "9025013150",
+        "name": "Vučković (Ante) Vitomir",
+        "additional_info": "rođen 1924, Skrobnica (Knjaževac). Srbin, poginuo 1945. u NOBu, Sandžić-brčko",
+        "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/Srb.pdf#page=485",
+        "source_page": 485,
+        "ref_book": "zrtve-rata-1964-srb"
+      }
+    ],
+    "ethnicity": "Srbin",
+    "borrowed": [
+      "ethnicity"
+    ]
   },
   {
     "soldier_id": "0165900085",

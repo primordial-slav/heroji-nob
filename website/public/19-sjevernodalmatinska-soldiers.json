@@ -186,7 +186,6 @@
     "fathers_name": "Ante",
     "full_name": "Alavanja Ante Sava",
     "additional_info": "iz Donjeg Karina, u borbi kod Plitvičkog Leskovca, 30. III 1945.",
-    "birth_year": "",
     "death_type": "poginuo",
     "death_date": "30.03.1945",
     "pdf_page": 3,
@@ -197,7 +196,23 @@
     "death_place": "Plitvički Leskovac",
     "soldier_id": "0079000008",
     "birth_place": "Donjeg Karina",
-    "pdf_x_end": 281.5
+    "pdf_x_end": 281.5,
+    "other_sources": [
+      {
+        "soldier_id": "9021000390",
+        "name": "Alavanja (Ante) Savo",
+        "additional_info": "rođen 1912, Donji Karin (Benkovac). Srbin, poginuo 1945. u NOBu, Babin Potok lik",
+        "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/Hrv.pdf#page=13",
+        "source_page": 13,
+        "ref_book": "zrtve-rata-1964-hrv"
+      }
+    ],
+    "ethnicity": "Srbin",
+    "borrowed": [
+      "birth_year",
+      "ethnicity"
+    ],
+    "birth_year": "1912"
   },
   {
     "last_name": "Alavanja",
@@ -4195,6 +4210,27 @@
         "unit_file": "soldiers.json"
       },
       {
+        "soldier_id": "0079900173",
+        "name": "Bursać Petra Dušan",
+        "additional_info": "Lička Kaldrma — Zavlaka, općina Srb: 1914, seljak, Srbin. Stupio u NOB 27. 7. 1941, od maja do juna 1942. komandant mjesta Srb, kasnije komandant 3. bat. 3. LPO, pa operativni oficir 19. div. Poginuo kao načelnik štaba 19. div. na Trsatu kod Rijeke 29. 4. 1945.",
+        "pdf_file": "hak-14-donji-lapac.pdf",
+        "pdf_page": 46,
+        "pdf_x": 413.5,
+        "pdf_y": 718.4,
+        "pdf_x_end": 582.9,
+        "pdf_y_end": 777.0,
+        "rank": "načelnik štaba",
+        "unit_file": "19-sjevernodalmatinska-soldiers.json"
+      },
+      {
+        "soldier_id": "9021007172",
+        "name": "Bursać (Petar) Dušan",
+        "additional_info": "rođen 1914, Kaldrma (Donji Lapac). Srbin, poginuo 1945. u NOBu, Sušak",
+        "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/Hrv.pdf#page=315",
+        "source_page": 315,
+        "unit_file": "19-sjevernodalmatinska-soldiers.json"
+      },
+      {
         "soldier_id": "0103010015",
         "name": "Bursać Perice Dušan",
         "additional_info": "Spisak komandnog kadra 6. dalmatinske udarne brigade: Štab brigade, komandanti; Štab brigade, zamenici komandanta",
@@ -4226,8 +4262,27 @@
     "rank": "komandant brigade",
     "birth_year": "1921",
     "borrowed": [
-      "birth_year"
-    ]
+      "birth_year",
+      "ethnicity",
+      "occupation"
+    ],
+    "ethnicity": "Srbin",
+    "occupation": "seljak",
+    "variants": {
+      "born": [
+        "1914"
+      ],
+      "death": [
+        {
+          "date": "29.04.1945",
+          "place": "Rijeka"
+        },
+        {
+          "date": "1945",
+          "place": "Sušak"
+        }
+      ]
+    }
   },
   {
     "last_name": "Bursać",
@@ -4736,7 +4791,6 @@
     "fathers_name": "",
     "full_name": "Dabov Ive",
     "additional_info": "iz Žirja, u borbi na cesti kod Karina, 17. IX 1943.",
-    "birth_year": "",
     "death_type": "poginuo",
     "death_date": "17.09.1943",
     "pdf_page": 11,
@@ -4746,7 +4800,25 @@
     "pdf_file": "19-sjevernodalmatinska.pdf",
     "soldier_id": "0079000202",
     "birth_place": "Žirje",
-    "pdf_x_end": 281.0
+    "pdf_x_end": 281.0,
+    "other_sources": [
+      {
+        "soldier_id": "9021038669",
+        "name": "Dabov (Martin) Ive",
+        "additional_info": "rođen 1925, Žirje (Šibenik). Hrvat, poginuo 1943. u NOBu, Smrečić",
+        "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/Hrv.pdf#page=1842",
+        "source_page": 1842,
+        "ref_book": "zrtve-rata-1964-hrv"
+      }
+    ],
+    "ethnicity": "Hrvat",
+    "borrowed": [
+      "birth_year",
+      "death_place",
+      "ethnicity"
+    ],
+    "birth_year": "1925",
+    "death_place": "Smrečić"
   },
   {
     "last_name": "Daničić",
@@ -6969,7 +7041,6 @@
     "fathers_name": "Nikola",
     "full_name": "Gazic Nikole Ivo",
     "additional_info": "u borbi na Škrljevu, 19. IV 1945.",
-    "birth_year": "",
     "death_type": "poginuo",
     "death_date": "19.04.1945",
     "pdf_page": 14,
@@ -6979,7 +7050,25 @@
     "pdf_file": "19-sjevernodalmatinska.pdf",
     "death_place": "Škrljevo",
     "soldier_id": "0079000301",
-    "pdf_x_end": 440.0
+    "pdf_x_end": 440.0,
+    "other_sources": [
+      {
+        "soldier_id": "9021008080",
+        "name": "Gazić (Nikola) Ivan",
+        "additional_info": "rođen 1920, Ljubotić (Drniš). Hrvat, poginuo 1945. u NOBu, Kraljevica",
+        "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/Hrv.pdf#page=355",
+        "source_page": 355,
+        "ref_book": "zrtve-rata-1964-hrv"
+      }
+    ],
+    "birth_place": "Ljubotić, Drniš",
+    "borrowed": [
+      "birth_place",
+      "birth_year",
+      "ethnicity"
+    ],
+    "ethnicity": "Hrvat",
+    "birth_year": "1920"
   },
   {
     "last_name": "Gizdić",
@@ -7237,7 +7326,6 @@
     "fathers_name": "",
     "full_name": "Golem Stipe",
     "additional_info": "iz Vrane, u borbi na bezimenoj koti, 26. XI 1944.",
-    "birth_year": "",
     "death_type": "poginuo",
     "death_date": "26.11.1944",
     "pdf_page": 15,
@@ -7247,7 +7335,25 @@
     "pdf_file": "19-sjevernodalmatinska.pdf",
     "soldier_id": "0079000313",
     "birth_place": "Vrane",
-    "pdf_x_end": 279.4
+    "pdf_x_end": 279.4,
+    "other_sources": [
+      {
+        "soldier_id": "9021001223",
+        "name": "Golem (Božo) Stipan",
+        "additional_info": "rođen 1919, Vrana (Biograd). Hrvat, poginuo 1944. u NOBu, Pađane",
+        "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/Hrv.pdf#page=32",
+        "source_page": 32,
+        "ref_book": "zrtve-rata-1964-hrv"
+      }
+    ],
+    "ethnicity": "Hrvat",
+    "borrowed": [
+      "birth_year",
+      "death_place",
+      "ethnicity"
+    ],
+    "birth_year": "1919",
+    "death_place": "Pađane"
   },
   {
     "last_name": "Golen",
@@ -8040,7 +8146,6 @@
     "fathers_name": "Ivan",
     "full_name": "Gurlica Ivana Ante",
     "additional_info": "iz Škabrnja, u borbi na Golom Brdu, 20. III 1945.",
-    "birth_year": "",
     "death_type": "poginuo",
     "death_date": "20.03.1945",
     "pdf_page": 16,
@@ -8051,7 +8156,23 @@
     "death_place": "Golo Brdo",
     "soldier_id": "0079000350",
     "birth_place": "Škabrnja",
-    "pdf_x_end": 448.1
+    "pdf_x_end": 448.1,
+    "other_sources": [
+      {
+        "soldier_id": "9021057383",
+        "name": "Gurlica (Ivan) Anto",
+        "additional_info": "rođen 1919, Škabrnje (Zadar). Hrvat, poginuo 1945. u NOBu, 5bri.19div.ud.",
+        "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/Hrv.pdf#page=2780",
+        "source_page": 2780,
+        "ref_book": "zrtve-rata-1964-hrv"
+      }
+    ],
+    "ethnicity": "Hrvat",
+    "borrowed": [
+      "birth_year",
+      "ethnicity"
+    ],
+    "birth_year": "1919"
   },
   {
     "last_name": "Hadžić",
@@ -9582,7 +9703,6 @@
     "fathers_name": "",
     "full_name": "Kabić Jovo",
     "additional_info": "iz Ervenika, u borbi na Pađenima, 29. XI 1944.",
-    "birth_year": "",
     "death_type": "poginuo",
     "death_date": "29.11.1944",
     "pdf_page": 18,
@@ -9596,6 +9716,14 @@
     "pdf_x_end": 275.6,
     "other_sources": [
       {
+        "soldier_id": "9021018336",
+        "name": "Kabić (Blagoje) Jovan",
+        "additional_info": "rođen 1920, Gornji ervenik (Knin). Srbin, poginuo 1944. u NOBu, Pađene",
+        "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/Hrv.pdf#page=888",
+        "source_page": 888,
+        "ref_book": "zrtve-rata-1964-hrv"
+      },
+      {
         "soldier_id": "0103000126",
         "name": "Kabić Jovo",
         "additional_info": "iz Ervenika, poginuo u borbi na Pađenima Ž9. XI 1944. god.",
@@ -9607,7 +9735,13 @@
         "pdf_y_end": 109.9,
         "unit_file": "6-dalmatinska-soldiers.json"
       }
-    ]
+    ],
+    "ethnicity": "Srbin",
+    "borrowed": [
+      "birth_year",
+      "ethnicity"
+    ],
+    "birth_year": "1920"
   },
   {
     "last_name": "Kabić",
@@ -10533,7 +10667,6 @@
     "fathers_name": "",
     "full_name": "Klarić Ivan",
     "additional_info": "iz Stankovaca, u borbi na Obrovcu, 21. IX 1944.",
-    "birth_year": "",
     "death_type": "poginuo",
     "death_date": "21.09.1944",
     "pdf_page": 19,
@@ -10544,7 +10677,23 @@
     "death_place": "Obrovac",
     "soldier_id": "0079000461",
     "birth_place": "Stankovci",
-    "pdf_x_end": 463.5
+    "pdf_x_end": 463.5,
+    "other_sources": [
+      {
+        "soldier_id": "9021000842",
+        "name": "Klarić (Cvitko) Ivo",
+        "additional_info": "rođen 1926, Stankovci (Benkovac). Hrvat, poginuo 1944. u NOBu, Ostrovica vreba",
+        "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/Hrv.pdf#page=24",
+        "source_page": 24,
+        "ref_book": "zrtve-rata-1964-hrv"
+      }
+    ],
+    "ethnicity": "Hrvat",
+    "borrowed": [
+      "birth_year",
+      "ethnicity"
+    ],
+    "birth_year": "1926"
   },
   {
     "last_name": "Klarić",
@@ -19838,7 +19987,6 @@
     "fathers_name": "",
     "full_name": "Perica Ante",
     "additional_info": "iz Stankovaca, u borbi kod Kule, 1. III 1944.",
-    "birth_year": "",
     "death_type": "poginuo",
     "death_date": "01.03.1944",
     "pdf_page": 32,
@@ -19849,7 +19997,23 @@
     "death_place": "Kula",
     "soldier_id": "0079000861",
     "birth_place": "Stankovci",
-    "pdf_x_end": 260.6
+    "pdf_x_end": 260.6,
+    "other_sources": [
+      {
+        "soldier_id": "9021000885",
+        "name": "Perica (Nikola) Anto",
+        "additional_info": "rođen 1910, Stankovci (Benkovac). Hrvat, poginuo 1944. u NOBu, Široka kula",
+        "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/Hrv.pdf#page=25",
+        "source_page": 25,
+        "ref_book": "zrtve-rata-1964-hrv"
+      }
+    ],
+    "ethnicity": "Hrvat",
+    "borrowed": [
+      "birth_year",
+      "ethnicity"
+    ],
+    "birth_year": "1910"
   },
   {
     "last_name": "Perica",
@@ -30098,7 +30262,6 @@
     "fathers_name": "Mate",
     "full_name": "Čerina Mate Ivo",
     "additional_info": "iz Benkovca, u borbi kod Klačevice, 9. IV 1945.",
-    "birth_year": "",
     "death_type": "poginuo",
     "death_date": "09.04.1945",
     "pdf_page": 10,
@@ -30108,7 +30271,25 @@
     "pdf_file": "19-sjevernodalmatinska.pdf",
     "soldier_id": "0079001310",
     "birth_place": "Benkovac",
-    "pdf_x_end": 262.2
+    "pdf_x_end": 262.2,
+    "other_sources": [
+      {
+        "soldier_id": "9021000227",
+        "name": "Čerina (Mate) Ivan",
+        "additional_info": "rođen 1912, Benkovac. Hrvat, poginuo 1945. u NOBu, Krivi Put senj",
+        "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/Hrv.pdf#page=9",
+        "source_page": 9,
+        "ref_book": "zrtve-rata-1964-hrv"
+      }
+    ],
+    "ethnicity": "Hrvat",
+    "borrowed": [
+      "birth_year",
+      "death_place",
+      "ethnicity"
+    ],
+    "birth_year": "1912",
+    "death_place": "Krivi Put senj"
   },
   {
     "last_name": "Čević",
@@ -32122,7 +32303,6 @@
     "fathers_name": "Marko",
     "full_name": "Štrkalj Marka Jozo",
     "additional_info": "iz Drniša, u borbi na koti 430, 18. IV 1945.",
-    "birth_year": "",
     "death_type": "poginuo",
     "death_date": "18.04.1945",
     "pdf_page": 41,
@@ -32132,7 +32312,25 @@
     "pdf_file": "19-sjevernodalmatinska.pdf",
     "soldier_id": "0079001393",
     "birth_place": "Drniš",
-    "pdf_x_end": 284.7
+    "pdf_x_end": 284.7,
+    "other_sources": [
+      {
+        "soldier_id": "9021008213",
+        "name": "Štrkalj (Marko) Josip",
+        "additional_info": "rođen 1923, Pokrovnik (Drniš). Hrvat, poginuo 1945. u NOBu, Benkovac",
+        "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/Hrv.pdf#page=358",
+        "source_page": 358,
+        "ref_book": "zrtve-rata-1964-hrv"
+      }
+    ],
+    "ethnicity": "Hrvat",
+    "borrowed": [
+      "birth_year",
+      "death_place",
+      "ethnicity"
+    ],
+    "birth_year": "1923",
+    "death_place": "Benkovac"
   },
   {
     "last_name": "Šukara",
@@ -34491,7 +34689,26 @@
     "death_type": "poginuo",
     "death_date": "18.02.1944",
     "death_place": "Dalmacija",
-    "rank": "borac"
+    "rank": "borac",
+    "other_sources": [
+      {
+        "soldier_id": "9021047485",
+        "name": "Bosnić (Tode) Ljubiša",
+        "additional_info": "rođen 1908, Donji Mekinjar (Titova Korenica). Srbin, poginuo 1944. u NOBu, Knin",
+        "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/Hrv.pdf#page=2252",
+        "source_page": 2252,
+        "ref_book": "zrtve-rata-1964-hrv"
+      }
+    ],
+    "ethnicity": "Srbin",
+    "borrowed": [
+      "ethnicity"
+    ],
+    "variants": {
+      "born": [
+        "1908"
+      ]
+    }
   },
   {
     "soldier_id": "0079900188",
@@ -34666,13 +34883,92 @@
         "additional_info": "rođen 1914, Kaldrma (Donji Lapac). Srbin, poginuo 1945. u NOBu, Sušak",
         "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/Hrv.pdf#page=315",
         "source_page": 315
+      },
+      {
+        "soldier_id": "0002000856",
+        "name": "Bursać Petrov Dušan",
+        "additional_info": "1921, Lička Kaldrma, Donji Lapac, u NOB od 1941, prvi mitraljezac na »bredi«, komandir voda, 1. bataljon, poginuo kod Rijeke 1945 (19. divizija)",
+        "pdf_file": "prva-licka-proleterska.pdf",
+        "pdf_page": 588,
+        "pdf_x": 132.6,
+        "pdf_y": 283.6,
+        "pdf_x_end": 466.9,
+        "pdf_y_end": 312.7,
+        "unit_detail": "1. bataljon",
+        "rank": "mitraljezac, komandir voda",
+        "unit_file": "soldiers.json"
+      },
+      {
+        "soldier_id": "0079000182",
+        "name": "Bursać Perice Dušan",
+        "additional_info": "iz Ličke Kaldrme, u borbi za Rijeku, u svibnju 1945.",
+        "pdf_file": "19-sjevernodalmatinska.pdf",
+        "pdf_page": 8,
+        "pdf_x": 298.8,
+        "pdf_y": 514.1,
+        "pdf_x_end": 451.8,
+        "pdf_y_end": 545.2,
+        "unit_detail": "6. brigada",
+        "rank": "komandant brigade",
+        "unit_file": "19-sjevernodalmatinska-soldiers.json"
+      },
+      {
+        "soldier_id": "0079010008",
+        "name": "Bursać Dušan",
+        "additional_info": "Pregled komandnog kadra 19. divizije od formiranja do kraja rata: komandant 6. brigade, od srpnja 1944. do listopada iste godine. Poginuo u borbama za oslobođenje Rijeke, u svibnju 1945.",
+        "pdf_file": "19-sjevernodalmatinska-kadar.pdf",
+        "pdf_page": 2,
+        "pdf_x": 114.6,
+        "pdf_y": 245.1,
+        "pdf_x_end": 174.6,
+        "pdf_y_end": 256.3,
+        "unit_file": "19-sjevernodalmatinska-soldiers.json"
+      },
+      {
+        "soldier_id": "0103010015",
+        "name": "Bursać Perice Dušan",
+        "additional_info": "Spisak komandnog kadra 6. dalmatinske udarne brigade: Štab brigade, komandanti; Štab brigade, zamenici komandanta",
+        "pdf_file": "6-dalmatinska-kadar.pdf",
+        "pdf_page": 1,
+        "pdf_x": 113.0,
+        "pdf_y": 230.3,
+        "pdf_x_end": 175.4,
+        "pdf_y_end": 238.8,
+        "pdf_rects": [
+          [
+            113.0,
+            230.3,
+            175.4,
+            238.8
+          ],
+          [
+            113.0,
+            230.3,
+            175.4,
+            238.8
+          ]
+        ],
+        "unit_detail": "štab brigade",
+        "rank": "komandant brigade",
+        "unit_file": "6-dalmatinska-soldiers.json"
       }
     ],
     "former_ids": [
       "0122090995"
     ],
     "occupation": "seljak",
-    "rank": "načelnik štaba"
+    "rank": "načelnik štaba",
+    "variants": {
+      "born": [
+        "1921"
+      ],
+      "death": [
+        {
+          "date": "05.1945",
+          "place": "Trsat, Rijeka"
+        }
+      ]
+    }
   },
   {
     "soldier_id": "0079900075",
@@ -35151,6 +35447,14 @@
         "additional_info": "rođen 1927, Prljevo (Gračac). Srbin, poginuo 1944. u NORu, Pađeni",
         "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/Hrv.pdf#page=703",
         "source_page": 703
+      },
+      {
+        "soldier_id": "9021014299",
+        "name": "Dimić (Jovan) Milan",
+        "additional_info": "rođen 1928, Cerovac (Gračac). Srbin, poginuo 1944. u NOBu, Pađani",
+        "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/Hrv.pdf#page=678",
+        "source_page": 678,
+        "ref_book": "zrtve-rata-1964-hrv"
       }
     ],
     "former_ids": [
@@ -35158,7 +35462,12 @@
     ],
     "occupation": "seljak",
     "rank": "borac",
-    "unit_detail": "5. bataljon, 5. brigada"
+    "unit_detail": "5. bataljon, 5. brigada",
+    "variants": {
+      "born": [
+        "1928"
+      ]
+    }
   },
   {
     "soldier_id": "0079900189",
@@ -35578,13 +35887,26 @@
         "additional_info": "rođen 1927, Štikada (Gračac). Srbin, poginuo 1943. u NORu, Pribudić",
         "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/Hrv.pdf#page=708",
         "source_page": 708
+      },
+      {
+        "soldier_id": "9021014927",
+        "name": "Gleđa (Savo) Dušan",
+        "additional_info": "rođen 1926, Štikada (Gračac). Srbin, poginuo 1943. u NOBu, Pribudić-grača",
+        "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/Hrv.pdf#page=708",
+        "source_page": 708,
+        "ref_book": "zrtve-rata-1964-hrv"
       }
     ],
     "former_ids": [
       "0122100305"
     ],
     "occupation": "đak",
-    "rank": "borac"
+    "rank": "borac",
+    "variants": {
+      "born": [
+        "1926"
+      ]
+    }
   },
   {
     "soldier_id": "0079900081",
@@ -36198,13 +36520,44 @@
         "additional_info": "rođen 1907, Duga Resa. Hrvat, poginuo 1943. u NOBu, Okolina splita",
         "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/Hrv.pdf#page=386",
         "source_page": 386
+      },
+      {
+        "soldier_id": "0007002536",
+        "name": "Kostić Nikole Petar",
+        "additional_info": "Pirovac. Hrvat, tekstilni radnik. Član KPJ od 1943. U NOV od srpnja 1942. u Primorskoj četi. U 2. dalm. od prosinca 1942. Poginuo krajem lipnja 1943. kod s. Jabuka, istočna Bosna.",
+        "pdf_file": "2-dalmatinska-proleterska.pdf",
+        "pdf_page": 86,
+        "pdf_x": 129.7,
+        "pdf_y": 353.9,
+        "pdf_x_end": 454.9,
+        "pdf_y_end": 378.0,
+        "unit_detail": "4. bataljon",
+        "rank": "ekonom",
+        "since": "1942-12",
+        "unit_file": "2-dalmatinska-soldiers.json"
+      },
+      {
+        "soldier_id": "0007100629",
+        "name": "Kostić Nike Petar",
+        "additional_info": "ekonom čcte u 4. bataljonu, rođen 1907, Pirovac, Šibenik, radnik, Hrvat, u NOB od 1941, član KPJ, zarobljen kod Miljevine 14. juna 1943, odveden u nemački logor Aušvic, gde je stradao.",
+        "pdf_file": "borci-sutjeske-2-dalmatinska.pdf",
+        "pdf_page": 37,
+        "pdf_x": 217.1,
+        "pdf_y": 130.5,
+        "pdf_x_end": 388.0,
+        "pdf_y_end": 192.5,
+        "unit_file": "2-dalmatinska-soldiers.json"
       }
     ],
     "former_ids": [
       "0122907233"
     ],
     "occupation": "radnik",
-    "rank": "borac"
+    "rank": "borac",
+    "party": "KPJ 1943",
+    "borrowed": [
+      "party"
+    ]
   },
   {
     "soldier_id": "0079900058",
@@ -38507,7 +38860,27 @@
     "death_date": "1943",
     "death_place": "Prevjes",
     "rank": "borac",
-    "unit_detail": "1. bataljon, 5. brigada"
+    "unit_detail": "1. bataljon, 5. brigada",
+    "other_sources": [
+      {
+        "soldier_id": "0003021623",
+        "name": "Polovina Stevana Radovan",
+        "additional_info": "rođen 1920. u Dobroselu - D. Lapac. U NOB-1941. Borac 3. ćete l. bataljona. Poginuo u Radučiću (Dalmacija) maja 1943. godine.",
+        "pdf_file": "druga-licka-sjecanja-poginuli.pdf",
+        "pdf_page": 84,
+        "pdf_x": 219.8,
+        "pdf_y": 66.1,
+        "pdf_x_end": 380.6,
+        "pdf_y_end": 115.0,
+        "rank": "borac",
+        "unit_file": "druga-licka-soldiers.json"
+      }
+    ],
+    "variants": {
+      "born": [
+        "1920"
+      ]
+    }
   },
   {
     "soldier_id": "0079900036",
@@ -39857,6 +40230,18 @@
         "additional_info": "rođen 1912, Trnavac (Titova Korenica). Srbin, poginuo 1944. u NOBu, Korenica",
         "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/Hrv.pdf#page=2319",
         "source_page": 2319
+      },
+      {
+        "soldier_id": "9008000611",
+        "name": "Vlaisavljević Miće Dušan",
+        "additional_info": "Trnavac, općina Korenica: 1913. Poginuo u Trnavcu 1944.",
+        "pdf_file": "hak-10-korenica-udbina.pdf",
+        "pdf_page": 22,
+        "pdf_x": 149.6,
+        "pdf_y": 517.1,
+        "pdf_x_end": 307.9,
+        "pdf_y_end": 534.5,
+        "ref_book": "hak-10-korenica-udbina"
       }
     ],
     "former_ids": [
@@ -40141,6 +40526,32 @@
         "additional_info": "rođen 1912, Dobroselo (Donji Lapac). Srbin, poginuo 1944. u NOBu, Vodice",
         "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/Hrv.pdf#page=298",
         "source_page": 298
+      },
+      {
+        "soldier_id": "0003001438",
+        "name": "Vukša Dane Milan",
+        "additional_info": "rođen 1912. u s. Dobroselo - D. Lapac. Borac 1. bataljona. Poginuo u Dalmaciji 1943. godine",
+        "pdf_file": "druga-licka-spisak.pdf",
+        "pdf_page": 52,
+        "pdf_x": 119.3,
+        "pdf_y": 627.1,
+        "pdf_x_end": 478.1,
+        "pdf_y_end": 644.5,
+        "unit_detail": "1. bataljon",
+        "rank": "borac",
+        "unit_file": "druga-licka-soldiers.json"
+      },
+      {
+        "soldier_id": "0003022519",
+        "name": "Vukša Dane Milan",
+        "additional_info": "rođen 1912. u s. Dobroselo - D. Lapac. Borac 1. bataljona. Poginuo u Dalmaciji 1943. godine.",
+        "pdf_file": "druga-licka-sjecanja-poginuli.pdf",
+        "pdf_page": 129,
+        "pdf_x": 206.3,
+        "pdf_y": 415.6,
+        "pdf_x_end": 367.7,
+        "pdf_y_end": 454.3,
+        "unit_file": "druga-licka-soldiers.json"
       }
     ],
     "former_ids": [
@@ -40149,7 +40560,15 @@
     "occupation": "seljak",
     "rank": "komandir voda",
     "unit_detail": "1. bataljon, 5. brigada",
-    "party": "KPJ 1943"
+    "party": "KPJ 1943",
+    "variants": {
+      "death": [
+        {
+          "date": "1943",
+          "place": "Dalmacija"
+        }
+      ]
+    }
   },
   {
     "soldier_id": "0079900149",
@@ -40368,7 +40787,6 @@
     "fathers_name": "Đuro",
     "full_name": "Zorič Đure Sava",
     "additional_info": "općina Mazin: 19.24, seljak. Srbin. Ustanik, stupio u NOV 9. 10. 1942. Poginuo kao kurir Štaba 19. div. kod Bosanskog Grahova 6. 12. 1943.",
-    "birth_year": "",
     "pdf_file": "hak-13-gracac.pdf",
     "pdf_page": 38,
     "pdf_x": 291.8,
@@ -40384,7 +40802,29 @@
     "death_date": "06.12.1943",
     "death_place": "Bosansko Grahovo",
     "rank": "kurir",
-    "birth_place": "Mazin"
+    "birth_place": "Mazin",
+    "other_sources": [
+      {
+        "soldier_id": "9021014771",
+        "name": "Zorić (Đuro) Savo",
+        "additional_info": "rođen 1923, Mazin (Gračac). Srbin, poginuo 1943. u NOBu, Lijevno",
+        "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/Hrv.pdf#page=701",
+        "source_page": 701,
+        "ref_book": "zrtve-rata-1964-hrv"
+      }
+    ],
+    "birth_year": "1923",
+    "borrowed": [
+      "birth_year"
+    ],
+    "variants": {
+      "death": [
+        {
+          "date": "1943",
+          "place": "Lijevno"
+        }
+      ]
+    }
   },
   {
     "soldier_id": "0079900099",

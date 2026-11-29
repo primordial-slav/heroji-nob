@@ -3763,6 +3763,30 @@
     "pdf_file": "9-dalmatinska-divizija.pdf",
     "soldier_id": "0145000201",
     "pdf_x_end": 420.5,
+    "other_sources": [
+      {
+        "soldier_id": "9021000595",
+        "name": "Lacmanović (Špiro) Savo",
+        "additional_info": "rođen 1917, Lišane Tinjske (Benkovac). Srbin, poginuo 1943. u NOBu, Široki breg",
+        "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/Hrv.pdf#page=18",
+        "source_page": 18,
+        "ref_book": "zrtve-rata-1964-hrv"
+      },
+      {
+        "soldier_id": "0046000564",
+        "name": "Lacmanović Špire Sava",
+        "additional_info": "komandir voda u 2. četi 2. bataljona, rođen 1917, Lišane Tinjske, Benkovac, zemljoradnik, Srbin, u NOB od 1942, član KIM, poginuo u Crnoj Gori kod Zabljaka 30. maja 1943. godine.",
+        "pdf_file": "borci-sutjeske-3-dalmatinska.pdf",
+        "pdf_page": 33,
+        "pdf_x": 37.4,
+        "pdf_y": 131.2,
+        "pdf_x_end": 207.8,
+        "pdf_y_end": 193.2,
+        "unit_detail": "2. četa, 2. bataljon",
+        "rank": "komandir voda",
+        "unit_file": "3-dalmatinska-soldiers.json"
+      }
+    ],
     "birth_year": "1917",
     "borrowed": [
       "birth_place",
@@ -3778,23 +3802,7 @@
     "occupation": "zemljoradnik",
     "death_type": "poginuo",
     "death_date": "30.05.1943",
-    "death_place": "Crna Gora, Zabljak",
-    "other_sources": [
-      {
-        "soldier_id": "0046000564",
-        "name": "Lacmanović Špire Sava",
-        "additional_info": "komandir voda u 2. četi 2. bataljona, rođen 1917, Lišane Tinjske, Benkovac, zemljoradnik, Srbin, u NOB od 1942, član KIM, poginuo u Crnoj Gori kod Zabljaka 30. maja 1943. godine.",
-        "pdf_file": "borci-sutjeske-3-dalmatinska.pdf",
-        "pdf_page": 33,
-        "pdf_x": 37.4,
-        "pdf_y": 131.2,
-        "pdf_x_end": 207.8,
-        "pdf_y_end": 193.2,
-        "unit_detail": "2. četa, 2. bataljon",
-        "rank": "komandir voda",
-        "unit_file": "3-dalmatinska-soldiers.json"
-      }
-    ]
+    "death_place": "Crna Gora, Zabljak"
   },
   {
     "last_name": "Lalić",
@@ -4424,6 +4432,18 @@
         "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/Hrv.pdf#page=778",
         "source_page": 778,
         "ref_book": "zrtve-rata-1964-hrv"
+      },
+      {
+        "soldier_id": "9037000498",
+        "name": "Stjepan Milas, Petrov",
+        "additional_info": "Zmijavci: rođen je 9. 11. 1919. godine u Zmijavcima. Zemljoradnik. Hrvat. U NOV je stupio u veljači 1943. godine. Poginuo je u borbama na Jablanici, Neretva, kao borac bombaš 9. dalmatinske divizije, u okršaju s četnicima 1943. godine.",
+        "pdf_file": "imotska-krajina-pali-borci.pdf",
+        "pdf_page": 126,
+        "pdf_x": 243.8,
+        "pdf_y": 461.0,
+        "pdf_x_end": 407.6,
+        "pdf_y_end": 477.4,
+        "ref_book": "imotska-krajina-pali-borci"
       }
     ],
     "birth_place": "Zmijavci, Imotski",
@@ -4439,7 +4459,8 @@
     "birth_year": "1919",
     "death_type": "poginuo",
     "death_date": "1943",
-    "death_place": "Nevesinja"
+    "death_place": "Nevesinja",
+    "birth_date": "09.11.1919"
   },
   {
     "last_name": "Milačić",
@@ -5301,6 +5322,14 @@
         "source_url": "https://biblioteka.poreklo.rs/ResCarta/jsp/RcWebImageViewer.jsp?doc_id=6b106046-9636-495b-a1d2-ee797e7c60e3/00000001/00000001/00001279&pg_seq=598",
         "source_page": 576,
         "ref_book": "zbornik-heroja-1957"
+      },
+      {
+        "soldier_id": "9002000841",
+        "name": "Opačić Stevana Stevo",
+        "additional_info": "Rođen je 17. aprila 1923. u Golubiću, Knin, Hrvatska. … Narodnim herojem proglašen je 27. novembra 1953. godine.",
+        "source_url": "https://biblioteka.poreklo.rs/ResCarta/jsp/RcWebImageViewer.jsp?doc_id=6b106046-9636-495b-a1d2-ee797e7c60e3/00000001/00000001/00007645&pg_seq=50",
+        "source_page": 46,
+        "ref_book": "narodni-heroji-1982"
       },
       {
         "soldier_id": "0148001987",
@@ -6412,25 +6441,19 @@
     "pdf_file": "9-dalmatinska-divizija.pdf",
     "soldier_id": "0145000338",
     "pdf_x_end": 276.8,
-    "birth_year": "1922",
-    "borrowed": [
-      "birth_place",
-      "birth_year",
-      "death_date",
-      "death_place",
-      "death_type",
-      "ethnicity",
-      "occupation",
-      "party"
-    ],
-    "birth_place": "Proložac Gornji, Imotski",
-    "ethnicity": "Srbin",
-    "occupation": "zemljoradnik",
-    "death_type": "poginuo",
-    "death_date": "13.06.1943",
-    "death_place": "Sutjeska",
-    "party": "SKOJ",
     "other_sources": [
+      {
+        "soldier_id": "9037000370",
+        "name": "Milan »Mije« Sekulović, Jovin",
+        "additional_info": "Proložac Gornji: rođen je u srpnju 1923. godine u Prološcu Gornjem. Zemljoradnik. Srbin. U NOV je stupio 17. 2. 1943. godine. Poginuo je u lipnju 1943. godine u borbama na Sutjesci kao borac 1. proleterske brigade. Bio je ranjen, a u bolnici zarobljen i ubijen. Bio je članom SKOJ-a.",
+        "pdf_file": "imotska-krajina-pali-borci.pdf",
+        "pdf_page": 101,
+        "pdf_x": 426.7,
+        "pdf_y": 791.1,
+        "pdf_x_end": 592.8,
+        "pdf_y_end": 872.3,
+        "ref_book": "imotska-krajina-pali-borci"
+      },
       {
         "soldier_id": "0001010990",
         "name": "Sekulović Jove Milan",
@@ -6485,6 +6508,24 @@
         "unit_file": "prva-proleterska-soldiers.json"
       }
     ],
+    "birth_year": "1922",
+    "borrowed": [
+      "birth_place",
+      "birth_year",
+      "death_date",
+      "death_place",
+      "death_type",
+      "ethnicity",
+      "occupation",
+      "party"
+    ],
+    "birth_place": "Proložac Gornji, Imotski",
+    "ethnicity": "Srbin",
+    "occupation": "zemljoradnik",
+    "death_type": "poginuo",
+    "death_date": "13.06.1943",
+    "death_place": "Sutjeska",
+    "party": "SKOJ",
     "variants": {
       "born": [
         "1923"
@@ -7348,7 +7389,6 @@
     "fathers_name": "Luka",
     "full_name": "Uskok Lukin Pero",
     "additional_info": "",
-    "birth_year": "",
     "pdf_page": 5,
     "pdf_y": 600.3044,
     "pdf_x": 311.6,
@@ -7369,12 +7409,31 @@
         "pdf_y_end": 590.5,
         "pdf_x_left": 238.1,
         "ref_book": "imotska-krajina-pali-borci"
+      },
+      {
+        "soldier_id": "9021015991",
+        "name": "Uskok (Luka) Petar",
+        "additional_info": "rođen 1923, Kamenmost (Imotski). Srbin, poginuo 1943. u NOBu, Posušje",
+        "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/Hrv.pdf#page=772",
+        "source_page": 772,
+        "ref_book": "zrtve-rata-1964-hrv"
       }
     ],
     "birth_place": "Nebriževac, Kamenmost",
     "borrowed": [
-      "birth_place"
-    ]
+      "birth_place",
+      "birth_year",
+      "death_date",
+      "death_place",
+      "death_type",
+      "ethnicity"
+    ],
+    "ethnicity": "Srbin",
+    "birth_year": "1923",
+    "death_type": "poginuo",
+    "death_date": "1943",
+    "death_place": "Posušje",
+    "birth_date": "18.06.1923"
   },
   {
     "last_name": "Uzelac",
@@ -9281,7 +9340,22 @@
     "death_place": "Knin",
     "rank": "borac",
     "party": "SKOJ",
-    "unit_detail": "13. dalmatinska brigada"
+    "unit_detail": "13. dalmatinska brigada",
+    "other_sources": [
+      {
+        "soldier_id": "0008000039",
+        "name": "Bekavac Matin Dinko",
+        "additional_info": "..., borac, poginuo 9. 4. 1944, Golubić, Knin",
+        "pdf_file": "4-splitska-brigada.pdf",
+        "pdf_page": 5,
+        "pdf_x": 36.6,
+        "pdf_y": 337.7,
+        "pdf_x_end": 363.0,
+        "pdf_y_end": 355.6,
+        "rank": "borac",
+        "unit_file": "4-splitska-soldiers.json"
+      }
+    ]
   },
   {
     "soldier_id": "0145900048",
@@ -10594,6 +10668,18 @@
         "additional_info": "rođen 1922, Osijek. Jevrej, poginuo 1943. u NOBu, 5of. na sutjesci 2da",
         "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/Hrv.pdf#page=1410",
         "source_page": 1410
+      },
+      {
+        "soldier_id": "0007005080",
+        "name": "Šmit Marka Zvonko",
+        "additional_info": "Osijek Hrvat, U NOV od 10. 11. 1942. Poginuo 24. 3. 1943. kod Pirin Dola, Kalinovik.",
+        "pdf_file": "2-dalmatinska-proleterska.pdf",
+        "pdf_page": 170,
+        "pdf_x": 121.6,
+        "pdf_y": 456.1,
+        "pdf_x_end": 446.1,
+        "pdf_y_end": 472.1,
+        "unit_file": "2-dalmatinska-soldiers.json"
       }
     ],
     "former_ids": [

@@ -4197,7 +4197,23 @@
     "death_place": "Gornji Milanovac",
     "rank": "borac",
     "unit_detail": "1. bataljon",
-    "pdf_x_end": 346.4
+    "pdf_x_end": 346.4,
+    "other_sources": [
+      {
+        "soldier_id": "9025013104",
+        "name": "Ilić (Stevan) Savo",
+        "additional_info": "rođen 1927, Krenta (Knjaževac). Srbin, poginuo 1944. u NOBu, Mijatovac-čačak",
+        "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/Srb.pdf#page=483",
+        "source_page": 483,
+        "ref_book": "zrtve-rata-1964-srb"
+      }
+    ],
+    "birth_place": "Krenta, Knjaževac",
+    "borrowed": [
+      "birth_place",
+      "ethnicity"
+    ],
+    "ethnicity": "Srbin"
   },
   {
     "last_name": "Ilić",
@@ -26442,7 +26458,32 @@
     "birth_place": "Vasiljnj veše–radnik",
     "occupation": "radnik",
     "death_type": "umro",
-    "death_date": "1945"
+    "death_date": "1945",
+    "other_sources": [
+      {
+        "soldier_id": "9025013177",
+        "name": "Milanović (Svetomir) Radomir",
+        "additional_info": "rođen 1925, Vasilj (Knjaževac). Srbin, poginuo 1944. u NOBu, Kamnik",
+        "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/Srb.pdf#page=486",
+        "source_page": 486,
+        "ref_book": "zrtve-rata-1964-srb"
+      }
+    ],
+    "ethnicity": "Srbin",
+    "borrowed": [
+      "ethnicity"
+    ],
+    "variants": {
+      "born": [
+        "1925"
+      ],
+      "death": [
+        {
+          "date": "1944",
+          "place": "Kamnik"
+        }
+      ]
+    }
   },
   {
     "soldier_id": "0027900036",

@@ -5618,7 +5618,31 @@
         "pdf_y": 342.3,
         "pdf_y_end": 359.5,
         "pdf_x_end": 781.9
+      },
+      {
+        "soldier_id": "9040000325",
+        "name": "Davidović Nikola Sava",
+        "additional_info": "Spisak palih boraca u Cazinskoj krajini, Donja Gata, opština Bihać: Davidović Nikola Sava, 1926–1943",
+        "pdf_file": "cazinska-krajina-pali-borci.pdf",
+        "pdf_page": 4,
+        "pdf_x": 479.0,
+        "pdf_y": 417.6,
+        "pdf_x_end": 605.3,
+        "pdf_y_end": 426.6,
+        "ref_book": "cazinska-krajina-pali-borci"
+      },
+      {
+        "soldier_id": "9025036601",
+        "name": "Davidović (Nikola) Sava",
+        "additional_info": "rođen 1926, Ravna Reka (Vladičin Han). Srbin, poginuo 1943. u NOBu, Grmeč Planina",
+        "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/Srb.pdf#page=1337",
+        "source_page": 1337,
+        "ref_book": "zrtve-rata-1964-srb"
       }
+    ],
+    "ethnicity": "Srbin",
+    "borrowed": [
+      "ethnicity"
     ]
   },
   {
@@ -10908,7 +10932,19 @@
         "pdf_y": 390.2,
         "pdf_y_end": 407.2,
         "pdf_x_end": 413.9
+      },
+      {
+        "soldier_id": "9021035661",
+        "name": "Horvatić (Fabijan) Antun",
+        "additional_info": "rođen 1923, Strmec Samborski (Samobor). Hrvat, poginuo 1945. u NOBu, Grahovići-zenic",
+        "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/Hrv.pdf#page=1770",
+        "source_page": 1770,
+        "ref_book": "zrtve-rata-1964-hrv"
       }
+    ],
+    "ethnicity": "Hrvat",
+    "borrowed": [
+      "ethnicity"
     ]
   },
   {
@@ -24571,6 +24607,26 @@
         "pdf_x_end": 777.8
       },
       {
+        "soldier_id": "9040000143",
+        "name": "Mršić Ante Mate",
+        "additional_info": "Spisak palih boraca u Cazinskoj krajini, Bihać, opština Bihać: Mršić Ante Mate, 1923–1942",
+        "pdf_file": "cazinska-krajina-pali-borci.pdf",
+        "pdf_page": 2,
+        "pdf_x": 468.8,
+        "pdf_y": 420.1,
+        "pdf_x_end": 581.0,
+        "pdf_y_end": 429.1,
+        "ref_book": "cazinska-krajina-pali-borci"
+      },
+      {
+        "soldier_id": "9022001100",
+        "name": "Mršić (Anta) Mate",
+        "additional_info": "rođen 1923, Bihać. Hrvat, poginuo 1942. u NOBu, Pašta bos novi",
+        "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/BiH.pdf#page=80",
+        "source_page": 80,
+        "ref_book": "zrtve-rata-1964-bih"
+      },
+      {
         "soldier_id": "0013001027",
         "name": "Mršić Ante Mato",
         "additional_info": "borac, rođen 1923. godine u Bihaću. Poginuo početkom decembra 1942. godine na brdu Pošta kod Bosanskog Novog.",
@@ -24595,6 +24651,10 @@
         "pdf_y_end": 237.8,
         "unit_file": "6-krajiska-soldiers.json"
       }
+    ],
+    "ethnicity": "Hrvat",
+    "borrowed": [
+      "ethnicity"
     ],
     "variants": {
       "born": [
@@ -37593,9 +37653,21 @@
         "pdf_y": 485.5,
         "pdf_y_end": 502.6,
         "pdf_x_end": 783.8
+      },
+      {
+        "soldier_id": "9022016974",
+        "name": "Vujaković (Đorđe) Stevan",
+        "additional_info": "rođen 1923, Hotkovci (Glamoč). Srbin, poginuo 1943. u NOBu, S.rijeka-ljubij",
+        "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/BiH.pdf#page=1446",
+        "source_page": 1446,
+        "ref_book": "zrtve-rata-1964-bih"
       }
     ],
-    "death_place": "Ljubija"
+    "death_place": "Ljubija",
+    "ethnicity": "Srbin",
+    "borrowed": [
+      "ethnicity"
+    ]
   },
   {
     "last_name": "Vujaković",
@@ -41582,8 +41654,22 @@
         "pdf_y": 219.3,
         "pdf_y_end": 236.5,
         "pdf_x_end": 789.5
+      },
+      {
+        "soldier_id": "9022013354",
+        "name": "Čavić (Cvijo) Jovan",
+        "additional_info": "rođen 1915, Osredak (Cazin). Srbin, poginuo 1943. u NOBu, Oštrelj",
+        "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/BiH.pdf#page=1190",
+        "source_page": 1190,
+        "ref_book": "zrtve-rata-1964-bih"
       }
-    ]
+    ],
+    "ethnicity": "Srbin",
+    "borrowed": [
+      "death_place",
+      "ethnicity"
+    ],
+    "death_place": "Oštrelj"
   },
   {
     "last_name": "Čehić",
@@ -44431,7 +44517,55 @@
     "death_type": "poginuo",
     "death_date": "28.03.1945",
     "death_place": "Bihać",
-    "rank": "komandant bataljona"
+    "rank": "komandant bataljona",
+    "other_sources": [
+      {
+        "soldier_id": "9040000441",
+        "name": "Felić Omer Osman",
+        "additional_info": "Spisak palih boraca u Cazinskoj krajini, Velika Gata, opština Bihać: Felić Omer Osman, 1916–1945",
+        "pdf_file": "cazinska-krajina-pali-borci.pdf",
+        "pdf_page": 6,
+        "pdf_x": 279.5,
+        "pdf_y": 590.4,
+        "pdf_x_end": 390.2,
+        "pdf_y_end": 599.4,
+        "ref_book": "cazinska-krajina-pali-borci"
+      },
+      {
+        "soldier_id": "9022001983",
+        "name": "Felić (Omer) Osman",
+        "additional_info": "rođen 1916, Velika Gata (Bihać). Musliman, poginuo 1945. u NOBu, Bihać",
+        "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/BiH.pdf#page=157",
+        "source_page": 157,
+        "ref_book": "zrtve-rata-1964-bih"
+      },
+      {
+        "soldier_id": "0060000515",
+        "name": "Felić Omera Osman",
+        "additional_info": "1916, Velika Gata, Bihać, stupio u NOV 15. 8. 1942, komandir voda Muslimanske brig. 8. div, poginuo 22. 3. 1945. u Zavalji kod Bihaća",
+        "pdf_file": "8-kordunaska-divizija.pdf",
+        "pdf_page": 24,
+        "pdf_x": 274.7,
+        "pdf_y": 518.6,
+        "pdf_x_end": 428.5,
+        "pdf_y_end": 560.4,
+        "unit_detail": "Muslimanska brigada",
+        "rank": "komandir voda",
+        "unit_file": "8-kordunaska-divizija-soldiers.json"
+      }
+    ],
+    "ethnicity": "Musliman",
+    "borrowed": [
+      "ethnicity"
+    ],
+    "variants": {
+      "death": [
+        {
+          "date": "22.03.1945",
+          "place": "Bihać"
+        }
+      ]
+    }
   },
   {
     "last_name": "Gaćeša",

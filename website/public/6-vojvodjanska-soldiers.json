@@ -1006,7 +1006,21 @@
     "birth_place": "Jasenovac, Novska",
     "soldier_id": "0083000045",
     "pdf_x_end": 324.8,
-    "death_date": "17.01.1945"
+    "death_date": "17.01.1945",
+    "other_sources": [
+      {
+        "soldier_id": "9021060289",
+        "name": "Đilas (Josip) Antun",
+        "additional_info": "rođen 1923, Jasenovac (Novska). Hrvat, poginuo 1945. u NOBu, Bilogora",
+        "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/Hrv.pdf#page=1211",
+        "source_page": 1211,
+        "ref_book": "zrtve-rata-1964-hrv"
+      }
+    ],
+    "ethnicity": "Hrvat",
+    "borrowed": [
+      "ethnicity"
+    ]
   },
   {
     "last_name": "Dimitrov",
@@ -6555,7 +6569,21 @@
     "birth_place": "Beograd",
     "soldier_id": "0083000273",
     "pdf_x_end": 345.6,
-    "death_date": "13.04.1945"
+    "death_date": "13.04.1945",
+    "other_sources": [
+      {
+        "soldier_id": "9025003651",
+        "name": "Skorepa (Karlo) Ivan",
+        "additional_info": "rođen 1906, Beograd-Čukarica i Rakovi (Beograd Čukarica). ostalo, poginuo 1945. u NOBu, Samatovac kod osijek",
+        "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/Srb.pdf#page=110",
+        "source_page": 110,
+        "ref_book": "zrtve-rata-1964-srb"
+      }
+    ],
+    "ethnicity": "ostalo",
+    "borrowed": [
+      "ethnicity"
+    ]
   },
   {
     "last_name": "Smuđa",
@@ -9664,17 +9692,23 @@
     "pdf_x_end": 191.3,
     "soldier_id": "0083010061",
     "rank": "zamenik komandanta brigade",
-    "birth_year": "1914",
-    "borrowed": [
-      "birth_place",
-      "birth_year",
-      "ethnicity",
-      "occupation"
-    ],
-    "birth_place": "Donji Petrovci",
-    "ethnicity": "Srbin",
-    "occupation": "zemljoradnik",
     "other_sources": [
+      {
+        "soldier_id": "9002000429",
+        "name": "Ješić Pavla Milan (Ibra)",
+        "additional_info": "Rođen je 11 oktobra 1914. u selu Donji Petrovac, Ruma, Vojvodina. … Narodnim herojem proglašen je 2. oktobra 1953. godine.",
+        "source_url": "https://biblioteka.poreklo.rs/ResCarta/jsp/RcWebImageViewer.jsp?doc_id=6b106046-9636-495b-a1d2-ee797e7c60e3/00000001/00000001/00007644&pg_seq=332",
+        "source_page": 328,
+        "ref_book": "narodni-heroji-1982"
+      },
+      {
+        "soldier_id": "9001000389",
+        "name": "Ješić Pavla Milan (Ibra)",
+        "additional_info": "Rođen 11-X-1914'u Donjim Petrovcima. Sremska Mitrovica, Srbija. Zemljoradnik. Član KPJ od 10-V-1942. U NOB stupio početkom 1942. Danas: potpukovnik JNA. Za narodnog heroja proglašen 26-IX-1953.",
+        "source_url": "https://biblioteka.poreklo.rs/ResCarta/jsp/RcWebImageViewer.jsp?doc_id=6b106046-9636-495b-a1d2-ee797e7c60e3/00000001/00000001/00001279&pg_seq=319",
+        "source_page": 297,
+        "ref_book": "zbornik-heroja-1957"
+      },
       {
         "soldier_id": "0018000498",
         "name": "Ješić Milan",
@@ -9702,7 +9736,18 @@
         "rank": "komandant bataljona",
         "unit_file": "7-vojvodjanska-soldiers.json"
       }
-    ]
+    ],
+    "birth_year": "1914",
+    "borrowed": [
+      "birth_place",
+      "birth_year",
+      "ethnicity",
+      "occupation"
+    ],
+    "birth_place": "Donji Petrovci",
+    "ethnicity": "Srbin",
+    "occupation": "zemljoradnik",
+    "birth_date": "11.10.1914"
   },
   {
     "last_name": "Jovanović",
@@ -9951,15 +9996,23 @@
     "pdf_x_end": 122.5,
     "soldier_id": "0083010075",
     "rank": "komandant brigade",
-    "birth_year": "1919",
-    "borrowed": [
-      "birth_place",
-      "birth_year",
-      "occupation"
-    ],
-    "birth_place": "Laćarak, Sremska Mitrovica",
-    "occupation": "radnik",
     "other_sources": [
+      {
+        "soldier_id": "9002000531",
+        "name": "Korica Milanka Milan (Kovač)",
+        "additional_info": "Rođen je 22. decembra 1919. u selu Lačarku, Sremska Mitrovica, Vojvodina. … Narodnim herojem proglašen je 27. novembra 1953. godine.",
+        "source_url": "https://biblioteka.poreklo.rs/ResCarta/jsp/RcWebImageViewer.jsp?doc_id=6b106046-9636-495b-a1d2-ee797e7c60e3/00000001/00000001/00007644&pg_seq=405",
+        "source_page": 401,
+        "ref_book": "narodni-heroji-1982"
+      },
+      {
+        "soldier_id": "9001000483",
+        "name": "Korica Milinka Milan (Kovač)",
+        "additional_info": "Rođen 22-XII-1919 u selu Laćarku: Sremska Mitrovica, Vojvodina. Srbija. Kovački radnik. Član KPJ od 2-II-1943. U NOB stupio juna 1942. Danas: potpukovnik JNA. Za narodnog heroja pr0glašen 27-XI-1953.",
+        "source_url": "https://biblioteka.poreklo.rs/ResCarta/jsp/RcWebImageViewer.jsp?doc_id=6b106046-9636-495b-a1d2-ee797e7c60e3/00000001/00000001/00001279&pg_seq=387",
+        "source_page": 365,
+        "ref_book": "zbornik-heroja-1957"
+      },
       {
         "soldier_id": "0057004121",
         "name": "Korica Milana Milan",
@@ -9986,7 +10039,16 @@
         "rank": "zamenik komandanta brigade",
         "unit_file": "5-vojvodjanska-soldiers.json"
       }
-    ]
+    ],
+    "birth_year": "1919",
+    "borrowed": [
+      "birth_place",
+      "birth_year",
+      "occupation"
+    ],
+    "birth_place": "Laćarak, Sremska Mitrovica",
+    "occupation": "radnik",
+    "birth_date": "22.12.1919"
   },
   {
     "last_name": "Korolija",

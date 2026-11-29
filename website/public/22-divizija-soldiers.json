@@ -38998,7 +38998,6 @@
     "fathers_name": "",
     "full_name": "Zdravković Sava",
     "additional_info": "Balinovac, 28. IX 1944, Lipovica (Vlasotince)",
-    "birth_year": "",
     "birth_place": "Balinovac",
     "death_date": "28.09.1944",
     "death_type": "poginuo",
@@ -39010,7 +39009,23 @@
     "pdf_y_end": 132.9,
     "pdf_file": "22-divizija.pdf",
     "soldier_id": "0096000930",
-    "pdf_x_end": 367.5
+    "pdf_x_end": 367.5,
+    "other_sources": [
+      {
+        "soldier_id": "9025037580",
+        "name": "Zdravković (Veličko) Savo",
+        "additional_info": "rođen 1901, Balinovac (Vranje). Srbin, poginuo 1944. u NOBu, Vlasotince",
+        "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/Srb.pdf#page=1365",
+        "source_page": 1365,
+        "ref_book": "zrtve-rata-1964-srb"
+      }
+    ],
+    "ethnicity": "Srbin",
+    "borrowed": [
+      "birth_year",
+      "ethnicity"
+    ],
+    "birth_year": "1901"
   },
   {
     "last_name": "Zdravković",
@@ -42304,12 +42319,31 @@
         "additional_info": "rođen 1905, Koželj (Minićevo). Srbin, poginuo 1945. u NOBu, Nova ukrina",
         "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/Srb.pdf#page=802",
         "source_page": 802
+      },
+      {
+        "soldier_id": "0085000118",
+        "name": "Cvetković C Zdravko",
+        "additional_info": "(s. Košelj, timočki), poginuo 21. 4. 1945. u borbi za oslobođenje Bosanskog Broda.",
+        "pdf_file": "7-srpska.pdf",
+        "pdf_page": 43,
+        "pdf_x": 47.9,
+        "pdf_y": 91.2,
+        "pdf_x_end": 327.7,
+        "pdf_y_end": 108.1,
+        "unit_file": "7-srpska-soldiers.json"
       }
     ],
     "former_ids": [
       "0122927062"
     ],
-    "occupation": "zemljoradnik"
+    "occupation": "zemljoradnik",
+    "variants": {
+      "death": [
+        {
+          "date": "21.04.1945"
+        }
+      ]
+    }
   },
   {
     "soldier_id": "0096900004",
