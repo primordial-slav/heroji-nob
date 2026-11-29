@@ -1774,6 +1774,25 @@ export const familyContributions: FamilyContribution[] = [
     from: 'B. Brkljač, unuka',
     date: '2026-11',
   },
+  {
+    soldierId: '0040000799', // Mašanović Marka Krcun of Gornji Ceklin, 4. proleterska: his grandson's form of 2026-11-29 00:37 (text,
+    // photos and name allowed), his words; six photos, of which his portrait and the one with three young fighters (the
+    // others are book pages: not shown); the death of 1946 at Brajići in the rows by correction (the family's report)
+    photo: '0040000799-1.jpg',
+    text: 'Organizator i učesnik 13-julskog ustanka i slavne bitke na Košćelama (15. jula 1941), gdje je 58 partizana onesposobilo fašistički motorizovani bataljon od 800 vojnika, na putnom pravcu Rijeka Crnojevića – Cetinje. Učestvovao je u borbama kod Pljevalja, Livna, Bugojna, Kupresa, na Neretvi, Manjači, Sutjesci, kod Kolašina i u mnogim drugim mjestima. Sa svojim borcima učestvovao je u oslobođenju Sarajeva, Karlovca i velikog broja hrvatskih i slovenačkih mjesta i gradova, sve do Zidanog Mosta. Dva puta je ranjavan, kod Pljevalja 1. decembra 1941. i na Sutjesci juna 1943. Posebno se proslavio prilikom zarobljavanja i razoružavanja 7. njemačke divizije „Princ Eugen“ i njenog komandanta general-majora Šmithubera. Bio je zamjenik komandira samostalne Lovćenske udarne čete, zatim komandir voda Druge čete u Četvrtoj crnogorskoj proleterskoj brigadi, komandant Drugog bataljona Sedme crnogorske brigade od njenog osnivanja, a potom i komandant te brigade. Poginuo je u borbi sa četnicima, kao komandant Prve crnogorske brigade KNOJ-a, 20. februara 1946. u mjestu Brajići, između Budve i Cetinja. Nosilac je Partizanske spomenice 1941. i mnogih drugih odlikovanja.',
+    pieces: [{ kind: 'photo', file: '0040000799-2.jpg', caption: 'Sa kuririma' }],
+    from: 'V. Mašanović, unuk',
+    date: '2026-11',
+  },
+  {
+    soldierId: '0028000205', // Mašanović Petra Janko of Gornji Ceklin, 7. crnogorska omladinska: his grandson's form of 2026-11-29
+    // 01:10 (text, photos and name allowed), his words; four photos, of which his portrait cut from the whole (in the album)
+    photo: '0028000205-1.jpg',
+    text: 'Junak sa Kupresa, Prozora, Neretve i Sutjeske. Bio je zamjenik komandira i komandir čete u 1. bataljonu, pa komandant bataljona u 7. omladinskoj crnogorskoj brigadi. Ostao je upamćen po slavnoj naredbi prilikom poziva na juriš: „Drugovi, ravnanje po komandantu bataljona! Naprijed!“ Poginuo je 4. maja 1944. prilikom oslobođenja Berana, u borbi protiv domaćih saradnika okupatora (četnika i nedićevaca).',
+    pieces: [{ kind: 'photo', file: '0028000205-2.jpg', caption: 'U partizanskoj uniformi' }],
+    from: 'V. Mašanović, unuk',
+    date: '2026-11',
+  },
 ]
 
 export function contributionsFor(soldierId: string, otherIds: (string | undefined)[] = []): FamilyContribution[] {
