@@ -1793,6 +1793,53 @@ export const familyContributions: FamilyContribution[] = [
     from: 'V. Mašanović, unuk',
     date: '2026-11',
   },
+  {
+    soldierId: '0036900020', // Carev Ivana Dominko of Kaštel Gomilica (Porodična arhiva 9990000119), 1. dalmatinska and the
+    // 1. tenkovska: his grandson's form of 2026-11-26 18:29 (text and name allowed), his words and variant
+    text: 'Priključio se partizanima 8. 9. 1943. Sudjelovao u borbama za Klis, Livno, Studence. Ranjen u nogu kod Vira, Imotski. Sa Visa otišao na liječenje u Italiju, zatim iz Gravine upućen u Afriku na tenkovski kurs. Priključuje se Prvoj tenkovskoj brigadi. Sudjeluje u zauzimanju Nevesinja. Iz artiljerca prelazi za komandira tenka. Sudjeluje u borbama za Julijsku Bistricu. Učestvovao u paradi kroz Trst 10. 5. 1945.',
+    from: 'I. Carev, unuk',
+    date: '2026-11',
+  },
+  {
+    soldierId: '0122961437', // Gaćeša Đure Đorđe "Đoko" of Bihać (Porodična arhiva 9990000121): the form of 2026-11-27 23:53 of
+    // his wife's brother's son (text and name allowed; he writes "rođak")
+    text: 'Ranjen je 12. 4. 1945. kod Adaševaca, prilikom proboja sremskog fronta. Preživeo je rat, preminuo 2. 5. 2000. i sahranjen u Sremskoj Mitrovici.',
+    from: 'N. Ciganović, rođak',
+    date: '2026-11',
+  },
+  {
+    soldierId: '0060900392', // Eror Laze Stanko of Kosjersko Selo, 8. kordunaška divizija (Porodična arhiva 9990000122): the form
+    // of 2026-11-28 03:13 of his brother's grandson (text, photos and name allowed), his words; his wife and son unnamed (the
+    // son, a year old in 1942, may be living); his portrait after the war, with his medals; the commission's record of 1946
+    photo: '0060900392-1.jpg',
+    photoCaption: 'Posle rata, sa odlikovanjima',
+    text: 'Stanko Eror, od oca Laze i majke Kate, rođen je 1914. u zaseoku Kosjersko Selo (do rata pripadalo selu Begovo Brdo, nakon rata selu Gornja Žrvnica, selima koja su nekada činila veće selo sa zajedničkim nazivom Radovica, opština Cetingrad, kotar Slunj, Kordun). Stanko se pred početak rata priženio kod supruge, koja je bila iz mešovitog srpsko-hrvatskog braka, pa su živeli u Begovom Brdu, u kući njene majke Marije Obrovac i njenog rođaka Mate Obrovca, koji je dva puta spasao život Stanku: prvi put krijući ga na tavanu prilikom ustaškog pokolja na Preobraženje 19. 8. 1941, a drugi put prilikom pokolja Srba u Begovom Brdu 3. i 4. aprila 1942. Nakon tog pokolja ustaše su Stanka sa porodicom odvele u svoje 1 km udaljeno selo Batnoga, „da ga ne bi ubili partizani“, jer je bio jedan od retkih Srba koji su preživeli pokolj u Begovom Brdu. U Batnozi se počelo pričati „šta će Srbin u selu i da bi ga trebalo ubiti“, što je Stanku preneo sin Hrvata Filipa Paulića, nakon čega je Filip Paulić sa svojim sinom Josom nekako stupio u kontakt sa partizanskim obaveštajcem iz Žrvnice, Srbinom Blažom Matijevićem, kako bi organizovali Stankovo bekstvo iz Batnoge, a da to za posledicu nema osvetu prema njegovoj supruzi i sinu starom godinu dana. Dogovorili su da Stanko i Filipov hromi sin Joso Paulić čuvaju zajedno goveda u spaljenom Begovom Brdu, bliže partizanima iz Žrvnice, pa da Blažo zapuca u vazduh i navodno otme Stanka. To su i izveli, tako da se među ustašama u Batnozi pričalo kako je Stanko otet i ubijen, sve dok se nije pročulo da je u partizanima, nakon čega su Stankovu suprugu i sina zatvorili u ustaški zatvor u Slunju. Stanko je kao partizanski borac učestvovao u borbama za prvo oslobođenje Slunja 14. 11. 1942, kada su iz zatvora oslobođeni i njegova supruga i sin. Posle rata se demobilisao i kolonizovan je u Rumu. Umro je 1970.',
+    pieces: [{ kind: 'document', file: '0060900392-2.jpg', caption: 'Zapisnik Komisije za agrarnu reformu i kolonizaciju pri vladi FNRJ, 28. jun 1946.' }],
+    from: 'J. Eror, unuk brata',
+    date: '2026-11',
+  },
+  {
+    soldierId: '0122961439', // Jendričko Matije Slavko of Komarevo, 1. sisački odred (Porodična arhiva 9990000123): the form of
+    // 2026-11-27 23:47 of his brother's granddaughter (text, photos and name allowed), her words; the grave in the album
+    text: 'Član Prvog sisačkog partizanskog odreda. Poginuo je 1942. na postavljanju mina na pruzi Caprag–Sunja.',
+    pieces: [{ kind: 'photo', file: '0122961439-2.jpg', caption: 'Nadgrobni spomenik' }],
+    from: 'M. Kozarić Špoljarić, unuka brata',
+    date: '2026-11',
+  },
+  {
+    soldierId: '0122961440', // Horvat Stjepana Mirko of Kuršanec (Porodična arhiva 9990000124): his great-grandson's form of
+    // 2026-11-28 08:50 (text allowed, name not), his words
+    text: 'Bio je zatočenik mađarskog logora Szombathely, iz kojeg je pobjegao. Na samom kraju rata, negdje nakon oslobođenja Zagreba, unovačen je u NOVJ i, koliko znamo, završio je negdje u Istri. Govorio je da je išao u pravcu Videm–Krško tijekom marša. Bio je mitraljezac i mislim da je imao neka odlikovanja. Mislimo da je bio u 1. proleterskoj diviziji, ali nismo kompletno sigurni.',
+    from: 'iz porodične arhive',
+    date: '2026-11',
+  },
+  {
+    soldierId: '0122961441', // Derado Grge Grgo of Supetar, 10. dalmatinska (Porodična arhiva 9990000127): his grandson's form of
+    // 2026-11-28 19:46 (text and name allowed), his words
+    text: 'Živio je u Supetru, osnovao obitelj i umro 1993. godine.',
+    from: 'G. Derado, unuk',
+    date: '2026-11',
+  },
 ]
 
 export function contributionsFor(soldierId: string, otherIds: (string | undefined)[] = []): FamilyContribution[] {
