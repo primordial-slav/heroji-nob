@@ -783,19 +783,35 @@ def names_of(k: str) -> tuple[str, str]:
 
 
 def offered(units, decisions, review, auto) -> list[dict]:
-    """The queue items of OFFERS not answered, not in the queue or taken already, whose two records still stand"""
+    """The queue items of OFFERS not answered, not in the queue or taken already, whose two records still stand.
+    An offer of kind 'reference' names its book ('book') and the book's entry as b; it may be a reference made
+    already (2026-11-29, board 74: Brkić Radomir, whose two books give two places of death): 'same' keeps it,
+    'different' takes it off on --write, as with the spot checks."""
     if not OFFERS.exists():
         return []
     recs = {s['soldier_id']: s for soldiers in units.values() for s in soldiers}
     have = {q['key'] for q in review} | {key(x[0], x[1], x[2], x[3]) for x in auto}
-    out = []
+    entries, out = {}, []
     for o in json.loads(OFFERS.read_text(encoding='utf-8')):
-        k = key(o['kind'], o['a'], o['b'])
-        if k in decisions or k in have or o['a'] not in recs or o['b'] not in recs:
+        ref = o['kind'] == 'reference'
+        k = key(o['kind'], o['a'], o['b'], o.get('book', ''))
+        if k in decisions or k in have or o['a'] not in recs or (not ref and o['b'] not in recs):
             continue
-        a, b = recs[o['a']], recs[o['b']]
-        agree, clash = F.evidence(a, b)
-        out.append({'key': k, 'kind': o['kind'], 'a': record_side(a), 'b': record_side(b), 'grade': 'offered',
+        a = recs[o['a']]
+        if ref:
+            book = o.get('book', '')
+            if book not in entries:
+                path = M.entries_path(book)
+                entries[book] = ({e['soldier_id']: e for e in json.loads(path.read_text(encoding='utf-8'))}
+                                 if path.exists() else {})
+            if o['b'] not in entries[book]:
+                continue
+            b_side, agree, clash = entry_side(entries[book][o['b']], book), [], []
+        else:
+            b = recs[o['b']]
+            agree, clash = F.evidence(a, b)
+            b_side = record_side(b)
+        out.append({'key': k, 'kind': o['kind'], 'a': record_side(a), 'b': b_side, 'grade': 'offered',
                     'agree': agree, 'clash': clash, 'note': o.get('note') or '', 'score': score(agree, clash)})
         have.add(k)
     return out

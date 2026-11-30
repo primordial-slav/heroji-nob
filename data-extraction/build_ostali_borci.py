@@ -1614,7 +1614,14 @@ def main():
                 with_ = [x['soldier_id'] for x in g if x['soldier_id'] in taken]
                 on_site += [dict(m, _with=with_) for m in g if m['soldier_id'] not in taken]
                 continue
-            g.sort(key=lambda m: (not m.get('pdf_file'), -len(m['additional_info']), m['soldier_id']))
+            # entries a book gives as references only (`reference_only`: Trajkovski's names on memorials that list fighters
+            # and victims of terror together, and his dead after the war; the user's decision of 2026-11-27): no record of
+            # their own; one another book names with them makes his record, and they go along as its sources
+            if all(m.get('reference_only') for m in g):
+                counts['reference-only entries, no record'] += len(g)
+                continue
+            g.sort(key=lambda m: (bool(m.get('reference_only')), not m.get('pdf_file'), -len(m['additional_info']),
+                                  m['soldier_id']))
             first, rest = g[0], g[1:]
             text = first['additional_info'].strip()
             if first.get('nick') and first['nick'] not in text:
