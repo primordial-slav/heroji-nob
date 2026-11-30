@@ -1895,6 +1895,13 @@ export const familyContributions: FamilyContribution[] = [
     origin: 'visitor',
     date: '2026-11',
   },
+  {
+    soldierId: '0043000515', // Kelava Ive Ante (Zoro), 10. hercegovačka: a neighbour's form of 2026-11-29 (text and name allowed)
+    text: 'Radnik – lugar. Za narodnog heroja proglašen 27. novembra 1953. godine.',
+    from: 'S. Brešić, komšija',
+    origin: 'visitor',
+    date: '2026-11',
+  },
 ]
 
 export function contributionsFor(soldierId: string, otherIds: (string | undefined)[] = []): FamilyContribution[] {
