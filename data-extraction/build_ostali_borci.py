@@ -466,6 +466,10 @@ MERGED_IDS = {
     # one man; until then these lived in moved-ids.json alone, and a rebuild dropped them
     '0122030023': '0122916895', '0122941004': '0122916895', '0122941137': '0122917515', '0122941177': '0122917637',
     '0122941542': '0122917225', '0122954028': '0122917150', '0122030136': '0126900001',
+    # Crnogorac Jovanov Gojko of Tulje: the record of 122 that board 82's forced group (9003000727, Trebinjci) gave back
+    # to 0043900044 held the census's second entry of him (9022033377, b. 1928, Ivan sedlo), a census record of its own
+    # since; a second run found no holder and dropped the address (05's check of chain81, 2026-12-01)
+    '0122963483': '0043900044',
     '0122930284': '0122010961',   # Sotirović Velina Mirko: the two hero books' records, joined through Crna Trava's
     '0122010673': '0122930277',   # Milenović Jeftimije Sinadin: the same
     # the records whose man a unit's record holds through a Poreklo book's entry (the builder leaves their entries out,
