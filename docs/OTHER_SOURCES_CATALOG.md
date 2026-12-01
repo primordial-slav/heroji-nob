@@ -87,8 +87,26 @@ Checks:
 
 - **INZ database of the war's dead** (Inštitut za novejšo zgodovino, on [sistory.si](https://www.sistory.si)):
   about 97,700 dead of the war and after it, more than 28,000 of them partisans, searchable by name, place and date.
-  The site answers scripts with 403 Forbidden, so it has to be looked at in the browser. Not yet known whether a
-  record gives the partisan unit.
+  The site answers scripts with 403 Forbidden, so it has to be looked at in the browser. Looked at 2026-12-01 (the
+  lead, after Dr. T. Teropšič's mail of 11-29 recommended it): 101,568 people at `sistory.si/ww2/<GUID>`, 25 fields
+  each: father, mother and her maiden name, birth date and place, address, old and new municipality, occupation,
+  **vojni status** (NOV in POS, NOV in POJ, JA, ... beside every other side) and **voj. enota, čin** (the unit down to
+  the company, and the duty), death date and place, burial, cause and perpetrator, then the sources (the unit books
+  with their pages, the AS 1847 lists of the fallen) and notes. Example: Jože Abina (E4D233E0-...), "I. SNOUB Toneta
+  Tomšiča, I.čet., II.bat., intendan", fell 25. 11. 1944 at Resnik: our 0070000001. Each record says CC BY-SA 4.0, but
+  the portal's general terms (temporary, during its renovation) reserve all rights and ask for written consent, so a
+  bulk copy needs INZ's consent. The list is loaded by an RPC the network log doesn't show; each record has XML and
+  PDF exports. Layers: INZ (101,485), "Spomeniki NOB" (149), "INZ – Testni sloj" (12,157) and ten museums and
+  archives. Our letter to INZ of 2026-11-20 (about the ~15,300 Slovene fallen of the census without a unit) has had no
+  answer.
+- **[partizanstvo.si](https://partizanstvo.si)** ("Partizanstvo na zemljevidu", volunteers under CTK, ZZB's moral
+  support): 10,650 Slovene partisan memorials (plus 280 Croatian, 71 namings, 284 others) on a map, data CC 4.0,
+  photos CC BY-SA 4.0 with the photographer named (sculptures excepted). A public JSON API: `/api/brief/partisanmemorial/`
+  (all points), `/api/full/partisanmemorial/<id>` (name, description, location, **the inscription as carved**,
+  type, municipality, cadastral data, entry author) and `/api/get_connected_external_entries/?model_name=partisanmemorial&object_id=<id>`
+  (links to sistory records and Geneanet graves). A sample of 40 (2026-12-01): 22 inscriptions carry names, often
+  with dates and split into BORCI and TALCI; 6 link to a sistory record; about 2,500 entries are single graves.
+  Example: the Orehek memorial (4884) names "LENASSI JOŽEF 16.I.1912-28.IX.1943", our Gradnikova 0064001639.
 - **dLib.si:** municipal books with lists of the fallen, for example Alojz Kos's book on Radovljica's monuments, with
   an alphabetical list of the NOV fallen and the victims of fascist violence
   ([PDF](https://www.dlib.si/stream/URN:NBN:SI:DOC-QOV8O1ZW/6b2fe42f-9b1c-452d-87db-6a0d790113ec/PDF)), and
