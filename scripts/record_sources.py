@@ -859,6 +859,13 @@ def variants(s: dict, by_id: dict, ex, family: set = frozenset(), fixed: set = f
         if y and y not in seen and year and plausible_birth(int(y), s):
             seen.add(y)
             born.append(f.get('birth_date') or y)
+    # a year a correction names beside the record's (`born_also`): a book across units that prints another year gives no
+    # "ili" by itself (they only fill); Butorajac Antona Nikola 0060000282, "1921 ili 1912" by Duga Resa's list (the
+    # user, 2026-12-01: "yes, show 1921 ili 1912")
+    for y in s.get('born_also') or ():
+        if y[:4] not in seen:
+            seen.add(y[:4])
+            born.append(y)
     # a field a family's report set shows the family's value alone, the books' in their references as printed (the user's
     # rule of 2026-11-21, after Ivanović Špiro's "1976 ili 1984": it replaces the "ili" of 2026-11-19 for a family's
     # report; books that disagree with each other, no family speaking, keep their "ili")
