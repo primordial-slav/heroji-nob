@@ -1920,7 +1920,7 @@ export const familyContributions: FamilyContribution[] = [
     // 2026-12-01 11:56 (text, photos and name allowed), his words; the daughters (one of them living, his grandmother) unnamed
     photo: '0057003843-1.jpg',
     pieces: [{ kind: 'photo', file: '0057003843-2.jpg' }],
-    text: 'Puno ime Juraj Čapelja, skraćeno Đura Čapelja. Zemljoradnik, kasnije je bio stražar u Zemljoradničkoj zadruzi u Selenči. Oženio se pre rata (1938. godine) sa Marijom rođ. Zolnjan. Imali su dve ćerke. U oktobru 1941. godine bio je nasilno mobilisan u okupacionu mađarsku domobransku vojsku. U novembru 1944. godine je prešao u Narodnooslobodilačku vojsku Jugoslavije, tačnije u 14. vojvođansku udarnu slovačku brigadu. Kasnije je prebačen u 3. vojvođansku NOU brigadu. Njegova supruga Marija je preminula 8. februara 1975. godine. Udovac Đura Čapelja je preminuo 22. decembra 1976. godine u Selenči. Sahranjen na slovačkom evangelističkom groblju.',
+    text: 'Puno ime Juraj Čapelja, skraćeno Đura Čapelja. Zemljoradnik, kasnije je bio stražar u Zemljoradničkoj zadruzi u Selenči. Oženio se pre rata (1938. godine) sa Marijom rođ. Zolnjan. Imali su dve ćerke. U oktobru 1941. godine Đura Čapelja bio je nasilno mobilisan u okupacionu mađarsku domobransku vojsku. U novembru 1944. godine je prešao u Narodnooslobodilačku vojsku Jugoslavije, tačnije u 14. vojvođansku udarnu slovačku brigadu. Kasnije je prebačen u 3. vojvođansku NOU brigadu. Njegova supruga Marija je preminula 8. februara 1975. godine. Udovac Đura Čapelja je preminuo 22. decembra 1976. godine u Selenči. Sahranjen u slovačkom evangelističkom groblju.',
     from: 'P. Častvan, praunuk',
     date: '2026-12',
   },
