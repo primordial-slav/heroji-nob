@@ -36114,6 +36114,10 @@
       "birth_date",
       "death_place",
       "first_name"
+    ],
+    "family_fields": [
+      "birth_date",
+      "death_place"
     ]
   },
   {
@@ -70488,6 +70492,40 @@
     "death_type": "poginuo",
     "death_date": "1944",
     "death_place": "Marini"
+  },
+  {
+    "soldier_id": "0133033306",
+    "last_name": "Crnogorac",
+    "middle_name": "Jovan",
+    "first_name": "Gojko",
+    "fathers_name": "Jovan",
+    "full_name": "Crnogorac Jovan Gojko",
+    "additional_info": "rođen 1927, Trebinje. Srbin, poginuo 1945. u NORu, Konjic",
+    "birth_year": "1927",
+    "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/BiH.pdf#page=2648",
+    "source_page": 2648,
+    "birth_place": "Trebinje",
+    "ethnicity": "Srbin",
+    "death_type": "poginuo",
+    "death_date": "1945",
+    "death_place": "Konjic"
+  },
+  {
+    "soldier_id": "0133033377",
+    "last_name": "Crnogorac",
+    "middle_name": "Jovan",
+    "first_name": "Gojko",
+    "fathers_name": "Jovan",
+    "full_name": "Crnogorac Jovan Gojko",
+    "additional_info": "rođen 1928, Tulje (Trebinje). Srbin, poginuo 1945. u NOBu, Ivan sedlo",
+    "birth_year": "1928",
+    "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/BiH.pdf#page=2652",
+    "source_page": 2652,
+    "birth_place": "Tulje, Trebinje",
+    "ethnicity": "Srbin",
+    "death_type": "poginuo",
+    "death_date": "1945",
+    "death_place": "Ivan sedlo"
   },
   {
     "soldier_id": "0133030213",
@@ -193211,23 +193249,6 @@
     "death_place": "Šid"
   },
   {
-    "soldier_id": "0133021152",
-    "last_name": "Kelava",
-    "middle_name": "Agustin",
-    "first_name": "Pero",
-    "fathers_name": "Agustin",
-    "full_name": "Kelava Agustin Pero",
-    "additional_info": "rođen 1907, Dobro (Livno). Hrvat, poginuo 1944. u NOBu, Ercegovi-s.brod",
-    "birth_year": "1907",
-    "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/BiH.pdf#page=1750",
-    "source_page": 1750,
-    "birth_place": "Dobro, Livno",
-    "ethnicity": "Hrvat",
-    "death_type": "poginuo",
-    "death_date": "1944",
-    "death_place": "Ercegovi, S. Brod"
-  },
-  {
     "soldier_id": "0133021151",
     "last_name": "Kelava",
     "middle_name": "Paško",
@@ -193396,6 +193417,23 @@
     "death_type": "ubijen",
     "death_date": "1941",
     "death_place": "Vinkovci"
+  },
+  {
+    "soldier_id": "0133021152",
+    "last_name": "Kelava",
+    "middle_name": "Agustin",
+    "first_name": "Pero",
+    "fathers_name": "Agustin",
+    "full_name": "Kelava Agustin Pero",
+    "additional_info": "rođen 1907, Dobro (Livno). Hrvat, poginuo 1944. u NOBu, Ercegovi-s.brod",
+    "birth_year": "1907",
+    "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/BiH.pdf#page=1750",
+    "source_page": 1750,
+    "birth_place": "Dobro, Livno",
+    "ethnicity": "Hrvat",
+    "death_type": "poginuo",
+    "death_date": "1944",
+    "death_place": "Ercegovi, S. Brod"
   },
   {
     "soldier_id": "0133018424",

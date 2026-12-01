@@ -1902,6 +1902,19 @@ export const familyContributions: FamilyContribution[] = [
     origin: 'visitor',
     date: '2026-11',
   },
+  {
+    soldierId: '0111900028', // Etinski Veljka Živojin of Mošorin (Porodična arhiva 9990000131), 51. vojvođanska divizija's artillery
+    // brigade: his son's missing-fighter form of 2026-11-29 18:52 (text, photos and name allowed), his words, read into Latin;
+    // the life after the war in the note only. The medal he photographed is the Medalja za hrabrost (he writes "orden")
+    photo: '0111900028-1.jpg',
+    pieces: [
+      { kind: 'photo', file: '0111900028-2.jpg' },
+      { kind: 'photo', file: '0111900028-3.jpg', pages: ['0111900028-4.jpg'], caption: 'Medalja za hrabrost' },
+    ],
+    text: 'Prijavio se u partizane 20. 10. 1944. Pešice sa drugovima otišao iz Mošorina u Sombor da krenu na Batinu gde su se vodile borbe. Upućen u Suboticu na obuku i postao nišandžija na topu ZIS 76 mm. Učestvovao u svim bitkama, a posebno se sećao bitke na Bolmanskom mostobranu i poslednje bitke 15. maja 1945. na Dravogradu. Posle rata se vratio u Mošorin gde je bio poljoprivrednik, zatvaran zbog „obaveznog otkupa poljoprivrednih proizvoda”. Kasnije, 1959, sa ženom i dvoje dece prešao u Novi Sad, završio zanat i radio do penzionisanja u „Jugoalatu” kao metaloglodač. Preminuo 2008. Odlikovan ordenom za hrabrost.',
+    from: 'V. Etinski, sin',
+    date: '2026-11',
+  },
 ]
 
 export function contributionsFor(soldierId: string, otherIds: (string | undefined)[] = []): FamilyContribution[] {

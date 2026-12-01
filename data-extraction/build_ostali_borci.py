@@ -438,6 +438,11 @@ ONE_MAN = [
     ('9002000665', '9001000602', 'Marković Branislav "Brana", b. 1913, fell on the Spreča 1944 (board 79)'),
     ('9016000232', '9002000421', 'Ječmenić Arsenija Dušan "Ječmenica" of Guberevci, b. 1911, fell at Prijepolje 1943 (board 79)'),
     ('9038000984', '9001000674', 'Milošević Jeremije Branko "Metalac" of Knjaževac, b. 1923, narodni heroj (board 79)'),
+    ('9003000727', '9094000021', 'Crnogorac Jovanov Gojko of Tulje (Popovo polje), b. 1927, fell 1945: Trebinjci and Popovo '
+                                 'polje, split off 0043900044 by the chain of poreklo-11/12 (board 82)'),
+    ('9003000727', '9144000107', 'Crnogorac Jovanov Gojko: Trebinjci and Ljubinje (board 82)'),
+    ('9060000056', '9148000011', 'Vemić Matije Nikola of Pljevlja, b. 1914, airman, fell 5. 4. 1945 at Plitvice: Prilog u '
+                                 'krvi and Verni, which unit_named read as the 19. sjevernodalmatinska (0079900191; board 82)'),
 ]
 ONE_MAN_PAIRS = {frozenset(p[:2]) for p in ONE_MAN}
 # the IDs two records of 122 had before ONE_MAN joined them: the one that went still opens the man's card (old 122 ID
@@ -1547,6 +1552,8 @@ def main():
         return rid
 
     records, counts, on_site = [], Counter(), []
+    rejoined = {}                     # an entry a reference gave to the builder record its own group is -> that record
+    hero_leads = []                   # (the entry that led before, the hero book's entry that leads now): board 82
     overrides, overridden = load_overrides(), set()       # fixes by hand, by entry (OVERRIDES)
     for members in clusters.values():
         # a cluster that took two entries of one book (not one man it prints twice) is two men: the entries of that
@@ -1610,7 +1617,18 @@ def main():
         else:
             groups = [members]
         for g in groups:
-            if any(m['soldier_id'] in taken for m in g):
+            # an entry a reference gave to a record of a unit's range from UNIT_FIRST that this very group is (the
+            # registry gives the record another of its entries) is the group's own: the group is written again, the
+            # record keeps its ID (move_to_units) and holds the entry, and scripts/apply_corrections.py then skips the
+            # reference as built. Board 81, 2026-11-29: Rakova's 286807 onto Čarapić Miljka Dragoljub 0085900039, whose
+            # group the builder joins it to by itself, counted as taken: no record was written, and the first chain of
+            # poreklo-11/12 lost 29 such records, 33 redirects ending on nothing. An entry the builder does not join to
+            # the record's group stays taken, as before (the 162 references onto such records of that day)
+            own = {unit_ids_before[m['soldier_id']] for m in g if m['soldier_id'] in unit_ids_before}
+            back = [m['soldier_id'] for m in g if m['soldier_id'] in taken and holders[m['soldier_id']] <= own]
+            for x in back:
+                rejoined[x] = holders[x]
+            if any(m['soldier_id'] in taken and m['soldier_id'] not in back for m in g):
                 with_ = [x['soldier_id'] for x in g if x['soldier_id'] in taken]
                 on_site += [dict(m, _with=with_) for m in g if m['soldier_id'] not in taken]
                 continue
@@ -1622,6 +1640,15 @@ def main():
                 continue
             g.sort(key=lambda m: (bool(m.get('reference_only')), not m.get('pdf_file'), -len(m['additional_info']),
                                   m['soldier_id']))
+            # among the entries without a page (an entry with one still leads, its page and box the card's), a narodni
+            # heroj's record leads with a hero book's entry, then the longest as before (board 82, 2026-11-29: Muker
+            # Ivana Ivan 0122020796 was led by Jasenica's longer text, not 9002000796); his record's ID is chosen in the
+            # order of before, so no record changes its ID by this
+            by_before = list(g)
+            g.sort(key=lambda m: (bool(m.get('reference_only')), not m.get('pdf_file'), m['_book'] not in HERO_BOOKS,
+                                  -len(m['additional_info']), m['soldier_id']))
+            if g[0] is not by_before[0]:
+                hero_leads.append((by_before[0]['soldier_id'], g[0]['soldier_id']))
             first, rest = g[0], g[1:]
             text = first['additional_info'].strip()
             if first.get('nick') and first['nick'] not in text:
@@ -1652,7 +1679,7 @@ def main():
                 rid = f"{code:04d}{first['soldier_id'][4:]}"
             else:
                 code = CODE
-                rid = record_id(g)
+                rid = record_id(by_before)
                 for m in g:
                     ids[m['soldier_id']] = rid
             used.add(rid)
@@ -1798,6 +1825,16 @@ def main():
         parts[int(r['soldier_id'][:4])].append(r)
     # the men whose entries name their unit on the site go to it (move_to_units)
     to_units, unit_ids, why = move_to_units(parts[CODE], ids)
+    if hero_leads:
+        print(f"{len(hero_leads)} records now led by a hero book's entry (board 82):")
+        for was, now in hero_leads:
+            print(f"  {now} leads, before {was}")
+    if rejoined:
+        print(f"{len(rejoined)} entries a reference gave to the record of a unit's range their own group is (board 81):")
+        for x, rs in sorted(rejoined.items()):
+            ok = unit_ids.get(x) in rs
+            print(f"  {x} -> {', '.join(sorted(rs))}" + ('' if ok else
+                  f": WARNING, the group went to {unit_ids.get(x) or 'no unit (it stays in 122)'}: check it"))
     for code, recs in [*parts.items(), *to_units.items()]:
         for r in recs:
             r['full_name'] = full_name(r, code)     # never empty, whichever files the chain then takes (full_name)

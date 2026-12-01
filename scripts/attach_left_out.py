@@ -25,6 +25,7 @@ ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT / 'scripts'))
 from name_utils import BRIGADE_CONFIGS, OSTALI_CODES  # noqa: E402
 from cleanup_text_fields import live_json_files       # noqa: E402
+from match_references import entries_path             # noqa: E402
 
 ON_SITE = ROOT / 'data-extraction' / '.cache' / 'ostali_on_site.json'
 CORRECTIONS = ROOT / 'corrections.json'
@@ -63,6 +64,15 @@ def main():
                 add.append({'record': r, 'entry': e['entry'], 'book': e['book'], 'name': e['name'], 'with': e['with']})
                 books_of[r].add(e['book'])
                 units_of[e['entry']].add(r[:4])
+    # the name as the book's entries file prints it, which apply_corrections.py compares the reference with; the
+    # builder's list gives it as the builder fixed it (board 81, 2026-11-29: Kuči's 9160000093 "Durković" written as
+    # "Đurković", and apply skipped the reference)
+    printed = {}
+    for a in add:
+        if a['book'] not in printed:
+            printed[a['book']] = {e['soldier_id']: e['name'] for e in json.loads(
+                entries_path(a['book']).read_text(encoding='utf-8'))}
+        a['name'] = printed[a['book']].get(a['entry'], a['name'])
     print(f'{len(left)} entries left out; {len(add)} references to write; {dict(why)}')
     for a in add[:12]:
         print('  ', a)
