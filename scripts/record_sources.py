@@ -863,6 +863,7 @@ def variants(s: dict, by_id: dict, ex, family: set = frozenset(), fixed: set = f
     # "ili" by itself (they only fill); Butorajac Antona Nikola 0060000282, "1921 ili 1912" by Duga Resa's list (the
     # user, 2026-12-01: "yes, show 1921 ili 1912")
     for y in s.get('born_also') or ():
+        y = str(y)
         if y[:4] not in seen:
             seen.add(y[:4])
             born.append(y)
