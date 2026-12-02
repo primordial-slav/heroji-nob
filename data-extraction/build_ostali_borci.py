@@ -441,6 +441,10 @@ ONE_MAN = [
     ('9003000727', '9094000021', 'Crnogorac Jovanov Gojko of Tulje (Popovo polje), b. 1927, fell 1945: Trebinjci and Popovo '
                                  'polje, split off 0043900044 by the chain of poreklo-11/12 (board 82)'),
     ('9003000727', '9144000107', 'Crnogorac Jovanov Gojko: Trebinjci and Ljubinje (board 82)'),
+    # the census prints him twice (Jovan, 1927 Trebinje, fell 1945 Konjic; Jovan, 1928 Tulje, fell 1945 Ivan sedlo):
+    # both lines left out of the forced group were census records of their own (the lead's note on chain81, 2026-12-01)
+    ('9003000727', '9022033306', 'Crnogorac Jovanov Gojko: Trebinjci and the census, Trebinje 1927, Konjic 1945'),
+    ('9003000727', '9022033377', 'Crnogorac Jovanov Gojko: Trebinjci and the census, Tulje 1928, Ivan sedlo 1945'),
     ('9060000056', '9148000011', 'Vemić Matije Nikola of Pljevlja, b. 1914, airman, fell 5. 4. 1945 at Plitvice: Prilog u '
                                  'krvi and Verni, which unit_named read as the 19. sjevernodalmatinska (0079900191; board 82)'),
 ]
