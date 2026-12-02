@@ -1924,6 +1924,13 @@ export const familyContributions: FamilyContribution[] = [
     from: 'P. Častvan, praunuk',
     date: '2026-12',
   },
+  {
+    soldierId: '0076000861', // Radonić Đoke Jovan of Bačinci, 4. vojvođanska (Porodična arhiva 9990000136): his granddaughter's form of
+    // 2026-12-02 22:33 (text and name allowed, no photos), her words; his wife unnamed
+    text: 'Majka mu se zvala Ana. Deo detinjstva i školovanja pre odlaska u partizane proveo u manastirskom sirotištu u Sremu. Skrivali su ga do 15. godine monasi da ga ne odvede nemačka i ustaška vojska, obe su dolazile po dečake. Sa 16 godina, kad više nisu mogli da ga skrivaju, otišao je u partizane. Ranjavan. Oženio se u Ljubi u Sremu, imao troje dece, preminuo 1992. od raka bubrega.',
+    from: 'D. Radonić, unuka',
+    date: '2026-12',
+  },
 ]
 
 export function contributionsFor(soldierId: string, otherIds: (string | undefined)[] = []): FamilyContribution[] {
