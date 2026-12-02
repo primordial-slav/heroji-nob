@@ -41134,11 +41134,11 @@
     "rank": "borac"
   },
   {
-    "last_name": "Šiliegović-Vučković",
-    "middle_name": "Milka",
+    "last_name": "Šiljegović-Vučković",
+    "middle_name": "Milana",
     "first_name": "Njegoslava",
-    "fathers_name": "Milko",
-    "full_name": "Šiliegović-Vučković Milka Njegoslava",
+    "fathers_name": "Milan",
+    "full_name": "Šiljegović-Vučković Milana Njegoslava",
     "additional_info": "zvana Njega; bolničarka u 1. četi 4. bataljona, rođena 1923, Koleško, Nevesinje, domaćica, Srpkinja, u NOB od 1941, član SKOJ-a od 1942, član KPJ od 1944. godine.",
     "birth_year": "1923",
     "pdf_page": 66,
@@ -41158,7 +41158,9 @@
     "death_date": "1999",
     "family_fields": [
       "death_date",
-      "death_type"
+      "death_type",
+      "fathers_name",
+      "middle_name"
     ],
     "other_sources": [
       {
@@ -43336,6 +43338,16 @@
     "birth_year": "1927",
     "source_url": "https://biblioteka.poreklo.rs/ResCarta/jsp/RcWebImageViewer.jsp?doc_id=a6202620-b210-4465-8bdc-5bcf4cbe8c24/00000001/00000001/00009701&pg_seq=96",
     "source_page": 91,
+    "birth_place": "Tulje, Trebinje",
+    "ethnicity": "Srbin",
+    "death_type": "poginuo",
+    "death_date": "29.03.1945",
+    "death_place": "Ivan-sedlo, Konjic",
+    "from_columns": [
+      "death_type",
+      "death_date",
+      "death_place"
+    ],
     "other_sources": [
       {
         "soldier_id": "9094000021",
@@ -43350,18 +43362,31 @@
         "additional_info": "Poginuli borci 1941-1945. godine: Crnogorac Gojko, Tulje, poginuo 9. III 1945, Ivan Sedlo, borac.",
         "source_url": "https://biblioteka.poreklo.rs/ResCarta/jsp/RcWebImageViewer.jsp?doc_id=a6066c5f-b991-4ae6-a91a-8680f563062a/00000001/00000001/00001567&pg_seq=353",
         "source_page": 361
+      },
+      {
+        "soldier_id": "9022033377",
+        "name": "Crnogorac (Jovan) Gojko",
+        "additional_info": "rođen 1928, Tulje (Trebinje). Srbin, poginuo 1945. u NOBu, Ivan sedlo",
+        "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/BiH.pdf#page=2652",
+        "source_page": 2652
+      },
+      {
+        "soldier_id": "9022033306",
+        "name": "Crnogorac (Jovan) Gojko",
+        "additional_info": "rođen 1927, Trebinje. Srbin, poginuo 1945. u NORu, Konjic",
+        "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/BiH.pdf#page=2648",
+        "source_page": 2648
       }
     ],
     "former_ids": [
       "0122030727"
     ],
-    "birth_place": "Tulje",
-    "death_type": "poginuo",
-    "death_date": "29.03.1945",
     "rank": "borac",
     "unit_detail": "2. četa, 3. bataljon",
-    "death_place": "Ivan-sedlo, Konjic",
     "variants": {
+      "born": [
+        "1928"
+      ],
       "death": [
         {
           "date": "09.03.1945",

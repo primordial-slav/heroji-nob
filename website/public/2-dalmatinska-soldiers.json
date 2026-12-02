@@ -7481,6 +7481,19 @@
         "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/Hrv.pdf#page=1804",
         "source_page": 1804,
         "ref_book": "zrtve-rata-1964-hrv"
+      },
+      {
+        "soldier_id": "0046000059",
+        "name": "Barić Marija",
+        "additional_info": "borac, rođena 1911, Pirovac, Šibenik, domaćica, Hrvatica, u NOB od 1941, Nemci je zarobili u streljali na Zelengori juna 1943.",
+        "pdf_file": "borci-sutjeske-3-dalmatinska.pdf",
+        "pdf_page": 4,
+        "pdf_x": 13.0,
+        "pdf_y": 522.3,
+        "pdf_x_end": 175.2,
+        "pdf_y_end": 564.6,
+        "rank": "borac",
+        "unit_file": "3-dalmatinska-soldiers.json"
       }
     ],
     "death_date": "1943",
@@ -30014,11 +30027,11 @@
     "birth_date": "16.10.1925"
   },
   {
-    "last_name": "Čubrič",
+    "last_name": "Čubrić",
     "first_name": "Šime",
     "middle_name": "Stipe",
     "fathers_name": "Stipe",
-    "full_name": "Čubrič Stipe Šime",
+    "full_name": "Čubrić Stipe Šime",
     "additional_info": "1920. Pirovac, Šibenik. Hrvat, zemljoradnik. Član SKOJ-a od 1942. U NOV od listopada 1942. u 2. dalm. brigadi. Poginuo 14. 12. 1942. na Borovoj Glavi kod Livna.",
     "birth_year": "1920",
     "soldier_id": "0007001092",
@@ -30034,7 +30047,27 @@
     "death_date": "14.12.1942",
     "death_place": "Borova Glava, Livno",
     "pdf_x_end": 464.0,
-    "party": "SKOJ 1942"
+    "party": "SKOJ 1942",
+    "other_sources": [
+      {
+        "soldier_id": "9021036963",
+        "name": "Čubrić (Stipe) Šime",
+        "additional_info": "rođen 1921, Pirovac (Šibenik). Hrvat, poginuo 1943. u NOBu, Nepoznato",
+        "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/Hrv.pdf#page=1804",
+        "source_page": 1804,
+        "ref_book": "zrtve-rata-1964-hrv"
+      }
+    ],
+    "variants": {
+      "born": [
+        "1921"
+      ],
+      "death": [
+        {
+          "date": "1943"
+        }
+      ]
+    }
   },
   {
     "last_name": "Čučuk",
@@ -32383,7 +32416,21 @@
     "death_type": "poginuo",
     "death_date": "15.02.1945",
     "death_place": "Mostar",
-    "pdf_x_end": 447.2
+    "pdf_x_end": 447.2,
+    "other_sources": [
+      {
+        "soldier_id": "9037000470",
+        "name": "Ante Dedić, Stjepana",
+        "additional_info": "Zagvozd: rođen je 1913. godine u Zagvozdu. Zemljoradnik. Hrvat. U NOV je stupio u rujnu 1944. godine. Bio je borac 2. dalmatinske proleterske brigade, a poginuo je u borbama kraj Širokog Brijega 15. 2. 1945. godine.",
+        "pdf_file": "imotska-krajina-pali-borci.pdf",
+        "pdf_page": 122,
+        "pdf_x": 236.7,
+        "pdf_y": 396.9,
+        "pdf_x_end": 577.4,
+        "pdf_y_end": 421.9,
+        "ref_book": "imotska-krajina-pali-borci"
+      }
+    ]
   },
   {
     "last_name": "Dedić",
@@ -174275,32 +174322,6 @@
     "death_date": "04.10.1944",
     "rank": "stariji vodnik",
     "unit_detail": "1. četa, 1. bataljon"
-  },
-  {
-    "soldier_id": "0007900064",
-    "last_name": "Dedić",
-    "middle_name": "Stjepana",
-    "first_name": "Ante",
-    "fathers_name": "Stjepan",
-    "full_name": "Dedić Stjepana Ante",
-    "additional_info": "Zagvozd: rođen je 1913. godine u Zagvozdu. Zemljoradnik. Hrvat. U NOV je stupio u rujnu 1944. godine. Bio je borac 2. dalmatinske proleterske brigade, a poginuo je u borbama kraj Širokog Brijega 15. 2. 1945. godine.",
-    "birth_year": "1913",
-    "pdf_file": "imotska-krajina-pali-borci.pdf",
-    "pdf_page": 122,
-    "pdf_x": 236.7,
-    "pdf_y": 396.9,
-    "pdf_x_end": 577.4,
-    "pdf_y_end": 421.9,
-    "former_ids": [
-      "0122910757"
-    ],
-    "birth_place": "Zagvozd",
-    "ethnicity": "Hrvat",
-    "occupation": "zemljoradnik",
-    "death_type": "poginuo",
-    "death_date": "15.02.1945",
-    "death_place": "Široki Brijeg",
-    "rank": "borac"
   },
   {
     "soldier_id": "0007900052",

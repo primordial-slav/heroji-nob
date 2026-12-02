@@ -9093,33 +9093,22 @@
     "death_type": "poginuo",
     "death_date": "28.10.1942",
     "death_place": "Velika Popina",
-    "ethnicity": "Srbin",
+    "occupation": "zemljoradnik",
     "borrowed": [
-      "ethnicity",
       "occupation"
     ],
-    "occupation": "seljak",
     "other_sources": [
       {
-        "soldier_id": "0002900074",
-        "name": "Keča Petra Rade",
-        "additional_info": "Donja Suvaja, općina Srb: 1914, seljak, Srbin. Stupio u NOB 27. 7. 1941, borac 1. čete. Poginuo kao borac 1. bat. 1. brig. 6. div. u Velikoj Popini augusta 1943.",
-        "pdf_file": "hak-14-donji-lapac.pdf",
-        "pdf_page": 38,
-        "pdf_x": 452.0,
-        "pdf_y": 727.9,
-        "pdf_x_end": 624.5,
-        "pdf_y_end": 770.4,
-        "unit_detail": "1. četa, 1. bataljon",
-        "rank": "borac",
-        "unit_file": "soldiers.json"
-      },
-      {
-        "soldier_id": "9021006807",
-        "name": "Keča (Petar) Rade",
-        "additional_info": "rođen 1914, Donja Suvaja (Donji Lapac). Srbin, poginuo 1943. u NOBu, Gračac",
-        "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/Hrv.pdf#page=304",
-        "source_page": 304,
+        "soldier_id": "0002003478",
+        "name": "Keča Petrov Rade",
+        "additional_info": "1919, Suvaja, Donji Lapac, zemljoradnik, u NOB od 1941, 1. bataljon, poginuo u Velikoj Popini augusta 1943",
+        "pdf_file": "prva-licka-proleterska.pdf",
+        "pdf_page": 684,
+        "pdf_x": 138.6,
+        "pdf_y": 558.8,
+        "pdf_x_end": 473.8,
+        "pdf_y_end": 578.4,
+        "unit_detail": "1. bataljon",
         "unit_file": "soldiers.json"
       },
       {
@@ -9138,6 +9127,9 @@
       }
     ],
     "variants": {
+      "born": [
+        "1919"
+      ],
       "death": [
         {
           "date": "08.1943",

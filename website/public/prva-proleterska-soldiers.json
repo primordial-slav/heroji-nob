@@ -334781,6 +334781,19 @@
         "pdf_y": 483.2,
         "pdf_y_end": 508.0,
         "pdf_x_end": 542.6
+      },
+      {
+        "soldier_id": "9084000684",
+        "name": "Popović Sava Blagota",
+        "additional_info": "Poginuli, strijeljani i umrli borci NOR-a 1941-1945. sa teritorije Lovćenskog NOP odreda, Cetinjski srez, Sokolska opština: rođen 1918. u Štitarima, Cetinje, zemljoradnik, poginuo 10. septembra 1944. Ha Zlatiboru, u Prvoj proleterskoj brigadi. 643",
+        "pdf_file": "lovcenski-odred-pali-borci.pdf",
+        "pdf_page": 33,
+        "pdf_x": 173.8,
+        "pdf_y": 427.4,
+        "pdf_x_end": 313.2,
+        "pdf_y_end": 479.6,
+        "pdf_x_left": 173.8,
+        "ref_book": "lovcenski-odred-pali-borci"
       }
     ],
     "party": "KPJ"
@@ -344955,6 +344968,14 @@
         "pdf_y": 617.4,
         "pdf_y_end": 661.5,
         "pdf_x_end": 206.6
+      },
+      {
+        "soldier_id": "9095002590",
+        "name": "Rabrenović Rauula Milorad",
+        "additional_info": "Poginuli borci: 590. Rabrenović (Rauula) Milorad, rođen 1924, Ujniče, srez bjelopoljski, đak gimnazije. Član SKOJ–a od 1943. U NOB-u od jula 1941. do 3. avgusta 1942. pa od 1. aprila 1943. do pogibije. Borac Beogradskog bataljona 1. proleterske brigade. Poginuo u borbi protiv Njemacai ustaša kod Zvornika, 5. jula 1943.",
+        "source_url": "https://biblioteka.poreklo.rs/ResCarta/jsp/RcWebImageViewer.jsp?doc_id=1a30d6f1-5c88-4f72-b96a-2e0ec4b61bd9/00000001/00000001/00008716&pg_seq=857",
+        "source_page": 854,
+        "ref_book": "bijelo-polje"
       },
       {
         "soldier_id": "0005000547",
@@ -387017,7 +387038,36 @@
     "death_date": "29.04.1945",
     "death_place": "na Fruškoj Gori",
     "rank": "borac",
-    "pdf_x_end": 374.3
+    "pdf_x_end": 374.3,
+    "unit_detail": "5. kozaračka brigada",
+    "other_sources": [
+      {
+        "soldier_id": "9022032726",
+        "name": "Smiljić (Risto) Niko",
+        "additional_info": "rođen 1926, Žarkovina (Teslić). Srbin, poginuo 1945. u NOBu, Fruška gora",
+        "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/BiH.pdf#page=2610",
+        "source_page": 2610,
+        "ref_book": "zrtve-rata-1964-bih"
+      },
+      {
+        "soldier_id": "9083000162",
+        "name": "Smiljić Riste Niko",
+        "additional_info": "Spisak poginulih i umrlih boraca narodnooslobodilačkog rata opštine Teslić: r. 1926, Žarkovina, Teslić, Srbin, zemljoradnik, poginuo kao borac 5. kozaračke brigade 29. 4. 1945, na BFruškoj Gori — Srem, borac 1. proleterske brigade od 18. 12. 1942",
+        "pdf_file": "teslic-u-nob-borci.pdf",
+        "pdf_page": 45,
+        "pdf_x": 26.9,
+        "pdf_y": 58.3,
+        "pdf_x_end": 384.8,
+        "pdf_y_end": 92.9,
+        "pdf_x_left": 26.9,
+        "ref_book": "teslic-u-nob-poginuli"
+      }
+    ],
+    "variants": {
+      "born": [
+        "1926"
+      ]
+    }
   },
   {
     "soldier_id": "0001011212",
@@ -553404,30 +553454,6 @@
     "unit_detail": "1. bataljon"
   },
   {
-    "soldier_id": "0001900108",
-    "last_name": "Popović",
-    "middle_name": "Sava",
-    "first_name": "Blagota",
-    "fathers_name": "Savo",
-    "full_name": "Popović Sava Blagota",
-    "additional_info": "Poginuli, strijeljani i umrli borci NOR-a 1941-1945. sa teritorije Lovćenskog NOP odreda, Cetinjski srez, Sokolska opština: rođen 1918. u Štitarima, Cetinje, zemljoradnik, poginuo 10. septembra 1944. Ha Zlatiboru, u Prvoj proleterskoj brigadi. 643",
-    "birth_year": "1918",
-    "pdf_file": "lovcenski-odred-pali-borci.pdf",
-    "pdf_page": 33,
-    "pdf_x": 173.8,
-    "pdf_y": 427.4,
-    "pdf_x_end": 313.2,
-    "pdf_y_end": 479.6,
-    "pdf_x_left": 173.8,
-    "former_ids": [
-      "0122940684"
-    ],
-    "birth_place": "Štitari, Cetinje",
-    "occupation": "zemljoradnik",
-    "death_type": "poginuo",
-    "death_date": "10.09.1944"
-  },
-  {
     "soldier_id": "0001900039",
     "last_name": "Popović",
     "middle_name": "Savov",
@@ -553523,28 +553549,6 @@
     "death_date": "1945",
     "rank": "politički komesar čete",
     "party": "SKOJ 1943, KPJ 1944"
-  },
-  {
-    "soldier_id": "0001900009",
-    "last_name": "Rabrenović",
-    "middle_name": "Rauula",
-    "first_name": "Milorad",
-    "fathers_name": "Rauula",
-    "full_name": "Rabrenović Rauula Milorad",
-    "additional_info": "Poginuli borci: 590. Rabrenović (Rauula) Milorad, rođen 1924, Ujniče, srez bjelopoljski, đak gimnazije. Član SKOJ–a od 1943. U NOB-u od jula 1941. do 3. avgusta 1942. pa od 1. aprila 1943. do pogibije. Borac Beogradskog bataljona 1. proleterske brigade. Poginuo u borbi protiv Njemacai ustaša kod Zvornika, 5. jula 1943.",
-    "birth_year": "1924",
-    "source_url": "https://biblioteka.poreklo.rs/ResCarta/jsp/RcWebImageViewer.jsp?doc_id=1a30d6f1-5c88-4f72-b96a-2e0ec4b61bd9/00000001/00000001/00008716&pg_seq=857",
-    "source_page": 854,
-    "former_ids": [
-      "0122954814"
-    ],
-    "birth_place": "Ujniče",
-    "occupation": "đak gimnazije",
-    "death_type": "poginuo",
-    "death_date": "05.07.1943",
-    "death_place": "Zvornik",
-    "rank": "borac",
-    "party": "SKOJ"
   },
   {
     "soldier_id": "0001900010",
@@ -554210,48 +554214,6 @@
     "death_type": "umro",
     "death_date": "1968",
     "party": "KPJ 1939"
-  },
-  {
-    "soldier_id": "0001900150",
-    "last_name": "Smiljić",
-    "middle_name": "Riste",
-    "first_name": "Niko",
-    "fathers_name": "Risto",
-    "full_name": "Smiljić Riste Niko",
-    "additional_info": "Spisak poginulih i umrlih boraca narodnooslobodilačkog rata opštine Teslić: r. 1926, Žarkovina, Teslić, Srbin, zemljoradnik, poginuo kao borac 5. kozaračke brigade 29. 4. 1945, na BFruškoj Gori — Srem, borac 1. proleterske brigade od 18. 12. 1942",
-    "birth_year": "1926",
-    "pdf_file": "teslic-u-nob-borci.pdf",
-    "pdf_page": 45,
-    "pdf_x": 26.9,
-    "pdf_y": 58.3,
-    "pdf_x_end": 384.8,
-    "pdf_y_end": 92.9,
-    "pdf_x_left": 26.9,
-    "birth_place": "Žarkovina, Teslić",
-    "ethnicity": "Srbin",
-    "death_type": "poginuo",
-    "death_date": "29.04.1945",
-    "death_place": "Fruška gora",
-    "from_columns": [
-      "death_type",
-      "death_date",
-      "death_place"
-    ],
-    "other_sources": [
-      {
-        "soldier_id": "9022032726",
-        "name": "Smiljić (Risto) Niko",
-        "additional_info": "rođen 1926, Žarkovina (Teslić). Srbin, poginuo 1945. u NOBu, Fruška gora",
-        "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/BiH.pdf#page=2610",
-        "source_page": 2610
-      }
-    ],
-    "former_ids": [
-      "0122942509"
-    ],
-    "occupation": "zemljoradnik",
-    "rank": "borac",
-    "unit_detail": "5. kozaračka brigada"
   },
   {
     "soldier_id": "0001900041",

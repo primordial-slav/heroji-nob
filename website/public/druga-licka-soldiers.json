@@ -205,6 +205,18 @@
         "pdf_y": 177.3,
         "pdf_x_end": 386.8,
         "pdf_y_end": 214.6
+      },
+      {
+        "soldier_id": "9009000666",
+        "name": "Ajduković Sime Dane",
+        "additional_info": "Oraovac, općina Donji Lapac: 1914, seljak, Srbin. Stupio u NOB 27. 7. 1941. Poginuo kao komandir čete 1. bat. 2. brig. 6. div. u Lovincu 26. 12. 1942.",
+        "pdf_file": "hak-14-donji-lapac.pdf",
+        "pdf_page": 31,
+        "pdf_x": 408.0,
+        "pdf_y": 426.9,
+        "pdf_x_end": 576.5,
+        "pdf_y_end": 460.8,
+        "ref_book": "hak-14-donji-lapac"
       }
     ],
     "birth_place": "Oraovac, D. Lapac",
@@ -2636,6 +2648,18 @@
         "pdf_y": 203.6,
         "pdf_x_end": 210.0,
         "pdf_y_end": 240.9
+      },
+      {
+        "soldier_id": "9009000523",
+        "name": "Bešir Đure Rade",
+        "additional_info": "Kruži, općina Donji Lapac: 1908, seljak, Srbin. Stupio u NOB 27. 7. 1941, borac voda Kruži. Poginuo kao borac 1. bat. 2. brig. 6. div. na Krbavi 1943.",
+        "pdf_file": "hak-14-donji-lapac.pdf",
+        "pdf_page": 24,
+        "pdf_x": 405.3,
+        "pdf_y": 386.3,
+        "pdf_x_end": 577.8,
+        "pdf_y_end": 420.2,
+        "ref_book": "hak-14-donji-lapac"
       }
     ]
   },
@@ -3418,6 +3442,18 @@
         "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/Hrv.pdf#page=316",
         "source_page": 316,
         "ref_book": "zrtve-rata-1964-hrv"
+      },
+      {
+        "soldier_id": "9009000533",
+        "name": "Blanuša Đure Mile",
+        "additional_info": "Kruži, općina Donji Lapac: 1917, seljak, Srbin. Stupio u NOB 1941, borac bat, »Stojan Matić«. Ranjen kao borac 1. bat. 2. brig. 6. div. kod Gospića 1943, a umro od posljedica u Zagrebu 1945.",
+        "pdf_file": "hak-14-donji-lapac.pdf",
+        "pdf_page": 24,
+        "pdf_x": 403.4,
+        "pdf_y": 821.2,
+        "pdf_x_end": 575.9,
+        "pdf_y_end": 871.2,
+        "ref_book": "hak-14-donji-lapac"
       },
       {
         "soldier_id": "0002000470",
@@ -8808,27 +8844,32 @@
         "pdf_y_end": 560.9
       },
       {
-        "soldier_id": "0002900078",
-        "name": "Copić Rade Petar",
-        "additional_info": "Gornja Suvaja, općina Srb: 1912, seljak, Srbin. Stupio u NOB 27. 7. 1941, Poginuo kao komandir bat. »Marko Orešković« 1. brig. 6. div. u Velikoj Popini novembra 1942.",
-        "pdf_file": "hak-14-donji-lapac.pdf",
-        "pdf_page": 40,
-        "pdf_x": 453.0,
-        "pdf_y": 622.3,
-        "pdf_x_end": 620.8,
-        "pdf_y_end": 664.9,
+        "soldier_id": "0002001235",
+        "name": "Ćopić Rade Petar",
+        "additional_info": "1912, G. Suvaja, D. Lapac, seljak, u NOB od 1941, komandir I. bataljon, poginuo januara 1943. kod Gračaca",
+        "pdf_file": "prva-licka-proleterska.pdf",
+        "pdf_page": 602,
+        "pdf_x": 133.8,
+        "pdf_y": 585.5,
+        "pdf_x_end": 467.8,
+        "pdf_y_end": 604.9,
+        "unit_detail": "1. bataljon",
         "unit_file": "soldiers.json"
       }
     ],
-    "ethnicity": "Srbin",
+    "occupation": "seljak",
     "borrowed": [
-      "ethnicity",
       "occupation"
     ],
-    "occupation": "seljak",
     "variants": {
       "born": [
         "1912"
+      ],
+      "death": [
+        {
+          "date": "01.1943",
+          "place": "V. Popina"
+        }
       ]
     }
   },
@@ -13512,8 +13553,40 @@
         "pdf_y": 195.9,
         "pdf_x_end": 368.5,
         "pdf_y_end": 234.9
+      },
+      {
+        "soldier_id": "9009000619",
+        "name": "Dotlić Milana Dane",
+        "additional_info": "Nebljusi, općina Donji Lapac: 1920, seljak, Srbin. Stupio u NOB 27. 7. 1941, borac voda Nebljusi. Poginuo kao borac 1. bat. 2. brig. 6. div. kod Kupresa 14. 6. 1944.",
+        "pdf_file": "hak-14-donji-lapac.pdf",
+        "pdf_page": 29,
+        "pdf_x": 400.7,
+        "pdf_y": 562.0,
+        "pdf_x_end": 573.6,
+        "pdf_y_end": 604.9,
+        "ref_book": "hak-14-donji-lapac"
+      },
+      {
+        "soldier_id": "9021007396",
+        "name": "Dotlić (Milan) Dane",
+        "additional_info": "rođen 1921, Nebljusi (Donji Lapac). Srbin, poginuo 1944. u NOBu, Kupres",
+        "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/Hrv.pdf#page=323",
+        "source_page": 323,
+        "ref_book": "zrtve-rata-1964-hrv"
       }
-    ]
+    ],
+    "ethnicity": "Srbin",
+    "borrowed": [
+      "ethnicity"
+    ],
+    "variants": {
+      "death": [
+        {
+          "date": "1944",
+          "place": "Kupres"
+        }
+      ]
+    }
   },
   {
     "soldier_id": "0003000286",
@@ -16878,8 +16951,37 @@
         "pdf_y": 65.5,
         "pdf_x_end": 188.7,
         "pdf_y_end": 104.3
+      },
+      {
+        "soldier_id": "9009000682",
+        "name": "Đukić Sime Jovica",
+        "additional_info": "Oraovac, općina Donji Lapac: 1908, seljak, Srbin. Stupio u NOB 27. 7. 1941, kandidat KPJ, komandir voda 2. čete Lapačkog bat. LPO. Pogiinuo kao komandir voda 1. bat. 2. brig. 6. div. u Srbu 5. 3. 1942.",
+        "pdf_file": "hak-14-donji-lapac.pdf",
+        "pdf_page": 32,
+        "pdf_x": 261.2,
+        "pdf_y": 596.4,
+        "pdf_x_end": 433.8,
+        "pdf_y_end": 647.1,
+        "ref_book": "hak-14-donji-lapac"
+      },
+      {
+        "soldier_id": "9021007541",
+        "name": "Đukić (Simo) Jovica",
+        "additional_info": "rođen 1908, Oraovac (Donji Lapac). Srbin, poginuo 1942. u NOBu, Srb",
+        "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/Hrv.pdf#page=327",
+        "source_page": 327,
+        "ref_book": "zrtve-rata-1964-hrv"
       }
-    ]
+    ],
+    "ethnicity": "Srbin",
+    "borrowed": [
+      "ethnicity"
+    ],
+    "variants": {
+      "born": [
+        "1908"
+      ]
+    }
   },
   {
     "soldier_id": "0003000355",
@@ -16912,6 +17014,18 @@
         "pdf_y": 115.9,
         "pdf_x_end": 188.7,
         "pdf_y_end": 144.6
+      },
+      {
+        "soldier_id": "9009000826",
+        "name": "Đukić Mile Mirko",
+        "additional_info": "Donja Suvaja, općina Srb: 1924, seljak, Srbin. Stupio u NOB 27. 7. 1941, borac 1. čete, od 1942, u 1. bat. 2. brig. 6. div. Poginuo od bombardiranja na Zelengori augusta 1943.",
+        "pdf_file": "hak-14-donji-lapac.pdf",
+        "pdf_page": 38,
+        "pdf_x": 267.2,
+        "pdf_y": 827.2,
+        "pdf_x_end": 439.2,
+        "pdf_y_end": 867.9,
+        "ref_book": "hak-14-donji-lapac"
       }
     ]
   },
@@ -23863,33 +23977,22 @@
     "rank": "borac",
     "unit_detail": "2. bataljon",
     "pdf_x_end": 476.8,
-    "ethnicity": "Srbin",
+    "occupation": "zemljoradnik",
     "borrowed": [
-      "ethnicity",
       "occupation"
     ],
-    "occupation": "seljak",
     "other_sources": [
       {
-        "soldier_id": "0002900074",
-        "name": "Keča Petra Rade",
-        "additional_info": "Donja Suvaja, općina Srb: 1914, seljak, Srbin. Stupio u NOB 27. 7. 1941, borac 1. čete. Poginuo kao borac 1. bat. 1. brig. 6. div. u Velikoj Popini augusta 1943.",
-        "pdf_file": "hak-14-donji-lapac.pdf",
-        "pdf_page": 38,
-        "pdf_x": 452.0,
-        "pdf_y": 727.9,
-        "pdf_x_end": 624.5,
-        "pdf_y_end": 770.4,
-        "unit_detail": "1. četa, 1. bataljon",
-        "rank": "borac",
-        "unit_file": "soldiers.json"
-      },
-      {
-        "soldier_id": "9021006807",
-        "name": "Keča (Petar) Rade",
-        "additional_info": "rođen 1914, Donja Suvaja (Donji Lapac). Srbin, poginuo 1943. u NOBu, Gračac",
-        "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/Hrv.pdf#page=304",
-        "source_page": 304,
+        "soldier_id": "0002003478",
+        "name": "Keča Petrov Rade",
+        "additional_info": "1919, Suvaja, Donji Lapac, zemljoradnik, u NOB od 1941, 1. bataljon, poginuo u Velikoj Popini augusta 1943",
+        "pdf_file": "prva-licka-proleterska.pdf",
+        "pdf_page": 684,
+        "pdf_x": 138.6,
+        "pdf_y": 558.8,
+        "pdf_x_end": 473.8,
+        "pdf_y_end": 578.4,
+        "unit_detail": "1. bataljon",
         "unit_file": "soldiers.json"
       },
       {
@@ -23902,6 +24005,9 @@
       }
     ],
     "variants": {
+      "born": [
+        "1919"
+      ],
       "death": [
         {
           "date": "08.1943",
@@ -26750,8 +26856,40 @@
         "pdf_y": 475.3,
         "pdf_x_end": 368.9,
         "pdf_y_end": 504.9
+      },
+      {
+        "soldier_id": "9009000357",
+        "name": "Kosanović Nikole Jovo",
+        "additional_info": "općina Donji Lapac: 1919, seljak, Srbin. Stupio u NOB 27. 7. 1941, ustanik, od 1942. borac 1. bat. 2. brig. 6. div. Poginuo u Gospiću krajem 1942.",
+        "pdf_file": "hak-14-donji-lapac.pdf",
+        "pdf_page": 17,
+        "pdf_x": 264.8,
+        "pdf_y": 710.9,
+        "pdf_x_end": 432.6,
+        "pdf_y_end": 752.5,
+        "ref_book": "hak-14-donji-lapac"
+      },
+      {
+        "soldier_id": "9021006852",
+        "name": "Kosanović (Nikola) Jovo",
+        "additional_info": "rođen 1919, Donji Lapac. Srbin, poginuo 1942. u NOBu, Gospić",
+        "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/Hrv.pdf#page=306",
+        "source_page": 306,
+        "ref_book": "zrtve-rata-1964-hrv"
       }
-    ]
+    ],
+    "ethnicity": "Srbin",
+    "borrowed": [
+      "ethnicity"
+    ],
+    "variants": {
+      "death": [
+        {
+          "date": "1942",
+          "place": "Gospić"
+        }
+      ]
+    }
   },
   {
     "soldier_id": "0003000551",
@@ -26807,7 +26945,41 @@
     "death_date": "15.01.1943",
     "death_place": "Gračac",
     "rank": "borac",
-    "pdf_x_end": 484.9
+    "pdf_x_end": 484.9,
+    "other_sources": [
+      {
+        "soldier_id": "9008001383",
+        "name": "Kosanović Milana Nikola",
+        "additional_info": "Visuć, općina Udbina: 1924. Stupio u NOB 1942. Borac 2. brig. 6. div. Poginuo u napadu na Udbinu augusta 1942.",
+        "pdf_file": "hak-10-korenica-udbina.pdf",
+        "pdf_page": 49,
+        "pdf_x": 289.0,
+        "pdf_y": 148.3,
+        "pdf_x_end": 458.1,
+        "pdf_y_end": 183.2,
+        "ref_book": "hak-10-korenica-udbina"
+      },
+      {
+        "soldier_id": "9021048740",
+        "name": "Kosanović (Milan) Nikola",
+        "additional_info": "rođen 1924, Visuć (Titova Korenica). Srbin, poginuo 1942. u NOBu, Udbina",
+        "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/Hrv.pdf#page=2324",
+        "source_page": 2324,
+        "ref_book": "zrtve-rata-1964-hrv"
+      }
+    ],
+    "ethnicity": "Srbin",
+    "borrowed": [
+      "ethnicity"
+    ],
+    "variants": {
+      "death": [
+        {
+          "date": "1942",
+          "place": "Gračac"
+        }
+      ]
+    }
   },
   {
     "soldier_id": "0003000553",
@@ -27496,6 +27668,18 @@
         "ref_book": "seoske-hronike"
       },
       {
+        "soldier_id": "9007000341",
+        "name": "Kovač Rade Iso",
+        "additional_info": "Široka Kula, općina Lički Osik: 1903, seljak, Srbin. Stupio u NOB oktobra 1941, borac PO »Ljubovo«. Član KPJ od 1943. Poginuo kao desetar 2. bat. 2. brig. 6. div. na Zuleševici kod Donjeg Lapca septembra 1943.",
+        "pdf_file": "hak-20-gospic-perusic.pdf",
+        "pdf_page": 16,
+        "pdf_x": 62.9,
+        "pdf_y": 356.5,
+        "pdf_x_end": 234.3,
+        "pdf_y_end": 407.7,
+        "ref_book": "hak-20-gospic-perusic"
+      },
+      {
         "soldier_id": "0002003677",
         "name": "Kovač Rade Iso",
         "additional_info": "1905, Š. Kula, Gospić, u NOB od 1941, vodnik, 1. bataljon, poginuo 1943. kod D. Lapca",
@@ -27508,20 +27692,6 @@
         "unit_detail": "1. bataljon",
         "rank": "vodnik",
         "unit_file": "soldiers.json"
-      },
-      {
-        "soldier_id": "0003900236",
-        "name": "Kovač Rade Iso",
-        "additional_info": "Široka Kula, općina Lički Osik: 1903, seljak, Srbin. Stupio u NOB oktobra 1941, borac PO »Ljubovo«. Član KPJ od 1943. Poginuo kao desetar 2. bat. 2. brig. 6. div. na Zuleševici kod Donjeg Lapca septembra 1943.",
-        "pdf_file": "hak-20-gospic-perusic.pdf",
-        "pdf_page": 16,
-        "pdf_x": 62.9,
-        "pdf_y": 356.5,
-        "pdf_x_end": 234.3,
-        "pdf_y_end": 407.7,
-        "unit_detail": "2. bataljon",
-        "rank": "desetar",
-        "unit_file": "druga-licka-soldiers.json"
       }
     ],
     "rank": "vodnik",
@@ -27529,20 +27699,7 @@
     "death_type": "poginuo",
     "death_date": "09.1943",
     "death_place": "na Pištavskoj Dragi",
-    "unit_detail": "2. bataljon",
-    "ethnicity": "Srbin",
-    "borrowed": [
-      "ethnicity",
-      "occupation",
-      "party"
-    ],
-    "occupation": "seljak",
-    "party": "KPJ 1943",
-    "variants": {
-      "born": [
-        "1903"
-      ]
-    }
+    "unit_detail": "2. bataljon"
   },
   {
     "soldier_id": "0003000567",
@@ -30168,6 +30325,18 @@
         "pdf_y": 311.8,
         "pdf_x_end": 385.6,
         "pdf_y_end": 352.0
+      },
+      {
+        "soldier_id": "9008000943",
+        "name": "Lemaić Llije Bogdan",
+        "additional_info": "Svračkovo Selo, općina Podlapača: 1925. Stupio u NOB maja 1942. Borac 3. bat. 2. brig. 6. div. Poginuo u Ličkom Lešću kod Otočca 1943.",
+        "pdf_file": "hak-10-korenica-udbina.pdf",
+        "pdf_page": 34,
+        "pdf_x": 321.8,
+        "pdf_y": 334.1,
+        "pdf_x_end": 467.8,
+        "pdf_y_end": 368.4,
+        "ref_book": "hak-10-korenica-udbina"
       }
     ]
   },
@@ -30847,6 +31016,18 @@
         "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/Hrv.pdf#page=2317",
         "source_page": 2317,
         "ref_book": "zrtve-rata-1964-hrv"
+      },
+      {
+        "soldier_id": "9008000584",
+        "name": "Lukić Mile Milka",
+        "additional_info": "Trnavac, općina Korenica: 1924. Stupila u NOB 1941. Borac 4. bat. 2. brig. 6. div. Poginula u Ljubovu 1943.",
+        "pdf_file": "hak-10-korenica-udbina.pdf",
+        "pdf_page": 21,
+        "pdf_x": 94.0,
+        "pdf_y": 662.8,
+        "pdf_x_end": 266.9,
+        "pdf_y_end": 688.8,
+        "ref_book": "hak-10-korenica-udbina"
       }
     ],
     "birth_place": "Trnovac, T. Korenica",
@@ -37501,6 +37682,18 @@
         "pdf_y": 465.0,
         "pdf_x_end": 382.3,
         "pdf_y_end": 505.2
+      },
+      {
+        "soldier_id": "9008000313",
+        "name": "Miric Miće Rade",
+        "additional_info": "Krbavica, općina Bunić: 1906. Stupio u NOB 1942. Borac 2. bat. 2. brig. 6. div. Poginuo na Zuleševici kod Donjeg Lapca 1943.",
+        "pdf_file": "hak-10-korenica-udbina.pdf",
+        "pdf_page": 11,
+        "pdf_x": 289.6,
+        "pdf_y": 452.4,
+        "pdf_x_end": 461.3,
+        "pdf_y_end": 486.1,
+        "ref_book": "hak-10-korenica-udbina"
       }
     ]
   },
@@ -41682,6 +41875,26 @@
         "pdf_y": 379.5,
         "pdf_x_end": 193.9,
         "pdf_y_end": 418.3
+      },
+      {
+        "soldier_id": "9008000132",
+        "name": "Orlić Rade Simo",
+        "additional_info": "Vedašić, općina Bjelopolje: 1924. Stupio u NOB 1942. Borac 4. bat. 2. brig. 6. div. Poginuo u Kosinju kod Gospića 1942.",
+        "pdf_file": "hak-10-korenica-udbina.pdf",
+        "pdf_page": 5,
+        "pdf_x": 309.5,
+        "pdf_y": 192.1,
+        "pdf_x_end": 481.7,
+        "pdf_y_end": 217.9,
+        "ref_book": "hak-10-korenica-udbina"
+      },
+      {
+        "soldier_id": "9139000152",
+        "name": "Orlić Rade Simo",
+        "additional_info": "Poginuli borci NOV i POJ u Kosinju 1941–1945. rođeni van Kosinja: Orlić Rade Simo, r. 1924. u Vidašiću. Stupio u NOV 1942. borac 4. bataljona, 2. brigade, 6. divizije. Poginuo 1942. u Kosinju (Zbornik, 10, str. 944).",
+        "source_url": "https://biblioteka.poreklo.rs/ResCarta/jsp/RcWebImageViewer.jsp?doc_id=a6202620-b210-4465-8bdc-5bcf4cbe8c24/00000001/00000001/00000467&pg_seq=615",
+        "source_page": 611,
+        "ref_book": "perusic"
       }
     ]
   },
@@ -43376,7 +43589,21 @@
     "death_place": "Bosna",
     "rank": "komandir čete",
     "unit_detail": "2. bataljon",
-    "pdf_x_end": 481.0
+    "pdf_x_end": 481.0,
+    "other_sources": [
+      {
+        "soldier_id": "9008000098",
+        "name": "Pejnović Miloša Mladen",
+        "additional_info": "Tuk, općina Bjelopolje: 1926. Stupio u NOB 1941. Komandir čete 2. bat. 2. brig. 6. div. Poginuo u Bosni 1944.",
+        "pdf_file": "hak-10-korenica-udbina.pdf",
+        "pdf_page": 4,
+        "pdf_x": 103.5,
+        "pdf_y": 609.4,
+        "pdf_x_end": 269.3,
+        "pdf_y_end": 642.8,
+        "ref_book": "hak-10-korenica-udbina"
+      }
+    ]
   },
   {
     "soldier_id": "0003000890",
@@ -43410,6 +43637,18 @@
         "pdf_y": 255.5,
         "pdf_x_end": 393.0,
         "pdf_y_end": 304.3
+      },
+      {
+        "soldier_id": "9008000099",
+        "name": "Pejnović Đukana Stevo",
+        "additional_info": "Tuk, općina Bjelopolje: 1921. Komandir čete 2. bat. 2. brig. 6. div. Poginuo na Pločanskom klancu između Udbine i Gračaca 1943.",
+        "pdf_file": "hak-10-korenica-udbina.pdf",
+        "pdf_page": 4,
+        "pdf_x": 103.0,
+        "pdf_y": 648.2,
+        "pdf_x_end": 276.3,
+        "pdf_y_end": 681.2,
+        "ref_book": "hak-10-korenica-udbina"
       }
     ]
   },
@@ -44741,6 +44980,18 @@
         "pdf_y": 208.2,
         "pdf_x_end": 207.2,
         "pdf_y_end": 247.0
+      },
+      {
+        "soldier_id": "9009000115",
+        "name": "Počuča Rade Petar",
+        "additional_info": "Dnopolje, općina Donji Lapac: 1922, seljak, Srbin. Stupio u NOB 1941, borac odreda Lapac, a zatim delegat vođa 1. bat. 2. brig. 6. div. Poginuo na Cincaru kod Glamoča 1944.",
+        "pdf_file": "hak-14-donji-lapac.pdf",
+        "pdf_page": 6,
+        "pdf_x": 409.3,
+        "pdf_y": 655.4,
+        "pdf_x_end": 581.0,
+        "pdf_y_end": 697.9,
+        "ref_book": "hak-14-donji-lapac"
       }
     ]
   },
@@ -47715,28 +47966,6 @@
         "unit_detail": "1. bataljon",
         "rank": "delegat voda",
         "unit_file": "soldiers.json"
-      },
-      {
-        "soldier_id": "0002900084",
-        "name": "Prijić Mile Mićo",
-        "additional_info": "Gornji Srb, općina Srb: 1919, radnik, Srbin. Stupio u NOB 27. 7. 1941, ustanik, borac odreda »Capajev«. Poginuo kao delegat voda 1. bat. 1. brig. 6. div. u Kosinju januara 1943.",
-        "pdf_file": "hak-14-donji-lapac.pdf",
-        "pdf_page": 43,
-        "pdf_x": 265.9,
-        "pdf_y": 707.0,
-        "pdf_x_end": 438.4,
-        "pdf_y_end": 748.6,
-        "unit_detail": "1. bataljon",
-        "rank": "delegat voda",
-        "unit_file": "soldiers.json"
-      },
-      {
-        "soldier_id": "9021007135",
-        "name": "Prijić (Mile) Mićo",
-        "additional_info": "rođen 1919, Gornji Srb (Donji Lapac). Srbin, poginuo 1942. u NOBu, Lovinac",
-        "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/Hrv.pdf#page=314",
-        "source_page": 314,
-        "unit_file": "soldiers.json"
       }
     ],
     "birth_place": "G. Srb",
@@ -47755,14 +47984,6 @@
         {
           "date": "07.1943",
           "place": "Kosinj"
-        },
-        {
-          "date": "01.1943",
-          "place": "Kosinj"
-        },
-        {
-          "date": "1942",
-          "place": "Lovinac"
         }
       ]
     }
@@ -48638,6 +48859,18 @@
         "pdf_y": 266.0,
         "pdf_x_end": 387.6,
         "pdf_y_end": 314.9
+      },
+      {
+        "soldier_id": "9008000524",
+        "name": "Radeka Jove Dane",
+        "additional_info": "Mihaljevac, općina Korenica: 1911. Stupio u NOB 1942. Komandir voda, 2. bat. 2. brig. 6. div. Poginuo u koloni ranjenika na Sutjesci 1943.",
+        "pdf_file": "hak-10-korenica-udbina.pdf",
+        "pdf_page": 19,
+        "pdf_x": 105.7,
+        "pdf_y": 519.2,
+        "pdf_x_end": 269.2,
+        "pdf_y_end": 553.4,
+        "ref_book": "hak-10-korenica-udbina"
       }
     ],
     "death_place": "Sutjeska"
@@ -52513,8 +52746,43 @@
         "pdf_y": 490.2,
         "pdf_x_end": 370.8,
         "pdf_y_end": 518.9
+      },
+      {
+        "soldier_id": "9009000384",
+        "name": "Rašeta Petra Nikola",
+        "additional_info": "općina Donji Lapac: 1921, seljak, Srbin. Stupio u NOB 27. 7. 1941, ustanik, od 1942. u 1. bat. 2. brig. 6. div. Poginuo kao zamj. komandira čete u zap. Bosni 20. 7. 1944.",
+        "pdf_file": "hak-14-donji-lapac.pdf",
+        "pdf_page": 18,
+        "pdf_x": 405.2,
+        "pdf_y": 408.4,
+        "pdf_x_end": 577.3,
+        "pdf_y_end": 450.9,
+        "ref_book": "hak-14-donji-lapac"
+      },
+      {
+        "soldier_id": "9021006922",
+        "name": "Rašeta (Petar) Nikola",
+        "additional_info": "rođen 1921, Donji Lapac. Srbin, poginuo 1944. u NOBu, Rijeka vrbas",
+        "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/Hrv.pdf#page=308",
+        "source_page": 308,
+        "ref_book": "zrtve-rata-1964-hrv"
       }
-    ]
+    ],
+    "ethnicity": "Srbin",
+    "borrowed": [
+      "ethnicity"
+    ],
+    "variants": {
+      "born": [
+        "1921"
+      ],
+      "death": [
+        {
+          "date": "1944",
+          "place": "Rijeka vrbas"
+        }
+      ]
+    }
   },
   {
     "soldier_id": "0003001080",
@@ -53830,6 +54098,14 @@
         "pdf_x_end": 444.1,
         "pdf_y_end": 206.2,
         "ref_book": "hak-10-korenica-udbina"
+      },
+      {
+        "soldier_id": "9049000614",
+        "name": "Repac Pane DUšan",
+        "additional_info": "Repac Pane DUšan, rođ. 1913, u NOV od 1941, pogib. 1942, Kutarevo; 3.bat. 2. lič. brig., borac.",
+        "source_url": "https://biblioteka.poreklo.rs/ResCarta/jsp/RcWebImageViewer.jsp?doc_id=b6ed63f4-83a8-458b-80d7-1d3dff4a056f/00000001/00000001/00009859&pg_seq=215",
+        "source_page": 213,
+        "ref_book": "licko-petrovo-selo"
       }
     ],
     "variants": {
@@ -60282,6 +60558,18 @@
         "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/Hrv.pdf#page=2296",
         "source_page": 2296,
         "ref_book": "zrtve-rata-1964-hrv"
+      },
+      {
+        "soldier_id": "9008000404",
+        "name": "Svilar Mće Ilija",
+        "additional_info": "Pecani, općina Bunić: 1922. Stupio u NOB 1942. Komandir voda, 4. bat. 2. brig. 6. div. Poginuo kod Glamoča 1944.",
+        "pdf_file": "hak-10-korenica-udbina.pdf",
+        "pdf_page": 14,
+        "pdf_x": 312.7,
+        "pdf_y": 630.9,
+        "pdf_x_end": 477.2,
+        "pdf_y_end": 664.6,
+        "ref_book": "hak-10-korenica-udbina"
       }
     ],
     "ethnicity": "Srbin",
@@ -61249,6 +61537,18 @@
         "pdf_y": 62.5,
         "pdf_x_end": 376.4,
         "pdf_y_end": 101.2
+      },
+      {
+        "soldier_id": "9009000119",
+        "name": "Sašić Đure Ilija",
+        "additional_info": "Dnopolje, općina Donji Lapac: 1905, financ, Srbin. Stupio u NOB 1941, borac odreda Lapac, a zatim intendant 1. bat. 2. brig. 6. div. Strijeljali ga partizani u Bosni zbog sumnje da je sarađivao s neprijateljem 1944, kasnije je utvrđeno da to nije tačno.",
+        "pdf_file": "hak-14-donji-lapac.pdf",
+        "pdf_page": 6,
+        "pdf_x": 408.1,
+        "pdf_y": 814.2,
+        "pdf_x_end": 580.6,
+        "pdf_y_end": 872.6,
+        "ref_book": "hak-14-donji-lapac"
       }
     ]
   },
@@ -62378,6 +62678,18 @@
         "pdf_y": 295.5,
         "pdf_x_end": 382.9,
         "pdf_y_end": 334.3
+      },
+      {
+        "soldier_id": "9008000763",
+        "name": "Šorak Bože Nikola",
+        "additional_info": "Zeljava, općina Ličko Petrovo Selo: 1926. Stupio u NOB 1942. Borac 2. bat. 2. brig. 6. div. Poginuo pri napadu na Udbinu 1943.",
+        "pdf_file": "hak-10-korenica-udbina.pdf",
+        "pdf_page": 27,
+        "pdf_x": 283.0,
+        "pdf_y": 672.1,
+        "pdf_x_end": 461.2,
+        "pdf_y_end": 689.3,
+        "ref_book": "hak-10-korenica-udbina"
       }
     ]
   },
@@ -63988,6 +64300,18 @@
         "pdf_y": 467.4,
         "pdf_x_end": 391.1,
         "pdf_y_end": 507.6
+      },
+      {
+        "soldier_id": "9008001425",
+        "name": "Tišma Rade Đorđe",
+        "additional_info": "Visuć, općina Udbina: 1925. Stupio u NOB 1942. Borac 3. bat. 2. brig. 6. div. Umro od tifusa u Visuću marta 1943.",
+        "pdf_file": "hak-10-korenica-udbina.pdf",
+        "pdf_page": 50,
+        "pdf_x": 305.2,
+        "pdf_y": 596.1,
+        "pdf_x_end": 476.9,
+        "pdf_y_end": 622.0,
+        "ref_book": "hak-10-korenica-udbina"
       }
     ]
   },
@@ -66962,6 +67286,26 @@
         "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/Hrv.pdf#page=700",
         "source_page": 700,
         "ref_book": "zrtve-rata-1964-hrv"
+      },
+      {
+        "soldier_id": "9010000697",
+        "name": "Vignjevič Mile Rade",
+        "additional_info": "općina Mazin: 1920, seljak, Srbin. Ustanik, stupio u NOV 9. 10. 1942, borac 2. bat. 2. lič. brig. Poginuo u Tušiloviću 24. 10. 1942.",
+        "pdf_file": "hak-13-gracac.pdf",
+        "pdf_page": 36,
+        "pdf_x": 303.0,
+        "pdf_y": 295.4,
+        "pdf_x_end": 471.7,
+        "pdf_y_end": 330.1,
+        "ref_book": "hak-13-gracac"
+      },
+      {
+        "soldier_id": "9021007095",
+        "name": "Vignjević (Mile) Rade",
+        "additional_info": "rođen 1920, Gajine (Donji Lapac). Srbin, poginuo 1942. u NOBu, Gračac",
+        "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/Hrv.pdf#page=313",
+        "source_page": 313,
+        "ref_book": "zrtve-rata-1964-hrv"
       }
     ],
     "pdf_x_end": 478.8,
@@ -66978,6 +67322,10 @@
         {
           "date": "1943",
           "place": "Tušilović"
+        },
+        {
+          "date": "1942",
+          "place": "Gračac"
         }
       ]
     }
@@ -67097,6 +67445,19 @@
         "pdf_y": 522.8,
         "pdf_x_end": 192.7,
         "pdf_y_end": 559.4
+      },
+      {
+        "soldier_id": "9008000609",
+        "name": "Vlaisavljević Duje Dane",
+        "additional_info": "Trnavac, općina Korenica: 1918. Stupio u NOB 1941. Borac 2. bat. 48. 2. brig. 6. div. Poginuo u Ljubovu 1944.",
+        "pdf_file": "hak-10-korenica-udbina.pdf",
+        "pdf_page": 22,
+        "pdf_x": 149.8,
+        "pdf_y": 438.6,
+        "pdf_x_end": 301.8,
+        "pdf_y_end": 472.8,
+        "pdf_x_left": 133.0,
+        "ref_book": "hak-10-korenica-udbina"
       }
     ]
   },
@@ -67306,7 +67667,22 @@
     "death_place": "Udbina",
     "rank": "bolničar",
     "unit_detail": "2. bataljon",
-    "pdf_x_end": 478.9
+    "pdf_x_end": 478.9,
+    "other_sources": [
+      {
+        "soldier_id": "9008000615",
+        "name": "Vlaisavljević Bože Pejo",
+        "additional_info": "Trnavac, općina Korenica: 1909. 54. Stupio u NOB 1941. Bolničar 2. bat. 2. brig. 6. div. Poginuo kod Udbine 1943.",
+        "pdf_file": "hak-10-korenica-udbina.pdf",
+        "pdf_page": 22,
+        "pdf_x": 149.6,
+        "pdf_y": 649.1,
+        "pdf_x_end": 298.6,
+        "pdf_y_end": 682.5,
+        "pdf_x_left": 132.8,
+        "ref_book": "hak-10-korenica-udbina"
+      }
+    ]
   },
   {
     "soldier_id": "0003001377",
@@ -68978,6 +69354,18 @@
         "pdf_y": 486.6,
         "pdf_x_end": 194.0,
         "pdf_y_end": 525.4
+      },
+      {
+        "soldier_id": "9008000076",
+        "name": "Vukobratović Proke Pavle",
+        "additional_info": "Grabušić, općina Bjelopolje: 1925. Stupio u NOB 1941. Komandir voda, 4. bit. 2. brig. 6. div. Poginuo u Covićima kod Otočca 1942.",
+        "pdf_file": "hak-10-korenica-udbina.pdf",
+        "pdf_page": 3,
+        "pdf_x": 295.0,
+        "pdf_y": 310.1,
+        "pdf_x_end": 473.5,
+        "pdf_y_end": 344.2,
+        "ref_book": "hak-10-korenica-udbina"
       }
     ]
   },
@@ -69601,8 +69989,40 @@
         "pdf_y": 285.5,
         "pdf_x_end": 366.5,
         "pdf_y_end": 324.2
+      },
+      {
+        "soldier_id": "9008000960",
+        "name": "Vukmirović Dane Jovo",
+        "additional_info": "Svračkovo Selo, općina Podlapača: 1925. Stupio u NOB marta 1942. Borac 3. bat. 2. brig. 6. div. Poginuo u Ondiću 14. 10. 1943.",
+        "pdf_file": "hak-10-korenica-udbina.pdf",
+        "pdf_page": 35,
+        "pdf_x": 96.4,
+        "pdf_y": 427.0,
+        "pdf_x_end": 253.1,
+        "pdf_y_end": 461.5,
+        "ref_book": "hak-10-korenica-udbina"
+      },
+      {
+        "soldier_id": "9021048530",
+        "name": "Vukmirović (Dane) Jovo",
+        "additional_info": "rođen 1925, Svračkovo Selo (Titova Korenica). Srbin, poginuo 1943. u NOBu, Vrsuć",
+        "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/Hrv.pdf#page=2313",
+        "source_page": 2313,
+        "ref_book": "zrtve-rata-1964-hrv"
       }
-    ]
+    ],
+    "ethnicity": "Srbin",
+    "borrowed": [
+      "ethnicity"
+    ],
+    "variants": {
+      "death": [
+        {
+          "date": "1943",
+          "place": "Vrsuć"
+        }
+      ]
+    }
   },
   {
     "soldier_id": "0003001423",
@@ -70753,6 +71173,18 @@
         "pdf_y": 200.7,
         "pdf_x_end": 202.1,
         "pdf_y_end": 249.6
+      },
+      {
+        "soldier_id": "9008000350",
+        "name": "Zaklan Maćana Bogdan",
+        "additional_info": "Krbavica, općina Bunić: 1920. Stupio u NOB 1941. Komandir vođa, 2. bat. 2. brig. 6. div. Poginuo na Zelengori 1943.",
+        "pdf_file": "hak-10-korenica-udbina.pdf",
+        "pdf_page": 12,
+        "pdf_x": 304.5,
+        "pdf_y": 671.1,
+        "pdf_x_end": 469.7,
+        "pdf_y_end": 687.7,
+        "ref_book": "hak-10-korenica-udbina"
       }
     ]
   },
@@ -71056,6 +71488,18 @@
         "pdf_y": 448.7,
         "pdf_x_end": 376.7,
         "pdf_y_end": 499.4
+      },
+      {
+        "soldier_id": "9007000456",
+        "name": "Zastavniković Ise Mile",
+        "additional_info": "Široka Kula, općina Lički Osik: 1924, seljak, Srbin. Stupio u NOV decembra 1941, borac bat. »O. Prica«. Član SKOJ-a od 1942. Poginuo u 2. bat. 2. brig. 6. div. kod Budačkog mosta u ljeto 1943.",
+        "pdf_file": "hak-20-gospic-perusic.pdf",
+        "pdf_page": 22,
+        "pdf_x": 53.8,
+        "pdf_y": 69.2,
+        "pdf_x_end": 227.8,
+        "pdf_y_end": 120.7,
+        "ref_book": "hak-20-gospic-perusic"
       }
     ],
     "death_place": "na Budačkom mostu kod Ličkog Osika"
@@ -72272,6 +72716,18 @@
         "pdf_y": 245.6,
         "pdf_x_end": 384.4,
         "pdf_y_end": 294.4
+      },
+      {
+        "soldier_id": "9008000109",
+        "name": "Žigić Mihaila Mladen",
+        "additional_info": "Tuk, općina Bjelopolje: 1923. Stupio u NOB 1942. Borac 2. bat. 2. brig. 6. div. Poginuo na Pirovištu kod Donjeg Lapca 1943.",
+        "pdf_file": "hak-10-korenica-udbina.pdf",
+        "pdf_page": 4,
+        "pdf_x": 292.2,
+        "pdf_y": 449.0,
+        "pdf_x_end": 466.1,
+        "pdf_y_end": 483.0,
+        "ref_book": "hak-10-korenica-udbina"
       }
     ]
   },
@@ -72307,6 +72763,18 @@
         "pdf_y": 306.1,
         "pdf_x_end": 384.1,
         "pdf_y_end": 344.9
+      },
+      {
+        "soldier_id": "9008000113",
+        "name": "Žigić Proke Petar",
+        "additional_info": "Tuk, općina Bjelopolje: 1926. Stupio u NOB 1941. Borac 2. bat. 2. brig. 6. div. Poginuo u Dvoru na Uni 1943.",
+        "pdf_file": "hak-10-korenica-udbina.pdf",
+        "pdf_page": 4,
+        "pdf_x": 291.2,
+        "pdf_y": 584.4,
+        "pdf_x_end": 463.6,
+        "pdf_y_end": 610.2,
+        "ref_book": "hak-10-korenica-udbina"
       },
       {
         "soldier_id": "0060002643",
@@ -167147,7 +167615,41 @@
     "death_place": "Jošan",
     "rank": "borac",
     "unit_detail": "1. bataljon",
-    "pdf_x_end": 214.2
+    "pdf_x_end": 214.2,
+    "other_sources": [
+      {
+        "soldier_id": "9009000665",
+        "name": "Ajduković Milete Dane",
+        "additional_info": "Oraovac, općina Donji Lapac: 1922, seljak, Srbin. Stupio u NOB 1942. Poginuo kao borac 1. bat. 2. brig. 6. div. u Jošanima augusta 1943.",
+        "pdf_file": "hak-14-donji-lapac.pdf",
+        "pdf_page": 31,
+        "pdf_x": 408.7,
+        "pdf_y": 387.3,
+        "pdf_x_end": 576.7,
+        "pdf_y_end": 421.2,
+        "ref_book": "hak-14-donji-lapac"
+      },
+      {
+        "soldier_id": "9021007529",
+        "name": "Ajduković (Maleta) Dane",
+        "additional_info": "rođen 1922, Oraovac (Donji Lapac). Srbin, poginuo 1943. u NOBu, Josen udbina",
+        "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/Hrv.pdf#page=326",
+        "source_page": 326,
+        "ref_book": "zrtve-rata-1964-hrv"
+      }
+    ],
+    "ethnicity": "Srbin",
+    "borrowed": [
+      "ethnicity"
+    ],
+    "variants": {
+      "death": [
+        {
+          "date": "1943",
+          "place": "Jošan"
+        }
+      ]
+    }
   },
   {
     "last_name": "Ajduković",
@@ -176364,7 +176866,44 @@
     "death_place": "Drvar",
     "rank": "borac",
     "unit_detail": "1. bataljon",
-    "pdf_x_end": 369.6
+    "pdf_x_end": 369.6,
+    "other_sources": [
+      {
+        "soldier_id": "9009000496",
+        "name": "Glušica Gojka Đuro",
+        "additional_info": "Kestenovac, općina Donji Lapac: 1926, radnik, Srbin. Stupio u NOB 1941, Poginuo kao komandir voda 2. brig. 6. div. u Sidu 15. 3. 1945.",
+        "pdf_file": "hak-14-donji-lapac.pdf",
+        "pdf_page": 23,
+        "pdf_x": 271.2,
+        "pdf_y": 799.1,
+        "pdf_x_end": 439.3,
+        "pdf_y_end": 832.3,
+        "ref_book": "hak-14-donji-lapac"
+      },
+      {
+        "soldier_id": "9021007200",
+        "name": "Glušica (Gojko) Đuro",
+        "additional_info": "rođen 1926, Kestenovac (Donji Lapac). Srbin, poginuo 1945. u NOBu, Šid",
+        "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/Hrv.pdf#page=315",
+        "source_page": 315,
+        "ref_book": "zrtve-rata-1964-hrv"
+      }
+    ],
+    "ethnicity": "Srbin",
+    "borrowed": [
+      "ethnicity"
+    ],
+    "variants": {
+      "born": [
+        "1926"
+      ],
+      "death": [
+        {
+          "date": "1945",
+          "place": "Šid"
+        }
+      ]
+    }
   },
   {
     "last_name": "Grahovac",
@@ -176666,6 +177205,18 @@
         "pdf_y": 188.3,
         "pdf_x_end": 479.2,
         "pdf_y_end": 205.7
+      },
+      {
+        "soldier_id": "9008000814",
+        "name": "Grbić Mile Kosa",
+        "additional_info": "Plitvice, općina Plitvička Jezera: 1921. Stupila u NOB 1941. Bolničarka 2. bat. 2. brig. 6. div. Poginula kod Udbine 1943.",
+        "pdf_file": "hak-10-korenica-udbina.pdf",
+        "pdf_page": 30,
+        "pdf_x": 121.4,
+        "pdf_y": 283.1,
+        "pdf_x_end": 283.0,
+        "pdf_y_end": 309.3,
+        "ref_book": "hak-10-korenica-udbina"
       }
     ]
   },
@@ -181090,6 +181641,18 @@
         "pdf_y": 156.4,
         "pdf_x_end": 482.3,
         "pdf_y_end": 173.8
+      },
+      {
+        "soldier_id": "9008000803",
+        "name": "Končar Stanka Draga",
+        "additional_info": "Končarev Kraj, općina Plitvička Jezera: 1923. Stupila u NOB 1941. Borac 4. bat. 2. brig. 6. div. Poginula u Mrkonjić- - Gradu krajem 1943.",
+        "pdf_file": "hak-10-korenica-udbina.pdf",
+        "pdf_page": 29,
+        "pdf_x": 298.7,
+        "pdf_y": 361.5,
+        "pdf_x_end": 459.0,
+        "pdf_y_end": 396.4,
+        "ref_book": "hak-10-korenica-udbina"
       }
     ]
   },
@@ -184183,7 +184746,21 @@
     "death_place": "Bosna",
     "rank": "borac",
     "unit_detail": "2. bataljon",
-    "pdf_x_end": 220.4
+    "pdf_x_end": 220.4,
+    "other_sources": [
+      {
+        "soldier_id": "9008000577",
+        "name": "Lukić Pilipa Đuro",
+        "additional_info": "Trnavac, općina Korenica: 1924. Stupio u NOB 1941. Borac 2. bat. 2. brig. 6. div. Poginuo u Bosni 1944.",
+        "pdf_file": "hak-10-korenica-udbina.pdf",
+        "pdf_page": 21,
+        "pdf_x": 95.2,
+        "pdf_y": 455.2,
+        "pdf_x_end": 267.6,
+        "pdf_y_end": 481.0,
+        "ref_book": "hak-10-korenica-udbina"
+      }
+    ]
   },
   {
     "last_name": "Lučić",
@@ -185218,7 +185795,41 @@
     "death_place": "u Vranovaći",
     "rank": "borac",
     "unit_detail": "2. bataljon",
-    "pdf_x_end": 368.4
+    "pdf_x_end": 368.4,
+    "other_sources": [
+      {
+        "soldier_id": "9008000627",
+        "name": "Marjanović Milana Dušan",
+        "additional_info": "Vranovača, općina Korenica: 1927. Stupio u NOB 1941. Borac 2. bat. 2. brig. 6. div. Poginuo u Vranovači 1942.",
+        "pdf_file": "hak-10-korenica-udbina.pdf",
+        "pdf_page": 22,
+        "pdf_x": 325.5,
+        "pdf_y": 542.5,
+        "pdf_x_end": 497.2,
+        "pdf_y_end": 577.0,
+        "ref_book": "hak-10-korenica-udbina"
+      },
+      {
+        "soldier_id": "9021048796",
+        "name": "Marjanović (Milan) Dušan",
+        "additional_info": "rođen 1927, Vranovača (Titova Korenica). Srbin, poginuo 1942. u NORu, Vranovača",
+        "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/Hrv.pdf#page=2326",
+        "source_page": 2326,
+        "ref_book": "zrtve-rata-1964-hrv"
+      }
+    ],
+    "ethnicity": "Srbin",
+    "borrowed": [
+      "ethnicity"
+    ],
+    "variants": {
+      "death": [
+        {
+          "date": "1942",
+          "place": "u Vranovaći"
+        }
+      ]
+    }
   },
   {
     "last_name": "Marjanović",
@@ -191585,7 +192196,21 @@
     "death_place": "u Oficirskoj Školi u Drvaru",
     "rank": "referent saniteta",
     "unit_detail": "4. bataljon",
-    "pdf_x_end": 193.6
+    "pdf_x_end": 193.6,
+    "other_sources": [
+      {
+        "soldier_id": "9008000484",
+        "name": "Orlić Vaje Danica",
+        "additional_info": "Kalebovac, općina Korenica: 1922. Stupila u NOB 1942. Zamjenik komesara čete 1. bat. 2. brig. 6. div. Poginula u Drvaru 25. 5. 1944.",
+        "pdf_file": "hak-10-korenica-udbina.pdf",
+        "pdf_page": 17,
+        "pdf_x": 300.2,
+        "pdf_y": 560.5,
+        "pdf_x_end": 466.7,
+        "pdf_y_end": 594.8,
+        "ref_book": "hak-10-korenica-udbina"
+      }
+    ]
   },
   {
     "last_name": "Orlić",
@@ -194803,7 +195428,21 @@
     "death_place": "Medak, Gospić",
     "rank": "zamenik komandira",
     "unit_detail": "3. četa",
-    "pdf_x_end": 208.2
+    "pdf_x_end": 208.2,
+    "other_sources": [
+      {
+        "soldier_id": "9009000182",
+        "name": "Polovina Stevana Gojko",
+        "additional_info": "Dobroselo, općina Donji Lapac: 1914, žandar, Srbin. Stupio u NOB 27. 7. 1941, borac a zatim komandir voda Dobroselo, kasnije komandir čete bat. »Stojan Matić-« 2. brig. 6. div. član KPJ od 1942. Poginuo u Lovincu decembra 1942.",
+        "pdf_file": "hak-14-donji-lapac.pdf",
+        "pdf_page": 10,
+        "pdf_x": 219.5,
+        "pdf_y": 399.4,
+        "pdf_x_end": 392.2,
+        "pdf_y_end": 459.2,
+        "ref_book": "hak-14-donji-lapac"
+      }
+    ]
   },
   {
     "last_name": "Polovina",
@@ -195019,7 +195658,21 @@
     "death_place": "Babin Potok",
     "rank": "borac",
     "unit_detail": "1. bataljon",
-    "pdf_x_end": 207.3
+    "pdf_x_end": 207.3,
+    "other_sources": [
+      {
+        "soldier_id": "9009000637",
+        "name": "Popović Miće Branko",
+        "additional_info": "Nebljusi, općina Donji Lapac: 1924, seljak, Srhin. Stupio u NOB 27. 7. 1941, Poginuo kao borac 1. bat. 2. brig. 6. div. u Babinu Potoku 1945.",
+        "pdf_file": "hak-14-donji-lapac.pdf",
+        "pdf_page": 30,
+        "pdf_x": 257.4,
+        "pdf_y": 785.8,
+        "pdf_x_end": 430.0,
+        "pdf_y_end": 819.0,
+        "ref_book": "hak-14-donji-lapac"
+      }
+    ]
   },
   {
     "last_name": "Popović",
@@ -195723,7 +196376,41 @@
     "death_place": "D. Lapac",
     "rank": "borac",
     "unit_detail": "1. bataljon",
-    "pdf_x_end": 207.3
+    "pdf_x_end": 207.3,
+    "other_sources": [
+      {
+        "soldier_id": "9009000370",
+        "name": "Popović Milana Đuro",
+        "additional_info": "općina Donji Lapac: 1921, pekar, Srbin. Stupio u NOB 27. 7. 1941, ustanik, kasnije borac 1. bat. 2. brig. 6. div. Poginuo u Arilju kod Bajine Bašte 14. 9. 1944.",
+        "pdf_file": "hak-14-donji-lapac.pdf",
+        "pdf_page": 17,
+        "pdf_x": 445.7,
+        "pdf_y": 772.3,
+        "pdf_x_end": 618.0,
+        "pdf_y_end": 813.9,
+        "ref_book": "hak-14-donji-lapac"
+      },
+      {
+        "soldier_id": "9021006894",
+        "name": "Popović (Milan) Đuro",
+        "additional_info": "rođen 1921, Donji Lapac. Srbin, poginuo 1944. u NOBu, Arilje",
+        "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/Hrv.pdf#page=307",
+        "source_page": 307,
+        "ref_book": "zrtve-rata-1964-hrv"
+      }
+    ],
+    "ethnicity": "Srbin",
+    "borrowed": [
+      "ethnicity"
+    ],
+    "variants": {
+      "death": [
+        {
+          "date": "1944",
+          "place": "Arilje"
+        }
+      ]
+    }
   },
   {
     "last_name": "Popratnik",
@@ -197745,7 +198432,41 @@
     "death_date": "20.10.1942",
     "death_place": "Tušilović",
     "rank": "borac",
-    "pdf_x_end": 213.6
+    "pdf_x_end": 213.6,
+    "other_sources": [
+      {
+        "soldier_id": "9009000511",
+        "name": "Rajić Rade Ilija",
+        "additional_info": "Kestenovac, općina Donji Lapac: 1924, đak, Srbin. Stupio u NOB 1943, borac 2. brig. 6. div. Poginuo u Tušiloviću kod Karlovca 20. 11. 1943.",
+        "pdf_file": "hak-14-donji-lapac.pdf",
+        "pdf_page": 23,
+        "pdf_x": 452.9,
+        "pdf_y": 837.7,
+        "pdf_x_end": 625.7,
+        "pdf_y_end": 870.9,
+        "ref_book": "hak-14-donji-lapac"
+      },
+      {
+        "soldier_id": "9021007227",
+        "name": "Rajić (Rade) Ilija",
+        "additional_info": "rođen 1924, Kestenovac (Donji Lapac). Srbin, poginuo 1943. u NOBu, Travnik",
+        "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/Hrv.pdf#page=316",
+        "source_page": 316,
+        "ref_book": "zrtve-rata-1964-hrv"
+      }
+    ],
+    "ethnicity": "Srbin",
+    "borrowed": [
+      "ethnicity"
+    ],
+    "variants": {
+      "death": [
+        {
+          "date": "1943",
+          "place": "Travnik"
+        }
+      ]
+    }
   },
   {
     "last_name": "Rajić",
@@ -198398,6 +199119,18 @@
         "pdf_y": 350.3,
         "pdf_x_end": 485.4,
         "pdf_y_end": 367.7
+      },
+      {
+        "soldier_id": "9008000336",
+        "name": "Rapaić Sime Marija",
+        "additional_info": "Krbavica, općina Bunić: 1919. Stupila u NOB 1941. Borac u Štabu 2. brig. 6. div. Poginula u Drvaru 1944.",
+        "pdf_file": "hak-10-korenica-udbina.pdf",
+        "pdf_page": 12,
+        "pdf_x": 302.6,
+        "pdf_y": 208.6,
+        "pdf_x_end": 475.1,
+        "pdf_y_end": 234.4,
+        "ref_book": "hak-10-korenica-udbina"
       }
     ],
     "variants": {
@@ -213588,60 +214321,6 @@
     "rank": "politički komesar"
   },
   {
-    "soldier_id": "0003900190",
-    "last_name": "Ajduković",
-    "middle_name": "Milete",
-    "first_name": "Dane",
-    "fathers_name": "Mileta",
-    "full_name": "Ajduković Milete Dane",
-    "additional_info": "Oraovac, općina Donji Lapac: 1922, seljak, Srbin. Stupio u NOB 1942. Poginuo kao borac 1. bat. 2. brig. 6. div. u Jošanima augusta 1943.",
-    "birth_year": "1922",
-    "pdf_file": "hak-14-donji-lapac.pdf",
-    "pdf_page": 31,
-    "pdf_x": 408.7,
-    "pdf_y": 387.3,
-    "pdf_x_end": 576.7,
-    "pdf_y_end": 421.2,
-    "former_ids": [
-      "0122090665"
-    ],
-    "birth_place": "Oraovac",
-    "ethnicity": "Srbin",
-    "occupation": "seljak",
-    "death_type": "poginuo",
-    "death_date": "08.1943",
-    "death_place": "Jošani",
-    "rank": "borac",
-    "unit_detail": "1. bataljon"
-  },
-  {
-    "soldier_id": "0003900191",
-    "last_name": "Ajduković",
-    "middle_name": "Sime",
-    "first_name": "Dane",
-    "fathers_name": "Simo",
-    "full_name": "Ajduković Sime Dane",
-    "additional_info": "Oraovac, općina Donji Lapac: 1914, seljak, Srbin. Stupio u NOB 27. 7. 1941. Poginuo kao komandir čete 1. bat. 2. brig. 6. div. u Lovincu 26. 12. 1942.",
-    "birth_year": "1914",
-    "pdf_file": "hak-14-donji-lapac.pdf",
-    "pdf_page": 31,
-    "pdf_x": 408.0,
-    "pdf_y": 426.9,
-    "pdf_x_end": 576.5,
-    "pdf_y_end": 460.8,
-    "former_ids": [
-      "0122090666"
-    ],
-    "birth_place": "Oraovac",
-    "ethnicity": "Srbin",
-    "occupation": "seljak",
-    "death_type": "poginuo",
-    "death_date": "26.12.1942",
-    "death_place": "Lovinac",
-    "rank": "komandir čete",
-    "unit_detail": "1. bataljon"
-  },
-  {
     "soldier_id": "0003900192",
     "last_name": "Ajduković",
     "middle_name": "Duke",
@@ -214028,33 +214707,6 @@
     "party": "KPJ 1943"
   },
   {
-    "soldier_id": "0003900163",
-    "last_name": "Bešir",
-    "middle_name": "Đure",
-    "first_name": "Rade",
-    "fathers_name": "Đuro",
-    "full_name": "Bešir Đure Rade",
-    "additional_info": "Kruži, općina Donji Lapac: 1908, seljak, Srbin. Stupio u NOB 27. 7. 1941, borac voda Kruži. Poginuo kao borac 1. bat. 2. brig. 6. div. na Krbavi 1943.",
-    "birth_year": "1908",
-    "pdf_file": "hak-14-donji-lapac.pdf",
-    "pdf_page": 24,
-    "pdf_x": 405.3,
-    "pdf_y": 386.3,
-    "pdf_x_end": 577.8,
-    "pdf_y_end": 420.2,
-    "former_ids": [
-      "0122090523"
-    ],
-    "birth_place": "Kruži",
-    "ethnicity": "Srbin",
-    "occupation": "seljak",
-    "death_type": "poginuo",
-    "death_date": "1943",
-    "death_place": "Krbava",
-    "rank": "borac",
-    "unit_detail": "1. bataljon"
-  },
-  {
     "soldier_id": "0003900164",
     "last_name": "Biljetina",
     "middle_name": "Mane",
@@ -214234,33 +214886,6 @@
     "death_type": "poginuo",
     "death_date": "1944",
     "death_place": "Švica",
-    "rank": "borac",
-    "unit_detail": "1. bataljon"
-  },
-  {
-    "soldier_id": "0003900168",
-    "last_name": "Blanuša",
-    "middle_name": "Đure",
-    "first_name": "Mile",
-    "fathers_name": "Đuro",
-    "full_name": "Blanuša Đure Mile",
-    "additional_info": "Kruži, općina Donji Lapac: 1917, seljak, Srbin. Stupio u NOB 1941, borac bat, »Stojan Matić«. Ranjen kao borac 1. bat. 2. brig. 6. div. kod Gospića 1943, a umro od posljedica u Zagrebu 1945.",
-    "birth_year": "1917",
-    "pdf_file": "hak-14-donji-lapac.pdf",
-    "pdf_page": 24,
-    "pdf_x": 403.4,
-    "pdf_y": 821.2,
-    "pdf_x_end": 575.9,
-    "pdf_y_end": 871.2,
-    "former_ids": [
-      "0122090533"
-    ],
-    "birth_place": "Kruži",
-    "ethnicity": "Srbin",
-    "occupation": "seljak",
-    "death_type": "umro",
-    "death_date": "1945",
-    "death_place": "Zagreb",
     "rank": "borac",
     "unit_detail": "1. bataljon"
   },
@@ -215338,52 +215963,6 @@
     "rank": "borac"
   },
   {
-    "soldier_id": "0003900183",
-    "last_name": "Dotlić",
-    "middle_name": "Milana",
-    "first_name": "Dane",
-    "fathers_name": "Milan",
-    "full_name": "Dotlić Milana Dane",
-    "additional_info": "Nebljusi, općina Donji Lapac: 1920, seljak, Srbin. Stupio u NOB 27. 7. 1941, borac voda Nebljusi. Poginuo kao borac 1. bat. 2. brig. 6. div. kod Kupresa 14. 6. 1944.",
-    "birth_year": "1920",
-    "pdf_file": "hak-14-donji-lapac.pdf",
-    "pdf_page": 29,
-    "pdf_x": 400.7,
-    "pdf_y": 562.0,
-    "pdf_x_end": 573.6,
-    "pdf_y_end": 604.9,
-    "birth_place": "Nebljusi, Donji Lapac",
-    "ethnicity": "Srbin",
-    "death_type": "poginuo",
-    "death_date": "14.06.1944",
-    "death_place": "Kupres",
-    "from_columns": [
-      "death_type",
-      "death_date",
-      "death_place"
-    ],
-    "other_sources": [
-      {
-        "soldier_id": "9021007396",
-        "name": "Dotlić (Milan) Dane",
-        "additional_info": "rođen 1921, Nebljusi (Donji Lapac). Srbin, poginuo 1944. u NOBu, Kupres",
-        "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/Hrv.pdf#page=323",
-        "source_page": 323
-      }
-    ],
-    "former_ids": [
-      "0122090619"
-    ],
-    "occupation": "seljak",
-    "rank": "borac",
-    "unit_detail": "1. bataljon",
-    "variants": {
-      "born": [
-        "1921"
-      ]
-    }
-  },
-  {
     "soldier_id": "0003900087",
     "last_name": "Drača",
     "middle_name": "Mile",
@@ -215530,74 +216109,6 @@
     "unit_detail": "3. bataljon"
   },
   {
-    "soldier_id": "0003900194",
-    "last_name": "Đukić",
-    "middle_name": "Sime",
-    "first_name": "Jovica",
-    "fathers_name": "Simo",
-    "full_name": "Đukić Sime Jovica",
-    "additional_info": "Oraovac, općina Donji Lapac: 1908, seljak, Srbin. Stupio u NOB 27. 7. 1941, kandidat KPJ, komandir voda 2. čete Lapačkog bat. LPO. Pogiinuo kao komandir voda 1. bat. 2. brig. 6. div. u Srbu 5. 3. 1942.",
-    "birth_year": "1908",
-    "pdf_file": "hak-14-donji-lapac.pdf",
-    "pdf_page": 32,
-    "pdf_x": 261.2,
-    "pdf_y": 596.4,
-    "pdf_x_end": 433.8,
-    "pdf_y_end": 647.1,
-    "birth_place": "Oraovac, Donji Lapac",
-    "ethnicity": "Srbin",
-    "death_type": "poginuo",
-    "death_date": "1942",
-    "death_place": "Srb",
-    "from_columns": [
-      "death_type",
-      "death_date",
-      "death_place"
-    ],
-    "other_sources": [
-      {
-        "soldier_id": "9021007541",
-        "name": "Đukić (Simo) Jovica",
-        "additional_info": "rođen 1908, Oraovac (Donji Lapac). Srbin, poginuo 1942. u NOBu, Srb",
-        "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/Hrv.pdf#page=327",
-        "source_page": 327
-      }
-    ],
-    "former_ids": [
-      "0122090682"
-    ],
-    "occupation": "seljak",
-    "rank": "komandir voda",
-    "unit_detail": "2. četa, 1. bataljon"
-  },
-  {
-    "soldier_id": "0003900200",
-    "last_name": "Đukić",
-    "middle_name": "Mile",
-    "first_name": "Mirko",
-    "fathers_name": "Mile",
-    "full_name": "Đukić Mile Mirko",
-    "additional_info": "Donja Suvaja, općina Srb: 1924, seljak, Srbin. Stupio u NOB 27. 7. 1941, borac 1. čete, od 1942, u 1. bat. 2. brig. 6. div. Poginuo od bombardiranja na Zelengori augusta 1943.",
-    "birth_year": "1924",
-    "pdf_file": "hak-14-donji-lapac.pdf",
-    "pdf_page": 38,
-    "pdf_x": 267.2,
-    "pdf_y": 827.2,
-    "pdf_x_end": 439.2,
-    "pdf_y_end": 867.9,
-    "former_ids": [
-      "0122090826"
-    ],
-    "birth_place": "Donja Suvaja",
-    "ethnicity": "Srbin",
-    "occupation": "seljak",
-    "death_type": "poginuo",
-    "death_date": "08.1943",
-    "death_place": "Zelengora",
-    "rank": "borac",
-    "unit_detail": "1. četa, 1. bataljon"
-  },
-  {
     "soldier_id": "0003900255",
     "last_name": "Džodan",
     "middle_name": "Mile",
@@ -215662,46 +216173,6 @@
     }
   },
   {
-    "soldier_id": "0003900157",
-    "last_name": "Glušica",
-    "middle_name": "Gojka",
-    "first_name": "Đuro",
-    "fathers_name": "Gojko",
-    "full_name": "Glušica Gojka Đuro",
-    "additional_info": "Kestenovac, općina Donji Lapac: 1926, radnik, Srbin. Stupio u NOB 1941, Poginuo kao komandir voda 2. brig. 6. div. u Sidu 15. 3. 1945.",
-    "birth_year": "1926",
-    "pdf_file": "hak-14-donji-lapac.pdf",
-    "pdf_page": 23,
-    "pdf_x": 271.2,
-    "pdf_y": 799.1,
-    "pdf_x_end": 439.3,
-    "pdf_y_end": 832.3,
-    "birth_place": "Kestenovac, Donji Lapac",
-    "ethnicity": "Srbin",
-    "death_type": "poginuo",
-    "death_date": "15.03.1945",
-    "death_place": "Šid",
-    "from_columns": [
-      "death_type",
-      "death_date",
-      "death_place"
-    ],
-    "other_sources": [
-      {
-        "soldier_id": "9021007200",
-        "name": "Glušica (Gojko) Đuro",
-        "additional_info": "rođen 1926, Kestenovac (Donji Lapac). Srbin, poginuo 1945. u NOBu, Šid",
-        "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/Hrv.pdf#page=315",
-        "source_page": 315
-      }
-    ],
-    "former_ids": [
-      "0122090496"
-    ],
-    "occupation": "radnik",
-    "rank": "komandir voda"
-  },
-  {
     "soldier_id": "0003900143",
     "last_name": "Gnjatović",
     "middle_name": "Ilije",
@@ -215726,31 +216197,6 @@
     "rank": "zamjenik komandira čete",
     "unit_detail": "3. bataljon",
     "birth_place": "Donji Lapac"
-  },
-  {
-    "soldier_id": "0003900081",
-    "last_name": "Grbić",
-    "middle_name": "Mile",
-    "first_name": "Kosa",
-    "fathers_name": "Mile",
-    "full_name": "Grbić Mile Kosa",
-    "additional_info": "Plitvice, općina Plitvička Jezera: 1921. Stupila u NOB 1941. Bolničarka 2. bat. 2. brig. 6. div. Poginula kod Udbine 1943.",
-    "birth_year": "1921",
-    "pdf_file": "hak-10-korenica-udbina.pdf",
-    "pdf_page": 30,
-    "pdf_x": 121.4,
-    "pdf_y": 283.1,
-    "pdf_x_end": 283.0,
-    "pdf_y_end": 309.3,
-    "former_ids": [
-      "0122080814"
-    ],
-    "birth_place": "Plitvice",
-    "death_type": "poginuo",
-    "death_date": "1943",
-    "death_place": "Udbina",
-    "rank": "bolničarka",
-    "unit_detail": "2. bataljon"
   },
   {
     "soldier_id": "0003900041",
@@ -216180,7 +216626,7 @@
     "birth_place": "Donji Vaganac, Ličko Petrovo Selo",
     "death_type": "poginuo",
     "death_date": "02.1943",
-    "death_place": "Drenovača, Bihać",
+    "death_place": "Drenovača",
     "from_columns": [
       "death_type",
       "death_date",
@@ -216365,31 +216811,6 @@
     "rank": "borac"
   },
   {
-    "soldier_id": "0003900078",
-    "last_name": "Končar",
-    "middle_name": "Stanka",
-    "first_name": "Draga",
-    "fathers_name": "Stanko",
-    "full_name": "Končar Stanka Draga",
-    "additional_info": "Končarev Kraj, općina Plitvička Jezera: 1923. Stupila u NOB 1941. Borac 4. bat. 2. brig. 6. div. Poginula u Mrkonjić- - Gradu krajem 1943.",
-    "birth_year": "1923",
-    "pdf_file": "hak-10-korenica-udbina.pdf",
-    "pdf_page": 29,
-    "pdf_x": 298.7,
-    "pdf_y": 361.5,
-    "pdf_x_end": 459.0,
-    "pdf_y_end": 396.4,
-    "former_ids": [
-      "0122080803"
-    ],
-    "birth_place": "Končarev Kraj",
-    "death_type": "poginuo",
-    "death_date": "krajem 1943",
-    "death_place": "u Mrkonjić- - Gradu",
-    "rank": "borac",
-    "unit_detail": "4. bataljon"
-  },
-  {
     "soldier_id": "0003900079",
     "last_name": "Končar",
     "middle_name": "Dušana",
@@ -216572,47 +216993,6 @@
     "unit_detail": "2. bataljon"
   },
   {
-    "soldier_id": "0003900144",
-    "last_name": "Kosanović",
-    "middle_name": "Nikole",
-    "first_name": "Jovo",
-    "fathers_name": "Nikola",
-    "full_name": "Kosanović Nikole Jovo",
-    "additional_info": "općina Donji Lapac: 1919, seljak, Srbin. Stupio u NOB 27. 7. 1941, ustanik, od 1942. borac 1. bat. 2. brig. 6. div. Poginuo u Gospiću krajem 1942.",
-    "birth_year": "1919",
-    "pdf_file": "hak-14-donji-lapac.pdf",
-    "pdf_page": 17,
-    "pdf_x": 264.8,
-    "pdf_y": 710.9,
-    "pdf_x_end": 432.6,
-    "pdf_y_end": 752.5,
-    "birth_place": "Donji Lapac",
-    "ethnicity": "Srbin",
-    "death_type": "poginuo",
-    "death_date": "krajem 1942",
-    "death_place": "Gospić",
-    "from_columns": [
-      "death_type",
-      "death_date",
-      "death_place"
-    ],
-    "other_sources": [
-      {
-        "soldier_id": "9021006852",
-        "name": "Kosanović (Nikola) Jovo",
-        "additional_info": "rođen 1919, Donji Lapac. Srbin, poginuo 1942. u NOBu, Gospić",
-        "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/Hrv.pdf#page=306",
-        "source_page": 306
-      }
-    ],
-    "former_ids": [
-      "0122090357"
-    ],
-    "occupation": "seljak",
-    "rank": "borac",
-    "unit_detail": "1. bataljon"
-  },
-  {
     "soldier_id": "0003900121",
     "last_name": "Kosanović",
     "middle_name": "Đure",
@@ -216653,45 +217033,6 @@
     "unit_detail": "1. bataljon"
   },
   {
-    "soldier_id": "0003900097",
-    "last_name": "Kosanović",
-    "middle_name": "Milana",
-    "first_name": "Nikola",
-    "fathers_name": "Milan",
-    "full_name": "Kosanović Milana Nikola",
-    "additional_info": "Visuć, općina Udbina: 1924. Stupio u NOB 1942. Borac 2. brig. 6. div. Poginuo u napadu na Udbinu augusta 1942.",
-    "birth_year": "1924",
-    "pdf_file": "hak-10-korenica-udbina.pdf",
-    "pdf_page": 49,
-    "pdf_x": 289.0,
-    "pdf_y": 148.3,
-    "pdf_x_end": 458.1,
-    "pdf_y_end": 183.2,
-    "birth_place": "Visuć, Titova Korenica",
-    "ethnicity": "Srbin",
-    "death_type": "poginuo",
-    "death_date": "08.1942",
-    "death_place": "Udbina",
-    "from_columns": [
-      "death_type",
-      "death_date",
-      "death_place"
-    ],
-    "other_sources": [
-      {
-        "soldier_id": "9021048740",
-        "name": "Kosanović (Milan) Nikola",
-        "additional_info": "rođen 1924, Visuć (Titova Korenica). Srbin, poginuo 1942. u NOBu, Udbina",
-        "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/Hrv.pdf#page=2324",
-        "source_page": 2324
-      }
-    ],
-    "former_ids": [
-      "0122081383"
-    ],
-    "rank": "borac"
-  },
-  {
     "soldier_id": "0003900068",
     "last_name": "Kosanović",
     "middle_name": "Nikole",
@@ -216730,81 +217071,6 @@
     ],
     "rank": "borac",
     "unit_detail": "4. bataljon"
-  },
-  {
-    "soldier_id": "0003900236",
-    "last_name": "Kovač",
-    "middle_name": "Rade",
-    "first_name": "Iso",
-    "fathers_name": "Rade",
-    "full_name": "Kovač Rade Iso",
-    "additional_info": "Široka Kula, općina Lički Osik: 1903, seljak, Srbin. Stupio u NOB oktobra 1941, borac PO »Ljubovo«. Član KPJ od 1943. Poginuo kao desetar 2. bat. 2. brig. 6. div. na Zuleševici kod Donjeg Lapca septembra 1943.",
-    "birth_year": "1903",
-    "pdf_file": "hak-20-gospic-perusic.pdf",
-    "pdf_page": 16,
-    "pdf_x": 62.9,
-    "pdf_y": 356.5,
-    "pdf_x_end": 234.3,
-    "pdf_y_end": 407.7,
-    "former_ids": [
-      "0122070341"
-    ],
-    "birth_place": "Široka Kula",
-    "ethnicity": "Srbin",
-    "occupation": "seljak",
-    "death_type": "poginuo",
-    "death_date": "09.1943",
-    "death_place": "Zuleševica, Donji Lapac",
-    "rank": "desetar",
-    "unit_detail": "2. bataljon",
-    "party": "KPJ 1943",
-    "other_sources": [
-      {
-        "soldier_id": "0002003677",
-        "name": "Kovač Rade Iso",
-        "additional_info": "1905, Š. Kula, Gospić, u NOB od 1941, vodnik, 1. bataljon, poginuo 1943. kod D. Lapca",
-        "pdf_file": "prva-licka-proleterska.pdf",
-        "pdf_page": 692,
-        "pdf_x": 125.6,
-        "pdf_y": 204.8,
-        "pdf_x_end": 460.0,
-        "pdf_y_end": 224.7,
-        "unit_detail": "1. bataljon",
-        "rank": "vodnik",
-        "unit_file": "soldiers.json"
-      },
-      {
-        "soldier_id": "0003000566",
-        "name": "Kovač Rade Iso",
-        "additional_info": "rođen 1905. u Široka Kula-Gospić. Borac-puškomitraljezac u 2. bataljonu »Ognjen Prica«. Poginuo na Pištavskoj Dragi septembra 1943. godine",
-        "pdf_file": "druga-licka-spisak.pdf",
-        "pdf_page": 22,
-        "pdf_x": 117.3,
-        "pdf_y": 264.1,
-        "pdf_x_end": 476.1,
-        "pdf_y_end": 281.5,
-        "unit_detail": "2. bataljon",
-        "rank": "vodnik",
-        "unit_file": "druga-licka-soldiers.json"
-      },
-      {
-        "soldier_id": "0003020915",
-        "name": "Kovać Rade Iso",
-        "additional_info": "rođen 1905. u s. Široka Kula - Gospić. U NOB - 1941. Borac-puškomitraljezac u 2. bataljonu. Poginuo na Pištavskoj Dragi septembra 1943. godine.",
-        "pdf_file": "druga-licka-sjecanja-poginuli.pdf",
-        "pdf_page": 50,
-        "pdf_x": 216.3,
-        "pdf_y": 402.3,
-        "pdf_x_end": 377.2,
-        "pdf_y_end": 453.1,
-        "unit_file": "druga-licka-soldiers.json"
-      }
-    ],
-    "variants": {
-      "born": [
-        "1905"
-      ]
-    }
   },
   {
     "soldier_id": "0003900237",
@@ -217176,31 +217442,6 @@
     "rank": "borac"
   },
   {
-    "soldier_id": "0003900083",
-    "last_name": "Lemaić",
-    "middle_name": "Llije",
-    "first_name": "Bogdan",
-    "fathers_name": "Llije",
-    "full_name": "Lemaić Llije Bogdan",
-    "additional_info": "Svračkovo Selo, općina Podlapača: 1925. Stupio u NOB maja 1942. Borac 3. bat. 2. brig. 6. div. Poginuo u Ličkom Lešću kod Otočca 1943.",
-    "birth_year": "1925",
-    "pdf_file": "hak-10-korenica-udbina.pdf",
-    "pdf_page": 34,
-    "pdf_x": 321.8,
-    "pdf_y": 334.1,
-    "pdf_x_end": 467.8,
-    "pdf_y_end": 368.4,
-    "former_ids": [
-      "0122080943"
-    ],
-    "birth_place": "Svračkovo Selo",
-    "death_type": "poginuo",
-    "death_date": "1943",
-    "death_place": "Ličko Lešće, Otočac",
-    "rank": "borac",
-    "unit_detail": "3. bataljon"
-  },
-  {
     "soldier_id": "0003900151",
     "last_name": "Liljak",
     "middle_name": "Bože",
@@ -217320,31 +217561,6 @@
     "unit_detail": "2. bataljon"
   },
   {
-    "soldier_id": "0003900063",
-    "last_name": "Lukić",
-    "middle_name": "Pilipa",
-    "first_name": "Đuro",
-    "fathers_name": "Pilip",
-    "full_name": "Lukić Pilipa Đuro",
-    "additional_info": "Trnavac, općina Korenica: 1924. Stupio u NOB 1941. Borac 2. bat. 2. brig. 6. div. Poginuo u Bosni 1944.",
-    "birth_year": "1924",
-    "pdf_file": "hak-10-korenica-udbina.pdf",
-    "pdf_page": 21,
-    "pdf_x": 95.2,
-    "pdf_y": 455.2,
-    "pdf_x_end": 267.6,
-    "pdf_y_end": 481.0,
-    "former_ids": [
-      "0122080577"
-    ],
-    "birth_place": "Trnavac",
-    "death_type": "poginuo",
-    "death_date": "1944",
-    "death_place": "Bosna",
-    "rank": "borac",
-    "unit_detail": "2. bataljon"
-  },
-  {
     "soldier_id": "0003900064",
     "last_name": "Lukić",
     "middle_name": "Rade",
@@ -217388,31 +217604,6 @@
         "1919"
       ]
     }
-  },
-  {
-    "soldier_id": "0003900065",
-    "last_name": "Lukić",
-    "middle_name": "Mile",
-    "first_name": "Milka",
-    "fathers_name": "Mile",
-    "full_name": "Lukić Mile Milka",
-    "additional_info": "Trnavac, općina Korenica: 1924. Stupila u NOB 1941. Borac 4. bat. 2. brig. 6. div. Poginula u Ljubovu 1943.",
-    "birth_year": "1924",
-    "pdf_file": "hak-10-korenica-udbina.pdf",
-    "pdf_page": 21,
-    "pdf_x": 94.0,
-    "pdf_y": 662.8,
-    "pdf_x_end": 266.9,
-    "pdf_y_end": 688.8,
-    "former_ids": [
-      "0122080584"
-    ],
-    "birth_place": "Trnavac",
-    "death_type": "poginuo",
-    "death_date": "1943",
-    "death_place": "Ljubovo",
-    "rank": "borac",
-    "unit_detail": "4. bataljon"
   },
   {
     "soldier_id": "0003900108",
@@ -217582,46 +217773,6 @@
     "rank": "kurir",
     "unit_detail": "3. bataljon",
     "party": "SKOJ 1942, KPJ 1944"
-  },
-  {
-    "soldier_id": "0003900069",
-    "last_name": "Marjanović",
-    "middle_name": "Milana",
-    "first_name": "Dušan",
-    "fathers_name": "Milan",
-    "full_name": "Marjanović Milana Dušan",
-    "additional_info": "Vranovača, općina Korenica: 1927. Stupio u NOB 1941. Borac 2. bat. 2. brig. 6. div. Poginuo u Vranovači 1942.",
-    "birth_year": "1927",
-    "pdf_file": "hak-10-korenica-udbina.pdf",
-    "pdf_page": 22,
-    "pdf_x": 325.5,
-    "pdf_y": 542.5,
-    "pdf_x_end": 497.2,
-    "pdf_y_end": 577.0,
-    "birth_place": "Vranovača, Titova Korenica",
-    "ethnicity": "Srbin",
-    "death_type": "poginuo",
-    "death_date": "1942",
-    "death_place": "Vranovača",
-    "from_columns": [
-      "death_type",
-      "death_date",
-      "death_place"
-    ],
-    "other_sources": [
-      {
-        "soldier_id": "9021048796",
-        "name": "Marjanović (Milan) Dušan",
-        "additional_info": "rođen 1927, Vranovača (Titova Korenica). Srbin, poginuo 1942. u NORu, Vranovača",
-        "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/Hrv.pdf#page=2326",
-        "source_page": 2326
-      }
-    ],
-    "former_ids": [
-      "0122080627"
-    ],
-    "rank": "borac",
-    "unit_detail": "2. bataljon"
   },
   {
     "soldier_id": "0003900195",
@@ -217894,31 +218045,6 @@
     "death_place": "Sv. Matej, Istra",
     "rank": "komesar bataljona",
     "birth_place": "Gračac"
-  },
-  {
-    "soldier_id": "0003900045",
-    "last_name": "Miric",
-    "middle_name": "Miće",
-    "first_name": "Rade",
-    "fathers_name": "Mićo",
-    "full_name": "Miric Miće Rade",
-    "additional_info": "Krbavica, općina Bunić: 1906. Stupio u NOB 1942. Borac 2. bat. 2. brig. 6. div. Poginuo na Zuleševici kod Donjeg Lapca 1943.",
-    "birth_year": "1906",
-    "pdf_file": "hak-10-korenica-udbina.pdf",
-    "pdf_page": 11,
-    "pdf_x": 289.6,
-    "pdf_y": 452.4,
-    "pdf_x_end": 461.3,
-    "pdf_y_end": 486.1,
-    "former_ids": [
-      "0122080313"
-    ],
-    "birth_place": "Krbavica",
-    "death_type": "poginuo",
-    "death_date": "1943",
-    "death_place": "Zuleševica, Donji Lapac",
-    "rank": "borac",
-    "unit_detail": "2. bataljon"
   },
   {
     "soldier_id": "0003900226",
@@ -218286,31 +218412,6 @@
     }
   },
   {
-    "soldier_id": "0003900055",
-    "last_name": "Orlić",
-    "middle_name": "Vaje",
-    "first_name": "Danica",
-    "fathers_name": "Vajo",
-    "full_name": "Orlić Vaje Danica",
-    "additional_info": "Kalebovac, općina Korenica: 1922. Stupila u NOB 1942. Zamjenik komesara čete 1. bat. 2. brig. 6. div. Poginula u Drvaru 25. 5. 1944.",
-    "birth_year": "1922",
-    "pdf_file": "hak-10-korenica-udbina.pdf",
-    "pdf_page": 17,
-    "pdf_x": 300.2,
-    "pdf_y": 560.5,
-    "pdf_x_end": 466.7,
-    "pdf_y_end": 594.8,
-    "former_ids": [
-      "0122080484"
-    ],
-    "birth_place": "Kalebovac",
-    "death_type": "poginuo",
-    "death_date": "25.05.1944",
-    "death_place": "Drvar",
-    "rank": "zamjenik komesara čete",
-    "unit_detail": "1. bataljon"
-  },
-  {
     "soldier_id": "0003900070",
     "last_name": "Orlić",
     "middle_name": "Petra",
@@ -218334,40 +218435,6 @@
     "death_place": "Bijeli Potoci",
     "rank": "borac",
     "unit_detail": "2. bataljon"
-  },
-  {
-    "soldier_id": "0003900034",
-    "last_name": "Orlić",
-    "middle_name": "Rade",
-    "first_name": "Simo",
-    "fathers_name": "Rade",
-    "full_name": "Orlić Rade Simo",
-    "additional_info": "Vedašić, općina Bjelopolje: 1924. Stupio u NOB 1942. Borac 4. bat. 2. brig. 6. div. Poginuo u Kosinju kod Gospića 1942.",
-    "birth_year": "1924",
-    "pdf_file": "hak-10-korenica-udbina.pdf",
-    "pdf_page": 5,
-    "pdf_x": 309.5,
-    "pdf_y": 192.1,
-    "pdf_x_end": 481.7,
-    "pdf_y_end": 217.9,
-    "other_sources": [
-      {
-        "soldier_id": "9139000152",
-        "name": "Orlić Rade Simo",
-        "additional_info": "Poginuli borci NOV i POJ u Kosinju 1941–1945. rođeni van Kosinja: Orlić Rade Simo, r. 1924. u Vidašiću. Stupio u NOV 1942. borac 4. bataljona, 2. brigade, 6. divizije. Poginuo 1942. u Kosinju (Zbornik, 10, str. 944).",
-        "source_url": "https://biblioteka.poreklo.rs/ResCarta/jsp/RcWebImageViewer.jsp?doc_id=a6202620-b210-4465-8bdc-5bcf4cbe8c24/00000001/00000001/00000467&pg_seq=615",
-        "source_page": 611
-      }
-    ],
-    "former_ids": [
-      "0122080132"
-    ],
-    "birth_place": "Vedašić",
-    "death_type": "poginuo",
-    "death_date": "1942",
-    "death_place": "Kosinj, Gospić",
-    "rank": "borac",
-    "unit_detail": "4. bataljon"
   },
   {
     "soldier_id": "0003900159",
@@ -218510,56 +218577,6 @@
     "unit_detail": "3. bataljon"
   },
   {
-    "soldier_id": "0003900029",
-    "last_name": "Pejnović",
-    "middle_name": "Miloša",
-    "first_name": "Mladen",
-    "fathers_name": "Miloš",
-    "full_name": "Pejnović Miloša Mladen",
-    "additional_info": "Tuk, općina Bjelopolje: 1926. Stupio u NOB 1941. Komandir čete 2. bat. 2. brig. 6. div. Poginuo u Bosni 1944.",
-    "birth_year": "1926",
-    "pdf_file": "hak-10-korenica-udbina.pdf",
-    "pdf_page": 4,
-    "pdf_x": 103.5,
-    "pdf_y": 609.4,
-    "pdf_x_end": 269.3,
-    "pdf_y_end": 642.8,
-    "former_ids": [
-      "0122080098"
-    ],
-    "birth_place": "Tuk",
-    "death_type": "poginuo",
-    "death_date": "1944",
-    "death_place": "Bosna",
-    "rank": "komandir čete",
-    "unit_detail": "2. bataljon"
-  },
-  {
-    "soldier_id": "0003900030",
-    "last_name": "Pejnović",
-    "middle_name": "Đukana",
-    "first_name": "Stevo",
-    "fathers_name": "Đukan",
-    "full_name": "Pejnović Đukana Stevo",
-    "additional_info": "Tuk, općina Bjelopolje: 1921. Komandir čete 2. bat. 2. brig. 6. div. Poginuo na Pločanskom klancu između Udbine i Gračaca 1943.",
-    "birth_year": "1921",
-    "pdf_file": "hak-10-korenica-udbina.pdf",
-    "pdf_page": 4,
-    "pdf_x": 103.0,
-    "pdf_y": 648.2,
-    "pdf_x_end": 276.3,
-    "pdf_y_end": 681.2,
-    "former_ids": [
-      "0122080099"
-    ],
-    "birth_place": "Tuk",
-    "death_type": "poginuo",
-    "death_date": "1943",
-    "death_place": "na Pločanskom klancu između Udbine i Gračaca",
-    "rank": "komandir čete",
-    "unit_detail": "2. bataljon"
-  },
-  {
     "soldier_id": "0003900103",
     "last_name": "Plećas",
     "middle_name": "Petra",
@@ -218637,60 +218654,6 @@
     "unit_detail": "1. bataljon"
   },
   {
-    "soldier_id": "0003900129",
-    "last_name": "Počuča",
-    "middle_name": "Rade",
-    "first_name": "Petar",
-    "fathers_name": "Rade",
-    "full_name": "Počuča Rade Petar",
-    "additional_info": "Dnopolje, općina Donji Lapac: 1922, seljak, Srbin. Stupio u NOB 1941, borac odreda Lapac, a zatim delegat vođa 1. bat. 2. brig. 6. div. Poginuo na Cincaru kod Glamoča 1944.",
-    "birth_year": "1922",
-    "pdf_file": "hak-14-donji-lapac.pdf",
-    "pdf_page": 6,
-    "pdf_x": 409.3,
-    "pdf_y": 655.4,
-    "pdf_x_end": 581.0,
-    "pdf_y_end": 697.9,
-    "former_ids": [
-      "0122090115"
-    ],
-    "birth_place": "Dnopolje",
-    "ethnicity": "Srbin",
-    "occupation": "seljak",
-    "death_type": "poginuo",
-    "death_date": "1944",
-    "death_place": "Cincar, Glamoč",
-    "rank": "borac",
-    "unit_detail": "1. bataljon"
-  },
-  {
-    "soldier_id": "0003900137",
-    "last_name": "Polovina",
-    "middle_name": "Stevana",
-    "first_name": "Gojko",
-    "fathers_name": "Stevan",
-    "full_name": "Polovina Stevana Gojko",
-    "additional_info": "Dobroselo, općina Donji Lapac: 1914, žandar, Srbin. Stupio u NOB 27. 7. 1941, borac a zatim komandir voda Dobroselo, kasnije komandir čete bat. »Stojan Matić-« 2. brig. 6. div. član KPJ od 1942. Poginuo u Lovincu decembra 1942.",
-    "birth_year": "1914",
-    "pdf_file": "hak-14-donji-lapac.pdf",
-    "pdf_page": 10,
-    "pdf_x": 219.5,
-    "pdf_y": 399.4,
-    "pdf_x_end": 392.2,
-    "pdf_y_end": 459.2,
-    "former_ids": [
-      "0122090182"
-    ],
-    "birth_place": "Dobroselo",
-    "ethnicity": "Srbin",
-    "occupation": "žandar",
-    "death_type": "poginuo",
-    "death_date": "12.1942",
-    "death_place": "Lovinac",
-    "rank": "komandir voda, komandir čete",
-    "party": "KPJ 1942"
-  },
-  {
     "soldier_id": "0003900218",
     "last_name": "Polovina",
     "middle_name": "Rade",
@@ -218716,73 +218679,6 @@
     "death_place": "Tušilović",
     "rank": "delegat voda",
     "party": "SKOJ 1941"
-  },
-  {
-    "soldier_id": "0003900184",
-    "last_name": "Popović",
-    "middle_name": "Miće",
-    "first_name": "Branko",
-    "fathers_name": "Mićo",
-    "full_name": "Popović Miće Branko",
-    "additional_info": "Nebljusi, općina Donji Lapac: 1924, seljak, Srhin. Stupio u NOB 27. 7. 1941, Poginuo kao borac 1. bat. 2. brig. 6. div. u Babinu Potoku 1945.",
-    "birth_year": "1924",
-    "pdf_file": "hak-14-donji-lapac.pdf",
-    "pdf_page": 30,
-    "pdf_x": 257.4,
-    "pdf_y": 785.8,
-    "pdf_x_end": 430.0,
-    "pdf_y_end": 819.0,
-    "former_ids": [
-      "0122090637"
-    ],
-    "birth_place": "Nebljusi",
-    "occupation": "seljak",
-    "death_type": "poginuo",
-    "death_date": "1945",
-    "death_place": "Babin Potok",
-    "rank": "borac",
-    "unit_detail": "1. bataljon"
-  },
-  {
-    "soldier_id": "0003900145",
-    "last_name": "Popović",
-    "middle_name": "Milana",
-    "first_name": "Đuro",
-    "fathers_name": "Milan",
-    "full_name": "Popović Milana Đuro",
-    "additional_info": "općina Donji Lapac: 1921, pekar, Srbin. Stupio u NOB 27. 7. 1941, ustanik, kasnije borac 1. bat. 2. brig. 6. div. Poginuo u Arilju kod Bajine Bašte 14. 9. 1944.",
-    "birth_year": "1921",
-    "pdf_file": "hak-14-donji-lapac.pdf",
-    "pdf_page": 17,
-    "pdf_x": 445.7,
-    "pdf_y": 772.3,
-    "pdf_x_end": 618.0,
-    "pdf_y_end": 813.9,
-    "birth_place": "Donji Lapac",
-    "ethnicity": "Srbin",
-    "death_type": "poginuo",
-    "death_date": "14.09.1944",
-    "death_place": "Arilje, Bajina Bašta",
-    "from_columns": [
-      "death_type",
-      "death_date",
-      "death_place"
-    ],
-    "other_sources": [
-      {
-        "soldier_id": "9021006894",
-        "name": "Popović (Milan) Đuro",
-        "additional_info": "rođen 1921, Donji Lapac. Srbin, poginuo 1944. u NOBu, Arilje",
-        "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/Hrv.pdf#page=307",
-        "source_page": 307
-      }
-    ],
-    "former_ids": [
-      "0122090370"
-    ],
-    "occupation": "pekar",
-    "rank": "borac",
-    "unit_detail": "1. bataljon"
   },
   {
     "soldier_id": "0003900185",
@@ -219248,31 +219144,6 @@
     "birth_place": "Ličko Petrovo Selo"
   },
   {
-    "soldier_id": "0003900058",
-    "last_name": "Radeka",
-    "middle_name": "Jove",
-    "first_name": "Dane",
-    "fathers_name": "Jovo",
-    "full_name": "Radeka Jove Dane",
-    "additional_info": "Mihaljevac, općina Korenica: 1911. Stupio u NOB 1942. Komandir voda, 2. bat. 2. brig. 6. div. Poginuo u koloni ranjenika na Sutjesci 1943.",
-    "birth_year": "1911",
-    "pdf_file": "hak-10-korenica-udbina.pdf",
-    "pdf_page": 19,
-    "pdf_x": 105.7,
-    "pdf_y": 519.2,
-    "pdf_x_end": 269.2,
-    "pdf_y_end": 553.4,
-    "former_ids": [
-      "0122080524"
-    ],
-    "birth_place": "Mihaljevac",
-    "death_type": "poginuo",
-    "death_date": "1943",
-    "death_place": "Sutjeska",
-    "rank": "komandir voda",
-    "unit_detail": "2. bataljon"
-  },
-  {
     "soldier_id": "0003900209",
     "last_name": "Radić",
     "middle_name": "Rade",
@@ -219323,54 +219194,6 @@
     "death_place": "Golubići, Knin",
     "rank": "borac",
     "unit_detail": "2. četa, 1. bataljon"
-  },
-  {
-    "soldier_id": "0003900160",
-    "last_name": "Rajić",
-    "middle_name": "Rade",
-    "first_name": "Ilija",
-    "fathers_name": "Rade",
-    "full_name": "Rajić Rade Ilija",
-    "additional_info": "Kestenovac, općina Donji Lapac: 1924, đak, Srbin. Stupio u NOB 1943, borac 2. brig. 6. div. Poginuo u Tušiloviću kod Karlovca 20. 11. 1943.",
-    "birth_year": "1924",
-    "pdf_file": "hak-14-donji-lapac.pdf",
-    "pdf_page": 23,
-    "pdf_x": 452.9,
-    "pdf_y": 837.7,
-    "pdf_x_end": 625.7,
-    "pdf_y_end": 870.9,
-    "birth_place": "Kestenovac, Donji Lapac",
-    "ethnicity": "Srbin",
-    "death_type": "poginuo",
-    "death_date": "20.11.1943",
-    "death_place": "Tušilović, Karlovac",
-    "from_columns": [
-      "death_type",
-      "death_date",
-      "death_place"
-    ],
-    "other_sources": [
-      {
-        "soldier_id": "9021007227",
-        "name": "Rajić (Rade) Ilija",
-        "additional_info": "rođen 1924, Kestenovac (Donji Lapac). Srbin, poginuo 1943. u NOBu, Travnik",
-        "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/Hrv.pdf#page=316",
-        "source_page": 316
-      }
-    ],
-    "former_ids": [
-      "0122090511"
-    ],
-    "occupation": "đak",
-    "rank": "borac",
-    "variants": {
-      "death": [
-        {
-          "date": "1943",
-          "place": "Travnik"
-        }
-      ]
-    }
   },
   {
     "soldier_id": "0003900171",
@@ -219545,30 +219368,6 @@
     "rank": "komandir čete",
     "unit_detail": "2. bataljon",
     "party": "KPJ 1942"
-  },
-  {
-    "soldier_id": "0003900046",
-    "last_name": "Rapaić",
-    "middle_name": "Sime",
-    "first_name": "Marija",
-    "fathers_name": "Simo",
-    "full_name": "Rapaić Sime Marija",
-    "additional_info": "Krbavica, općina Bunić: 1919. Stupila u NOB 1941. Borac u Štabu 2. brig. 6. div. Poginula u Drvaru 1944.",
-    "birth_year": "1919",
-    "pdf_file": "hak-10-korenica-udbina.pdf",
-    "pdf_page": 12,
-    "pdf_x": 302.6,
-    "pdf_y": 208.6,
-    "pdf_x_end": 475.1,
-    "pdf_y_end": 234.4,
-    "former_ids": [
-      "0122080336"
-    ],
-    "birth_place": "Krbavica",
-    "death_type": "poginuo",
-    "death_date": "1944",
-    "death_place": "Drvar",
-    "rank": "borac"
   },
   {
     "soldier_id": "0003900057",
@@ -219791,46 +219590,6 @@
     "unit_detail": "1. bataljon"
   },
   {
-    "soldier_id": "0003900147",
-    "last_name": "Rašeta",
-    "middle_name": "Petra",
-    "first_name": "Nikola",
-    "fathers_name": "Petar",
-    "full_name": "Rašeta Petra Nikola",
-    "additional_info": "općina Donji Lapac: 1921, seljak, Srbin. Stupio u NOB 27. 7. 1941, ustanik, od 1942. u 1. bat. 2. brig. 6. div. Poginuo kao zamj. komandira čete u zap. Bosni 20. 7. 1944.",
-    "birth_year": "1921",
-    "pdf_file": "hak-14-donji-lapac.pdf",
-    "pdf_page": 18,
-    "pdf_x": 405.2,
-    "pdf_y": 408.4,
-    "pdf_x_end": 577.3,
-    "pdf_y_end": 450.9,
-    "birth_place": "Donji Lapac",
-    "ethnicity": "Srbin",
-    "death_type": "poginuo",
-    "death_date": "1944",
-    "death_place": "Rijeka vrbas",
-    "from_columns": [
-      "death_type",
-      "death_date",
-      "death_place"
-    ],
-    "other_sources": [
-      {
-        "soldier_id": "9021006922",
-        "name": "Rašeta (Petar) Nikola",
-        "additional_info": "rođen 1921, Donji Lapac. Srbin, poginuo 1944. u NOBu, Rijeka vrbas",
-        "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/Hrv.pdf#page=308",
-        "source_page": 308
-      }
-    ],
-    "former_ids": [
-      "0122090384"
-    ],
-    "occupation": "seljak",
-    "unit_detail": "1. bataljon"
-  },
-  {
     "soldier_id": "0003900173",
     "last_name": "Rašeta",
     "middle_name": "Nikole",
@@ -219855,27 +219614,6 @@
     "death_date": "03.1945",
     "death_place": "na sremskom frontu u Sidu",
     "rank": "komandir voda"
-  },
-  {
-    "soldier_id": "0003900011",
-    "last_name": "Repac",
-    "middle_name": "Pane",
-    "first_name": "DUšan",
-    "fathers_name": "Pane",
-    "full_name": "Repac Pane DUšan",
-    "additional_info": "Repac Pane DUšan, rođ. 1913, u NOV od 1941, pogib. 1942, Kutarevo; 3.bat. 2. lič. brig., borac.",
-    "birth_year": "1913",
-    "source_url": "https://biblioteka.poreklo.rs/ResCarta/jsp/RcWebImageViewer.jsp?doc_id=b6ed63f4-83a8-458b-80d7-1d3dff4a056f/00000001/00000001/00009859&pg_seq=215",
-    "source_page": 213,
-    "birth_place": "Zaklopača i Lisina, Ličko Petrovo Selo",
-    "death_type": "poginuo",
-    "death_date": "1942",
-    "death_place": "Kutarevo",
-    "former_ids": [
-      "0122940342"
-    ],
-    "rank": "borac",
-    "unit_detail": "3. bataljon"
   },
   {
     "soldier_id": "0003900187",
@@ -219995,32 +219733,6 @@
     ],
     "occupation": "seljak",
     "rank": "borac"
-  },
-  {
-    "soldier_id": "0003900130",
-    "last_name": "Sašić",
-    "middle_name": "Đure",
-    "first_name": "Ilija",
-    "fathers_name": "Đuro",
-    "full_name": "Sašić Đure Ilija",
-    "additional_info": "Dnopolje, općina Donji Lapac: 1905, financ, Srbin. Stupio u NOB 1941, borac odreda Lapac, a zatim intendant 1. bat. 2. brig. 6. div. Strijeljali ga partizani u Bosni zbog sumnje da je sarađivao s neprijateljem 1944, kasnije je utvrđeno da to nije tačno.",
-    "birth_year": "1905",
-    "pdf_file": "hak-14-donji-lapac.pdf",
-    "pdf_page": 6,
-    "pdf_x": 408.1,
-    "pdf_y": 814.2,
-    "pdf_x_end": 580.6,
-    "pdf_y_end": 872.6,
-    "former_ids": [
-      "0122090119"
-    ],
-    "birth_place": "Dnopolje",
-    "ethnicity": "Srbin",
-    "occupation": "financ",
-    "death_type": "streljan",
-    "death_date": "1944",
-    "rank": "intendant",
-    "unit_detail": "1. bataljon"
   },
   {
     "soldier_id": "0003900131",
@@ -220338,31 +220050,6 @@
     "unit_detail": "2. bataljon"
   },
   {
-    "soldier_id": "0003900077",
-    "last_name": "Šorak",
-    "middle_name": "Bože",
-    "first_name": "Nikola",
-    "fathers_name": "Božo",
-    "full_name": "Šorak Bože Nikola",
-    "additional_info": "Zeljava, općina Ličko Petrovo Selo: 1926. Stupio u NOB 1942. Borac 2. bat. 2. brig. 6. div. Poginuo pri napadu na Udbinu 1943.",
-    "birth_year": "1926",
-    "pdf_file": "hak-10-korenica-udbina.pdf",
-    "pdf_page": 27,
-    "pdf_x": 283.0,
-    "pdf_y": 672.1,
-    "pdf_x_end": 461.2,
-    "pdf_y_end": 689.3,
-    "former_ids": [
-      "0122080763"
-    ],
-    "birth_place": "Zeljava",
-    "death_type": "poginuo",
-    "death_date": "1943",
-    "death_place": "Udbina",
-    "rank": "borac",
-    "unit_detail": "2. bataljon"
-  },
-  {
     "soldier_id": "0003900205",
     "last_name": "Špehar",
     "middle_name": "Ivana",
@@ -220556,31 +220243,6 @@
     "unit_detail": "4. bataljon"
   },
   {
-    "soldier_id": "0003900052",
-    "last_name": "Svilar",
-    "middle_name": "Mće",
-    "first_name": "Ilija",
-    "fathers_name": "Mće",
-    "full_name": "Svilar Mće Ilija",
-    "additional_info": "Pecani, općina Bunić: 1922. Stupio u NOB 1942. Komandir voda, 4. bat. 2. brig. 6. div. Poginuo kod Glamoča 1944.",
-    "birth_year": "1922",
-    "pdf_file": "hak-10-korenica-udbina.pdf",
-    "pdf_page": 14,
-    "pdf_x": 312.7,
-    "pdf_y": 630.9,
-    "pdf_x_end": 477.2,
-    "pdf_y_end": 664.6,
-    "former_ids": [
-      "0122080404"
-    ],
-    "birth_place": "Pecani",
-    "death_type": "poginuo",
-    "death_date": "1944",
-    "death_place": "Glamoč",
-    "rank": "komandir voda",
-    "unit_detail": "4. bataljon"
-  },
-  {
     "soldier_id": "0003900099",
     "last_name": "Tišma",
     "middle_name": "Sime",
@@ -220602,31 +220264,6 @@
     "death_type": "poginuo",
     "death_date": "1943",
     "death_place": "Polača, Dalmacija",
-    "rank": "borac",
-    "unit_detail": "3. bataljon"
-  },
-  {
-    "soldier_id": "0003900100",
-    "last_name": "Tišma",
-    "middle_name": "Rade",
-    "first_name": "Đorđe",
-    "fathers_name": "Rade",
-    "full_name": "Tišma Rade Đorđe",
-    "additional_info": "Visuć, općina Udbina: 1925. Stupio u NOB 1942. Borac 3. bat. 2. brig. 6. div. Umro od tifusa u Visuću marta 1943.",
-    "birth_year": "1925",
-    "pdf_file": "hak-10-korenica-udbina.pdf",
-    "pdf_page": 50,
-    "pdf_x": 305.2,
-    "pdf_y": 596.1,
-    "pdf_x_end": 476.9,
-    "pdf_y_end": 622.0,
-    "former_ids": [
-      "0122081425"
-    ],
-    "birth_place": "Visuć",
-    "death_type": "umro",
-    "death_date": "03.1943",
-    "death_place": "Visuć",
     "rank": "borac",
     "unit_detail": "3. bataljon"
   },
@@ -221149,47 +220786,6 @@
     "unit_detail": "3. bataljon"
   },
   {
-    "soldier_id": "0003900117",
-    "last_name": "Vignjevič",
-    "middle_name": "Mile",
-    "first_name": "Rade",
-    "fathers_name": "Mile",
-    "full_name": "Vignjevič Mile Rade",
-    "additional_info": "općina Mazin: 1920, seljak, Srbin. Ustanik, stupio u NOV 9. 10. 1942, borac 2. bat. 2. lič. brig. Poginuo u Tušiloviću 24. 10. 1942.",
-    "birth_year": "1920",
-    "pdf_file": "hak-13-gracac.pdf",
-    "pdf_page": 36,
-    "pdf_x": 303.0,
-    "pdf_y": 295.4,
-    "pdf_x_end": 471.7,
-    "pdf_y_end": 330.1,
-    "birth_place": "Gajine, Donji Lapac",
-    "ethnicity": "Srbin",
-    "death_type": "poginuo",
-    "death_date": "24.10.1942",
-    "death_place": "Tušilović",
-    "from_columns": [
-      "death_type",
-      "death_date",
-      "death_place"
-    ],
-    "other_sources": [
-      {
-        "soldier_id": "9021007095",
-        "name": "Vignjević (Mile) Rade",
-        "additional_info": "rođen 1920, Gajine (Donji Lapac). Srbin, poginuo 1942. u NOBu, Gračac",
-        "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/Hrv.pdf#page=313",
-        "source_page": 313
-      }
-    ],
-    "former_ids": [
-      "0122100697"
-    ],
-    "occupation": "seljak",
-    "rank": "borac",
-    "unit_detail": "2. bataljon"
-  },
-  {
     "soldier_id": "0003900229",
     "last_name": "Višnjić",
     "middle_name": "Mile",
@@ -221213,58 +220809,6 @@
     "death_date": "30.11.1942",
     "death_place": "Dvor na Uni",
     "rank": "borac"
-  },
-  {
-    "soldier_id": "0003900066",
-    "last_name": "Vlaisavljević",
-    "middle_name": "Duje",
-    "first_name": "Dane",
-    "fathers_name": "Duje",
-    "full_name": "Vlaisavljević Duje Dane",
-    "additional_info": "Trnavac, općina Korenica: 1918. Stupio u NOB 1941. Borac 2. bat. 48. 2. brig. 6. div. Poginuo u Ljubovu 1944.",
-    "birth_year": "1918",
-    "pdf_file": "hak-10-korenica-udbina.pdf",
-    "pdf_page": 22,
-    "pdf_x": 149.8,
-    "pdf_y": 438.6,
-    "pdf_x_end": 301.8,
-    "pdf_y_end": 472.8,
-    "pdf_x_left": 133.0,
-    "former_ids": [
-      "0122080609"
-    ],
-    "birth_place": "Trnavac",
-    "death_type": "poginuo",
-    "death_date": "1944",
-    "death_place": "Ljubovo",
-    "rank": "borac",
-    "unit_detail": "2. bataljon"
-  },
-  {
-    "soldier_id": "0003900067",
-    "last_name": "Vlaisavljević",
-    "middle_name": "Bože",
-    "first_name": "Pejo",
-    "fathers_name": "Božo",
-    "full_name": "Vlaisavljević Bože Pejo",
-    "additional_info": "Trnavac, općina Korenica: 1909. 54. Stupio u NOB 1941. Bolničar 2. bat. 2. brig. 6. div. Poginuo kod Udbine 1943.",
-    "birth_year": "1909",
-    "pdf_file": "hak-10-korenica-udbina.pdf",
-    "pdf_page": 22,
-    "pdf_x": 149.6,
-    "pdf_y": 649.1,
-    "pdf_x_end": 298.6,
-    "pdf_y_end": 682.5,
-    "pdf_x_left": 132.8,
-    "former_ids": [
-      "0122080615"
-    ],
-    "birth_place": "Trnavac",
-    "death_type": "poginuo",
-    "death_date": "1943",
-    "death_place": "Udbina",
-    "rank": "bolničar",
-    "unit_detail": "2. bataljon"
   },
   {
     "soldier_id": "0003900042",
@@ -221424,94 +220968,6 @@
     "unit_detail": "2. bataljon"
   },
   {
-    "soldier_id": "0003900084",
-    "last_name": "Vukmirović",
-    "middle_name": "Dane",
-    "first_name": "Jovo",
-    "fathers_name": "Dane",
-    "full_name": "Vukmirović Dane Jovo",
-    "additional_info": "Svračkovo Selo, općina Podlapača: 1925. Stupio u NOB marta 1942. Borac 3. bat. 2. brig. 6. div. Poginuo u Ondiću 14. 10. 1943.",
-    "birth_year": "1925",
-    "pdf_file": "hak-10-korenica-udbina.pdf",
-    "pdf_page": 35,
-    "pdf_x": 96.4,
-    "pdf_y": 427.0,
-    "pdf_x_end": 253.1,
-    "pdf_y_end": 461.5,
-    "birth_place": "Svračkovo Selo, Titova Korenica",
-    "ethnicity": "Srbin",
-    "death_type": "poginuo",
-    "death_date": "14.10.1943",
-    "death_place": "Ondić",
-    "from_columns": [
-      "death_type",
-      "death_date",
-      "death_place"
-    ],
-    "other_sources": [
-      {
-        "soldier_id": "9021048530",
-        "name": "Vukmirović (Dane) Jovo",
-        "additional_info": "rođen 1925, Svračkovo Selo (Titova Korenica). Srbin, poginuo 1943. u NOBu, Vrsuć",
-        "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/Hrv.pdf#page=2313",
-        "source_page": 2313
-      }
-    ],
-    "former_ids": [
-      "0122080960"
-    ],
-    "rank": "borac",
-    "unit_detail": "3. bataljon"
-  },
-  {
-    "soldier_id": "0003900026",
-    "last_name": "Vukobratović",
-    "middle_name": "Proke",
-    "first_name": "Pavle",
-    "fathers_name": "Proko",
-    "full_name": "Vukobratović Proke Pavle",
-    "additional_info": "Grabušić, općina Bjelopolje: 1925. Stupio u NOB 1941. Komandir voda, 4. bit. 2. brig. 6. div. Poginuo u Covićima kod Otočca 1942.",
-    "birth_year": "1925",
-    "pdf_file": "hak-10-korenica-udbina.pdf",
-    "pdf_page": 3,
-    "pdf_x": 295.0,
-    "pdf_y": 310.1,
-    "pdf_x_end": 473.5,
-    "pdf_y_end": 344.2,
-    "former_ids": [
-      "0122080076"
-    ],
-    "birth_place": "Grabušić",
-    "death_type": "poginuo",
-    "death_date": "1942",
-    "death_place": "Covići, Otočac",
-    "rank": "komandir voda"
-  },
-  {
-    "soldier_id": "0003900048",
-    "last_name": "Zaklan",
-    "middle_name": "Maćana",
-    "first_name": "Bogdan",
-    "fathers_name": "Maćana",
-    "full_name": "Zaklan Maćana Bogdan",
-    "additional_info": "Krbavica, općina Bunić: 1920. Stupio u NOB 1941. Komandir vođa, 2. bat. 2. brig. 6. div. Poginuo na Zelengori 1943.",
-    "birth_year": "1920",
-    "pdf_file": "hak-10-korenica-udbina.pdf",
-    "pdf_page": 12,
-    "pdf_x": 304.5,
-    "pdf_y": 671.1,
-    "pdf_x_end": 469.7,
-    "pdf_y_end": 687.7,
-    "former_ids": [
-      "0122080350"
-    ],
-    "birth_place": "Krbavica",
-    "death_type": "poginuo",
-    "death_date": "1943",
-    "death_place": "Zelengora",
-    "unit_detail": "2. bataljon"
-  },
-  {
     "soldier_id": "0003900049",
     "last_name": "Zaklan",
     "middle_name": "Vaje",
@@ -221560,34 +221016,6 @@
     "death_place": "u Vrpilima",
     "rank": "borac",
     "unit_detail": "2. bataljon"
-  },
-  {
-    "soldier_id": "0003900252",
-    "last_name": "Zastavniković",
-    "middle_name": "Ise",
-    "first_name": "Mile",
-    "fathers_name": "Iso",
-    "full_name": "Zastavniković Ise Mile",
-    "additional_info": "Široka Kula, općina Lički Osik: 1924, seljak, Srbin. Stupio u NOV decembra 1941, borac bat. »O. Prica«. Član SKOJ-a od 1942. Poginuo u 2. bat. 2. brig. 6. div. kod Budačkog mosta u ljeto 1943.",
-    "birth_year": "1924",
-    "pdf_file": "hak-20-gospic-perusic.pdf",
-    "pdf_page": 22,
-    "pdf_x": 53.8,
-    "pdf_y": 69.2,
-    "pdf_x_end": 227.8,
-    "pdf_y_end": 120.7,
-    "former_ids": [
-      "0122070456"
-    ],
-    "birth_place": "Široka Kula",
-    "ethnicity": "Srbin",
-    "occupation": "seljak",
-    "death_type": "poginuo",
-    "death_date": "ljeto 1943",
-    "death_place": "kod Budačkog mosta",
-    "rank": "borac",
-    "unit_detail": "2. bataljon",
-    "party": "SKOJ 1942"
   },
   {
     "soldier_id": "0003900043",
@@ -221664,56 +221092,6 @@
     "death_place": "Gračac",
     "rank": "borac",
     "unit_detail": "3. bataljon"
-  },
-  {
-    "soldier_id": "0003900031",
-    "last_name": "Žigić",
-    "middle_name": "Mihaila",
-    "first_name": "Mladen",
-    "fathers_name": "Mihailo",
-    "full_name": "Žigić Mihaila Mladen",
-    "additional_info": "Tuk, općina Bjelopolje: 1923. Stupio u NOB 1942. Borac 2. bat. 2. brig. 6. div. Poginuo na Pirovištu kod Donjeg Lapca 1943.",
-    "birth_year": "1923",
-    "pdf_file": "hak-10-korenica-udbina.pdf",
-    "pdf_page": 4,
-    "pdf_x": 292.2,
-    "pdf_y": 449.0,
-    "pdf_x_end": 466.1,
-    "pdf_y_end": 483.0,
-    "former_ids": [
-      "0122080109"
-    ],
-    "birth_place": "Tuk",
-    "death_type": "poginuo",
-    "death_date": "1943",
-    "death_place": "Pirovište, Donji Lapac",
-    "rank": "borac",
-    "unit_detail": "2. bataljon"
-  },
-  {
-    "soldier_id": "0003900032",
-    "last_name": "Žigić",
-    "middle_name": "Proke",
-    "first_name": "Petar",
-    "fathers_name": "Proko",
-    "full_name": "Žigić Proke Petar",
-    "additional_info": "Tuk, općina Bjelopolje: 1926. Stupio u NOB 1941. Borac 2. bat. 2. brig. 6. div. Poginuo u Dvoru na Uni 1943.",
-    "birth_year": "1926",
-    "pdf_file": "hak-10-korenica-udbina.pdf",
-    "pdf_page": 4,
-    "pdf_x": 291.2,
-    "pdf_y": 584.4,
-    "pdf_x_end": 463.6,
-    "pdf_y_end": 610.2,
-    "former_ids": [
-      "0122080113"
-    ],
-    "birth_place": "Tuk",
-    "death_type": "poginuo",
-    "death_date": "1943",
-    "death_place": "Dvor na Uni",
-    "rank": "borac",
-    "unit_detail": "2. bataljon"
   },
   {
     "soldier_id": "0003900198",
