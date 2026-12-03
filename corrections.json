@@ -2074432,5 +2074432,25 @@
       "fathers_name": "Đoka"
     },
     "reason": "The father's name in the nominative is Đoka (the user, 2026-12-02); the book prints the genitive \"Đoke\", which the normalizer had kept as it stood"
+  },
+  {
+    "id": 319085,
+    "action": "edit",
+    "soldier_id": "0110000779",
+    "fields": {
+      "last_name": "Karanović",
+      "fathers_name": "Jovan",
+      "death_place": "Šljivovica, Čajetina"
+    },
+    "reason": "The book's \"KARANOVŠt PRIBISLAV\" is Karanović (the OCR's \"Št\" for \"IĆ\", typeset so in the PDF; the user, 2026-12-03); the father Jovan from the 1964 census's Karanović (Jovan) Pribislav, referenced by 319086 (the book prints none); the place of death as his own entry prints it, not the census's \"Šljivovica ujki\""
+  },
+  {
+    "id": 319086,
+    "action": "reference",
+    "soldier_id": "0110000779",
+    "ref_book": "zrtve-rata-1964-srb",
+    "ref_id": "9025036746",
+    "ref_name": "Karanović (Jovan) Pribislav",
+    "reason": "Karanović Pribislav of the Posavski odred (born 1919, Jalovik, Vladimirci; political commissar of a company, fell 3. 12. 1941 at Šljivovica, Čajetina) is the census's Karanović (Jovan) Pribislav (born 1920, Jalovik, Vladimirci; fell 1941, Šljivovica, Užice): the name, the village and the death; the census record 0136036746 goes at the next chain (the user, 2026-12-03)"
   }
 ]
