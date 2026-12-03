@@ -228,7 +228,9 @@ MULTI_COLUMN = {
 # Books two columns on some pages only: {file: pages}
 # pages of a PDF whose entries keep their parser's box, a list run on after the PDF's others: the 19. srpska's
 # staffs (names run on under each duty) after its roster; the 1. slovenska artilerijska's officers before its gunners
-INLINE_PAGES = {'19-srpska.pdf': {201, 202}, '1-slovenska-artilerijska.pdf': {1, 2, 3, 4}}
+INLINE_PAGES = {'19-srpska.pdf': {201, 202}, '1-slovenska-artilerijska.pdf': {1, 2, 3, 4},
+                # Hronika Ćuprije: the first party cells, SKOJ and NOO, names run on in the text (a name's own words)
+                'na-moravi-cuprija.pdf': set(range(24, 34))}
 
 TWO_COLUMN_PAGES = {
     '1-dalmatinska-monografija.pdf': range(1, 5),  # 1. dalmatinska: the company commanders and commissars side by side
@@ -239,6 +241,7 @@ TWO_COLUMN_PAGES = {
     '13-hercegovacka.pdf': range(15, 33),              # 13. hercegovačka: the roster of names
     'hak-20-gospic-perusic.pdf': range(1, 61),   # Gospić i Perušić: the fallen in two columns, the spomenica in one
     'kosovelova.pdf': range(1, 18),              # Kosovelova: the fallen in two columns, the officers in one
+    'na-moravi-cuprija.pdf': range(3, 8),        # Hronika Ćuprije: the fallen in two columns, the first fighters in one
 }
 # two-column books whose right column sets its entry numbers in the gutter, left of the column's text
 NUMBERS_IN_GUTTER = {'hak-20-gospic-perusic.pdf'}
@@ -474,6 +477,7 @@ ONE_LINE_ENTRIES = {
     'moslavina-spomenica-1941.pdf': range(1, 5), # Moslavački odred: the spomenica holders, a name a line
     '2-korpus-stabovi.pdf': range(1, 4),         # 2. udarni korpus: its staffs, a name a line
     'klanjscek-komandni-sastav.pdf': range(1, 9),  # Klanjšček: the Slovene army's higher command, a post a line
+    'na-moravi-cuprija.pdf': range(1, 8),        # Hronika Ćuprije: the first fighters and the fallen, a man a line
 }
 
 

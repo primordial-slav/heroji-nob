@@ -2702,6 +2702,15 @@ export const sources: PdfSource[] = [
     description: 'Prilog Dragoljuba Munjića: spisak palih boraca NOR-a, žrtava fašističkog terora i civilnih žrtava rata u srezu požeškom, po selima, s rođenjem, jedinicom i time kako je ko poginuo. Uneti su borci i, označeni kao aktivisti, saradnici NOP-a, odbornici i radnici partizanskih radionica; civilne žrtve i vojnici bivše jugoslovenske vojske nisu. Knjiga nije vezana za jednu jedinicu. Gde je sigurno da je reč o borcu koji je već na sajtu, ono što knjiga piše o njemu dodali smo njegovom zapisu.'
   },
   {
+    id: 'na-moravi-cuprija',
+    title: 'Hronika Ćuprije',
+    author: 'Dimitrije Đulić, Miodrag Milačić',
+    pdfPath: '/pdfs/na-moravi-cuprija.pdf',
+    thumbnail: '/images/pdf-thumbs/na-moravi-cuprija.jpg',
+    brigadeName: '',
+    description: 'Istorija Ćuprije i sreza Ravaničkog do 1945 (na koricama „Na Moravi Ćuprija“). Uneti su prvoborci kraja iz 1941. (str. 337–338) i, iz priloga, spisak palih boraca NOB-a po selima sreza i u Ćupriji (str. 379–383), s godinama sa njihovih slika, i članovi prvih partijskih ćelija, SKOJ-a i narodnooslobodilačkih odbora 1944–1945 (str. 385–395), označeni kao aktivisti. Žrtve fašističkog terora, koje su u istom spisku, nisu unete. Knjiga nije vezana za jednu jedinicu. Gde je sigurno da je reč o borcu koji je već na sajtu, ono što knjiga piše o njemu dodali smo njegovom zapisu. Ostali su među Borcima drugih jedinica.'
+  },
+  {
     id: '4-pomorski-sektor',
     title: 'Četvrti pomorski obalni sektor Mornarice NOVJ',
     author: 'Kažimir Pribilović',

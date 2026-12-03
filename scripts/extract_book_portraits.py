@@ -2134,6 +2134,85 @@ BK = [
 ]
 BK_CREDIT = 'Proleterski bataljon Bosanske krajine (Beograd, 1982)'
 
+CUPRIJA = [
+    # Đulić, Milačić, Hronika Ćuprije (site: na-moravi-cuprija.pdf, pages 8-23, from znaci 00003/636): "Izginuli u NOR-u i
+    # žrtve fašističkog terora Ćuprije i okoline", six portraits a page, each over its caption, an image of its own (two
+    # rows store two side by side as one strip, cut at the white gap); the captions of the fallen fighters whose entry in
+    # the book's list of the fallen the parser gave them (data-extraction/parse_na_moravi_cuprija.py; the victims' "ŽFT"
+    # captions left out, and Marković Mihajlo of Senje, a print washed out to blank). Keyed by the book's entry: the
+    # records that hold it (holders()), 2026-12-04. Entry, page in the site's PDF, the portrait's box, why
+    ('9185000002', 8, (55.5, 270.4, 156.0, 397.1), 'the portrait right above the caption Antić Sima, Batinac, 1924—1944.'),
+    ('9185000014', 8, (53.6, 456.1, 156.8, 582.1), 'the portrait right above the caption Ilić Janko, Batinac, 1918—1944.'),
+    ('9185000008', 8, (233.3, 270.1, 336.2, 398.5), 'the portrait right above the caption Ilić Dimitrije, Batinac, 1915—1944.'),
+    ('9185000010', 8, (234.6, 457.1, 336.6, 582.6), 'the portrait right above the caption Jovanović Sava, Batinac, 1925—1944.'),
+    ('9185000017', 9, (129.7, 154.2, 233.2, 282.8), 'the portrait right above the caption Mijajlović R. Sava, Batinac, 1922—1944.'),
+    ('9185000001', 9, (130.5, 359.6, 234.0, 486.8), 'the portrait right above the caption Petrović Živadin, Batinac, 1924—1944.'),
+    ('9185000007', 9, (130.2, 564.4, 233.2, 691.3), 'the portrait right above the caption Pištoljević P. Marko, Batinac, 1913—1945.'),
+    ('9185000020', 9, (310.2, 153.0, 412.2, 281.1), 'the portrait right above the caption Milutinović Adam, Batinac, 1925—1944.'),
+    ('9185000004', 9, (310.7, 358.7, 412.7, 486.1), 'the portrait right above the caption Petrović Stanoje, Batinac, 1923—1945.'),
+    ('9185000019', 9, (313.8, 565.3, 411.3, 690.1), 'the portrait right above the caption Rajković Paun, Batinac, 1921—1944.'),
+    ('9185000013', 10, (158.7, 156.4, 251.6, 282.0), 'the portrait right above the caption Spasić Jovan, Batinac, 1923—1944.'),
+    ('9185000021', 10, (150.7, 361.9, 255.3, 489.1), 'the portrait right above the caption Todorović S. Nikola, Batinac, 1920—1944.'),
+    ('9185000015', 10, (152.9, 566.6, 253.9, 694.0), 'the portrait right above the caption Tomić Sava, Batinac, 1923—1944.'),
+    ('9185000003', 10, (332.2, 156.5, 436.1, 284.2), 'the portrait right above the caption Spasić Dimitrije, Batinac, 1926—1944.'),
+    ('9185000009', 10, (331.7, 366.2, 433.5, 488.9), 'the portrait right above the caption Todorović Dobrivoje, Batinac, 1923—1944.'),
+    ('9185000038', 10, (330.9, 566.6, 433.9, 694.0), 'the portrait right above the caption Dobrosavljević Živko, Virine, 1914—1945.'),
+    ('9185000036', 11, (115.8, 155.1, 220.2, 284.9), 'the portrait right above the caption Živković Vladimir, Virine, 1912—1944.'),
+    ('9185000035', 11, (118.1, 360.7, 220.5, 489.8), 'the portrait right above the caption Milošević Milojko, Virine, 1902—1941.'),
+    ('9185000033', 11, (114.7, 563.5, 223.4, 699.8), 'the portrait right above the caption Rakić Ljubiša, Virine, 1925—1944.'),
+    ('9185000034', 11, (297.0, 153.6, 399.3, 281.7), 'the portrait right above the caption Miletić Vojislav, Virine, 1914—1944.'),
+    ('9185000037', 11, (297.8, 359.8, 401.0, 487.7), 'the portrait right above the caption Nedeljković Milutin, Virine, 1924—1944.'),
+    ('9185000039', 11, (300.6, 564.3, 403.8, 691.0), 'the portrait right above the caption Jovanović Nikola, Vlaška, 1908—1945.'),
+    ('9185000068', 12, (148.9, 154.0, 249.7, 281.2), 'the portrait right above the caption Đorđević Borislav, Jovac, 1920—1944.'),
+    ('9185000070', 12, (146.6, 359.8, 248.6, 487.3), 'the portrait right above the caption Janićijević Dragomir, Jovac, 1921—1945.'),
+    ('9185000072', 12, (147.8, 564.3, 250.5, 691.8), 'the portrait right above the caption Marjanović Trifun, Jovac, —1944.'),
+    ('9185000069', 12, (326.8, 153.9, 429.3, 282.1), 'the portrait right above the caption Ilić Milutin, Jovac, 1926—1945.'),
+    ('9185000082', 12, (324.4, 562.7, 430.5, 690.2), 'the portrait right above the caption Milenković Bora, Jovac'),
+    ('9185000074', 13, (118.2, 153.0, 221.4, 280.9), 'the portrait right above the caption Nešić Ljubisav, Jovac, 1924—1944.'),
+    ('9185000076', 13, (120.7, 358.9, 223.4, 487.5), 'the portrait right above the caption Radosavljević Miloš, Jovac'),
+    ('9185000078', 13, (119.8, 564.1, 221.8, 691.5), 'the portrait right above the caption Rajić Dragoslav, Jovac'),
+    ('9185000075', 13, (297.0, 152.1, 399.3, 281.4), 'the portrait right above the caption Nikodijević Radisav, Jovac'),
+    ('9185000077', 13, (299.1, 358.7, 401.9, 486.4), 'the portrait right above the caption Rajić Vojislav, Jovac'),
+    ('9185000079', 13, (298.0, 563.7, 400.8, 691.8), 'the portrait right above the caption Stević Života, Jovac, 1925—1944.'),
+    ('9185000121', 14, (147.4, 151.8, 250.6, 279.2), 'the portrait right above the caption Aleksić Mladen, Mijatovac, 1922—1944.'),
+    ('9185000118', 14, (144.7, 357.2, 248.6, 485.1), 'the portrait right above the caption Gajić Radomir, Mijatovac, 1927—1945,'),
+    ('9185000115', 14, (144.7, 562.4, 249.1, 689.6), 'the portrait right above the caption Milenković Miodrag, Mijatovac, 1927—1945.'),
+    ('9185000116', 14, (326.9, 150.6, 432.0, 280.4), 'the portrait right above the caption Atanasković Vladimir, Mijatovac, 1927—1945.'),
+    ('9185000119', 14, (326.4, 357.2, 432.0, 485.1), 'the portrait right above the caption Ivković Krstivoje, Mijatovac, 1926—1945.'),
+    ('9185000120', 14, (326.2, 562.4, 432.1, 689.6), 'the portrait right above the caption Radisavljević Milun, Mijatovac, 1927—1945.'),
+    ('9185000058', 15, (123.0, 550.9, 227.6, 678.4), 'the portrait right above the caption Vujičić Dušan, Paljane—Ivankovac,'),
+    ('9185000057', 15, (304.9, 551.4, 408.3, 678.9), 'the portrait right above the caption Ilić Slavko, Paljane—Ivankovac,'),
+    ('9185000050', 16, (154.2, 149.8, 244.5, 276.5), 'the portrait right above the caption Jovanović Dragiša, Paljane—Ivankovac,'),
+    ('9185000053', 16, (141.5, 349.6, 245.4, 479.0), 'the portrait right above the caption Nikolić Dušan, Paljane—Ivankovac,'),
+    ('9185000051', 16, (141.5, 546.2, 244.2, 674.4), 'the portrait right above the caption Stevanović Božidar, Paljane—I vankovac,'),
+    ('9185000054', 16, (318.9, 148.5, 423.1, 277.2), 'the portrait right above the caption Milosavljević Sreten, Paljane—Ivankovac,'),
+    ('9185000055', 16, (320.1, 349.6, 422.6, 478.3), 'the portrait right above the caption Pašić Ilija, Paljane—Ivankovac,'),
+    ('9185000052', 16, (320.6, 549.1, 423.8, 675.1), 'the portrait right above the caption Tanasijević Radoje, Paljane—I vankovan,'),
+    ('9185000056', 17, (122.3, 152.9, 226.2, 279.6), 'the portrait right above the caption Trifunović Dušan, Paljane—Ivankovac,'),
+    ('9185000129', 17, (121.8, 362.2, 225.7, 489.1), 'the portrait right above the caption Bogdanović Ljubivoje, Senje, 1924—1945.'),
+    ('9185000126', 17, (120.9, 560.8, 224.4, 689.2), 'the portrait right above the caption Đurđević Borivoje, Senje, 1924—1944.'),
+    ('9185000123', 17, (302.8, 151.2, 406.7, 280.5), 'the portrait right above the caption Antić Stevan, Senje, 1926—1944.'),
+    ('9185000127', 17, (302.1, 362.2, 406.8, 489.8), 'the portrait right above the caption Đorđević Svetislav, Senje, 1920—1944.'),
+    ('9185000125', 17, (301.6, 562.6, 402.7, 689.3), 'the portrait right above the caption Knežević Borivoje, Senje, 1925—1945.'),
+    ('9185000122', 18, (148.3, 149.6, 239.5, 279.2), 'the portrait right above the caption Malenović Milisav, Senje, 1925—1945.'),
+    ('9185000139', 18, (134.2, 560.6, 241.7, 689.3), 'the portrait right above the caption Milanović Zlatibor, Supska, 1923—1944.'),
+    ('9185000124', 18, (317.3, 150.9, 416.9, 278.6), 'the portrait right above the caption Marinković Branko, Senje, 1924—1945.'),
+    ('9185000140', 18, (316.8, 356.4, 419.5, 485.3), 'the portrait right above the caption Ilić Vojislav, Supska, 1925—1944.'),
+    ('9185000133', 18, (315.4, 560.6, 421.0, 689.3), 'the portrait right above the caption Milošević Dragoslav, Supska, 1926—1945.'),
+    ('9185000135', 19, (122.9, 151.0, 228.0, 281.8), 'the portrait right above the caption Nikodijević Milosav, Supska, 1923—1944.'),
+    ('9185000134', 19, (122.6, 563.3, 225.3, 690.8), 'the portrait right above the caption Nikolić Radivoje, Supska, 1922—1944.'),
+    ('9185000138', 19, (302.2, 152.1, 405.7, 281.3), 'the portrait right above the caption Nikodijević Mladen, Supska, 1917—1944.'),
+    ('9185000137', 19, (301.5, 562.3, 405.4, 690.3), 'the portrait right above the caption Stanojlović Svetomir, Supska'),
+    ('9185000131', 20, (137.2, 149.6, 242.3, 279.0), 'the portrait right above the caption Stanojlović Cvetko, Supska, 1926—1945.'),
+    ('9185000164', 20, (313.6, 355.1, 419.7, 483.5), 'the portrait right above the caption Brzaković Dušan, Ćuprija, pog. 1944.'),
+    ('9185000165', 22, (155.4, 151.7, 259.8, 279.3), 'the portrait right above the caption Jovičić Milan, Ćuprija, pog. 1944.'),
+    ('9185000163', 22, (335.9, 150.9, 438.9, 279.3), 'the portrait right above the caption Martinović Stojan, Ćuprija, pog. 1944.'),
+    ('9185000168', 22, (333.5, 355.7, 442.0, 485.5), 'the portrait right above the caption Mitrović Miodrag, Ćuprija, pog. 1944.'),
+    ('9185000169', 22, (334.5, 561.6, 442.0, 690.2), 'the portrait right above the caption Sibinović Aleksandar, Ćuprija, pog. 1944.'),
+    ('9185000170', 23, (121.3, 354.4, 225.9, 481.8), 'the portrait right above the caption Stojanović Ljubomir, Ćuprija, pog. 1944.'),
+]
+CUPRIJA_CREDIT = 'Dimitrije Đulić, Miodrag Milačić, Hronika Ćuprije (Ćuprija, 1977)'
+
 HEROES_1982 = [
     # Petar Kačavenda, Narodni heroji Jugoslavije (Beograd 1982, two volumes; znaci 00003/977 A-M and 978 N-Ž, PDF page =
     # the book's page + 4): the portrait the book prints in each hero's entry, an entry the record holds as its
@@ -3254,7 +3333,7 @@ def main():
                       'h': f'https://znaci.org/fotografija.php?br={pid}'}
     print(f'gallery: {len(GALLERY)} portraits')
     # a row keyed by a book's entry (a 9... id: a man of Borci drugih jedinica) goes to the records that hold it
-    held_books = holders([r[0] for r in UNIT_BOOKS if r[0].startswith('9')])
+    held_books = holders([r[0] for r in UNIT_BOOKS if r[0].startswith('9')] + [r[0] for r in CUPRIJA])
     for key, path, page, xref, crop, _why in UNIT_BOOKS:
         for sid in (held_books.get(key, []) if key.startswith('9') else [key]):
             im = F.book_image(path, xref).convert('L')
@@ -3283,7 +3362,9 @@ def main():
             ('ljubljanska-brigada.pdf', LJUBLJANSKA_CREDIT, '/pdfs/ljubljanska-brigada.pdf#page={}', [(r[0], r[1], r[1], r[2]) for r in LJUBLJANSKA]),
             ('imotska-krajina-pali-borci.pdf', IMOTSKA_CREDIT, '/pdfs/imotska-krajina-pali-borci.pdf#page={}', [(r[0], r[1], r[1], r[2]) for r in IMOTSKA]),
             ('prva-licka-proleterska.pdf', PRVA_LICKA_CREDIT, '/pdfs/prva-licka-proleterska.pdf#page={}', [(r[0], r[1], r[1], r[2]) for r in PRVA_LICKA]),
-            ('proleterski-bataljon-bk.pdf', BK_CREDIT, '/pdfs/proleterski-bataljon-bk.pdf#page={}', [(r[0], r[1], r[1], r[2]) for r in BK])):
+            ('proleterski-bataljon-bk.pdf', BK_CREDIT, '/pdfs/proleterski-bataljon-bk.pdf#page={}', [(r[0], r[1], r[1], r[2]) for r in BK]),
+            ('na-moravi-cuprija.pdf', CUPRIJA_CREDIT, '/pdfs/na-moravi-cuprija.pdf#page={}',
+             [(sid, r[1], r[1], r[2]) for r in CUPRIJA for sid in held_books.get(r[0], [])])):
         doc = fitz.open(PUBLIC / 'pdfs' / pdf)
         n = 0
         for sid, book_page, page, box in rows:
@@ -3348,7 +3429,7 @@ def main():
     print(f'Commons: {len(COMMONS)} portraits')
     # Portraits this script doesn't make (the Proleterski bataljon Bosanske krajine's 180, cut beside each bio when
     # its unit came to the site) stay as they are: an entry whose credit is none of this script's sources
-    own = {credit for *_, credit in BOOKS} | set(BOOK_TITLES.values()) | {MEMORIAL_CREDIT, DALMATINCI_CREDIT, VIROVITICA_CREDIT, KRIZANI_CREDIT, VINODOLSKA_CREDIT, LJUBLJANSKA_CREDIT, IMOTSKA_CREDIT, PRVA_LICKA_CREDIT, HEROES_1982_CREDIT}
+    own = {credit for *_, credit in BOOKS} | set(BOOK_TITLES.values()) | {MEMORIAL_CREDIT, DALMATINCI_CREDIT, VIROVITICA_CREDIT, KRIZANI_CREDIT, VINODOLSKA_CREDIT, LJUBLJANSKA_CREDIT, IMOTSKA_CREDIT, PRVA_LICKA_CREDIT, HEROES_1982_CREDIT, CUPRIJA_CREDIT}
     old = json.loads(INDEX.read_text(encoding='utf-8')) if INDEX.exists() else {}
     kept = {sid: e for sid, e in old.items() if sid not in index and e['c'] not in own
             and not e['c'].startswith(('znaci.org, br.', 'Wikimedia Commons', 'Wikipedia'))
