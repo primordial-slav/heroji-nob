@@ -1931,6 +1931,13 @@ export const familyContributions: FamilyContribution[] = [
     from: 'D. Radonić, unuka',
     date: '2026-12',
   },
+  {
+    soldierId: '0057000513', // Ceh Martin of Laćarak, 3. vojvođanska (Porodična arhiva 9990000137): the form of 2026-12-03 18:27 by
+    // the grandson of his brother Franjo (text and name allowed, no photos sent), his words with the slips mended
+    text: 'Posle rata porodici Ceh oduzeli imovinu zbog nemačke nacionalnosti i neučestvovanja u ratu, iako je on bio partizanski oficir, a njegov otac Jakob partizanski jatak. Martinova slika bila je izložena u Muzeju revolucije u Novom Sadu.',
+    from: 'S. Ceh, unuk njegovog brata',
+    date: '2026-12',
+  },
 ]
 
 export function contributionsFor(soldierId: string, otherIds: (string | undefined)[] = []): FamilyContribution[] {
