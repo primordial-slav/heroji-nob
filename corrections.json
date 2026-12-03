@@ -2076198,10 +2076198,10 @@
     "action": "edit",
     "soldier_id": "0062000867",
     "fields": {
-      "birth_place": "Vrbje, Zalec",
-      "additional_info": "1903, Vrbje — Zalec"
+      "birth_place": "Vrbje, Žalec",
+      "additional_info": "1903, Vrbje — Žalec"
     },
-    "reason": "OCR error in the place: \"Zalee\" for Zalec (sweep 2026-12-03: no such place, one OCR confusion from a common one)",
+    "reason": "OCR error in the place: \"Zalee\" for Žalec, the háček lost too (sweep 2026-12-03; the lead's review)",
     "id": 319273
   },
   {
@@ -2076733,5 +2076733,25 @@
     },
     "reason": "OCR error in the name: the book shows ПОЈИЋЂорђе, the surname and the given name run together (sweep 2026-12-03, read against the page)",
     "id": 319328
+  },
+  {
+    "id": 319329,
+    "action": "edit",
+    "soldier_id": "0001200698",
+    "fields": {
+      "birth_place": "Ljubić, Čačak",
+      "additional_info": "zvani Paja; borac, rođen 1920. u Ljubiću, Čačak, SRS, učenik gimnazije, član KPJ od 1941. Poginuo februara 1943. kod Bradine, Konjic, na dužnosti političkog delegata voda."
+    },
+    "reason": "OCR error in the place: \"Ljiubiću, Čacak\" for Ljubiću, Čačak (the village Ljubić by Čačak); noticed by the lead in the review of the sweep of 2026-12-03"
+  },
+  {
+    "id": 319330,
+    "action": "edit",
+    "soldier_id": "0010203878",
+    "fields": {
+      "middle_name": "Jevrosima",
+      "fathers_name": "Jevrosima"
+    },
+    "reason": "OCR error in the parent's name: \"Jevrosiima\" for Jevrosima; noticed by the lead in the review of the sweep of 2026-12-03"
   }
 ]
