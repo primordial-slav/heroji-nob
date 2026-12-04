@@ -15,6 +15,60 @@ export interface NewsItem {
 
 export const NEWS: NewsItem[] = [
   {
+    date: '2026-12-04',
+    title: {
+      sr: 'Osam novih knjiga',
+      sl: 'Osem novih knjig',
+      mk: 'Осум нови книги',
+      en: 'Eight new books',
+    },
+    text: {
+      sr: 'Dodali smo osam knjiga o krajevima i selima, među njima hroniku Ćuprije i spisak pohorskih partizana iz 1943, sa oko 1.500 boraca i aktivista. Oko 700 njih već je bilo na sajtu, pa sada u njihovom zapisu stoji još jedna knjiga. Ostali su novi i nalaze se među Borcima drugih jedinica, a one iz pet najnovijih knjiga dodaćemo ovih dana.',
+      sl: 'Na stran smo dodali osem knjig o krajih in vaseh, med njimi kroniko Ćuprije in seznam pohorskih partizanov iz leta 1943, v katerih je okoli 1.500 borcev in aktivistov. Okoli 700 jih je že bilo na strani, zato imajo zdaj v zapisu še eno knjigo. Ostali so novi in jih najdete med Borci drugih enot, tiste iz petih najnovejših knjig pa bomo dodali v prihodnjih dneh.',
+      mk: 'Додадовме осум книги за краевите и селата, меѓу нив хрониката на Ќуприја и списокот на похорските партизани од 1943 година, во кои има околу 1.500 борци и активисти. Околу 700 од нив веќе беа на сајтот, па сега во нивниот запис има уште една книга. Останатите се нови и ќе ги најдете меѓу Борците од други единици, а оние од петте најнови книги ќе ги додадеме во наредните денови.',
+      en: 'We have added eight books on regions and villages, among them the chronicle of Ćuprija and the 1943 roll of the Pohorje Partisans, with some 1,500 fighters and activists. About 700 of them were already on the site, so their records now show one more book. The rest are new; you will find them under Fighters of other units, and those from the five most recent books will follow in the coming days.',
+    },
+  },
+  {
+    date: '2026-12-04',
+    title: {
+      sr: 'Nove fotografije boraca',
+      sl: 'Nove fotografije borcev',
+      mk: 'Нови фотографии на борците',
+      en: 'New photographs of Partisans',
+    },
+    text: {
+      sr: 'Uz zapise 82 poginula borca sada stoje njihove fotografije iz hronike Ćuprije i knjige o Prijevoru kod Herceg-Novog. Oko 90 fotografija koje su nam poslale porodice sada se vide i na početnoj strani i na stranici „Fotografije boraca”, i kad nisu snimljene u ratu.',
+      sl: 'Pri zapisih 82 padlih borcev so zdaj njihove fotografije iz kronike Ćuprije in knjige o Prijevoru pri Herceg Novem. Okoli 90 fotografij, ki so nam jih poslale družine, je zdaj tudi na naslovni strani in na strani »Fotografije borcev«, tudi kadar niso nastale med vojno.',
+      mk: 'Покрај записите на 82 загинати борци сега стојат нивните фотографии од хрониката на Ќуприја и од книгата за Пријевор кај Херцег Нови. Околу 90 фотографии што ни ги испратија семејствата сега се гледаат и на почетната страница и на страницата „Фотографии на борците“, и кога не се снимени во војната.',
+      en: 'The records of 82 fallen Partisans now show their photographs from the chronicle of Ćuprija and the book on Prijevor near Herceg Novi. About 90 photographs sent to us by families now also appear on the home page and on the Partisans’ photographs page, including those not taken during the war.',
+    },
+  },
+  {
+    date: '2026-12-04',
+    title: {
+      sr: 'Slova koja je skeniranje izgubilo',
+      sl: 'Črke, ki so se pri skeniranju izgubile',
+      mk: 'Букви што се изгубија при скенирањето',
+      en: 'Letters the scanning lost',
+    },
+    text: {
+      sr: 'Kod oko 5.000 boraca ispravili smo slova koja je skeniranje izgubilo ili pomešalo. Imena sela i gradova u zapisima, mestima rođenja i pogibije sada imaju svoja č, ć, š, ž i đ, a reči koje su bile spojene ili iskrivljene čitaju se kako treba.',
+      sl: 'Pri okoli 5.000 borcih smo popravili črke, ki so se pri skeniranju izgubile ali pomešale. Imena vasi in mest v zapisih ter v krajih rojstva in smrti imajo zdaj svoje č, ć, š, ž in đ, besede, ki so bile zlepljene ali popačene, pa se berejo pravilno.',
+      mk: 'Кај околу 5.000 борци ги поправивме буквите што се изгубија или се измешаа при скенирањето. Имињата на селата и градовите во записите и во местата на раѓање и смрт сега ги имаат своите č, ć, š, ž и đ, а зборовите што беа споени или искривени сега се читаат правилно.',
+      en: 'For about 5,000 fighters we have restored letters the scanning lost or mixed up. The names of villages and towns in the entries, and in the places of birth and death, now have their č, ć, š, ž and đ, and words that had run together or been garbled now read properly.',
+    },
+  },
+  {
+    date: '2026-12-04',
+    text: {
+      sr: 'Spisak Četvrte srpske brigade pročitali smo ponovo, od prve do poslednje strane, i ispravili oko 1.100 zapisa koje je skeniranje pokvarilo.',
+      sl: 'Seznam Četrte srbske brigade smo znova pregledali od prve do zadnje strani in popravili okoli 1.100 zapisov, ki so se pri skeniranju popačili.',
+      mk: 'Списокот на Четвртата српска бригада повторно го прегледавме од првата до последната страница и поправивме околу 1.100 записи што беа искривени при скенирањето.',
+      en: 'We have read the roll of the 4th Serbian Brigade again, from the first page to the last, and corrected about 1,100 entries the scanning had spoiled.',
+    },
+  },
+  {
     date: '2026-11-23',
     title: {
       sr: 'Ispravke po vašim prijavama',
