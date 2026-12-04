@@ -57,7 +57,8 @@ WORDS = {'roden': 'rođen', 'cete': 'čete', 'ceti': 'četi', 'vodenim': 'vođen
 WL = re.compile(r'(?<![\w-])(' + '|'.join(WORDS) + r')(?![\w-])')
 W = re.compile(r'(?<![\w-])[A-ZČĆŠŽĐ][a-zčćšžđ]+(?![\w-])')
 new, seen_all, memo = [], collections.Counter(), {}
-nid = max(c['id'] for c in C if c['id'] < 322000) + 1
+LO, LIM = (340001, 345000) if '--hi' in sys.argv else (0, 322000)   # --hi: 05's block of 2026-12-04 (322000 was full)
+nid = max([c['id'] for c in C if LO <= c['id'] < LIM] + [LO - 1]) + 1
 for f in sorted(glob.glob(str(ROOT / 'website/public/*-soldiers.json'))):
     for s in json.load(open(f, encoding='utf-8')):
         code = int(s['soldier_id'][:4])
@@ -90,12 +91,12 @@ if '--list' in sys.argv:
         print(n, w, p)
 print(len(new), 'records,', len(seen_all), 'words', collections.Counter(x['soldier_id'][:4] for x in new).most_common(8))
 if '--write' in sys.argv:
-    assert new and new[-1]['id'] < 322000
+    assert new and new[-1]['id'] < LIM
     sys.path.insert(0, str(ROOT / 'scripts'))
     from safe_write import write_text
     cf = ROOT / 'corrections.json'
     raw = cf.read_text(encoding='utf-8'); C = json.loads(raw)
-    assert not any(c['id'] >= new[0]['id'] and c['id'] < 322000 for c in C)
+    assert not any(c['id'] >= new[0]['id'] and c['id'] < LIM for c in C)
     C.extend(new)
     write_text(cf, json.dumps(C, ensure_ascii=False, indent=2) + ('\n' if raw.endswith('\n') else ''))
     print('written', new[0]['id'], new[-1]['id'])

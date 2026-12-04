@@ -28,7 +28,8 @@ for c in C:
     if c.get('action') == 'edit' and c['id'] >= 319000:
         for f, v in c['fields'].items():
             pending[(c['soldier_id'], f)] = v
-nid = max(c['id'] for c in C if c['id'] < 322000) + 1
+LO, LIM = (340001, 345000) if '--hi' in sys.argv else (0, 322000)   # --hi: 05's block of 2026-12-04 (322000 was full)
+nid = max([c['id'] for c in C if LO <= c['id'] < LIM] + [LO - 1]) + 1
 new, used = [], collections.Counter()
 for f in sorted(glob.glob(str(ROOT / 'website/public/*-soldiers.json'))):
     for s in json.load(open(f, encoding='utf-8')):
@@ -53,7 +54,7 @@ if '--write' in sys.argv:
     from safe_write import write_text
     cf = ROOT / 'corrections.json'
     raw = cf.read_text(encoding='utf-8'); C = json.loads(raw)
-    assert not any(c['id'] >= new[0]['id'] and c['id'] < 322000 for c in C) and new[-1]['id'] < 322000
+    assert not any(c['id'] >= new[0]['id'] and c['id'] < LIM for c in C) and new[-1]['id'] < LIM
     C.extend(new)
     write_text(cf, json.dumps(C, ensure_ascii=False, indent=2) + ('\n' if raw.endswith('\n') else ''))
     print('written', new[0]['id'], new[-1]['id'])
