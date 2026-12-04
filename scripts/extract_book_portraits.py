@@ -10,6 +10,8 @@ Soldiers' own photographs, for the record popup and the memorial card. Only cert
   several side by side (one man of a group only where the caption says which);
 - from Kačavenda's Narodni heroji Jugoslavije (1982) on znaci.org (HEROES_1982): the portrait the book prints in the
   hero's entry, for records that hold that entry as a reference, placed by the text around the photo on the page;
+- from a book of the Poreklo library (PRIJEVOR): the photograph over the caption that is the entry, cut from the scan's
+  page image kept locally (POREKLO_IMAGES), for the records that hold the entry; credited, never linked;
 - from Wikimedia Commons (COMMONS): the lead photo of a narodni heroj's Wikipedia article (sh or sr), where the
   article agrees with our record on the birth year or birthplace, the file is public domain or under a free license
   (CC0, CC BY-SA: credited with the license and the author where known), and it shows that one person in a photograph
@@ -2213,6 +2215,31 @@ CUPRIJA = [
 ]
 CUPRIJA_CREDIT = 'Dimitrije Đulić, Miodrag Milačić, Hronika Ćuprije (Ćuprija, 1977)'
 
+PRIJEVOR = [
+    # Jovo N. Vlahović, Prijevor kod Herceg-Novog (Beograd 1997; the Poreklo library's doc 00000127, a book the site names
+    # and never links, so no `h`): Prilog br. 2 a), "Pali borci NOR-a 1941-1945. godine", scan pages 399-405, one
+    # photograph over each caption, the caption the whole entry (data-extraction/parse_prijevor.py). The scans' page
+    # images were fetched on 2026-12-04 into POREKLO_IMAGES (out of git); each box is the photo's own run of ink between
+    # the white gaps that part it from the captions, in the scan's pixels (1803 x 2693), checked by eye. Sl. 60 is a dark,
+    # faded print, kept: the man in it can still be made out. Keyed by the book's entry, 2026-12-04. Entry, scan page, box, why
+    ('9186000001', 399, (427, 998, 1316, 2071), 'the photograph over the caption Sl. 58. Beko Krsta Janko (1912-1944)'),
+    ('9186000002', 400, (495, 210, 1377, 1184), 'the photograph over the caption Sl. 59. Beko Mitra Milan (1922-1942)'),
+    ('9186000003', 400, (491, 1280, 1379, 2218), 'the photograph over the caption Sl. 60. Vlahović Špira Radovan (1911-1943)'),
+    ('9186000004', 401, (433, 222, 1322, 1274), 'the photograph over the caption Sl. 61. Gugolj Nikole Jovan (1925-1945)'),
+    ('9186000005', 401, (441, 1361, 1328, 2406), 'the photograph over the caption Sl. 62. Konjević Krsta Danilo (1900-1942)'),
+    ('9186000006', 402, (477, 240, 1365, 1305), 'the photograph over the caption Sl. 63. Konjević Novaka Krsto (1900-1942)'),
+    ('9186000007', 402, (477, 1378, 1365, 2424), 'the photograph over the caption Sl. 64. Konjević Krsta Marko (1921-1941)'),
+    ('9186000008', 403, (419, 230, 1305, 1291), 'the photograph over the caption Sl. 65. Konjević Pera Novak (1924-1944)'),
+    ('9186000009', 403, (426, 1367, 1309, 2423), 'the photograph over the caption Sl. 66. Konjević Rada Peko (1904-1944)'),
+    ('9186000010', 404, (495, 240, 1379, 1298), 'the photograph over the caption Sl. 67. Konjević Pera Ranko (1910-1944)'),
+    ('9186000011', 404, (493, 1399, 1381, 2425), 'the photograph over the caption Sl. 68. Malavrazić Špira Gojko (1918-1944)'),
+    ('9186000012', 405, (427, 230, 1313, 1298), 'the photograph over the caption Sl. 69. Malavrazić Nikole Milorad (1923-1944)'),
+    ('9186000013', 405, (429, 1393, 1314, 2417), 'the photograph over the caption Sl. 70. Radanović Nikole Božo (1907-1944)'),
+]
+PRIJEVOR_CREDIT = 'Jovo N. Vlahović, Prijevor kod Herceg-Novog (Beograd, 1997)'
+POREKLO_IMAGES = Path('E:/Projects/poreklo-crawl/images')   # the Poreklo scans' page images, local only; where they are
+# missing, the prints made from them before are kept as they are (main(): `own`)
+
 HEROES_1982 = [
     # Petar Kačavenda, Narodni heroji Jugoslavije (Beograd 1982, two volumes; znaci 00003/977 A-M and 978 N-Ž, PDF page =
     # the book's page + 4): the portrait the book prints in each hero's entry, an entry the record holds as its
@@ -3198,12 +3225,16 @@ def commons_file(name: str) -> Path:
 
 def holders(entry_ids) -> dict:
     """Each book entry's records: every unit record that holds it among its references, else the Borci drugih jedinica
-    record that data-extraction/ostali_borci_ids.json gives it (while that record exists)."""
+    record that data-extraction/ostali_borci_ids.json gives it (while that record exists), else the unit record its
+    man was moved to from there, which data-extraction/unit_record_ids.json gives (while that record exists)."""
     import re
     want = set(entry_ids)
     out: dict = {}
     units_ts = (ROOT / 'website' / 'app' / 'data' / 'units.ts').read_text(encoding='utf-8')
-    ostali = set()
+    registry = json.loads((ROOT / 'data-extraction' / 'ostali_borci_ids.json').read_text(encoding='utf-8'))
+    moved = json.loads((ROOT / 'data-extraction' / 'unit_record_ids.json').read_text(encoding='utf-8'))
+    moved_to = {moved[e] for e in want if e in moved}
+    ostali, present = set(), set()
     for data_file in re.findall(r"dataFile:\s*'/([^']+)'", units_ts):
         path = PUBLIC / data_file
         if not path.exists():
@@ -3212,13 +3243,16 @@ def holders(entry_ids) -> dict:
             if data_file == 'ostali-borci.json':
                 ostali.add(s['soldier_id'])
                 continue
+            if s['soldier_id'] in moved_to:
+                present.add(s['soldier_id'])
             for o in s.get('other_sources', []):
                 if o.get('soldier_id') in want and o.get('ref_book'):
                     out.setdefault(o['soldier_id'], []).append(s['soldier_id'])
-    registry = json.loads((ROOT / 'data-extraction' / 'ostali_borci_ids.json').read_text(encoding='utf-8'))
     for e in want:
         if e not in out and registry.get(e) in ostali:
             out[e] = [registry[e]]
+        elif e not in out and moved.get(e) in present:
+            out[e] = [moved[e]]
     return out
 
 
@@ -3333,7 +3367,8 @@ def main():
                       'h': f'https://znaci.org/fotografija.php?br={pid}'}
     print(f'gallery: {len(GALLERY)} portraits')
     # a row keyed by a book's entry (a 9... id: a man of Borci drugih jedinica) goes to the records that hold it
-    held_books = holders([r[0] for r in UNIT_BOOKS if r[0].startswith('9')] + [r[0] for r in CUPRIJA])
+    held_books = holders([r[0] for r in UNIT_BOOKS if r[0].startswith('9')] + [r[0] for r in CUPRIJA]
+                         + [r[0] for r in PRIJEVOR])
     for key, path, page, xref, crop, _why in UNIT_BOOKS:
         for sid in (held_books.get(key, []) if key.startswith('9') else [key]):
             im = F.book_image(path, xref).convert('L')
@@ -3379,6 +3414,30 @@ def main():
             index[sid] = {**save(im, sid, credit), 'c': credit, 'h': href.format(book_page)}
             n += 1
         print(f'{pdf}: {n} portraits')
+    # a Poreklo book's photographs, cut from its scan's page image at the image's own resolution (no `h`: never linked)
+    n = 0
+    if POREKLO_IMAGES.exists():
+        for entry, page, box, _why in PRIJEVOR:
+            for sid in held_books.get(entry, []):
+                if sid in index:                    # the unit's own book comes first
+                    continue
+                doc = fitz.open(POREKLO_IMAGES / 'prijevor' / f'{page}.pdf')
+                im = Image.open(io.BytesIO(doc.extract_image(doc[0].get_images()[0][0])['image'])).convert('L')
+                index[sid] = {**save(im.crop(box), sid, PRIJEVOR_CREDIT), 'c': PRIJEVOR_CREDIT}
+                n += 1
+    print(f'Prijevor kod Herceg-Novog: {n} portraits')
+    # Portraits this script doesn't make (the Proleterski bataljon Bosanske krajine's 180, cut beside each bio when
+    # its unit came to the site; the families' photos) stay as they are: an entry whose credit is none of this
+    # script's sources. Taken here, before Kačavenda's book and Commons, so that a record that comes to hold a hero's
+    # entry later keeps the photo of its unit's own book or of its family (2026-12-04: 0163000291 Šerić Fadil)
+    own = {credit for *_, credit in BOOKS} | set(BOOK_TITLES.values()) | {MEMORIAL_CREDIT, DALMATINCI_CREDIT, VIROVITICA_CREDIT, KRIZANI_CREDIT, VINODOLSKA_CREDIT, LJUBLJANSKA_CREDIT, IMOTSKA_CREDIT, PRVA_LICKA_CREDIT, HEROES_1982_CREDIT, CUPRIJA_CREDIT}
+    own |= {PRIJEVOR_CREDIT} if POREKLO_IMAGES.exists() else set()     # without the scans, their prints stay as made
+    old = json.loads(INDEX.read_text(encoding='utf-8')) if INDEX.exists() else {}
+    kept = {sid: e for sid, e in old.items() if sid not in index and e['c'] not in own
+            and not e['c'].startswith(('znaci.org, br.', 'Wikimedia Commons', 'Wikipedia'))
+            and 'Wikimedia Commons' not in e['c'] and 'Wikipedia (' not in e['c'] and not e['c'].endswith('Wikipedia')}
+    index.update(kept)
+    print(f'kept {len(kept)} portraits made elsewhere')
     docs = {}
     n = 0
     for sid, _entry, vol, page, box, _why in HEROES_1982:
@@ -3427,15 +3486,6 @@ def main():
             credit = f'{artist}, {credit}' if artist else credit
             index[sid] = {**save(im, sid, credit), 'c': credit, 'h': f'https://{host or "commons.wikimedia.org"}/wiki/File:{fname}'}
     print(f'Commons: {len(COMMONS)} portraits')
-    # Portraits this script doesn't make (the Proleterski bataljon Bosanske krajine's 180, cut beside each bio when
-    # its unit came to the site) stay as they are: an entry whose credit is none of this script's sources
-    own = {credit for *_, credit in BOOKS} | set(BOOK_TITLES.values()) | {MEMORIAL_CREDIT, DALMATINCI_CREDIT, VIROVITICA_CREDIT, KRIZANI_CREDIT, VINODOLSKA_CREDIT, LJUBLJANSKA_CREDIT, IMOTSKA_CREDIT, PRVA_LICKA_CREDIT, HEROES_1982_CREDIT, CUPRIJA_CREDIT}
-    old = json.loads(INDEX.read_text(encoding='utf-8')) if INDEX.exists() else {}
-    kept = {sid: e for sid, e in old.items() if sid not in index and e['c'] not in own
-            and not e['c'].startswith(('znaci.org, br.', 'Wikimedia Commons', 'Wikipedia'))
-            and 'Wikimedia Commons' not in e['c'] and 'Wikipedia (' not in e['c'] and not e['c'].endswith('Wikipedia')}
-    index.update(kept)
-    print(f'kept {len(kept)} portraits made elsewhere')
     mark_same(index)
     INDEX.write_text(json.dumps(index, ensure_ascii=False, indent=0, sort_keys=True), encoding='utf-8')
     print(f'{len(index)} portraits → {OUT}')
