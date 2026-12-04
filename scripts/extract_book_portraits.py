@@ -3225,12 +3225,16 @@ def commons_file(name: str) -> Path:
 
 def holders(entry_ids) -> dict:
     """Each book entry's records: every unit record that holds it among its references, else the Borci drugih jedinica
-    record that data-extraction/ostali_borci_ids.json gives it (while that record exists)."""
+    record that data-extraction/ostali_borci_ids.json gives it (while that record exists), else the unit record its
+    man was moved to from there, which data-extraction/unit_record_ids.json gives (while that record exists)."""
     import re
     want = set(entry_ids)
     out: dict = {}
     units_ts = (ROOT / 'website' / 'app' / 'data' / 'units.ts').read_text(encoding='utf-8')
-    ostali = set()
+    registry = json.loads((ROOT / 'data-extraction' / 'ostali_borci_ids.json').read_text(encoding='utf-8'))
+    moved = json.loads((ROOT / 'data-extraction' / 'unit_record_ids.json').read_text(encoding='utf-8'))
+    moved_to = {moved[e] for e in want if e in moved}
+    ostali, present = set(), set()
     for data_file in re.findall(r"dataFile:\s*'/([^']+)'", units_ts):
         path = PUBLIC / data_file
         if not path.exists():
@@ -3239,13 +3243,16 @@ def holders(entry_ids) -> dict:
             if data_file == 'ostali-borci.json':
                 ostali.add(s['soldier_id'])
                 continue
+            if s['soldier_id'] in moved_to:
+                present.add(s['soldier_id'])
             for o in s.get('other_sources', []):
                 if o.get('soldier_id') in want and o.get('ref_book'):
                     out.setdefault(o['soldier_id'], []).append(s['soldier_id'])
-    registry = json.loads((ROOT / 'data-extraction' / 'ostali_borci_ids.json').read_text(encoding='utf-8'))
     for e in want:
         if e not in out and registry.get(e) in ostali:
             out[e] = [registry[e]]
+        elif e not in out and moved.get(e) in present:
+            out[e] = [moved[e]]
     return out
 
 
@@ -3419,6 +3426,18 @@ def main():
                 index[sid] = {**save(im.crop(box), sid, PRIJEVOR_CREDIT), 'c': PRIJEVOR_CREDIT}
                 n += 1
     print(f'Prijevor kod Herceg-Novog: {n} portraits')
+    # Portraits this script doesn't make (the Proleterski bataljon Bosanske krajine's 180, cut beside each bio when
+    # its unit came to the site; the families' photos) stay as they are: an entry whose credit is none of this
+    # script's sources. Taken here, before Kačavenda's book and Commons, so that a record that comes to hold a hero's
+    # entry later keeps the photo of its unit's own book or of its family (2026-12-04: 0163000291 Šerić Fadil)
+    own = {credit for *_, credit in BOOKS} | set(BOOK_TITLES.values()) | {MEMORIAL_CREDIT, DALMATINCI_CREDIT, VIROVITICA_CREDIT, KRIZANI_CREDIT, VINODOLSKA_CREDIT, LJUBLJANSKA_CREDIT, IMOTSKA_CREDIT, PRVA_LICKA_CREDIT, HEROES_1982_CREDIT, CUPRIJA_CREDIT}
+    own |= {PRIJEVOR_CREDIT} if POREKLO_IMAGES.exists() else set()     # without the scans, their prints stay as made
+    old = json.loads(INDEX.read_text(encoding='utf-8')) if INDEX.exists() else {}
+    kept = {sid: e for sid, e in old.items() if sid not in index and e['c'] not in own
+            and not e['c'].startswith(('znaci.org, br.', 'Wikimedia Commons', 'Wikipedia'))
+            and 'Wikimedia Commons' not in e['c'] and 'Wikipedia (' not in e['c'] and not e['c'].endswith('Wikipedia')}
+    index.update(kept)
+    print(f'kept {len(kept)} portraits made elsewhere')
     docs = {}
     n = 0
     for sid, _entry, vol, page, box, _why in HEROES_1982:
@@ -3467,16 +3486,6 @@ def main():
             credit = f'{artist}, {credit}' if artist else credit
             index[sid] = {**save(im, sid, credit), 'c': credit, 'h': f'https://{host or "commons.wikimedia.org"}/wiki/File:{fname}'}
     print(f'Commons: {len(COMMONS)} portraits')
-    # Portraits this script doesn't make (the Proleterski bataljon Bosanske krajine's 180, cut beside each bio when
-    # its unit came to the site) stay as they are: an entry whose credit is none of this script's sources
-    own = {credit for *_, credit in BOOKS} | set(BOOK_TITLES.values()) | {MEMORIAL_CREDIT, DALMATINCI_CREDIT, VIROVITICA_CREDIT, KRIZANI_CREDIT, VINODOLSKA_CREDIT, LJUBLJANSKA_CREDIT, IMOTSKA_CREDIT, PRVA_LICKA_CREDIT, HEROES_1982_CREDIT, CUPRIJA_CREDIT}
-    own |= {PRIJEVOR_CREDIT} if POREKLO_IMAGES.exists() else set()     # without the scans, their prints stay as made
-    old = json.loads(INDEX.read_text(encoding='utf-8')) if INDEX.exists() else {}
-    kept = {sid: e for sid, e in old.items() if sid not in index and e['c'] not in own
-            and not e['c'].startswith(('znaci.org, br.', 'Wikimedia Commons', 'Wikipedia'))
-            and 'Wikimedia Commons' not in e['c'] and 'Wikipedia (' not in e['c'] and not e['c'].endswith('Wikipedia')}
-    index.update(kept)
-    print(f'kept {len(kept)} portraits made elsewhere')
     mark_same(index)
     INDEX.write_text(json.dumps(index, ensure_ascii=False, indent=0, sort_keys=True), encoding='utf-8')
     print(f'{len(index)} portraits → {OUT}')
