@@ -32,7 +32,8 @@ takes the project root and writes nothing without `--write`.
 7. **One batch builds on the ones before.** Every writer reads the texts the pending corrections from 319000 on already
    give (the `pending` map) before it changes a word, so a later batch never undoes an earlier one. Run the writers in the
    order below, after any chain that takes correction ids, with `scripts/safe_write.write_text`.
-8. **Ids below 322000** (05's block); 322001 on belongs to 03 and 08.
+8. **Ids**: 05's block below 322000 filled on 2026-12-04; the writers' `--hi` takes 340001-344999 (322001 on belongs to 03
+   and 08, a worktree reached 334076). Check every worktree's highest id before taking a new block.
 9. **After the batch:** `apply_corrections.py --apply --brigade <the units touched>` under the watchdog (:3000
    stopped), then `quality/sanity_release.py HEAD` before the lead gets the hash.
 
@@ -49,12 +50,13 @@ takes the project root and writes nothing without `--write`.
 | The user's reading | Šeiić = Šehić (ШЕИИИ) | `sehic_write.py` | 320824 |
 | The reader over all books | `fix_4_srpska_text`'s slot reader run over every unit, its map cleared: a word printed ≤ 3 times that no record bears, one confusion (c/e, n/r, rn/m, p/i) from a word common outside the book | `text_all.py`, `text_all_write.py` | 320825-320942 |
 | Slips one book repeats | A slip a single book prints four times or more and no other book prints ("NOVod", "pogknuo", "š. lotoru"), read in context | `bio_words.py`, `only_write.py`, `only_write2.py` | 320943-321437 |
-| Ć villages | A retyped book prints Ћ as Н, К, Е, Б, Rg or Gg: Nuprija/Kuprija Ćuprija, Novdin Ćovdin, Bićevac Ćićevac, Busine Ćusine, Nićina Ćićina, Nelije Ćelije, Eatićima Ćatići. Each a census village, the rule bound to its district where the bare form is a word ("Busine, Jajce") | `c_write.py` | after the chain of 2026-12-04 |
-| Lost carons | A word that is a census village with one or more carons missing ("Sabac", "Sipovo", "Zabalj", "Cačak", "Sentrupert"): the bare form no census place, the census reading it one way (5+ men, the next reading under a fifth); the word's own carons all the place's. And common words: "roden" rođen (531, most in Druga lička), "clan", "cete", "domacica", each bare form 20 times rarer than the right one | `caron_scan.py`, `lower_scan.py`, `caron_write.py` | after the chain |
-| A digit or a sign for a letter | g0dine, k0d, Omolj1ca, Sr5in, ja1\|uara, Cp6iHH (Србин read as Latin), read by hand; the bracketed completions of one unit's entries ("Pa[lanka]") are the book's | `digit_write.py` | after the chain |
-| Words run together | A preposition glued to the capital after it (kodLaćarka, uNOB, naSuvoj), a verb or "od" glued to a date (Ranjen20., od23.), and pairs where both halves are common words (boracbolničarka, poginuojula). A stray "i" before a place (iMladenovac) is held: it may be a speck | `glue_scan.py`, `glue_write.py` | after the chain |
-| One letter off a common word | A lowercase word ≤ 5 times on the site, one edit (a letter changed, dropped or added) from exactly one word printed 1,500+ times (pogiuo, zemljoradnmik, bolnnci, oktoba) | `common_scan.py`, `common_write.py` | after the chain |
-| One letter off a common place | A capitalized word ≤ 5 times, one edit from exactly one word printed 400+ times, and no census place, no GeoNames name in any case, no case ending of the common word (Vlasotipce, Sremska Mitrovipa, Smederevska Palaika, Ćentralnoj, Mosoirskog) | `cap_scan.py`, `cap_write.py` | after the chain |
+| Ć villages | A retyped book prints Ћ as Н, К, Е, Б, Rg or Gg: Nuprija/Kuprija Ćuprija, Novdin Ćovdin, Bićevac Ćićevac, Busine Ćusine, Nićina Ćićina, Nelije Ćelije, Eatićima Ćatići. Each a census village, the rule bound to its district where the bare form is a word ("Busine, Jajce") | `c_write.py` | 321503-321730 |
+| Lost carons | A word that is a census village with one or more carons missing ("Sabac", "Sipovo", "Zabalj", "Cačak", "Sentrupert"): the bare form no census place, the census reading it one way (5+ men, the next reading under a fifth); the word's own carons all the place's. And common words: "roden" rođen (531, most in Druga lička), "clan", "cete", "domacica", each bare form 20 times rarer than the right one | `caron_scan.py`, `lower_scan.py`, `caron_write.py` | 340001-342733 |
+| A digit or a sign for a letter | g0dine, k0d, Omolj1ca, Sr5in, ja1\|uara, Cp6iHH (Србин read as Latin), read by hand; the bracketed completions of one unit's entries ("Pa[lanka]") are the book's | `digit_write.py` | 321731-321821 |
+| Words run together | A preposition glued to the capital after it (kodLaćarka, uNOB, naSuvoj), a verb or "od" glued to a date (Ranjen20., od23.), and pairs where both halves are common words (boracbolničarka, poginuojula). A stray "i" before a place (iMladenovac) is held: it may be a speck | `glue_scan.py`, `glue_write.py` | 342734-342993 |
+| One letter off a common word | A lowercase word ≤ 5 times on the site, one edit (a letter changed, dropped or added) from exactly one word printed 1,500+ times (pogiuo, zemljoradnmik, bolnnci, oktoba) | `common_scan.py`, `common_write.py` | 342994-343392 |
+| One letter off a common place | A capitalized word ≤ 5 times, one edit from exactly one word printed 400+ times, and no census place, no GeoNames name in any case, no case ending of the common word (Vlasotipce, Sremska Mitrovipa, Smederevska Palaika, Ćentralnoj, Mosoirskog) | `cap_scan.py`, `cap_write.py` | 343393-343994 |
+| The Zidanškova's Ž section | 03's note: the book's Ž names after Zupanič Alojz, every Ž dropped by the text layer; the alphabetical order is the evidence | `zidanskova_z.py` | 321822-321841 |
 
 ## Running it again
 
