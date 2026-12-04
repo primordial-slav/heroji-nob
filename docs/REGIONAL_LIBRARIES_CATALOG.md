@@ -7,15 +7,16 @@ Poreklo library, hold WWII books with lists of partisan fighters for these four 
 a pointer.
 
 **Method.** Every site was opened by hand or through its own search. Requests went one at a time, with 2.5–3 s between
-them; nothing was crawled. No site was signed in to, and no bot check was passed: three sites stopped at one and are
-left for the user (see §6). Only OCR text files were downloaded, each into a folder of its own, to see whether a book
+them; nothing was crawled. No site was signed in to, and no bot check was passed: three sites stopped at one and were
+left for the user (see §6). SIstory was then read in the user's own browser, where its check passed by itself. Only OCR text files were downloaded, each into a folder of its own, to see whether a book
 holds a list. Nothing was parsed and the site's data are unchanged. WWII only: the 1990s, WWI and the civilian victims
 are out of scope.
 
 **Short answer.** Only Slovenia has an open digital library with WWII lists in any number (dLib.si). Croatia and BiH
 have no digitised local NOB books with lists online beyond znaci, Poreklo and a few archive.org uploads, and Macedonia
-has none (board 63's finding stands). The best unread sources are behind a bot check (SIstory's Knjižnica NOV in POS),
-behind a sign-in (Poreklo's Obrovac/Stanišić book) or in print (NUB Skopje).
+has none (board 63's finding stands). SIstory, once opened (§1, SI-2), holds only the same few volumes of the Knjižnica
+NOV in POS as dLib, not the whole series. The best unread sources are behind a sign-in (Poreklo's Obrovac/Stanišić
+book) or in print (NUB Skopje).
 
 ## Overview
 
@@ -24,7 +25,7 @@ Ranked within each country by the usable lists found that the site doesn't have 
 | # | Library | Owner | Access | Text | WWII holdings | New usable lists |
 |---|---|---|---|---|---|---|
 | SI-1 | [dLib.si](https://www.dlib.si) | NUK (Narodna in univerzitetna knjižnica), Ljubljana | open, no account | PDF + OCR text for most items | hundreds of NOB books, local zborniki and periodicals; part of the Knjižnica NOV in POS series since 2024 | 4 found (Pohorje 1943, Šentjur, Škofja Loka, Gabrovica), more likely |
-| SI-2 | [SIstory.si](https://www.sistory.si) | INZ (Inštitut za novejšo zgodovino) | Cloudflare bot check | PDF | the whole Knjižnica NOV in POS series; the INZ war-dead database | not opened: blocked |
+| SI-2 | [SIstory.si](https://www.sistory.si) | INZ (Inštitut za novejšo zgodovino) | open in an ordinary browser (Brave); a Cloudflare loop in the app's pane | PDF | 27 NOB books: 6 volumes of the Knjižnica NOV in POS (the same as dLib's, plus Zidanškova), the rest general histories; the INZ war-dead database | none new (1 small lead: Šmartno ob Paki's memorials) |
 | SI-3 | [partizanstvo.si](https://partizanstvo.si) | volunteers (CTK) | open, JSON API | inscriptions as text | 10,650 memorials | names on memorials: `OTHER_SOURCES_CATALOG.md` §2 |
 | SI-4 | [Kamra.si](https://www.kamra.si) | Slovene public libraries | open | web pages | local heritage pages | none (2 exhibitions) |
 | HR-1 | [Poreklo library](https://biblioteka.poreklo.rs) | Poreklo | free account (the user's) | OCR text | — | 1 large book (board 64), not yet read |
@@ -87,14 +88,29 @@ survivors for units the site doesn't have.
 
 ### SI-2. SIstory.si
 
-- **Owner:** INZ. **Access:** a Cloudflare bot check on every page; scripts get 403. Not opened in this survey.
-- **Holdings:** the full PDFs of the Knjižnica NOV in POS series (unit monographs with "Seznam borcev" and "Padli";
-  e.g. publication 26856, *Kozjanski odred II*, CC BY-NC-ND, and
-  [publication 34873](https://sistory.si/eng/publication/34873)), and the INZ database of 101,568 war dead with unit
-  and duty (`OTHER_SOURCES_CATALOG.md` §2: a bulk copy needs the INZ's consent).
-- **What it would add:** dLib holds only part of the series, and znaci's Slovene chapters (§4 of the znaci catalogue)
-  another part. A list of the series' volumes on SIstory, compared with both, would show which unit rosters are online
-  nowhere else. That needs the user to open the site once in the browser pane.
+- **Owner:** INZ. **Access:** Cloudflare guards every page. In the user's own browser (Brave) the check passes by
+  itself; in the app's browser pane it loops even after the user ticks it, and scripts get 403. Read 2026-12-04 in
+  Brave, through the Claude extension, one page at a time.
+- **Holdings:** the site does **not** have the whole Knjižnica NOV in POS series, as earlier notes supposed. Its books
+  with the keyword "NOB" are 27; the series' volumes among them are six, all PDFs under CC BY-NC-ND 4.0:
+  - Fajdiga, *Pohorski partizani 1943* (29/1, Obzorja 1985): also on dLib, not on the site (§1 above).
+  - Teropšič, *Kozjanski odred* I and II (29/3, Obzorja 1993; publications 26855, 26856): unit 164.
+  - Fajdiga, *Bračičeva brigada* 2/1 and 2/2 (17/2, Obzorja 1994; publications 34872,
+    [34873](https://www.sistory.si/publication/34873)): on the site.
+  - Fajdiga, *Zidanškova brigada* (15, Partizanska knjiga 1975): on the site.
+
+  The rest are general histories (Mikuž's *Pregled zgodovine NOB v Sloveniji*, *Pregled razvoja NOB u Sloveniji* I,
+  Ferenc's *Dies irae* and *Fašisti brez krinke*, *Slovenski odpor*, *OF v Ljubljani*) and *Pohod 30. divizije NOV in
+  POJ v Beneško Slovenijo* (Partizanska knjiga 1984; not checked for a list). Obzorja's publisher page (publication
+  4885) lists the same five Obzorja volumes. The keyword "partizanski odredi" finds only *Kozjanski odred* among the
+  books, and "partizanske brigade" only Zidanškova and Bračičeva.
+- **One small lead:** Pina Špegel, "Spominska obeležja NOB v občini Šmartno ob Paki", in *Šmartno ob Paki: 770.
+  obletnica…* (Muzej Velenje 2026, CC BY-NC-SA 4.0; publication 221617): the municipality's NOB memorials, probably
+  with the names on them. Not opened.
+- The INZ database of 101,568 war dead with unit and duty is described in `OTHER_SOURCES_CATALOG.md` §2 (a bulk copy
+  needs the INZ's consent).
+- **What it adds:** nothing that dLib and znaci don't already give. The Slovene unit monographs that have no scan on
+  znaci, dLib or SIstory are in print only.
 
 ### SI-3. partizanstvo.si and SI-4. Kamra.si
 
@@ -215,9 +231,13 @@ The 1964 census's Macedonian volume (part 9024, 4,813 fighters) remains the only
 
 ## 6. Blocked: for the user to open
 
+The app's browser pane can't get past Cloudflare: its check loops even after the user ticks it. The user's own browser
+(Brave, with the Claude extension) passed SIstory's check by itself, so the other sites behind Cloudflare are best
+tried there.
+
 | Site | What stopped it | What to look at once it's open |
 |---|---|---|
-| sistory.si | Cloudflare | the list of the Knjižnica NOV in POS volumes (compare with dLib and znaci) |
+| sistory.si | Cloudflare | **done** 2026-12-04 in Brave (§1, SI-2): nothing new |
 | hrcak.srce.hr | "not a robot" page, HTTP 418 | local journals' lists of the fallen |
 | babel.hathitrust.org | Cloudflare | phrase searches for lists in printed books |
 | biblioteka.poreklo.rs | needs the user's sign-in | board 64's Obrovac/Stanišić book |
@@ -229,13 +249,14 @@ The 1964 census's Macedonian volume (part 9024, 4,813 fighters) remains the only
    exact birth dates and the unit each fell in: references for the census's 9020 entries); Vidmar's Škofja Loka
    Spomenica 1941 holders (~20, with their first units, many of them in the Škofjeloški odred) and its 1975 sequel.
    Open, with a text layer, no sign-in: the cheapest next step.
-2. **SIstory's Knjižnica NOV in POS**, opened once by the user in the browser pane: a list of the series' volumes,
-   compared with dLib's and znaci's, would show the Slovene unit rosters that are online nowhere else. Likely the
-   largest unread vein in the four republics.
-3. **Poreklo's Obrovac/Stanišić book (board 64):** the only large Croatian list found online; the fighters of the
+2. **Poreklo's Obrovac/Stanišić book (board 64):** the only large Croatian list found online; the fighters of the
    19. severnodalmatinska divizija and the NOR participants of the Obrovac municipality. Needs the user's sign-in.
-4. **Macedonia, in print:** NUB Skopje's paid copies (board 63) and the Gostivar scan the user knows of. Nothing
+3. **Macedonia, in print:** NUB Skopje's paid copies (board 63) and the Gostivar scan the user knows of. Nothing
    Macedonian is online beyond the census and Trajkovski.
-5. **Croatia and BiH: find the printed books first.** HathiTrust's full-text search (the user opens it) would show
-   which printed unit and municipal books carry lists; then libraries can be asked for those pages. The digital
-   libraries of Zagreb, Sarajevo and Banja Luka have no digitised NOB books with lists.
+4. **Croatia and BiH: find the printed books first.** HathiTrust's full-text search and Hrčak, both tried in Brave
+   (where Cloudflare lets an ordinary browser through), would show which printed unit and municipal books and which
+   journal articles carry lists; then libraries can be asked for those pages. The digital libraries of Zagreb,
+   Sarajevo and Banja Luka have no digitised NOB books with lists.
+
+SIstory, the second recommendation of the first version of this file, was read in Brave the same day and holds
+nothing that dLib and znaci don't (§1, SI-2).
