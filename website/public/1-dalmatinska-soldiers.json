@@ -8295,14 +8295,10 @@
     "first_name": "Božo",
     "fathers_name": "Jovan",
     "full_name": "Bilić Jovana Božo",
-    "additional_info": "zvani Marjan; rođen 1913. godine u Civljanima — Sinj, komandan brigade, poginuo kod Jajca decembra 1942. godine.",
+    "additional_info": "zvani Marjan; rođen 1913. godine u Civljanima — Sinj, komandant brigade, poginuo kod Jajca decembra 1942. godine.",
     "birth_year": "1913",
     "source_url": "https://znaci.org/00001/32_1.htm",
     "soldier_id": "0036000184",
-    "birth_place": "Civljani, Sinj",
-    "death_type": "poginuo",
-    "death_date": "12.1942",
-    "death_place": "Jajce",
     "other_sources": [
       {
         "soldier_id": "0036010203",
@@ -8407,7 +8403,11 @@
     "unit_detail": "štab brigade",
     "ethnicity": "Srbin",
     "occupation": "obućar",
-    "party": "KPJ"
+    "party": "KPJ",
+    "birth_place": "Civljani, Sinj",
+    "death_type": "poginuo",
+    "death_date": "12.1942",
+    "death_place": "Jajce"
   },
   {
     "last_name": "Bilić",
@@ -16113,17 +16113,14 @@
     "first_name": "Jerko",
     "fathers_name": "I",
     "full_name": "Crljenak I Jerko",
-    "additional_info": "rođen 1923. godine u Vodicama — Šibenik, vodni delegal 1 bat, poginuo u V ofanzivi.",
+    "additional_info": "rođen 1923. godine u Vodicama — Šibenik, vodni delegat 1 bat, poginuo u V ofanzivi.",
     "birth_year": "1923",
     "source_url": "https://znaci.org/00001/32_1.htm",
     "soldier_id": "0036000372",
-    "birth_place": "Vodice, Šibenik",
-    "death_type": "poginuo",
     "ethnicity": "Hrvat",
     "occupation": "zemljoradnik",
     "death_date": "06.1943",
     "death_place": "Zelengora",
-    "unit_detail": "1. bataljon",
     "other_sources": [
       {
         "soldier_id": "0036100251",
@@ -16163,7 +16160,10 @@
       }
     ],
     "rank": "politički delegat voda",
-    "party": "SKOJ 1939"
+    "party": "SKOJ 1939",
+    "birth_place": "Vodice, Šibenik",
+    "death_type": "poginuo",
+    "unit_detail": "1. bataljon"
   },
   {
     "last_name": "Crmarić",
@@ -17329,13 +17329,10 @@
     "first_name": "Ivan",
     "fathers_name": "J",
     "full_name": "Delić J Ivan",
-    "additional_info": "rođen 1903. godine u Muću — Split, borac 1 bat, poginnuo u V ofanzivi.",
+    "additional_info": "rođen 1903. godine u Muću — Split, borac 1 bat, poginuo u V ofanzivi.",
     "birth_year": "1903",
     "source_url": "https://znaci.org/00001/32_1.htm",
     "soldier_id": "0036000401",
-    "birth_place": "Muć, Split",
-    "rank": "borac",
-    "unit_detail": "1. bataljon",
     "other_sources": [
       {
         "soldier_id": "0036100275",
@@ -17373,6 +17370,9 @@
     "occupation": "zemljoradnik",
     "death_type": "poginuo",
     "death_place": "Sutjeska",
+    "birth_place": "Muć, Split",
+    "rank": "borac",
+    "unit_detail": "1. bataljon",
     "death_date": "1943",
     "borrowed": [
       "death_date"
@@ -28616,13 +28616,10 @@
     "first_name": "Josip",
     "fathers_name": "J",
     "full_name": "Gulin J Josip",
-    "additional_info": "rođen 1917. godine u Šibeniku, boracvodnik IV bat, poginuo u IV ofanzivi.",
+    "additional_info": "rođen 1917. godine u Šibeniku, borac vodnik IV bat, poginuo u IV ofanzivi.",
     "birth_year": "1917",
     "source_url": "https://znaci.org/00001/32_1.htm",
     "soldier_id": "0036000672",
-    "birth_place": "Šibenik",
-    "death_type": "poginuo",
-    "unit_detail": "4. bataljon",
     "other_sources": [
       {
         "soldier_id": "0036010731",
@@ -28637,7 +28634,10 @@
         "pdf_x_left": 24.4
       }
     ],
-    "rank": "vodnik"
+    "rank": "vodnik",
+    "birth_place": "Šibenik",
+    "death_type": "poginuo",
+    "unit_detail": "4. bataljon"
   },
   {
     "last_name": "Gulin",
@@ -31702,12 +31702,10 @@
     "first_name": "Zorka",
     "fathers_name": "J",
     "full_name": "Jelić J Zorka",
-    "additional_info": "rođena 1925. godine u Ižu — Zadar, prištabske jedinic poginula u V ofanzivi (2. dalmatinska brigada).",
+    "additional_info": "rođena 1925. godine u Ižu — Zadar, prištabske jedinice poginula u V ofanzivi (2. dalmatinska brigada).",
     "birth_year": "1925",
     "source_url": "https://znaci.org/00001/32_1.htm",
     "soldier_id": "0036000753",
-    "birth_place": "Iž, Zadar",
-    "death_type": "poginuo",
     "other_sources": [
       {
         "soldier_id": "0036010818",
@@ -31730,6 +31728,8 @@
         "ref_book": "zrtve-rata-1964-hrv"
       }
     ],
+    "birth_place": "Iž, Zadar",
+    "death_type": "poginuo",
     "ethnicity": "Hrvatica",
     "borrowed": [
       "death_date",
@@ -33891,7 +33891,7 @@
     "birth_year": "1913",
     "source_url": "https://znaci.org/00001/32_1.htm",
     "soldier_id": "0036000804",
-    "birth_place": "Čvrljevo, Čapljina",
+    "birth_place": "Cvrljevo, Čapljina",
     "other_sources": [
       {
         "soldier_id": "0036010874",
@@ -36932,7 +36932,7 @@
       {
         "soldier_id": "0148001193",
         "name": "Kaštelančić Ante Dragan",
-        "additional_info": "borac I udarnog mosorskog bataljona. Rođen 14. 10. 1919. u Podstrani, Split, zemljoradnik, Hrvat, član KPJ. Stupio 16. rujna 1942. u Leteći mosorski vod, a zatim i u I udarni mosorski bataljon iz kojeg je upućen u 1. dalmatinsku brigadu. Poginuo u prvoj polovini lipnja 1943. u bici na Sutješci kao politički delegat u 3. bataljonu 1. dalmatinske brigade.",
+        "additional_info": "borac I udarnog mosorskog bataljona. Rođen 14. 10. 1919. u Podstrani, Split, zemljoradnik, Hrvat, član KPJ. Stupio 16. rujna 1942. u Leteći mosorski vod, a zatim i u I udarni mosorski bataljon iz kojeg je upućen u 1. dalmatinsku brigadu. Poginuo u prvoj polovini lipnja 1943. u bici na Sutjesci kao politički delegat u 3. bataljonu 1. dalmatinske brigade.",
         "pdf_file": "mosorski-odred.pdf",
         "pdf_page": 78,
         "pdf_x": 242.4,
@@ -37402,14 +37402,11 @@
     "first_name": "Nikola",
     "fathers_name": "",
     "full_name": "Klamuš Nikola",
-    "additional_info": "borac, poginuo kod Gornjeg Vakufa febmara 1943. godinc.",
+    "additional_info": "borac, poginuo kod Gornjeg Vakufa febmara 1943. godine.",
     "birth_year": "",
     "source_url": "https://znaci.org/00001/32_1.htm",
     "soldier_id": "0036000882",
-    "death_type": "poginuo",
-    "death_date": "1943",
     "death_place": "kod Gornjeg Vakufa febmara . godinc",
-    "rank": "borac",
     "other_sources": [
       {
         "soldier_id": "0036010956",
@@ -37422,7 +37419,10 @@
         "pdf_y_end": 222.1,
         "pdf_x_end": 414.8
       }
-    ]
+    ],
+    "death_type": "poginuo",
+    "death_date": "02.1943",
+    "rank": "borac"
   },
   {
     "last_name": "Klarić",
@@ -40133,13 +40133,10 @@
     "first_name": "Jerko",
     "fathers_name": "A",
     "full_name": "Kovačević A Jerko",
-    "additional_info": "rođen 1914. godine u Kotišini — Makarska, zamjenil komesara III bat, poginuo u V ofanzivi.",
+    "additional_info": "rođen 1914. godine u Kotišini — Makarska, zamjenik komesara III bat, poginuo u V ofanzivi.",
     "birth_year": "1914",
     "source_url": "https://znaci.org/00001/32_1.htm",
     "soldier_id": "0036000946",
-    "birth_place": "Kotišina, Makarska",
-    "death_type": "poginuo",
-    "unit_detail": "3. bataljon",
     "other_sources": [
       {
         "soldier_id": "0036100601",
@@ -40214,7 +40211,10 @@
     "rank": "zamenik političkog komesara",
     "death_date": "11.06.1943",
     "death_place": "Sutjeska, Tjentište",
-    "party": "KPJ"
+    "party": "KPJ",
+    "birth_place": "Kotišina, Makarska",
+    "death_type": "poginuo",
+    "unit_detail": "3. bataljon"
   },
   {
     "last_name": "Kovačević",
@@ -40914,12 +40914,11 @@
     "first_name": "Janko",
     "fathers_name": "P",
     "full_name": "Krička P Janko",
-    "additional_info": "rođen 1912. godine u Bratiškovcu — Šibenik, zamjenil kdira čete N bat, poginuo u V ofanzivi.",
+    "additional_info": "rođen 1912. godine u Bratiškovcu — Šibenik, zamjenik kdira čete N bat, poginuo u V ofanzivi.",
     "birth_year": "1912",
     "source_url": "https://znaci.org/00001/32_1.htm",
     "soldier_id": "0036000964",
     "birth_place": "Bratiškovci, Šibenik",
-    "death_type": "poginuo",
     "ethnicity": "Srbin",
     "occupation": "zemljoradnik",
     "death_date": "13.06.1943",
@@ -40951,7 +40950,8 @@
         "unit_file": "3-udarna-divizija-soldiers.json"
       }
     ],
-    "unit_detail": "2. bataljon"
+    "unit_detail": "2. bataljon",
+    "death_type": "poginuo"
   },
   {
     "last_name": "Križanac",
@@ -43033,12 +43033,10 @@
     "first_name": "Glišo",
     "fathers_name": "Jovan",
     "full_name": "Laka Jovana Glišo",
-    "additional_info": "rođen u Biskupiji — Knin, kom. čete 1 bataljona, poginiuo na Pelješcu novembra 1943. godine.",
+    "additional_info": "rođen u Biskupiji — Knin, kom. čete 1 bataljona, poginuo na Pelješcu novembra 1943. godine.",
     "birth_year": "1912",
     "source_url": "https://znaci.org/00001/32_1.htm",
     "soldier_id": "0036001011",
-    "birth_place": "Biskupija, Knin",
-    "unit_detail": "1. bataljon",
     "other_sources": [
       {
         "soldier_id": "0036011095",
@@ -43089,6 +43087,8 @@
     "death_type": "poginuo",
     "death_date": "11.1943",
     "death_place": "Pelješc",
+    "birth_place": "Biskupija, Knin",
+    "unit_detail": "1. bataljon",
     "variants": {
       "born": [
         "1911"
@@ -44627,7 +44627,7 @@
       {
         "soldier_id": "0148001470",
         "name": "Lisica Luke Frane",
-        "additional_info": "borac Letećeg mosorskog voda. Rođen 1922, Srinjine, Split, zemljoradnik, Hrvat. U Mosorski vod došao 5. rujna 1942. i 10. listopada upućen u 4. operativnu zonu. Poginuo u prvoj polovini lipnja 1943. u bici na Sutiesci, kao borac 3. čete 3. bataljona 1. dalmatinske brigade.",
+        "additional_info": "borac Letećeg mosorskog voda. Rođen 1922, Srinjine, Split, zemljoradnik, Hrvat. U Mosorski vod došao 5. rujna 1942. i 10. listopada upućen u 4. operativnu zonu. Poginuo u prvoj polovini lipnja 1943. u bici na Sutjesci, kao borac 3. čete 3. bataljona 1. dalmatinske brigade.",
         "pdf_file": "mosorski-odred.pdf",
         "pdf_page": 97,
         "pdf_x": 273.1,
@@ -44905,16 +44905,11 @@
     "first_name": "Ante",
     "fathers_name": "M",
     "full_name": "Livić M Ante",
-    "additional_info": "rođen 1921. godine u Prviću — Šibenik, borac IV bat, poginuo kod Livna, oktobra 1942. podine.",
+    "additional_info": "rođen 1921. godine u Prviću — Šibenik, borac IV bat, poginuo kod Livna, oktobra 1942. godine.",
     "birth_year": "1921",
     "source_url": "https://znaci.org/00001/32_1.htm",
     "soldier_id": "0036001050",
-    "birth_place": "Prvić, Šibenik",
-    "death_type": "poginuo",
-    "death_date": "10.1942",
     "death_place": "Livno, . podine",
-    "rank": "borac",
-    "unit_detail": "4. bataljon",
     "other_sources": [
       {
         "soldier_id": "0036011138",
@@ -44937,6 +44932,11 @@
         "ref_book": "zrtve-rata-1964-hrv"
       }
     ],
+    "birth_place": "Prvić, Šibenik",
+    "death_type": "poginuo",
+    "death_date": "10.1942",
+    "rank": "borac",
+    "unit_detail": "4. bataljon",
     "ethnicity": "Hrvat",
     "borrowed": [
       "ethnicity"
@@ -44989,15 +44989,10 @@
     "first_name": "Križan",
     "fathers_name": "",
     "full_name": "Ljubetić Križan",
-    "additional_info": "iz Splita, borac 1 bat, poginuo na Pelješcu novembrc 1943. godine.",
+    "additional_info": "iz Splita, borac 1 bat, poginuo na Pelješcu novembra 1943. godine.",
     "birth_year": "",
     "source_url": "https://znaci.org/00001/32_1.htm",
     "soldier_id": "0036001052",
-    "death_type": "poginuo",
-    "death_date": "1943",
-    "death_place": "na Pelješcu novembrc",
-    "rank": "borac",
-    "unit_detail": "1. bataljon",
     "other_sources": [
       {
         "soldier_id": "0036011137",
@@ -45012,7 +45007,12 @@
         "pdf_x_left": 55.3
       }
     ],
-    "birth_place": "Split"
+    "birth_place": "Split",
+    "death_type": "poginuo",
+    "death_date": "11.1943",
+    "death_place": "Pelješac",
+    "rank": "borac",
+    "unit_detail": "1. bataljon"
   },
   {
     "last_name": "Lo-Sić",
@@ -45108,16 +45108,11 @@
     "first_name": "Ivan",
     "fathers_name": "",
     "full_name": "Lolić Ivan",
-    "additional_info": "zvani Crni; rođen 1913. godine u Žrnovici — Split, borac 1 bat, poginuo kod Jajca, novembra 1942. podine.",
+    "additional_info": "zvani Crni; rođen 1913. godine u Žrnovici — Split, borac 1 bat, poginuo kod Jajca, novembra 1942. godine.",
     "birth_year": "1913",
     "source_url": "https://znaci.org/00001/32_1.htm",
     "soldier_id": "0036001055",
-    "birth_place": "Žrnovica, Split",
-    "death_type": "poginuo",
-    "death_date": "11.1942",
     "death_place": "Jajce, . podine",
-    "rank": "borac",
-    "unit_detail": "1. bataljon",
     "other_sources": [
       {
         "soldier_id": "0036011141",
@@ -45131,7 +45126,12 @@
         "pdf_x_end": 381.7,
         "pdf_x_left": 23.4
       }
-    ]
+    ],
+    "birth_place": "Žrnovica, Split",
+    "death_type": "poginuo",
+    "death_date": "11.1942",
+    "rank": "borac",
+    "unit_detail": "1. bataljon"
   },
   {
     "last_name": "Lolić",
@@ -45523,16 +45523,11 @@
     "first_name": "Josip",
     "fathers_name": "A",
     "full_name": "Lozovina A Josip",
-    "additional_info": "rođen 1919. godine u Segetu — Trogir, borac IV bat, poginuo kod Ja.ica novembra 1942. .godire.",
+    "additional_info": "rođen 1919. godine u Segetu — Trogir, borac IV bat, poginuo kod Ja.ica novembra 1942. .godine.",
     "birth_year": "1919",
     "source_url": "https://znaci.org/00001/32_1.htm",
     "soldier_id": "0036001065",
-    "birth_place": "Seget, Trogir",
-    "death_type": "poginuo",
-    "death_date": "11.1942",
     "death_place": "kod Ja.ica . .godire",
-    "rank": "borac",
-    "unit_detail": "4. bataljon",
     "other_sources": [
       {
         "soldier_id": "0036011150",
@@ -45546,7 +45541,12 @@
         "pdf_x_end": 381.4,
         "pdf_x_left": 23.0
       }
-    ]
+    ],
+    "birth_place": "Seget, Trogir",
+    "death_type": "poginuo",
+    "death_date": "11.1942",
+    "rank": "borac",
+    "unit_detail": "4. bataljon"
   },
   {
     "last_name": "Lošić",
@@ -45895,15 +45895,10 @@
     "first_name": "Ivan",
     "fathers_name": "A",
     "full_name": "Lunjević A Ivan",
-    "additional_info": "rođen 1915. godine u Podgori — Makarska, zamjenih kom. čete III bat, poginuo kod Travnika januara 1943. godine.",
+    "additional_info": "rođen 1915. godine u Podgori — Makarska, zamjenik kom. čete III bat, poginuo kod Travnika januara 1943. godine.",
     "birth_year": "1915",
     "source_url": "https://znaci.org/00001/32_1.htm",
     "soldier_id": "0036001075",
-    "birth_place": "Podgora, Makarska",
-    "death_type": "poginuo",
-    "death_date": "01.1943",
-    "death_place": "Travnik",
-    "unit_detail": "3. bataljon",
     "other_sources": [
       {
         "soldier_id": "0036011163",
@@ -45917,7 +45912,12 @@
         "pdf_x_end": 411.2,
         "pdf_x_left": 54.1
       }
-    ]
+    ],
+    "birth_place": "Podgora, Makarska",
+    "death_type": "poginuo",
+    "death_date": "01.1943",
+    "death_place": "Travnik",
+    "unit_detail": "3. bataljon"
   },
   {
     "last_name": "Lučev",
@@ -48173,15 +48173,10 @@
     "first_name": "Drago",
     "fathers_name": "",
     "full_name": "Marinković Drago",
-    "additional_info": "iz Lastova, borac 1 bat, poginuo kod Klisa septembri 1943. godine.",
+    "additional_info": "iz Lastova, borac 1 bat, poginuo kod Klisa septembra 1943. godine.",
     "birth_year": "",
     "source_url": "https://znaci.org/00001/32_1.htm",
     "soldier_id": "0036001127",
-    "death_type": "poginuo",
-    "death_date": "1943",
-    "death_place": "kod Klisa septembri",
-    "rank": "borac",
-    "unit_detail": "1. bataljon",
     "other_sources": [
       {
         "soldier_id": "0036011219",
@@ -48196,7 +48191,12 @@
         "pdf_x_left": 57.6
       }
     ],
-    "birth_place": "Lastovo"
+    "birth_place": "Lastovo",
+    "death_type": "poginuo",
+    "death_date": "09.1943",
+    "death_place": "Klis",
+    "rank": "borac",
+    "unit_detail": "1. bataljon"
   },
   {
     "last_name": "Marinov",
@@ -49617,13 +49617,13 @@
     "first_name": "Dane",
     "fathers_name": "",
     "full_name": "Maroš Dane",
-    "additional_info": "borac IV bat, poginuo kod Širokog Brijega, februari 1945. godine.",
+    "additional_info": "borac IV bat, poginuo kod Širokog Brijega, februara 1945. godine.",
     "birth_year": "",
     "source_url": "https://znaci.org/00001/32_1.htm",
     "soldier_id": "0036001162",
-    "death_type": "poginuo",
-    "death_date": "1945",
     "death_place": "Široki Brijeg, februari",
+    "death_type": "poginuo",
+    "death_date": "02.1945",
     "rank": "borac",
     "unit_detail": "4. bataljon"
   },
@@ -54490,16 +54490,10 @@
     "first_name": "Obrad",
     "fathers_name": "",
     "full_name": "Milić Obrad",
-    "additional_info": "rođen u Kninu, borac IV bat, poginuo u Jajcu decembrc 1942. godine.",
+    "additional_info": "rođen u Kninu, borac IV bat, poginuo u Jajcu decembra 1942. godine.",
     "birth_year": "",
     "source_url": "https://znaci.org/00001/32_1.htm",
     "soldier_id": "0036001278",
-    "birth_place": "Knin",
-    "death_type": "poginuo",
-    "death_date": "1942",
-    "death_place": "u Jajcu decembrc",
-    "rank": "borac",
-    "unit_detail": "4. bataljon",
     "other_sources": [
       {
         "soldier_id": "0036011375",
@@ -54513,7 +54507,13 @@
         "pdf_x_end": 405.6,
         "pdf_x_left": 49.3
       }
-    ]
+    ],
+    "birth_place": "Knin",
+    "death_type": "poginuo",
+    "death_date": "12.1942",
+    "death_place": "Jajce",
+    "rank": "borac",
+    "unit_detail": "4. bataljon"
   },
   {
     "last_name": "Milić",
@@ -61388,11 +61388,10 @@
     "first_name": "Marko",
     "fathers_name": "Lj",
     "full_name": "Perić Lj Marko",
-    "additional_info": "rođen. 1922. godine u Cavtatu — Dubrovnik, zamjenil komesara čete, poginuo u V ofanzivi.",
+    "additional_info": "rođen. 1922. godine u Cavtatu — Dubrovnik, zamjenik komesara čete, poginuo u V ofanzivi.",
     "birth_year": "1922",
     "source_url": "https://znaci.org/00001/32_1.htm",
     "soldier_id": "0036001449",
-    "death_type": "poginuo",
     "other_sources": [
       {
         "soldier_id": "0036011552",
@@ -61424,7 +61423,8 @@
     "rank": "zamenik političkog komesara čete",
     "death_date": "12.06.1943",
     "death_place": "Zelengora",
-    "party": "KPJ"
+    "party": "KPJ",
+    "death_type": "poginuo"
   },
   {
     "last_name": "Perić",
@@ -70316,13 +70316,10 @@
     "first_name": "Jozo",
     "fathers_name": "L",
     "full_name": "Ribičić L Jozo",
-    "additional_info": "rođen 1921. godine u Omišu, borac prištabske jedinic poginuo u V ofanzivi.",
+    "additional_info": "rođen 1921. godine u Omišu, borac prištabske jedinice poginuo u V ofanzivi.",
     "birth_year": "1921",
     "source_url": "https://znaci.org/00001/32_1.htm",
     "soldier_id": "0036001668",
-    "birth_place": "Omiš",
-    "death_type": "poginuo",
-    "rank": "borac",
     "other_sources": [
       {
         "soldier_id": "0036101013",
@@ -70353,7 +70350,10 @@
     "unit_detail": "prištapske jedinice",
     "death_date": "krajem maja 1943",
     "death_place": "kod Pivskog manastira",
-    "party": "SKOJ"
+    "party": "SKOJ",
+    "birth_place": "Omiš",
+    "death_type": "poginuo",
+    "rank": "borac"
   },
   {
     "last_name": "Rilja",
@@ -71054,13 +71054,10 @@
     "first_name": "Ante",
     "fathers_name": "P",
     "full_name": "Rokić P Ante",
-    "additional_info": "rođen 1919. podine u Prviću — Šibenik, borac IV bat, poginuo u V ofanzivi.",
+    "additional_info": "rođen 1919. godine u Prviću — Šibenik, borac IV bat, poginuo u V ofanzivi.",
     "birth_year": "1919",
     "source_url": "https://znaci.org/00001/32_1.htm",
     "soldier_id": "0036001684",
-    "death_type": "poginuo",
-    "rank": "borac",
-    "unit_detail": "4. bataljon",
     "other_sources": [
       {
         "soldier_id": "0036101032",
@@ -71090,7 +71087,10 @@
     "ethnicity": "Hrvat",
     "occupation": "zemljoradnik",
     "death_place": "Sutjeska",
-    "party": "KPJ 1941"
+    "party": "KPJ 1941",
+    "death_type": "poginuo",
+    "rank": "borac",
+    "unit_detail": "4. bataljon"
   },
   {
     "last_name": "Rokov",
@@ -78083,12 +78083,10 @@
     "first_name": "Petar",
     "fathers_name": "M",
     "full_name": "Stanić M Petar",
-    "additional_info": "rođen 1920. godine Stanići — Omiš, prištabske jedinic poginuo u V ofanzivi.",
+    "additional_info": "rođen 1920. godine Stanići — Omiš, prištabske jedinice poginuo u V ofanzivi.",
     "birth_year": "1920",
     "source_url": "https://znaci.org/00001/32_1.htm",
     "soldier_id": "0036001854",
-    "birth_place": "Stanići, Omiš",
-    "death_type": "poginuo",
     "other_sources": [
       {
         "soldier_id": "0036011956",
@@ -78118,7 +78116,9 @@
     "occupation": "zemljoradnik",
     "rank": "borac",
     "unit_detail": "prištapske jedinice",
-    "death_place": "Sutjeska"
+    "death_place": "Sutjeska",
+    "birth_place": "Stanići, Omiš",
+    "death_type": "poginuo"
   },
   {
     "last_name": "Stanković",
@@ -96940,7 +96940,7 @@
     "first_name": "Zvonko",
     "fathers_name": "Jure",
     "full_name": "Giljević Jure Zvonko",
-    "additional_info": "kurir štaba brigade, rođen 1919, Baćina, Ploče, zemljoradnik, Hrvat, u NOB od 1942, član KPJ od 1942, krajem rata politiki komesar vojne bolnice u Dubrovniku.",
+    "additional_info": "kurir štaba brigade, rođen 1919, Baćina, Ploče, zemljoradnik, Hrvat, u NOB od 1942, član KPJ od 1942, krajem rata politički komesar vojne bolnice u Dubrovniku.",
     "birth_year": "1919",
     "pdf_page": 20,
     "pdf_y": 484.5,
@@ -96948,12 +96948,12 @@
     "pdf_y_end": 536.9,
     "pdf_file": "borci-sutjeske-1-dalmatinska.pdf",
     "soldier_id": "0036100359",
+    "pdf_x_end": 359.6,
+    "party": "KPJ 1942",
     "birth_place": "Baćina, Ploče",
     "ethnicity": "Hrvat",
     "occupation": "zemljoradnik",
-    "rank": "kurir",
-    "pdf_x_end": 359.6,
-    "party": "KPJ 1942"
+    "rank": "kurir"
   },
   {
     "last_name": "Gizdić",
@@ -97975,7 +97975,7 @@
     "first_name": "Ljubomir",
     "fathers_name": "Ivan",
     "full_name": "Inović Ivana Ljubomir",
-    "additional_info": "borac 3. bataljona, rođen 1920, Zaostrog, Makarska, zemljoradnik, Hrvat, u NOB >d 1942, poginuo kod Imotskog, avguta 1943. godine.",
+    "additional_info": "borac 3. bataljona, rođen 1920, Zaostrog, Makarska, zemljoradnik, Hrvat, u NOB >d 1942, poginuo kod Imotskog, avgusta 1943. godine.",
     "birth_year": "1920",
     "pdf_page": 4,
     "pdf_y": 513.4,
@@ -97989,7 +97989,7 @@
     "ethnicity": "Hrvat",
     "occupation": "zemljoradnik",
     "death_type": "poginuo",
-    "death_date": "1943",
+    "death_date": "08.1943",
     "rank": "borac",
     "unit_detail": "3. bataljon"
   },
@@ -107214,7 +107214,7 @@
       {
         "soldier_id": "0148002450",
         "name": "Reić Ante Srećko",
-        "additional_info": "zvani Petica; vodnik 1. voda, a zatim zamjenik komandanta Štaba I mosorskog PO. Rođen 8. 1. 1914. u Splitu, zidar, Hrvat, član KPJ od 1933. Istaknuti predratni revolucionar i jedan od organizatora ustanka u Splitu. Stupio 6. ožujka 1942. u I mosorski PO i 29. travnja nakon ponovnog okupljanja boraca, postavljen je za komandanta (II) Mosorskog PO. Polovinom lipnja 1942. s Odredom ulazi u sastav 2. udarnog bataljona NOPO za srednju Dalmaciju, a zatim u 1. dalmatinsku i 10. hercegovačku brigdu u kojoj je bio komandant brigade. Rat je završio kao komandant 5. brigade KNOJ-a. Nosilac je Partizanske spomenice 1941. Za narodnog heroja proglašen 24. srpnja 1953.",
+        "additional_info": "zvani Petica; vodnik 1. voda, a zatim zamjenik komandanta Štaba I mosorskog PO. Rođen 8. 1. 1914. u Splitu, zidar, Hrvat, član KPJ od 1933. Istaknuti predratni revolucionar i jedan od organizatora ustanka u Splitu. Stupio 6. ožujka 1942. u I mosorski PO i 29. travnja nakon ponovnog okupljanja boraca, postavljen je za komandanta (II) Mosorskog PO. Polovinom lipnja 1942. s Odredom ulazi u sastav 2. udarnog bataljona NOPO za srednju Dalmaciju, a zatim u 1. dalmatinsku i 10. hercegovačku brigadu u kojoj je bio komandant brigade. Rat je završio kao komandant 5. brigade KNOJ-a. Nosilac je Partizanske spomenice 1941. Za narodnog heroja proglašen 24. srpnja 1953.",
         "pdf_file": "mosorski-odred.pdf",
         "pdf_page": 158,
         "pdf_x": 247.7,
@@ -108575,7 +108575,7 @@
     "first_name": "Božo",
     "fathers_name": "Ante",
     "full_name": "Stipanović Ante Božo",
-    "additional_info": "borac 3. bataljona, rođen 1912, Gornja Blizna, Jrogir, zemljoradnik, Hrvat, u NOB od februara 1943. godine, krajem rata komandir voda.",
+    "additional_info": "borac 3. bataljona, rođen 1912, Gornja Blizna, Trogir, zemljoradnik, Hrvat, u NOB od februara 1943. godine, krajem rata komandir voda.",
     "birth_year": "1912",
     "pdf_page": 56,
     "pdf_y": 537.0,
@@ -108583,12 +108583,12 @@
     "pdf_y_end": 567.4,
     "pdf_file": "borci-sutjeske-1-dalmatinska.pdf",
     "soldier_id": "0036101076",
-    "birth_place": "Gornja Blizna, Jrogir",
+    "birth_place": "Gornja Blizna, Trogir",
+    "rank": "borac",
+    "pdf_x_end": 173.6,
     "ethnicity": "Hrvat",
     "occupation": "zemljoradnik",
-    "rank": "borac",
-    "unit_detail": "3. bataljon",
-    "pdf_x_end": 173.6
+    "unit_detail": "3. bataljon"
   },
   {
     "last_name": "Stipanović",
@@ -114223,7 +114223,7 @@
     "first_name": "Ilija",
     "fathers_name": "Jure",
     "full_name": "Antunović Jure Ilija",
-    "additional_info": "rođen je 20. juna 1919. u selu Drvenik kod Makarske, u siromašnoj seljačkoj porodici, gdje je završio osnovn školu i za to vrijeme pomagao roditeljima pri obradi zemlje, potom j radio kao nadničar kod imućnih seljaka i bavio se ribolovom. Još u rane mladosti povezao se je sa radničkim pokretom. Kapitulacija stare Jugc slavije zatekla ga je kao mornara na razaraču »Dubrovnik« u Boki Kc torskoj. Vraća se u Drvenik, gdje se priključuje organizaciji narodnoos lobodilačkog pokreta. Odbio je da stupi u domobransku vojsku i preša u ilegalnost avgusta 1941. Kao ilegalac okuplja oko sebe i druge dome branske dezertere sa kojima prikuplja i sakriva oružje za priprem ustanka. Septembra 1941. godine je primljen u KPJ. Januara 1942. učestvuj u razoružanju finansijske stanice u Drveniku, potom neprekidno uče; tvuje u borbama protiv ustaša i Italijana kao desetar, zamjenik kome sara i kao komandir čete, zamjenik i komandant bataljona. U borbam protiv Italijana i ustaša za Vrgovac, Staševicu. Grčenik, u Imotske krajini, u Cetinskoj dolini od Sinja do Knina ispoljio je neustrašivost odlučnost i umješno rukovođenje četom i bataljonom. Naročito se istakao u borbi za Zagvozd, gdje je bataljon ubio 35, a zarobio 37 ustaša sa stožernikom, kao i u borbama kod Vrlike i utvrđenog uporišta Bisko, gdje je uletio u ustaški štab i tukao se sa njima kundacima. Septembra 1943. godine Ilija Antunović sa bataljonom je bio u 3. dalmatinskoj, da bi posle kapitulacije Italije sa svojim bataljonom bio prekomandovan u 1. dalmatinsku narodnooslobodilačku udarnu brigadu, gdje se ističe u borbama na srednjodalmatinskim ostrvima, a naročito u silovitim jurišima na Mljetu i Korčuli. U tim i drugim borbama u 1. dalmatinskoj brigadi pokazuje posebnu odlučnost i zalaganje u komandovanju bataljonom. Više puta je ranjavan i po ozdravljenju vraćao se u svoj bataljon, koji ga je volio i sledio, a maja 1944. godine teže je ranjen i poslan na liječenje u Italiju. Decembra 1944. g. po ozdravljenju, određen je za komandanta grada Dubrovnika, a pred kraj rata postavljen je za komandanta Dopunske brigade u Trogiru. Proglašen je za narodnog heroja 23. jula 1952. godine.",
+    "additional_info": "rođen je 20. juna 1919. u selu Drvenik kod Makarske, u siromašnoj seljačkoj porodici, gdje je završio osnovn školu i za to vrijeme pomagao roditeljima pri obradi zemlje, potom j radio kao nadničar kod imućnih seljaka i bavio se ribolovom. Još u rane mladosti povezao se je sa radničkim pokretom. Kapitulacija stare Jugc slavije zatekla ga je kao mornara na razaraču »Dubrovnik« u Boki Kc torskoj. Vraća se u Drvenik, gdje se priključuje organizaciji narodnoos lobodilačkog pokreta. Odbio je da stupi u domobransku vojsku i preša u ilegalnost avgusta 1941. Kao ilegalac okuplja oko sebe i druge dome branske dezertere sa kojima prikuplja i sakriva oružje za priprem ustanka. Septembra 1941. godine je primljen u KPJ. Januara 1942. učestvuj u razoružanju finansijske stanice u Drveniku, potom neprekidno uče; tvuje u borbama protiv ustaša i Italijana kao desetar, zamjenik kome sara i kao komandir čete, zamjenik i komandant bataljona. U borbama protiv Italijana i ustaša za Vrgovac, Staševicu. Grčenik, u Imotske krajini, u Cetinskoj dolini od Sinja do Knina ispoljio je neustrašivost odlučnost i umješno rukovođenje četom i bataljonom. Naročito se istakao u borbi za Zagvozd, gdje je bataljon ubio 35, a zarobio 37 ustaša sa stožernikom, kao i u borbama kod Vrlike i utvrđenog uporišta Bisko, gdje je uletio u ustaški štab i tukao se sa njima kundacima. Septembra 1943. godine Ilija Antunović sa bataljonom je bio u 3. dalmatinskoj, da bi posle kapitulacije Italije sa svojim bataljonom bio prekomandovan u 1. dalmatinsku narodnooslobodilačku udarnu brigadu, gdje se ističe u borbama na srednjodalmatinskim ostrvima, a naročito u silovitim jurišima na Mljetu i Korčuli. U tim i drugim borbama u 1. dalmatinskoj brigadi pokazuje posebnu odlučnost i zalaganje u komandovanju bataljonom. Više puta je ranjavan i po ozdravljenju vraćao se u svoj bataljon, koji ga je volio i sledio, a maja 1944. godine teže je ranjen i poslan na liječenje u Italiju. Decembra 1944. g. po ozdravljenju, određen je za komandanta grada Dubrovnika, a pred kraj rata postavljen je za komandanta Dopunske brigade u Trogiru. Proglašen je za narodnog heroja 23. jula 1952. godine.",
     "birth_year": "1919",
     "pdf_page": 10,
     "pdf_y": 161.30599999999998,
@@ -114262,10 +114262,10 @@
         "ref_book": "zbornik-heroja-1957"
       }
     ],
-    "birth_place": "Drvenik, Makarska",
-    "rank": "desetar, komandir čete, komandant bataljona",
     "unit_detail": "3. bataljon",
     "party": "KPJ",
+    "birth_place": "Drvenik, Makarska",
+    "rank": "desetar, komandir čete, komandant bataljona",
     "birth_date": "20.06.1919"
   },
   {
@@ -116077,7 +116077,7 @@
     "first_name": "Stanko",
     "fathers_name": "Ante",
     "full_name": "Parmač Ante Stanko",
-    "additional_info": "rođen je 23. marta 1913. godine u Opuzenu kod Metkovića, u zemljoradničkoj porodici sa osmoro djece. Osnovnu školu završio je u Opuzenu, građansku u Metkoviću a učiteljsku u Šibeniku. Još 1935. godine povezao se. kao učitelj, sa radničkom orga nizacijom. Preko kulturno-umetničkih grupa i sportskih organizacija ši rio je napredne ideje među omladinom. Poslije kapitulacije bivše Jugoslavije vratio se u Opuzen, da ne b pao u ruke ustaša, pobjegao je na Dugi otok i nastavio da radi kao uči telj u selu Luka. Povezao se sa NOP-om i uključio u rad na priprem ustanka. Avgusta 1941. godine postao je član KPJ. Decembra 1941. go dine sa grupom drugova sa Dugog otoka pošao je u Liku i priključio s< tamošnjim partizanima. Tada je formirana od Dalmatinaca 1. dalmatin ska četa Bataljona »Marko Orešković«. a Parmač je postao njen koman dir. Ta četa je kod Korenice razbila italijansku jedinicu i nanijela jo osjetne gubitke. Za ovaj uspjeh pohvalio ga je štab bataljona. Februari 1942. godine postavljen je za informativnog oficira u bataljonu a polovi nom aprila 1942. za političkog komesara 2. operativne zone Hrvatske. Istakao se u borbama na Moslovačkoj gori i prilikom napada na po strojenja nafte u Gojilu. Završio je partijski kurs i upućen u Dalmaci ju, gdje je postavljen za zamjenika komandanta 3. dalmatinske brigade Sa brigadom je učestvovao u borbama oko Vrlike, Sinja i Knina, u če tvrtoj neprijateljskoj ofanzivi u obezbeđenju ranjenika i njihovom pre nosu preko Neretve i Prenja, a u petoj ofanzivi u proboju preko Šut ješke. Početkom avgusta 1943. godine upućen je sa 1. dalmatinskom bri gadom u Dalmaciju, gdje je vršio dužnost operativnog oficira i zamjeniki komandanta brigade. Učestvuje u organizovanju odbrane slobodnog Spli ta i sprječavanju prodora njemačkih snaga preko Klisa ka Splitu. U no vembru 1943. godine je postavljen za načelnika štaba 26. divizije, a apri la 1944. za komandanta 5. brigade 19. dalmatinske divizije. Istakao se u mnogim borbama koje je vodila ta brigada u sjevernoj Dalmaciji. Sredinom avgusta 1944. postavljen je za komandanta 19. dalmatinske divizije i sa njom je postigao vidne uspjehe u borbama protiv njemačkih, ustaških i četničkih jedinica. Istakao se pri oslobođenju Benkovca, Oklaja i Ravnih Kotara. Za oslobođenje sjeverne Dalmacije divizija je proglašena udarnom a Parmač pohvaljen i unapređen u čin potpukovnika. U borbama za oslobođenje Knina 19. divizija je razbila 383. legionarski puk i doprinijela uništenju 264. nemačke divizije. Za postignuti uspjeh Vrhovni komandant i Glavni štab NOV Hrvatske pohvalili su diviziju i komandanta Parmača. Divizija je učestvovala u oslobođenju Mostara i u završnim operacijama marta i aprila 1945. godine u oslobođenju Like i Hrvatskog primorja. Istakao se u borbama kod Otočca i Sinja, gdje je uništena 392. njemačka legionarska divizija. Od sredine aprila do 7. maja divizija je vodila žestoke borbe kod Rijeke, oslobodila grad i doprinijela uništenju i zarobljavanju 97. njemačkog korpusa. Za uspjehe u toj borbi diviziju i njenog komandanta Parmača ponovo su pohvalili Vrhovni komandant i Glavni štab NOV Hrvatske. Proglašen je za narodnog heroja 27. novembra 1953. godine. Umro je 2. III 1982. godine.",
+    "additional_info": "rođen je 23. marta 1913. godine u Opuzenu kod Metkovića, u zemljoradničkoj porodici sa osmoro djece. Osnovnu školu završio je u Opuzenu, građansku u Metkoviću a učiteljsku u Šibeniku. Još 1935. godine povezao se. kao učitelj, sa radničkom orga nizacijom. Preko kulturno-umetničkih grupa i sportskih organizacija ši rio je napredne ideje među omladinom. Poslije kapitulacije bivše Jugoslavije vratio se u Opuzen, da ne b pao u ruke ustaša, pobjegao je na Dugi otok i nastavio da radi kao uči telj u selu Luka. Povezao se sa NOP-om i uključio u rad na priprem ustanka. Avgusta 1941. godine postao je član KPJ. Decembra 1941. go dine sa grupom drugova sa Dugog otoka pošao je u Liku i priključio s< tamošnjim partizanima. Tada je formirana od Dalmatinaca 1. dalmatin ska četa Bataljona »Marko Orešković«. a Parmač je postao njen koman dir. Ta četa je kod Korenice razbila italijansku jedinicu i nanijela jo osjetne gubitke. Za ovaj uspjeh pohvalio ga je štab bataljona. Februari 1942. godine postavljen je za informativnog oficira u bataljonu a polovi nom aprila 1942. za političkog komesara 2. operativne zone Hrvatske. Istakao se u borbama na Moslovačkoj gori i prilikom napada na po strojenja nafte u Gojilu. Završio je partijski kurs i upućen u Dalmaci ju, gdje je postavljen za zamjenika komandanta 3. dalmatinske brigade Sa brigadom je učestvovao u borbama oko Vrlike, Sinja i Knina, u če tvrtoj neprijateljskoj ofanzivi u obezbeđenju ranjenika i njihovom pre nosu preko Neretve i Prenja, a u petoj ofanzivi u proboju preko Šut ješke. Početkom avgusta 1943. godine upućen je sa 1. dalmatinskom bri gadom u Dalmaciju, gdje je vršio dužnost operativnog oficira i zamjenik komandanta brigade. Učestvuje u organizovanju odbrane slobodnog Spli ta i sprječavanju prodora njemačkih snaga preko Klisa ka Splitu. U no vembru 1943. godine je postavljen za načelnika štaba 26. divizije, a apri la 1944. za komandanta 5. brigade 19. dalmatinske divizije. Istakao se u mnogim borbama koje je vodila ta brigada u sjevernoj Dalmaciji. Sredinom avgusta 1944. postavljen je za komandanta 19. dalmatinske divizije i sa njom je postigao vidne uspjehe u borbama protiv njemačkih, ustaških i četničkih jedinica. Istakao se pri oslobođenju Benkovca, Oklaja i Ravnih Kotara. Za oslobođenje sjeverne Dalmacije divizija je proglašena udarnom a Parmač pohvaljen i unapređen u čin potpukovnika. U borbama za oslobođenje Knina 19. divizija je razbila 383. legionarski puk i doprinijela uništenju 264. nemačke divizije. Za postignuti uspjeh Vrhovni komandant i Glavni štab NOV Hrvatske pohvalili su diviziju i komandanta Parmača. Divizija je učestvovala u oslobođenju Mostara i u završnim operacijama marta i aprila 1945. godine u oslobođenju Like i Hrvatskog primorja. Istakao se u borbama kod Otočca i Sinja, gdje je uništena 392. njemačka legionarska divizija. Od sredine aprila do 7. maja divizija je vodila žestoke borbe kod Rijeke, oslobodila grad i doprinijela uništenju i zarobljavanju 97. njemačkog korpusa. Za uspjehe u toj borbi diviziju i njenog komandanta Parmača ponovo su pohvalili Vrhovni komandant i Glavni štab NOV Hrvatske. Proglašen je za narodnog heroja 27. novembra 1953. godine. Umro je 2. III 1982. godine.",
     "birth_year": "1913",
     "pdf_page": 29,
     "pdf_y": 535.45,
@@ -116182,11 +116182,11 @@
         "unit_file": "19-sjevernodalmatinska-soldiers.json"
       }
     ],
+    "rank": "zamjenik komandanta brigade",
+    "party": "KPJ",
     "birth_place": "Opuzen, Metković",
     "death_type": "umro",
     "death_date": "02.03.1982",
-    "rank": "zamjenik komandanta brigade",
-    "party": "KPJ",
     "birth_date": "23.03.1913"
   },
   {

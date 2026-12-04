@@ -199,7 +199,7 @@
       {
         "soldier_id": "0094000002",
         "name": "Antolić Milan",
-        "additional_info": "1920, Žabljak, Barilović. Stupio u NOV 1944, borac I. bat. Poginuo u Donjoj Kupčini 6. 9. 1944.",
+        "additional_info": "1920, Zabljak, Barilović. Stupio u NOV 1944, borac I. bat. Poginuo u Donjoj Kupčini 6. 9. 1944.",
         "pdf_file": "karlovacka.pdf",
         "pdf_page": 23,
         "pdf_x": 144.2,
@@ -14511,7 +14511,7 @@
     "first_name": "Milan",
     "fathers_name": "",
     "full_name": "Ivković Milan",
-    "additional_info": "k-dir četeOBJV, Voćin, Pod. Slatina",
+    "additional_info": "k-dir čete OBJV, Voćin, Pod. Slatina",
     "birth_year": "",
     "birth_place": "Voćin, Pod. Slatina",
     "death_type": "poginuo",
@@ -14767,7 +14767,7 @@
       {
         "soldier_id": "0094000278",
         "name": "Isek Stanka Slavko",
-        "additional_info": "1911, Bović, Vrginmost. Stupio u NOV 2i7. 1. 1945-, boraic 1. bat. Poginuo na Kordunu 25. 4. 1945,",
+        "additional_info": "1911, Bović, Vrginmost. Stupio u NOV 2i7. 1. 1945-, borac 1. bat. Poginuo na Kordunu 25. 4. 1945,",
         "pdf_file": "karlovacka.pdf",
         "pdf_page": 27,
         "pdf_x": 127.4,
@@ -14775,6 +14775,7 @@
         "pdf_x_end": 295.8,
         "pdf_y_end": 451.9,
         "unit_detail": "1. bataljon",
+        "rank": "borac",
         "unit_file": "karlovacka-soldiers.json"
       }
     ]
@@ -38253,7 +38254,7 @@
       {
         "soldier_id": "0094000762",
         "name": "Starešinič Franje Mato",
-        "additional_info": "1921, Brihovo, Ribnik. Stupio u NOV 15. 8. 1844, boraic 1. bat. Poginuo kod Crne Mlake 1. 9. 1944.",
+        "additional_info": "1921, Brihovo, Ribnik. Stupio u NOV 15. 8. 1844, borac 1. bat. Poginuo kod Crne Mlake 1. 9. 1944.",
         "pdf_file": "karlovacka.pdf",
         "pdf_page": 33,
         "pdf_x": 326.7,
@@ -38261,6 +38262,7 @@
         "pdf_x_end": 495.2,
         "pdf_y_end": 270.2,
         "unit_detail": "1. bataljon",
+        "rank": "borac",
         "unit_file": "karlovacka-soldiers.json"
       }
     ],
@@ -39676,11 +39678,9 @@
     "first_name": "Mihajlo",
     "fathers_name": "D",
     "full_name": "Teveli D Mihajlo",
-    "additional_info": "k-sar četeKB, 1913. Duga Resa, u NOB 1943, poginuo Rečica, 04.03.45",
+    "additional_info": "k-sar čete KB, 1913. Duga Resa, u NOB 1943, poginuo Rečica, 04.03.45",
     "birth_year": "1913",
     "birth_place": "Duga Resa",
-    "death_date": "04.03.1945",
-    "death_type": "poginuo",
     "death_place": "Rečica",
     "pdf_page": 27,
     "pdf_y": 260.8039999999997,
@@ -39764,6 +39764,8 @@
         "unit_file": "karlovacka-soldiers.json"
       }
     ],
+    "death_type": "poginuo",
+    "death_date": "04.03.1945",
     "ethnicity": "Mađar",
     "borrowed": [
       "ethnicity"
@@ -40341,11 +40343,9 @@
     "first_name": "Vilim",
     "fathers_name": "G",
     "full_name": "Trbušić G Vilim",
-    "additional_info": "k-dir četeFOS, 1922. Sela, Sisak, u NOB 1944, poginuo Mradin, 21.11.44",
+    "additional_info": "k-dir čete FOS, 1922. Sela, Sisak, u NOB 1944, poginuo Mradin, 21.11.44",
     "birth_year": "1922",
     "birth_place": "Sela, Sisak",
-    "death_date": "21.11.1944",
-    "death_type": "poginuo",
     "death_place": "Mradin",
     "pdf_page": 27,
     "pdf_y": 236.00399999999968,
@@ -40354,6 +40354,8 @@
     "pdf_file": "34-divizija.pdf",
     "soldier_id": "0097001184",
     "pdf_x_end": 370.5,
+    "death_type": "poginuo",
+    "death_date": "21.11.1944",
     "other_sources": [
       {
         "soldier_id": "9021040816",
@@ -46085,9 +46087,9 @@
     "first_name": "Ivan",
     "fathers_name": "I",
     "full_name": "Šoštar I Ivan",
-    "additional_info": "borac, ŽB, 1922. Žarkovac, Ozalj, 1943",
+    "additional_info": "borac, ŽB, 1922. Zarkovac, Ozalj, 1943",
     "birth_year": "1922",
-    "birth_place": "Žarkovac, Ozalj",
+    "birth_place": "Zarkovac, Ozalj",
     "death_type": "poginuo",
     "unit_detail": "Žumberačka brigada",
     "pdf_page": 26,
@@ -46106,9 +46108,8 @@
     "first_name": "Marko",
     "fathers_name": "",
     "full_name": "Šoštar Marko",
-    "additional_info": "k-sar četeOBJV, poginuo Prekrižje, trav. 44",
+    "additional_info": "k-sar čete OBJV, poginuo Prekrižje, trav. 44",
     "birth_year": "",
-    "death_type": "poginuo",
     "death_place": "Prekrižje",
     "pdf_page": 26,
     "pdf_y": 420.404,
@@ -46117,6 +46118,7 @@
     "pdf_file": "34-divizija.pdf",
     "soldier_id": "0097001363",
     "pdf_x_end": 344.9,
+    "death_type": "poginuo",
     "death_date": "04.1944"
   },
   {
@@ -46795,11 +46797,9 @@
     "first_name": "Ivan",
     "fathers_name": "I",
     "full_name": "Švehla I Ivan",
-    "additional_info": "bortac, FOS, 1912. Lekenik, Sisak, u NOB 1944, poginuo Hrastovac, 26.06.44",
+    "additional_info": "borac, FOS, 1912. Lekenik, Sisak, u NOB 1944, poginuo Hrastovac, 26.06.44",
     "birth_year": "1912",
     "birth_place": "Lekenik, Sisak",
-    "death_date": "26.06.1944",
-    "death_type": "poginuo",
     "death_place": "Hrastovac",
     "unit_detail": "brigada „Franjo Ogulinac Seljo“",
     "rank": "borac",
@@ -46810,6 +46810,8 @@
     "pdf_file": "34-divizija.pdf",
     "soldier_id": "0097001385",
     "pdf_x_end": 367.1,
+    "death_type": "poginuo",
+    "death_date": "26.06.1944",
     "other_sources": [
       {
         "soldier_id": "9021040545",

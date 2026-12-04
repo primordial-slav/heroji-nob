@@ -4458,7 +4458,7 @@
     "first_name": "Milan",
     "fathers_name": "Mato",
     "full_name": "Boras Mate Milan",
-    "additional_info": "borac 3. čete 3. bataljona, rođen 1913, Vinjani, Imoski, radnik, Hrvat, u NOB od 1941, član KPJ od oktobra 1943. godine, krajem rata politički komesar čete u 8. crnogorskoj brigadi.",
+    "additional_info": "borac 3. čete 3. bataljona, rođen 1913, Vinjani, Imotski, radnik, Hrvat, u NOB od 1941, član KPJ od oktobra 1943. godine, krajem rata politički komesar čete u 8. crnogorskoj brigadi.",
     "birth_year": "1913",
     "pdf_page": 7,
     "pdf_y": 349.8,
@@ -4467,12 +4467,12 @@
     "pdf_file": "borci-sutjeske-4-proleterska.pdf",
     "soldier_id": "0040000112",
     "pdf_x_end": 484.6,
-    "birth_place": "Vinjani, Imoski",
+    "birth_place": "Vinjani, Imotski",
+    "party": "KPJ 1943",
     "ethnicity": "Hrvat",
     "occupation": "radnik",
     "rank": "borac",
-    "unit_detail": "3. četa, 3. bataljon",
-    "party": "KPJ 1943"
+    "unit_detail": "3. četa, 3. bataljon"
   },
   {
     "last_name": "Borković",
@@ -6196,7 +6196,7 @@
     "first_name": "Jasna",
     "fathers_name": "Mihailo",
     "full_name": "Bulatović-Jauković Mihaila Jasna",
-    "additional_info": "referent saniteta 5. bataljona, rođena 1920, Kolašin, učenica, Črnogorka, u NOB od 1941, član SKOJ-a od 1940, član KPJ od 1942. godine.",
+    "additional_info": "referent saniteta 5. bataljona, rođena 1920, Kolašin, učenica, Crnogorka, u NOB od 1941, član SKOJ-a od 1940, član KPJ od 1942. godine.",
     "birth_year": "1920",
     "pdf_page": 10,
     "pdf_y": 217.5,
@@ -6205,10 +6205,6 @@
     "pdf_file": "borci-sutjeske-4-proleterska.pdf",
     "soldier_id": "0040000159",
     "pdf_x_end": 273.6,
-    "birth_place": "Kolašin",
-    "occupation": "učenica",
-    "rank": "referent saniteta",
-    "unit_detail": "5. bataljon",
     "other_sources": [
       {
         "soldier_id": "0040020100",
@@ -6222,7 +6218,12 @@
         "pdf_y_end": 501.8
       }
     ],
-    "party": "SKOJ 1940, KPJ 1942"
+    "party": "SKOJ 1940, KPJ 1942",
+    "birth_place": "Kolašin",
+    "ethnicity": "Crnogorka",
+    "occupation": "učenica",
+    "rank": "referent saniteta",
+    "unit_detail": "5. bataljon"
   },
   {
     "last_name": "Bulatović-Šaletić",
@@ -10956,7 +10957,7 @@
     "first_name": "Dragutin",
     "fathers_name": "Simo",
     "full_name": "Filipović Sime Dragutin",
-    "additional_info": "zvani Drago; zamenik komandira 1. čete 3. bataljona, rođen 1908, Luke, Danilograd, zemljoradnik, Crnogorac, u NOB od 1941, član KPJ od 1933. godine, krajem rata načelnik štaba 41. makedonske divizije.",
+    "additional_info": "zvani Drago; zamenik komandira 1. čete 3. bataljona, rođen 1908, Luke, Danilovgrad, zemljoradnik, Crnogorac, u NOB od 1941, član KPJ od 1933. godine, krajem rata načelnik štaba 41. makedonske divizije.",
     "birth_year": "1908",
     "pdf_page": 24,
     "pdf_y": 419.2,
@@ -10965,12 +10966,12 @@
     "pdf_file": "borci-sutjeske-4-proleterska.pdf",
     "soldier_id": "0040000297",
     "pdf_x_end": 272.9,
-    "birth_place": "Luke, Danilograd",
+    "birth_place": "Luke, Danilovgrad",
+    "rank": "zamenik komandira",
+    "party": "KPJ 1933",
     "ethnicity": "Crnogorac",
     "occupation": "zemljoradnik",
-    "rank": "zamenik komandira",
-    "unit_detail": "1. četa, 3. bataljon",
-    "party": "KPJ 1933"
+    "unit_detail": "1. četa, 3. bataljon"
   },
   {
     "last_name": "Filipović",
@@ -28718,7 +28719,7 @@
     "first_name": "Tomo",
     "fathers_name": "Stojan",
     "full_name": "Malević Stojana Tomo",
-    "additional_info": "zvani Redzo; borac 1. bataljona, rođen 1917, Budimlja, Berane, zemljoradnik, Crnoeorac, u NOB od 1941, član KPJ od 1937 poginuo u Miljevini 14. juna 1943.",
+    "additional_info": "zvani Redzo; borac 1. bataljona, rođen 1917, Budimlja, Berane, zemljoradnik, Crnogorac, u NOB od 1941, član KPJ od 1937 poginuo u Miljevini 14. juna 1943.",
     "birth_year": "1917",
     "pdf_page": 50,
     "pdf_y": 676.5,
@@ -28727,14 +28728,15 @@
     "pdf_file": "borci-sutjeske-4-proleterska.pdf",
     "soldier_id": "0040000755",
     "pdf_x_end": 453.0,
+    "party": "KPJ 1937",
     "birth_place": "Budimlja, Berane",
+    "ethnicity": "Crnogorac",
     "occupation": "zemljoradnik",
     "death_type": "poginuo",
     "death_date": "14.06.1943",
     "death_place": "Miljevina",
     "rank": "borac",
     "unit_detail": "1. bataljon",
-    "party": "KPJ 1937",
     "other_sources": [
       {
         "soldier_id": "9035001767",
@@ -44123,7 +44125,7 @@
     "first_name": "Blažo",
     "fathers_name": "Miloš",
     "full_name": "Radović Miloša Blažo",
-    "additional_info": "borac 5. bataljona, rođen 1922, Donja Bijela, Šavnik, zemljoradnik, Crngorac, u NOB od 1941, član KPJ od maja 1943, poginuo na Zelengori juna 1943.",
+    "additional_info": "borac 5. bataljona, rođen 1922, Donja Bijela, Šavnik, zemljoradnik, Crnogorac, u NOB od 1941, član KPJ od maja 1943, poginuo na Zelengori juna 1943.",
     "birth_year": "1922",
     "pdf_page": 73,
     "pdf_y": 186.5,
@@ -44132,14 +44134,15 @@
     "pdf_file": "borci-sutjeske-4-proleterska.pdf",
     "soldier_id": "0040001157",
     "pdf_x_end": 485.8,
+    "party": "KPJ 1943",
     "birth_place": "Donja Bijela, Šavnik",
+    "ethnicity": "Crnogorac",
     "occupation": "zemljoradnik",
     "death_type": "poginuo",
     "death_date": "06.1943",
     "death_place": "Zelengora",
     "rank": "borac",
-    "unit_detail": "5. bataljon",
-    "party": "KPJ 1943"
+    "unit_detail": "5. bataljon"
   },
   {
     "last_name": "Radović",
@@ -98270,7 +98273,7 @@
       {
         "soldier_id": "0001009378",
         "name": "Petrović Joka Đuro",
-        "additional_info": "1914, Građani, Cetinje, Crna Gora, Crnogorac, zemoljoradnik, član KPJ od 1934, u NOB od jula 1941, u brigadi od decembra 1941, I bataljon, borac, narodni heroj, poginuo 00. 08. 1942, na Kupresu",
+        "additional_info": "1914, Građani, Cetinje, Crna Gora, Crnogorac, zemljoradnik, član KPJ od 1934, u NOB od jula 1941, u brigadi od decembra 1941, I bataljon, borac, narodni heroj, poginuo 00. 08. 1942, na Kupresu",
         "pdf_file": "prva-proleterska-3.pdf",
         "pdf_page": 48,
         "pdf_x": 63.0,
@@ -107955,7 +107958,7 @@
     "first_name": "",
     "fathers_name": "",
     "full_name": "Tekić",
-    "additional_info": "Kuko Mate ANTE, rođen 1902. u Splitu, zemljoradnnik, borac, intendant, poginuo juna 1943. u borbama vođenim između Durmitora i Romanije.",
+    "additional_info": "Kuko Mate ANTE, rođen 1902. u Splitu, zemljoradnik, borac, intendant, poginuo juna 1943. u borbama vođenim između Durmitora i Romanije.",
     "birth_year": "1902",
     "pdf_page": 51,
     "pdf_y": 166.1,
@@ -107963,11 +107966,12 @@
     "pdf_y_end": 191.4,
     "pdf_file": "4-proleterska-poginuli.pdf",
     "soldier_id": "0040011615",
+    "pdf_x_end": 352.7,
     "birth_place": "Split",
+    "occupation": "zemljoradnik",
     "death_type": "poginuo",
     "death_date": "06.1943",
-    "rank": "intendant",
-    "pdf_x_end": 352.7
+    "rank": "intendant"
   },
   {
     "last_name": "Terzić",
@@ -123792,7 +123796,7 @@
       {
         "soldier_id": "0007002270",
         "name": "Kapičić Andrije Anđa",
-        "additional_info": "1897. Crnojevići, Titograd. Crnogorka, domaćica. U NOV od 1941. u 4. crnogorskoj proleterskoj brigadi. U 2. dalm. od 3. 10. 1942. do kolovoza 1943. Nisilac »Partizanske spomenice 1941. « Umrla 1976.",
+        "additional_info": "1897. Crnojevići, Titograd. Crnogorka, domaćica. U NOV od 1941. u 4. crnogorskoj proleterskoj brigadi. U 2. dalm. od 3. 10. 1942. do kolovoza 1943. Nosilac »Partizanske spomenice 1941. « Umrla 1976.",
         "pdf_file": "2-dalmatinska-proleterska.pdf",
         "pdf_page": 77,
         "pdf_x": 143.4,
@@ -125185,9 +125189,8 @@
     "first_name": "Spasoje",
     "fathers_name": "Pero",
     "full_name": "Martinović Pera Spasoje",
-    "additional_info": "Spisak boraca i starešina na dan formiranja brigade (17. jun 1942), 1. Četa: borac, Bašce, Cetinje, 1914, zemljoradnik zemljoradnik, član SKOJ-a kandidat KPJ, Pogunuo 1943. Kolašin Poginuo 14. 8. 1942. na Kupresu",
+    "additional_info": "Spisak boraca i starešina na dan formiranja brigade (17. jun 1942), 1. Četa: borac, Bašce, Cetinje, 1914, zemljoradnik zemljoradnik, član SKOJ-a kandidat KPJ, Poginuo 1943. Kolašin Poginuo 14. 8. 1942. na Kupresu",
     "birth_year": "1914",
-    "unit_detail": "1. četa",
     "pdf_file": "4-proleterska-formiranje.pdf",
     "pdf_page": 23,
     "pdf_x": 162.9,
@@ -125195,12 +125198,12 @@
     "pdf_x_end": 471.8,
     "pdf_y_end": 501.2,
     "soldier_id": "0040020450",
-    "death_type": "poginuo",
-    "death_date": "14.08.1942",
-    "death_place": "Kupres",
-    "rank": "borac",
     "party": "SKOJ",
     "birth_place": "Bašce, Cetinje",
+    "death_type": "poginuo",
+    "death_date": "1943",
+    "rank": "borac",
+    "unit_detail": "1. četa",
     "other_sources": [
       {
         "soldier_id": "9084000203",
@@ -127276,7 +127279,7 @@
     "first_name": "Sloboda",
     "fathers_name": "Ljubodrag",
     "full_name": "Selić Ljubodraga Sloboda",
-    "additional_info": "Spisak boraca i starešina na dan formiranja brigade (17. jun 1942), 3. Četa: borac, Rašica, 1919, student, član KPJ",
+    "additional_info": "Spisak boraca i starešina na dan formiranja brigade (17. jun 1942), 3. Četa: borac, Rasica, 1919, student, član KPJ",
     "birth_year": "1919",
     "pdf_file": "4-proleterska-formiranje.pdf",
     "pdf_page": 63,
@@ -127287,7 +127290,7 @@
     "soldier_id": "0040020732",
     "occupation": "studentkinja",
     "party": "KPJ",
-    "birth_place": "Rašica",
+    "birth_place": "Rasica",
     "rank": "borac",
     "unit_detail": "3. četa",
     "other_sources": [
@@ -127345,7 +127348,7 @@
     "first_name": "Branko",
     "fathers_name": "Simo",
     "full_name": "Spasić Sima Branko",
-    "additional_info": "Spisak boraca i starešina na dan formiranja brigade (17. jun 1942), Tehnika Brigade: Cetilje, 1916, student, član KPJ",
+    "additional_info": "Spisak boraca i starešina na dan formiranja brigade (17. jun 1942), Tehnika Brigade: Cetinje, 1916, student, član KPJ",
     "birth_year": "1916",
     "unit_detail": "Tehnika brigade",
     "pdf_file": "4-proleterska-formiranje.pdf",
@@ -127355,11 +127358,11 @@
     "pdf_x_end": 441.2,
     "pdf_y_end": 513.6,
     "soldier_id": "0040020745",
-    "occupation": "student",
     "birth_place": "Cetinje",
     "ethnicity": "Crnogorac",
     "rank": "obaveštajni oficir",
     "party": "KPJ",
+    "occupation": "student",
     "other_sources": [
       {
         "soldier_id": "0114000104",
@@ -127474,9 +127477,8 @@
     "first_name": "Niko",
     "fathers_name": "Ilija",
     "full_name": "Srzentić Ilije Niko",
-    "additional_info": "Spisak boraca i starešina na dan formiranja brigade (17. jun 1942), 3. Četa: borac, Ietrovac, 1906, službenik",
+    "additional_info": "Spisak boraca i starešina na dan formiranja brigade (17. jun 1942), 3. Četa: borac, Petrovac, 1906, službenik",
     "birth_year": "1906",
-    "unit_detail": "3. četa",
     "pdf_file": "4-proleterska-formiranje.pdf",
     "pdf_page": 35,
     "pdf_x": 161.2,
@@ -127484,9 +127486,10 @@
     "pdf_x_end": 449.8,
     "pdf_y_end": 236.0,
     "soldier_id": "0040020752",
+    "birth_place": "Petrovac",
     "occupation": "službenik",
     "rank": "borac",
-    "birth_place": "Ietrovac"
+    "unit_detail": "3. četa"
   },
   {
     "last_name": "Stanojević",
@@ -127785,9 +127788,8 @@
     "first_name": "Momo",
     "fathers_name": "Ilija",
     "full_name": "Velimirović Ilije Momo",
-    "additional_info": "Spisak boraca i starešina na dan formiranja brigade (17. jun 1942), 3. Četa: borac, D. Zagarač, Danilovgrcd, 1923, đak, član SKOJ-a",
+    "additional_info": "Spisak boraca i starešina na dan formiranja brigade (17. jun 1942), 3. Četa: borac, D. Zagarač, Danilovgrad, 1923, đak, član SKOJ-a",
     "birth_year": "1923",
-    "unit_detail": "3. četa",
     "pdf_file": "4-proleterska-formiranje.pdf",
     "pdf_page": 31,
     "pdf_x": 161.0,
@@ -127795,10 +127797,11 @@
     "pdf_x_end": 463.1,
     "pdf_y_end": 407.3,
     "soldier_id": "0040020795",
-    "rank": "borac",
-    "occupation": "đak",
     "party": "SKOJ",
-    "birth_place": "D. Zagarač, Danilovgrcd"
+    "birth_place": "D. Zagarač, Danilovgrad",
+    "occupation": "đak",
+    "rank": "borac",
+    "unit_detail": "3. četa"
   },
   {
     "last_name": "Vešović-Krstić",

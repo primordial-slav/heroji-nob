@@ -9364,7 +9364,7 @@
     "last_name": "Aronica",
     "middle_name": "Calogero",
     "first_name": "Vincenzo",
-    "additional_info": "1912, Naro, Agrigento, Italija, Italijan, zemljoradnik, u NOB od septembra 1943, u brigadi od oktobrav 1943, bataljon Garibaldi, borac, poginuo 17. 12. 1943, Baljci, Šuice",
+    "additional_info": "1912, Naro, Agrigento, Italija, Italijan, zemljoradnik, u NOB od septembra 1943, u brigadi od oktobra 1943, bataljon Garibaldi, borac, poginuo 17. 12. 1943, Baljci, Šuice",
     "fathers_name": "Calogero",
     "full_name": "Aronica Calogero Vincenzo",
     "birth_year": "1912",
@@ -9373,14 +9373,7 @@
     "pdf_x": 67.2,
     "pdf_y_end": 219.4,
     "pdf_file": "prva-proleterska-1.pdf",
-    "birth_place": "Naro, Agrigento, Italija",
-    "ethnicity": "Italijan",
-    "occupation": "zemljoradnik",
-    "death_type": "poginuo",
-    "death_date": "17.12.1943",
     "death_place": "Baljci, Šuica",
-    "rank": "borac",
-    "unit_detail": "bataljon Garibaldi",
     "pdf_x_end": 374.1,
     "other_sources": [
       {
@@ -9394,7 +9387,14 @@
         "pdf_y_end": 304.5,
         "pdf_x_end": 335.4
       }
-    ]
+    ],
+    "birth_place": "Naro, Agrigento, Italija",
+    "ethnicity": "Italijan",
+    "occupation": "zemljoradnik",
+    "death_type": "poginuo",
+    "death_date": "17.12.1943",
+    "rank": "borac",
+    "unit_detail": "bataljon Garibaldi"
   },
   {
     "soldier_id": "0001000282",
@@ -11788,7 +11788,7 @@
     "last_name": "Babić",
     "middle_name": "Mate",
     "first_name": "Đuro",
-    "additional_info": "1915, Bagina Greda, Županja, Hrvatska, Hrvat, zemljoradnik, u NOB od septembra 1944, u brigadi od februara 1945, borac, poginuo 23. 04.1945, Donji Rajići, Novska",
+    "additional_info": "1915, Babina Greda, Županja, Hrvatska, Hrvat, zemljoradnik, u NOB od septembra 1944, u brigadi od februara 1945, borac, poginuo 23. 04.1945, Donji Rajići, Novska",
     "fathers_name": "Mate",
     "full_name": "Babić Mate Đuro",
     "birth_year": "1915",
@@ -11797,14 +11797,14 @@
     "pdf_x": 64.1,
     "pdf_y_end": 90.0,
     "pdf_file": "prva-proleterska-1.pdf",
-    "birth_place": "Bagina Greda, Županja",
+    "birth_place": "Babina Greda, Županja",
+    "pdf_x_end": 371.5,
     "ethnicity": "Hrvat",
     "occupation": "zemljoradnik",
     "death_type": "poginuo",
     "death_date": "23.04.1945",
     "death_place": "Donji Rajići, Novska",
     "rank": "borac",
-    "pdf_x_end": 371.5,
     "other_sources": [
       {
         "soldier_id": "9021059875",
@@ -37750,7 +37750,7 @@
     "last_name": "Božanić",
     "middle_name": "Ante",
     "first_name": "Kata",
-    "additional_info": "zvana Tina; KNEZ, 1922, Oključna, Vis, Hrvatska, Hrvatica, radnica, u NOB od 1942, u brigadi od juna 1943, I bataljon, bolničarka, poginuloa 15. 06. 1943, Miljevina, Foča",
+    "additional_info": "zvana Tina; KNEZ, 1922, Oključna, Vis, Hrvatska, Hrvatica, radnica, u NOB od 1942, u brigadi od juna 1943, I bataljon, bolničarka, poginula 15. 06. 1943, Miljevina, Foča",
     "fathers_name": "Ante",
     "full_name": "Božanić Ante Kata",
     "pdf_page": 91,
@@ -37792,6 +37792,7 @@
     "birth_place": "KNEZ",
     "ethnicity": "Hrvatica",
     "occupation": "radnica",
+    "death_place": "Miljevina, Foča",
     "rank": "bolničarka",
     "unit_detail": "1. bataljon"
   },
@@ -44013,7 +44014,7 @@
     "last_name": "Brusan",
     "middle_name": "Nikole",
     "first_name": "Vinko",
-    "additional_info": "1921, Grabovci, Šivenik, Hrvatska, Hrvat, zemljoradnik, član SKOJ-a od 1943, u NOB od 1943, u brigadi od oktobra 1943, I bataljon, borac",
+    "additional_info": "1921, Grabovci, Šibenik, Hrvatska, Hrvat, zemljoradnik, član SKOJ-a od 1943, u NOB od 1943, u brigadi od oktobra 1943, I bataljon, borac",
     "fathers_name": "Nikola",
     "full_name": "Brusan Nikole Vinko",
     "birth_year": "1921",
@@ -44022,11 +44023,7 @@
     "pdf_x": 60.5,
     "pdf_y_end": 115.7,
     "pdf_file": "prva-proleterska-1.pdf",
-    "birth_place": "Grabovci, Šivenik",
-    "ethnicity": "Hrvat",
-    "occupation": "zemljoradnik",
-    "rank": "borac",
-    "unit_detail": "1. bataljon",
+    "birth_place": "Grabovci, Šibenik",
     "pdf_x_end": 367.4,
     "other_sources": [
       {
@@ -44052,7 +44049,11 @@
         "pdf_x_end": 453.0
       }
     ],
-    "party": "SKOJ 1943"
+    "party": "SKOJ 1943",
+    "ethnicity": "Hrvat",
+    "occupation": "zemljoradnik",
+    "rank": "borac",
+    "unit_detail": "1. bataljon"
   },
   {
     "soldier_id": "0001001254",
@@ -48787,7 +48788,7 @@
     "last_name": "Capitanelli",
     "middle_name": "Vittorio",
     "first_name": "Guerrino",
-    "additional_info": "1917, Wistow, SAD Italija, Italijan, mehaničar, u brigadi od oktobra 1944, batalon Garibaldi, borac",
+    "additional_info": "1917, Wistow, SAD Italija, Italijan, mehaničar, u brigadi od oktobra 1944, bataljon Garibaldi, borac",
     "fathers_name": "Vittorio",
     "full_name": "Capitanelli Vittorio Guerrino",
     "birth_year": "1917",
@@ -48796,10 +48797,6 @@
     "pdf_x": 64.3,
     "pdf_y_end": 126.0,
     "pdf_file": "prva-proleterska-1.pdf",
-    "birth_place": "Wistow, SAD Italija",
-    "ethnicity": "Italijan",
-    "occupation": "mehaničar",
-    "rank": "borac",
     "pdf_x_end": 370.9,
     "other_sources": [
       {
@@ -48814,7 +48811,11 @@
         "pdf_x_end": 202.1
       }
     ],
-    "unit_detail": "bataljon »Garibaldi«"
+    "unit_detail": "bataljon »Garibaldi«",
+    "birth_place": "Wistow, SAD Italija",
+    "ethnicity": "Italijan",
+    "occupation": "mehaničar",
+    "rank": "borac"
   },
   {
     "soldier_id": "0001001391",
@@ -51167,7 +51168,7 @@
     "last_name": "Chieppe",
     "middle_name": "Benedetto",
     "first_name": "Achille",
-    "additional_info": "1915, Isola Rizzo, Verona, Italija, Italijan, zemljoradnik, u NOB od oktobra 1943, u brigadi od oktobra 1943, bataljon, Baribaldi, borac",
+    "additional_info": "1915, Isola Rizzo, Verona, Italija, Italijan, zemljoradnik, u NOB od oktobra 1943, u brigadi od oktobra 1943, bataljon, Garibaldi, borac",
     "fathers_name": "Benedetto",
     "full_name": "Chieppe Benedetto Achille",
     "birth_year": "1915",
@@ -51177,10 +51178,6 @@
     "pdf_y_end": 440.4,
     "pdf_file": "prva-proleterska-1.pdf",
     "pdf_x_end": 355.4,
-    "birth_place": "Isola Rizzo, Verona, Italija",
-    "ethnicity": "Italijan",
-    "occupation": "zemljoradnik",
-    "rank": "borac",
     "other_sources": [
       {
         "soldier_id": "0001800179",
@@ -51194,7 +51191,11 @@
         "pdf_x_end": 324.3
       }
     ],
-    "unit_detail": "bataljon »Garibaldi«"
+    "unit_detail": "bataljon »Garibaldi«",
+    "birth_place": "Isola Rizzo, Verona, Italija",
+    "ethnicity": "Italijan",
+    "occupation": "zemljoradnik",
+    "rank": "borac"
   },
   {
     "soldier_id": "0001001465",
@@ -89531,7 +89532,7 @@
     "last_name": "Đoković",
     "middle_name": "",
     "first_name": "Radivoj",
-    "additional_info": "Srbhija, Srbin, u NOB od 1944, u brigadi od 1944, borac, poginuo 06. 05. 1945, Vrbovec",
+    "additional_info": "Srbija, Srbin, u NOB od 1944, u brigadi od 1944, borac, poginuo 06. 05. 1945, Vrbovec",
     "fathers_name": "",
     "full_name": "Đoković Radivoj",
     "pdf_page": 202,
@@ -89540,7 +89541,7 @@
     "pdf_y_end": 550.8,
     "pdf_file": "prva-proleterska-1.pdf",
     "pdf_x_end": 368.4,
-    "birth_place": "Srbhija",
+    "birth_place": "Srbija",
     "ethnicity": "Srbin",
     "death_type": "poginuo",
     "death_date": "06.05.1945",
@@ -96304,7 +96305,7 @@
     "last_name": "Đurđević",
     "middle_name": "Nikodije",
     "first_name": "Dragoslav",
-    "additional_info": "1916, V. Krsna, Mladenovac, Srbija, Srbin, u NOB od oktoba 1944, u brigadi od oktobra 1944, borac, poginuo 09. 12. 1944, na sremskom frontu",
+    "additional_info": "1916, V. Krsna, Mladenovac, Srbija, Srbin, u NOB od oktobra 1944, u brigadi od oktobra 1944, borac, poginuo 09. 12. 1944, na sremskom frontu",
     "fathers_name": "Nikodije",
     "full_name": "Đurđević Nikodije Dragoslav",
     "birth_year": "1916",
@@ -96313,13 +96314,13 @@
     "pdf_x": 62.9,
     "pdf_y_end": 91.0,
     "pdf_file": "prva-proleterska-1.pdf",
+    "pdf_x_end": 370.1,
     "birth_place": "V. Krsna, Mladenovac, Srbija",
     "ethnicity": "Srbin",
     "death_type": "poginuo",
     "death_date": "09.12.1944",
-    "rank": "borac",
-    "pdf_x_end": 370.1,
     "death_place": "Sremski front",
+    "rank": "borac",
     "other_sources": [
       {
         "soldier_id": "9014000215",
@@ -106462,7 +106463,7 @@
     "last_name": "Gacić",
     "middle_name": "",
     "first_name": "Konstantin",
-    "additional_info": "Srbija, Srbibn, u NOB od novembra 1944, u brigadi od novembra 1944, I bataljon, borac",
+    "additional_info": "Srbija, Srbin, u NOB od novembra 1944, u brigadi od novembra 1944, I bataljon, borac",
     "fathers_name": "",
     "full_name": "Gacić Konstantin",
     "pdf_page": 240,
@@ -106470,10 +106471,11 @@
     "pdf_x": 65.0,
     "pdf_y_end": 331.7,
     "pdf_file": "prva-proleterska-1.pdf",
+    "pdf_x_end": 372.0,
     "birth_place": "Srbija",
+    "ethnicity": "Srbin",
     "rank": "borac",
-    "unit_detail": "1. bataljon",
-    "pdf_x_end": 372.0
+    "unit_detail": "1. bataljon"
   },
   {
     "soldier_id": "0001003064",
@@ -116106,7 +116108,7 @@
     "last_name": "Golubović",
     "middle_name": "",
     "first_name": "Milena",
-    "additional_info": "1922, Vrbica, Pljevlja, Crna Gora, Crnoforka, u NOB od aprila 1943, u brigadi od aprila 1943, I bataljon, bolničarka, poginula 00. 06. 1943",
+    "additional_info": "1922, Vrbica, Pljevlja, Crna Gora, Crnogorka, u NOB od aprila 1943, u brigadi od aprila 1943, I bataljon, bolničarka, poginula 00. 06. 1943",
     "fathers_name": "",
     "full_name": "Golubović Milena",
     "birth_year": "1922",
@@ -166000,7 +166002,7 @@
     "first_name": "Anka",
     "fathers_name": "Ante",
     "full_name": "Jurašin-Božović Ante Anka",
-    "additional_info": "rođena 1923, u Splitu, domaćica. Za NOP radi od kraja 1941. godine. U Mosorski partizanski odred stupila je 1943. a potom dolazi u sastav 9. dalmatinske brigade s kojom učestvuje u borbama po Dalmaciji i dijelu Bosne. Početkom upućena je na viši sanitetski kurs kojeg završav na Visu, a potom je raspoređena u 1. prekomorsku brigadu s kojom je stigla u Drvar, Krajem siječnja 1944. godine dolazi s prekomorcima u Skender-Vakuf u 4. kraljevaćki bataljon 1. proleterske NOU brigade i s njim učestvuje u borama kao bolničarka i politički delegat voda preko centralne Bosne, potom oko Mrkonjić-Grada, Lisine, Šipova, Mliništa, Raduše, Makljena, Vraniće, Bašarnica, Bitovnje, Bjelašnice, Trnova, Pljevlja. Srpnja 1944. prekomandovana u sanitet brigade na dužnost zamjenika komesara i sudjeluje u borbama preko Uvea, Zlatibora, Palisada, Kosjerića, Valjeva, Kolubare, Uba, Ralie, Avale do Beograda. Krajem listopada ili početkom studenog 1944, prekomandirana je u NOP »Borbu« kao saradnik-novinar gdje je i penzionirana. Clan KPJ postala je 1944. godine.",
+    "additional_info": "rođena 1923, u Splitu, domaćica. Za NOP radi od kraja 1941. godine. U Mosorski partizanski odred stupila je 1943. a potom dolazi u sastav 9. dalmatinske brigade s kojom učestvuje u borbama po Dalmaciji i dijelu Bosne. Početkom upućena je na viši sanitetski kurs kojeg završav na Visu, a potom je raspoređena u 1. prekomorsku brigadu s kojom je stigla u Drvar, Krajem siječnja 1944. godine dolazi s prekomorcima u Skender-Vakuf u 4. kraljevaćki bataljon 1. proleterske NOU brigade i s njim učestvuje u borbama kao bolničarka i politički delegat voda preko centralne Bosne, potom oko Mrkonjić-Grada, Lisine, Šipova, Mliništa, Raduše, Makljena, Vraniće, Bašarnica, Bitovnje, Bjelašnice, Trnova, Pljevlja. Srpnja 1944. prekomandovana u sanitet brigade na dužnost zamjenika komesara i sudjeluje u borbama preko Uvea, Zlatibora, Palisada, Kosjerića, Valjeva, Kolubare, Uba, Ralie, Avale do Beograda. Krajem listopada ili početkom studenog 1944, prekomandirana je u NOP »Borbu« kao saradnik-novinar gdje je i penzionirana. Clan KPJ postala je 1944. godine.",
     "birth_year": "1923",
     "pdf_file": "dalmatinci-prva-proleterska.pdf",
     "pdf_page": 93,
@@ -166022,10 +166024,10 @@
         212.0
       ]
     ],
+    "party": "KPJ",
     "birth_place": "Split",
     "occupation": "domaćica",
-    "rank": "bolničarka, politički delegat voda",
-    "party": "KPJ"
+    "rank": "bolničarka, politički delegat voda"
   },
   {
     "soldier_id": "0001004824",
@@ -188396,7 +188398,7 @@
     "last_name": "Kovačević",
     "middle_name": "",
     "first_name": "Radosav",
-    "additional_info": "1926, Veliko Trnjane, Lekovac, Srbija, Srbin, zemljoradnik, u NOB od oktobra 1944, u brigadi od oktobra 1944, I bataljon, borac",
+    "additional_info": "1926, Veliko Trnjane, Leskovac, Srbija, Srbin, zemljoradnik, u NOB od oktobra 1944, u brigadi od oktobra 1944, I bataljon, borac",
     "fathers_name": "",
     "full_name": "Kovačević Radosav",
     "birth_year": "1926",
@@ -188405,11 +188407,7 @@
     "pdf_x": 44.8,
     "pdf_y_end": 493.2,
     "pdf_file": "prva-proleterska-2.pdf",
-    "birth_place": "Veliko Trnjane, Lekovac, Srbija",
-    "ethnicity": "Srbin",
-    "occupation": "zemljoradnik",
-    "rank": "borac",
-    "unit_detail": "1. bataljon",
+    "birth_place": "Veliko Trnjane, Leskovac, Srbija",
     "pdf_x_end": 351.8,
     "other_sources": [
       {
@@ -188423,7 +188421,11 @@
         "pdf_y_end": 461.4,
         "pdf_x_end": 408.1
       }
-    ]
+    ],
+    "ethnicity": "Srbin",
+    "occupation": "zemljoradnik",
+    "rank": "borac",
+    "unit_detail": "1. bataljon"
   },
   {
     "soldier_id": "0001005448",
@@ -199199,7 +199201,7 @@
       {
         "soldier_id": "0148001414",
         "name": "Kuvačić Jure Mate",
-        "additional_info": "zamjenik komandira 1. čete 2. bataljona Mosorsko? PO. Rođen 18. 3. 1920, Gata, Omiš, zemljoradnik, Hrvat, član SKOJ-a 1942, KPJ od 1944. Stupio 1942. u Leteću mosorsku četu i I udarni mosorski bataljon sa kojim je u studenom 1942. ušao u sastav 3. damatinske brigade. Ponovno došao u Mosorski PO 13. lipnja 1944. iz kojeg je listopada 1944. prekomandiran u 4. dalmatinsku (splitsku) brigadu.",
+        "additional_info": "zamjenik komandira 1. čete 2. bataljona Mosorsko? PO. Rođen 18. 3. 1920, Gata, Omiš, zemljoradnik, Hrvat, član SKOJ-a 1942, KPJ od 1944. Stupio 1942. u Leteću mosorsku četu i I udarni mosorski bataljon sa kojim je u studenom 1942. ušao u sastav 3. dalmatinske brigade. Ponovno došao u Mosorski PO 13. lipnja 1944. iz kojeg je listopada 1944. prekomandiran u 4. dalmatinsku (splitsku) brigadu.",
         "pdf_file": "mosorski-odred.pdf",
         "pdf_page": 93,
         "pdf_x": 276.5,
@@ -203757,7 +203759,7 @@
     "last_name": "Lazarev",
     "middle_name": "Mirka",
     "first_name": "Nikola",
-    "additional_info": "1912, Sebevranje, Vranje, Srbija, Srbin, zemljoradnik, u NOB od novembra 1944, u bigadi od novembra 1944, II bataljon, desetar",
+    "additional_info": "1912, Sebevranje, Vranje, Srbija, Srbin, zemljoradnik, u NOB od novembra 1944, u brigadi od novembra 1944, II bataljon, desetar",
     "fathers_name": "Mirko",
     "full_name": "Lazarev Mirka Nikola",
     "birth_year": "1912",
@@ -203766,12 +203768,12 @@
     "pdf_x": 48.0,
     "pdf_y_end": 479.2,
     "pdf_file": "prva-proleterska-2.pdf",
+    "pdf_x_end": 355.3,
     "birth_place": "Sebevranje, Vranje, Srbija",
     "ethnicity": "Srbin",
     "occupation": "zemljoradnik",
     "rank": "desetar",
-    "unit_detail": "2. bataljon",
-    "pdf_x_end": 355.3
+    "unit_detail": "2. bataljon"
   },
   {
     "soldier_id": "0001005874",
@@ -215861,7 +215863,7 @@
       {
         "soldier_id": "0010202560",
         "name": "Ljubičić Vitora Radoje",
-        "additional_info": "rođ. 1920, Bioska, Titovo Uzice, radnik, Srbin, u NOB od jula 1941, nosilac »Partizanske Spomenice 1941«, NARODNI HEROJ, u brigadi od septembra do novembra 1Q42.. član KPJ 1939. z-amenik noiitkomesara divizije.",
+        "additional_info": "rođ. 1920, Bioska, Titovo Uzice, radnik, Srbin, u NOB od jula 1941, nosilac »Partizanske Spomenice 1941«, NARODNI HEROJ, u brigadi od septembra do novembra 1Q42.. član KPJ 1939. z-zamenik noiitkomesara divizije.",
         "pdf_file": "3-krajiska-spisak-boraca.pdf",
         "pdf_page": 223,
         "pdf_x": 51.8,
@@ -219557,7 +219559,7 @@
     "last_name": "Malara",
     "middle_name": "Paolo",
     "first_name": "Francesco",
-    "additional_info": "1912, Reggio Calabria, Italija, Italijuan, stolar, u NOB od oktobra 1944, u brigadi od oktobra 1944, bataljon Garibaldi, borac",
+    "additional_info": "1912, Reggio Calabria, Italija, Italijan, stolar, u NOB od oktobra 1944, u brigadi od oktobra 1944, bataljon Garibaldi, borac",
     "fathers_name": "Paolo",
     "full_name": "Malara Paolo Francesco",
     "birth_year": "1912",
@@ -219566,10 +219568,7 @@
     "pdf_x": 46.8,
     "pdf_y_end": 424.7,
     "pdf_file": "prva-proleterska-2.pdf",
-    "birth_place": "Reggio Calabria, Italija, Italijuan",
-    "occupation": "stolar",
-    "rank": "borac",
-    "unit_detail": "bataljon Garibaldi",
+    "birth_place": "Reggio Calabria, Italija, Italijan",
     "pdf_x_end": 353.9,
     "other_sources": [
       {
@@ -219583,7 +219582,11 @@
         "pdf_y_end": 195.8,
         "pdf_x_end": 181.2
       }
-    ]
+    ],
+    "ethnicity": "Italijan",
+    "occupation": "stolar",
+    "rank": "borac",
+    "unit_detail": "bataljon Garibaldi"
   },
   {
     "soldier_id": "0001006325",
@@ -221933,7 +221936,7 @@
     "last_name": "Mandić",
     "middle_name": "K",
     "first_name": "Paško",
-    "additional_info": "1924, Goriš, Šibenik, Hrvatska, Hrvat, zemljoradnik, u NOB od oktora 1942, u brigadi od oktobra 1942, prištapske jedinice, borac",
+    "additional_info": "1924, Goriš, Šibenik, Hrvatska, Hrvat, zemljoradnik, u NOB od oktobra 1942, u brigadi od oktobra 1942, prištapske jedinice, borac",
     "fathers_name": "K",
     "full_name": "Mandić K Paško",
     "birth_year": "1924",
@@ -221942,11 +221945,6 @@
     "pdf_x": 47.0,
     "pdf_y_end": 159.3,
     "pdf_file": "prva-proleterska-2.pdf",
-    "birth_place": "Goriš, Šibenik",
-    "ethnicity": "Hrvat",
-    "occupation": "zemljoradnik",
-    "rank": "borac",
-    "unit_detail": "prištapske jedinice",
     "pdf_x_end": 354.0,
     "other_sources": [
       {
@@ -221960,7 +221958,12 @@
         "pdf_x_end": 366.5,
         "pdf_y_end": 555.7
       }
-    ]
+    ],
+    "birth_place": "Goriš, Šibenik",
+    "ethnicity": "Hrvat",
+    "occupation": "zemljoradnik",
+    "rank": "borac",
+    "unit_detail": "prištapske jedinice"
   },
   {
     "soldier_id": "0001006399",
@@ -223268,7 +223271,7 @@
     "last_name": "Marchetta",
     "middle_name": "Francesco",
     "first_name": "Sante",
-    "additional_info": "1917, S. Lucia del Mela, Messina, Italija, Italijan, zemljoradnik, u NOB od oktora 1944, u brigadi od oktobra 1944, bataljon Garibaldi, borac",
+    "additional_info": "1917, S. Lucia del Mela, Messina, Italija, Italijan, zemljoradnik, u NOB od oktobra 1944, u brigadi od oktobra 1944, bataljon Garibaldi, borac",
     "fathers_name": "Francesco",
     "full_name": "Marchetta Francesco Sante",
     "birth_year": "1917",
@@ -223277,11 +223280,6 @@
     "pdf_x": 63.0,
     "pdf_y_end": 298.5,
     "pdf_file": "prva-proleterska-2.pdf",
-    "birth_place": "S. Lucia del Mela, Messina, Italija",
-    "ethnicity": "Italijan",
-    "occupation": "zemljoradnik",
-    "rank": "borac",
-    "unit_detail": "bataljon Garibaldi",
     "pdf_x_end": 370.6,
     "other_sources": [
       {
@@ -223295,7 +223293,12 @@
         "pdf_y_end": 380.1,
         "pdf_x_end": 173.0
       }
-    ]
+    ],
+    "birth_place": "S. Lucia del Mela, Messina, Italija",
+    "ethnicity": "Italijan",
+    "occupation": "zemljoradnik",
+    "rank": "borac",
+    "unit_detail": "bataljon Garibaldi"
   },
   {
     "soldier_id": "0001006443",
@@ -236531,7 +236534,7 @@
     "last_name": "Martinović",
     "middle_name": "Milisava",
     "first_name": "Milena",
-    "additional_info": "1920, Titovo Užice, Srbija, Srpkinja, radnica, član SKOJ-a od 1941, član KPJ od 1943, u NOB od septembra 1941, u brigadi od marta 1942, IV batalon, bolničarka",
+    "additional_info": "1920, Titovo Užice, Srbija, Srpkinja, radnica, član SKOJ-a od 1941, član KPJ od 1943, u NOB od septembra 1941, u brigadi od marta 1942, IV bataljon, bolničarka",
     "fathers_name": "Milisav",
     "full_name": "Martinović Milisava Milena",
     "birth_year": "1920",
@@ -236540,12 +236543,13 @@
     "pdf_x": 59.9,
     "pdf_y_end": 130.2,
     "pdf_file": "prva-proleterska-2.pdf",
+    "pdf_x_end": 367.0,
+    "party": "SKOJ 1941, KPJ 1943",
     "birth_place": "Titovo Užice, Srbija",
     "ethnicity": "Srpkinja",
     "occupation": "radnica",
     "rank": "bolničarka",
-    "pdf_x_end": 367.0,
-    "party": "SKOJ 1941, KPJ 1943",
+    "unit_detail": "4. bataljon",
     "other_sources": [
       {
         "soldier_id": "9025032635",
@@ -236660,7 +236664,7 @@
     "last_name": "Martinović",
     "middle_name": "Stevana",
     "first_name": "Radisav",
-    "additional_info": "1895, Babine, Prijepolje, Srbija, Srbin, zemoljoradnik, član KPJ od 1942, u NOB od 1941, u brigadi od avgusta 1944, I bataljon, borac",
+    "additional_info": "1895, Babine, Prijepolje, Srbija, Srbin, zemljoradnik, član KPJ od 1942, u NOB od 1941, u brigadi od avgusta 1944, I bataljon, borac",
     "fathers_name": "Stevan",
     "full_name": "Martinović Stevana Radisav",
     "birth_year": "1895",
@@ -236669,11 +236673,6 @@
     "pdf_x": 60.1,
     "pdf_y_end": 271.4,
     "pdf_file": "prva-proleterska-2.pdf",
-    "birth_place": "Babine, Prijepolje, Srbija",
-    "ethnicity": "Srbin",
-    "occupation": "zemljoradnik",
-    "rank": "borac",
-    "unit_detail": "1. bataljon",
     "pdf_x_end": 367.3,
     "other_sources": [
       {
@@ -236688,7 +236687,12 @@
         "pdf_x_end": 540.7
       }
     ],
-    "party": "KPJ 1942"
+    "party": "KPJ 1942",
+    "birth_place": "Babine, Prijepolje, Srbija",
+    "ethnicity": "Srbin",
+    "occupation": "zemljoradnik",
+    "rank": "borac",
+    "unit_detail": "1. bataljon"
   },
   {
     "soldier_id": "0001006814",
@@ -240103,7 +240107,7 @@
     "last_name": "Matić",
     "middle_name": "Milijana",
     "first_name": "Života",
-    "additional_info": "1922, Vranić, Brajevo, Beograd, Srbija, Srbin, radnik, član KPJ od 1941, u NOB od avgusta 1941, u brigadi od decembra 1941, VI bataljon, prištapske jedinice, vodnik",
+    "additional_info": "1922, Vranić, Barajevo, Beograd, Srbija, Srbin, radnik, član KPJ od 1941, u NOB od avgusta 1941, u brigadi od decembra 1941, VI bataljon, prištapske jedinice, vodnik",
     "fathers_name": "Milijan",
     "full_name": "Matić Milijana Života",
     "birth_year": "1922",
@@ -240112,11 +240116,7 @@
     "pdf_x": 49.3,
     "pdf_y_end": 356.1,
     "pdf_file": "prva-proleterska-2.pdf",
-    "birth_place": "Vranić, Brajevo, Beograd",
-    "ethnicity": "Srbin",
-    "occupation": "radnik",
-    "rank": "vodnik",
-    "unit_detail": "6. bataljon, prištapske jedinice",
+    "birth_place": "Vranić, Barajevo, Beograd",
     "pdf_x_end": 356.9,
     "other_sources": [
       {
@@ -240171,7 +240171,11 @@
         "unit_file": "centralna-bolnica-soldiers.json"
       }
     ],
-    "party": "KPJ 1941"
+    "party": "KPJ 1941",
+    "ethnicity": "Srbin",
+    "occupation": "radnik",
+    "rank": "vodnik",
+    "unit_detail": "6. bataljon, prištapske jedinice"
   },
   {
     "soldier_id": "0001006913",
@@ -241799,7 +241803,7 @@
     "last_name": "Mecarelli",
     "middle_name": "Carlo",
     "first_name": "Pietro",
-    "additional_info": "1921, Melezzolo, Terni, Itaalija, Italijan, zemljoradnik, u NOB od septembra 1943, u brigadi od avgusta 1944, bataljon Garibaldi, vodnik",
+    "additional_info": "1921, Melezzolo, Terni, Italija, Italijan, zemljoradnik, u NOB od septembra 1943, u brigadi od avgusta 1944, bataljon Garibaldi, vodnik",
     "fathers_name": "Carlo",
     "full_name": "Mecarelli Carlo Pietro",
     "birth_year": "1921",
@@ -241809,7 +241813,7 @@
     "pdf_y_end": 549.1,
     "pdf_file": "prva-proleterska-2.pdf",
     "pdf_x_end": 369.9,
-    "birth_place": "Melezzolo, Terni, Itaalija",
+    "birth_place": "Melezzolo, Terni, Italija",
     "ethnicity": "Italijan",
     "occupation": "zemljoradnik",
     "rank": "vodnik",
@@ -261895,7 +261899,7 @@
     "last_name": "Milosavljević",
     "middle_name": "",
     "first_name": "Vasilije Vasa",
-    "additional_info": "Guberevac, Sopot, Srbin, zemljoradnik, u NOB od oktobra 1944, u briadi od oktobra 1944, I bataljon, II bataljon, borac",
+    "additional_info": "Guberevac, Sopot, Srbin, zemljoradnik, u NOB od oktobra 1944, u brigadi od oktobra 1944, I bataljon, II bataljon, borac",
     "fathers_name": "",
     "full_name": "Milosavljević Vasilije Vasa",
     "pdf_page": 270,
@@ -261904,12 +261908,12 @@
     "pdf_y_end": 313.4,
     "pdf_file": "prva-proleterska-2.pdf",
     "birth_year": "",
+    "pdf_x_end": 370.5,
     "birth_place": "Guberevac, Sopot",
     "ethnicity": "Srbin",
     "occupation": "zemljoradnik",
     "rank": "borac",
-    "unit_detail": "1. bataljon",
-    "pdf_x_end": 370.5
+    "unit_detail": "1. bataljon"
   },
   {
     "soldier_id": "0001007575",
@@ -267734,7 +267738,7 @@
     "last_name": "Miljković",
     "middle_name": "",
     "first_name": "Đorđe",
-    "additional_info": "Beograd, Srbija, Srbin, u NOB od oktobra 1944, u brigadi od oktobra 1944, borac, poginuo 19. 04. 1945, Pleternica, Šlavonska Požega",
+    "additional_info": "Beograd, Srbija, Srbin, u NOB od oktobra 1944, u brigadi od oktobra 1944, borac, poginuo 19. 04. 1945, Pleternica, Slavonska Požega",
     "fathers_name": "",
     "full_name": "Miljković Đorđe",
     "pdf_page": 283,
@@ -267742,13 +267746,13 @@
     "pdf_x": 42.4,
     "pdf_y_end": 325.6,
     "pdf_file": "prva-proleterska-2.pdf",
+    "death_place": "Pleternica, Slavonska Požega",
+    "pdf_x_end": 349.4,
     "birth_place": "Beograd, Srbija",
     "ethnicity": "Srbin",
     "death_type": "poginuo",
     "death_date": "19.04.1945",
-    "death_place": "Pleternica, Šlavonska Požega",
-    "rank": "borac",
-    "pdf_x_end": 349.4
+    "rank": "borac"
   },
   {
     "soldier_id": "0001007749",
@@ -273395,7 +273399,7 @@
     "last_name": "Mitić",
     "middle_name": "Obrada",
     "first_name": "Milorad",
-    "additional_info": "1920, Beljina, Brajevo, Srbija, Srbin, zemljoradnik, u NOB od oktobra 1944, u brigadi od oktobra 1944, VI batlajon, borac, poginuo 25. 01. 1945, kod Šida",
+    "additional_info": "1920, Beljina, Barajevo, Srbija, Srbin, zemljoradnik, u NOB od oktobra 1944, u brigadi od oktobra 1944, VI batlajon, borac, poginuo 25. 01. 1945, kod Šida",
     "fathers_name": "Obrad",
     "full_name": "Mitić Obrada Milorad",
     "birth_year": "1920",
@@ -273404,13 +273408,7 @@
     "pdf_x": 44.1,
     "pdf_y_end": 475.6,
     "pdf_file": "prva-proleterska-2.pdf",
-    "birth_place": "Beljina, Brajevo, Srbija",
-    "ethnicity": "Srbin",
-    "occupation": "zemljoradnik",
-    "death_type": "poginuo",
-    "death_date": "25.01.1945",
-    "death_place": "Šid",
-    "rank": "borac",
+    "birth_place": "Beljina, Barajevo, Srbija",
     "pdf_x_end": 351.4,
     "other_sources": [
       {
@@ -273446,6 +273444,12 @@
         "unit_file": "13-proleterska-soldiers.json"
       }
     ],
+    "ethnicity": "Srbin",
+    "occupation": "zemljoradnik",
+    "death_type": "poginuo",
+    "death_date": "25.01.1945",
+    "death_place": "Šid",
+    "rank": "borac",
     "variants": {
       "born": [
         "1921"
@@ -276792,7 +276796,7 @@
     "last_name": "Mitrović",
     "middle_name": "Jovana",
     "first_name": "Relja",
-    "additional_info": "1921, Vrelo, Ub, Srbija, Srbin, zemljoradnik, u NOB od oktobra 1944, u briadi od oktobra 1944, I bataljon, borac",
+    "additional_info": "1921, Vrelo, Ub, Srbija, Srbin, zemljoradnik, u NOB od oktobra 1944, u brigadi od oktobra 1944, I bataljon, borac",
     "fathers_name": "Jovan",
     "full_name": "Mitrović Jovana Relja",
     "birth_year": "1921",
@@ -276801,11 +276805,6 @@
     "pdf_x": 47.9,
     "pdf_y_end": 194.4,
     "pdf_file": "prva-proleterska-2.pdf",
-    "birth_place": "Vrelo, Ub, Srbija",
-    "ethnicity": "Srbin",
-    "occupation": "zemljoradnik",
-    "rank": "borac",
-    "unit_detail": "1. bataljon",
     "pdf_x_end": 354.9,
     "other_sources": [
       {
@@ -276829,7 +276828,12 @@
       }
     ],
     "death_type": "umro",
-    "death_date": "1946"
+    "death_date": "1946",
+    "birth_place": "Vrelo, Ub, Srbija",
+    "ethnicity": "Srbin",
+    "occupation": "zemljoradnik",
+    "rank": "borac",
+    "unit_detail": "1. bataljon"
   },
   {
     "soldier_id": "0001008011",
@@ -295711,7 +295715,7 @@
       "death": [
         {
           "date": "30.05.1943",
-          "place": "Mala Crna Gora, Zabljak"
+          "place": "u selu Mala Crna Gora, kod Zabljaka"
         }
       ]
     }
@@ -299856,7 +299860,7 @@
     "last_name": "Orlić",
     "middle_name": "Ivana",
     "first_name": "Jerko",
-    "additional_info": "1912, Vinište, Trogir, Hrvarska, Hrvat, radnik, u NOB od juna 1942, u brigadi od avgusta 1942, prištapske jedinice, vodnik",
+    "additional_info": "1912, Vinište, Trogir, Hrvatska, Hrvat, radnik, u NOB od juna 1942, u brigadi od avgusta 1942, prištapske jedinice, vodnik",
     "fathers_name": "Ivan",
     "full_name": "Orlić Ivana Jerko",
     "birth_year": "1912",
@@ -299865,12 +299869,12 @@
     "pdf_x": 65.2,
     "pdf_y_end": 505.4,
     "pdf_file": "prva-proleterska-2.pdf",
-    "birth_place": "Vinište, Trogir, Hrvarska",
+    "birth_place": "Vinište, Trogir, Hrvatska",
+    "pdf_x_end": 372.4,
     "ethnicity": "Hrvat",
     "occupation": "radnik",
     "rank": "vodnik",
-    "unit_detail": "prištapske jedinice",
-    "pdf_x_end": 372.4
+    "unit_detail": "prištapske jedinice"
   },
   {
     "soldier_id": "0001008690",
@@ -308461,7 +308465,7 @@
     "last_name": "Pavičević",
     "middle_name": "Petra",
     "first_name": "Marko",
-    "additional_info": "1883, Rsojevići, Danilovgrad, Crna Gora, Ctnogorac, zemljoradnik, član KPJ od 1920, u NOB od jula 1941, u brigadi od decembra 1941, II bataljon, borac",
+    "additional_info": "1883, Rsojevići, Danilovgrad, Crna Gora, Crnogorac, zemljoradnik, član KPJ od 1920, u NOB od jula 1941, u brigadi od decembra 1941, II bataljon, borac",
     "fathers_name": "Petar",
     "full_name": "Pavičević Petra Marko",
     "birth_year": "1883",
@@ -308470,10 +308474,6 @@
     "pdf_x": 58.4,
     "pdf_y_end": 114.4,
     "pdf_file": "prva-proleterska-3.pdf",
-    "birth_place": "Rsojevići, Danilovgrad, Crna Gora",
-    "occupation": "zemljoradnik",
-    "rank": "borac",
-    "unit_detail": "2. bataljon",
     "pdf_x_end": 366.2,
     "other_sources": [
       {
@@ -308503,7 +308503,11 @@
     "ethnicity": "Crnogorac",
     "death_type": "umro",
     "party": "KPJ 1920",
-    "death_after_war": true
+    "death_after_war": true,
+    "birth_place": "Rsojevići, Danilovgrad, Crna Gora",
+    "occupation": "zemljoradnik",
+    "rank": "borac",
+    "unit_detail": "2. bataljon"
   },
   {
     "soldier_id": "0001008971",
@@ -322782,7 +322786,7 @@
     "last_name": "Petrović",
     "middle_name": "Joka",
     "first_name": "Đuro",
-    "additional_info": "1914, Građani, Cetinje, Crna Gora, Crnogorac, zemoljoradnik, član KPJ od 1934, u NOB od jula 1941, u brigadi od decembra 1941, I bataljon, borac, narodni heroj, poginuo 00. 08. 1942, na Kupresu",
+    "additional_info": "1914, Građani, Cetinje, Crna Gora, Crnogorac, zemljoradnik, član KPJ od 1934, u NOB od jula 1941, u brigadi od decembra 1941, I bataljon, borac, narodni heroj, poginuo 00. 08. 1942, na Kupresu",
     "fathers_name": "Joko",
     "full_name": "Petrović Joka Đuro",
     "birth_year": "1914",
@@ -322791,14 +322795,6 @@
     "pdf_x": 63.0,
     "pdf_y_end": 397.3,
     "pdf_file": "prva-proleterska-3.pdf",
-    "birth_place": "Građani, Cetinje, Crna Gora",
-    "ethnicity": "Crnogorac",
-    "occupation": "zemljoradnik",
-    "death_type": "poginuo",
-    "death_date": "08.1942",
-    "death_place": "Kupres",
-    "rank": "borac",
-    "unit_detail": "1. bataljon",
     "pdf_x_end": 369.9,
     "other_sources": [
       {
@@ -322899,6 +322895,14 @@
       }
     ],
     "party": "KPJ 1934",
+    "birth_place": "Građani, Cetinje, Crna Gora",
+    "ethnicity": "Crnogorac",
+    "occupation": "zemljoradnik",
+    "death_type": "poginuo",
+    "death_date": "08.1942",
+    "death_place": "Kupres",
+    "rank": "borac",
+    "unit_detail": "1. bataljon",
     "birth_date": "08.1914"
   },
   {
@@ -327884,7 +327888,7 @@
     "last_name": "Petrulica",
     "middle_name": "",
     "first_name": "Špiro",
-    "additional_info": "1912, Šibenik, Hrvatska, Srbin, radnik, u NOB od septembra 1943, u brigadi od oktobra 1943, borac, poginuo 19. 04. 1945, Pleternica, Šlavonska Požega",
+    "additional_info": "1912, Šibenik, Hrvatska, Srbin, radnik, u NOB od septembra 1943, u brigadi od oktobra 1943, borac, poginuo 19. 04. 1945, Pleternica, Slavonska Požega",
     "fathers_name": "",
     "full_name": "Petrulica Špiro",
     "birth_year": "1912",
@@ -327893,14 +327897,14 @@
     "pdf_x": 65.0,
     "pdf_y_end": 356.1,
     "pdf_file": "prva-proleterska-3.pdf",
+    "death_place": "Pleternica, Slavonska Požega",
+    "pdf_x_end": 372.7,
     "birth_place": "Šibenik",
     "ethnicity": "Srbin",
     "occupation": "radnik",
     "death_type": "poginuo",
     "death_date": "19.04.1945",
-    "death_place": "Pleternica, Šlavonska Požega",
-    "rank": "borac",
-    "pdf_x_end": 372.7
+    "rank": "borac"
   },
   {
     "soldier_id": "0001009536",
@@ -329223,7 +329227,7 @@
     "last_name": "Pilipović",
     "middle_name": "Rade",
     "first_name": "Tomo",
-    "additional_info": "zvani Tomaš; 1923, Vrtoče, Bosanski Petrpvac, BiH, Srbin, zemljoradnik, u NOB od 1942, u brigadi od septembra 1942, II bataljon, borac, poginuo 00. 06. 1943, na Sutjesci",
+    "additional_info": "zvani Tomaš; 1923, Vrtoče, Bosanski Petrovac, BiH, Srbin, zemljoradnik, u NOB od 1942, u brigadi od septembra 1942, II bataljon, borac, poginuo 00. 06. 1943, na Sutjesci",
     "fathers_name": "Rade",
     "full_name": "Pilipović Rade Tomo",
     "birth_year": "1923",
@@ -329260,7 +329264,7 @@
         "unit_file": "3-krajiska-proleterska-soldiers.json"
       }
     ],
-    "birth_place": "Vrtoče, Bosanski Petrpvac, BiH",
+    "birth_place": "Vrtoče, Bosanski Petrovac, BiH",
     "ethnicity": "Srbin",
     "occupation": "zemljoradnik",
     "death_type": "poginuo",
@@ -338953,7 +338957,7 @@
     "last_name": "Popović",
     "middle_name": "Mihajla",
     "first_name": "Živojin",
-    "additional_info": "1917, Azanja, Smedereska Palanka, Srbija, Srbin, zemljoradnik, u NOB od februara 1945, u brigadi od februara 1945, III bataljon, borac",
+    "additional_info": "1917, Azanja, Smederevska Palanka, Srbija, Srbin, zemljoradnik, u NOB od februara 1945, u brigadi od februara 1945, III bataljon, borac",
     "fathers_name": "Mihajlo",
     "full_name": "Popović Mihajla Živojin",
     "birth_year": "1917",
@@ -338962,12 +338966,12 @@
     "pdf_x": 49.6,
     "pdf_y_end": 131.7,
     "pdf_file": "prva-proleterska-3.pdf",
-    "birth_place": "Azanja, Smedereska Palanka, Srbija",
+    "birth_place": "Azanja, Smederevska Palanka, Srbija",
+    "pdf_x_end": 357.2,
     "ethnicity": "Srbin",
     "occupation": "zemljoradnik",
     "rank": "borac",
-    "unit_detail": "3. bataljon",
-    "pdf_x_end": 357.2
+    "unit_detail": "3. bataljon"
   },
   {
     "soldier_id": "0001009836",
@@ -350437,7 +350441,7 @@
     "last_name": "Radomirović",
     "middle_name": "Velimira",
     "first_name": "Radovan",
-    "additional_info": "zvani Šule; 1918, Džurovo, Prijepolje, Crna Gora, Crnogorac, zemljoradnik, član SKOJ-a od 1941, u NOB od jula 1941, u brigadi od decemra 1941, II bataljon, borac, poginuo 23. 12. 1941, u s. Mioče, Rudo",
+    "additional_info": "zvani Šule; 1918, Džurovo, Prijepolje, Crna Gora, Crnogorac, zemljoradnik, član SKOJ-a od 1941, u NOB od jula 1941, u brigadi od decembra 1941, II bataljon, borac, poginuo 23. 12. 1941, u s. Mioče, Rudo",
     "fathers_name": "Velimir",
     "full_name": "Radomirović Velimira Radovan",
     "birth_year": "1918",
@@ -350446,6 +350450,8 @@
     "pdf_x": 65.7,
     "pdf_y_end": 523.6,
     "pdf_file": "prva-proleterska-3.pdf",
+    "pdf_x_end": 373.2,
+    "party": "SKOJ 1941",
     "birth_place": "Džurovo, Prijepolje, Crna Gora",
     "ethnicity": "Crnogorac",
     "occupation": "zemljoradnik",
@@ -350454,8 +350460,6 @@
     "death_place": "Mioče, Rudo",
     "rank": "borac",
     "unit_detail": "2. bataljon",
-    "pdf_x_end": 373.2,
-    "party": "SKOJ 1941",
     "other_sources": [
       {
         "soldier_id": "9187190011",
@@ -355043,7 +355047,7 @@
     "last_name": "Radulović",
     "middle_name": "Joše",
     "first_name": "Ivo",
-    "additional_info": "1922, Cetinje, Crna Gora, Crnograc, radnik, član KPJ od 1940, u NOB od jula 1941, u brigadi od decembra 1941, II bataljon, politički komesar bataljona",
+    "additional_info": "1922, Cetinje, Crna Gora, Crnogorac, radnik, član KPJ od 1940, u NOB od jula 1941, u brigadi od decembra 1941, II bataljon, politički komesar bataljona",
     "fathers_name": "Jošo",
     "full_name": "Radulović Joše Ivo",
     "birth_year": "1922",
@@ -355052,10 +355056,6 @@
     "pdf_x": 60.5,
     "pdf_y_end": 408.4,
     "pdf_file": "prva-proleterska-3.pdf",
-    "birth_place": "Cetinje, Crna Gora",
-    "occupation": "radnik",
-    "rank": "politički komesar bataljona",
-    "unit_detail": "2. bataljon",
     "pdf_x_end": 367.9,
     "other_sources": [
       {
@@ -355071,7 +355071,12 @@
         "pdf_x_left": 254.7
       }
     ],
-    "party": "KPJ 1940"
+    "party": "KPJ 1940",
+    "birth_place": "Cetinje, Crna Gora",
+    "ethnicity": "Crnogorac",
+    "occupation": "radnik",
+    "rank": "politički komesar bataljona",
+    "unit_detail": "2. bataljon"
   },
   {
     "soldier_id": "0001010278",
@@ -356257,7 +356262,7 @@
     "last_name": "Rafailović",
     "middle_name": "",
     "first_name": "Dobrivoje",
-    "additional_info": "Rajković, Mionica, Srbija, Srbin, zemljoradnik, u NOB od septembra 1944, u brigadi od septemba 1944, III bataljon, borac",
+    "additional_info": "Rajković, Mionica, Srbija, Srbin, zemljoradnik, u NOB od septembra 1944, u brigadi od septembra 1944, III bataljon, borac",
     "fathers_name": "",
     "full_name": "Rafailović Dobrivoje",
     "pdf_page": 118,
@@ -360204,7 +360209,7 @@
     "last_name": "Rakić",
     "middle_name": "Jovana",
     "first_name": "Živojin",
-    "additional_info": "1927, Štubik, Negotin, Srbija, Srbin, zemoljoradnik, u NOB od novembra 1944, u brigadi od novembra 1944, III bataljon, borac",
+    "additional_info": "1927, Štubik, Negotin, Srbija, Srbin, zemljoradnik, u NOB od novembra 1944, u brigadi od novembra 1944, III bataljon, borac",
     "fathers_name": "Jovan",
     "full_name": "Rakić Jovana Živojin",
     "birth_year": "1927",
@@ -360213,12 +360218,12 @@
     "pdf_x": 64.6,
     "pdf_y_end": 475.8,
     "pdf_file": "prva-proleterska-3.pdf",
+    "pdf_x_end": 371.6,
     "birth_place": "Štubik, Negotin, Srbija",
     "ethnicity": "Srbin",
     "occupation": "zemljoradnik",
     "rank": "borac",
-    "unit_detail": "3. bataljon",
-    "pdf_x_end": 371.6
+    "unit_detail": "3. bataljon"
   },
   {
     "soldier_id": "0001010407",
@@ -361202,7 +361207,7 @@
     "last_name": "Ramiti",
     "middle_name": "",
     "first_name": "Umberto",
-    "additional_info": "Pescara, Italja, Italijan, u NOB-od 1943, u brigadi od 1943, prištapske jedinice, borac, poginuo 07. 03. 1944, kod Devetina, Laktaši",
+    "additional_info": "Pescara, Italija, Italijan, u NOB-od 1943, u brigadi od 1943, prištapske jedinice, borac, poginuo 07. 03. 1944, kod Devetina, Laktaši",
     "fathers_name": "",
     "full_name": "Ramiti Umberto",
     "pdf_page": 129,
@@ -361210,14 +361215,14 @@
     "pdf_x": 46.4,
     "pdf_y_end": 131.2,
     "pdf_file": "prva-proleterska-3.pdf",
-    "birth_place": "Pescara, Italja",
+    "birth_place": "Pescara, Italija",
+    "pdf_x_end": 353.7,
     "ethnicity": "Italijan",
     "death_type": "poginuo",
     "death_date": "07.03.1944",
     "death_place": "Devetina, Laktaši",
     "rank": "borac",
-    "unit_detail": "prištapske jedinice",
-    "pdf_x_end": 353.7
+    "unit_detail": "prištapske jedinice"
   },
   {
     "soldier_id": "0001010436",
@@ -361802,7 +361807,7 @@
     "last_name": "Ranisavljević",
     "middle_name": "Milovana",
     "first_name": "Branislav",
-    "additional_info": "1923, Babina Luka, Valjevo, Srbija, Srbin, zemljoradnik, u NOB od oktoba 1944, u brigadi od oktobra 1944, VI bataljon, borac, poginuo 00. 12. 1944, kod Sida",
+    "additional_info": "1923, Babina Luka, Valjevo, Srbija, Srbin, zemljoradnik, u NOB od oktobra 1944, u brigadi od oktobra 1944, VI bataljon, borac, poginuo 00. 12. 1944, kod Sida",
     "fathers_name": "Milovan",
     "full_name": "Ranisavljević Milovana Branislav",
     "birth_year": "1923",
@@ -361811,6 +361816,7 @@
     "pdf_x": 59.9,
     "pdf_y_end": 438.6,
     "pdf_file": "prva-proleterska-3.pdf",
+    "pdf_x_end": 367.4,
     "birth_place": "Babina Luka, Valjevo, Srbija",
     "ethnicity": "Srbin",
     "occupation": "zemljoradnik",
@@ -361819,7 +361825,6 @@
     "death_place": "Sid",
     "rank": "borac",
     "unit_detail": "6. bataljon",
-    "pdf_x_end": 367.4,
     "other_sources": [
       {
         "soldier_id": "9014000979",
@@ -366294,7 +366299,7 @@
     "last_name": "Ristić",
     "middle_name": "Milana",
     "first_name": "Dragoslav",
-    "additional_info": "Srbija, Srgbin, zemljoradnik, u NOB od oktobra 1944, u brigadi od oktobra 1944, V bataljon, borac, poginuo 04. 02. 1944, Sremska Mitrovica",
+    "additional_info": "Srbija, Srbin, zemljoradnik, u NOB od oktobra 1944, u brigadi od oktobra 1944, V bataljon, borac, poginuo 04. 02. 1944, Sremska Mitrovica",
     "fathers_name": "Milan",
     "full_name": "Ristić Milana Dragoslav",
     "pdf_page": 140,
@@ -366302,14 +366307,15 @@
     "pdf_x": 64.3,
     "pdf_y_end": 439.1,
     "pdf_file": "prva-proleterska-3.pdf",
+    "pdf_x_end": 371.3,
     "birth_place": "Srbija",
+    "ethnicity": "Srbin",
     "occupation": "zemljoradnik",
     "death_type": "poginuo",
     "death_date": "04.02.1944",
     "death_place": "Sremska Mitrovica",
     "rank": "borac",
-    "unit_detail": "5. bataljon",
-    "pdf_x_end": 371.3
+    "unit_detail": "5. bataljon"
   },
   {
     "soldier_id": "0001010590",
@@ -373510,7 +373516,7 @@
     "last_name": "Salucci",
     "middle_name": "Amato",
     "first_name": "Agostino",
-    "additional_info": "1912, Collenongo, L Aquaila, Italija, Italijan, zemljoradnik, u NOB od septembra 1943, u brigadir od septembra 1943, bataljon Garibaldi, borac, poginuo 04. 12. 1944, kod Šida",
+    "additional_info": "1912, Collenongo, L Aquaila, Italija, Italijan, zemljoradnik, u NOB od septembra 1943, u brigadi od septembra 1943, bataljon Garibaldi, borac, poginuo 04. 12. 1944, kod Šida",
     "fathers_name": "Amato",
     "full_name": "Salucci Amato Agostino",
     "birth_year": "1912",
@@ -377879,7 +377885,7 @@
     "last_name": "Sažberec",
     "middle_name": "Ivana",
     "first_name": "Bartulo",
-    "additional_info": "Sokolovac, Koprivnica, Hrvatska, Hrvat, u NOB od 1944, u brigadi od 1944, borac, poginuo 23. 06. 1944, na Čardaku, Travniik",
+    "additional_info": "Sokolovac, Koprivnica, Hrvatska, Hrvat, u NOB od 1944, u brigadi od 1944, borac, poginuo 23. 06. 1944, na Čardaku, Travnik",
     "fathers_name": "Ivan",
     "full_name": "Sažberec Ivana Bartulo",
     "pdf_page": 166,
@@ -377887,13 +377893,13 @@
     "pdf_x": 64.7,
     "pdf_y_end": 125.7,
     "pdf_file": "prva-proleterska-3.pdf",
+    "death_place": "na Čardaku, Travnik",
+    "pdf_x_end": 371.7,
     "birth_place": "Sokolovac, Koprivnica",
     "ethnicity": "Hrvat",
     "death_type": "poginuo",
     "death_date": "23.06.1944",
-    "death_place": "na Čardaku, Travniik",
-    "rank": "borac",
-    "pdf_x_end": 371.7
+    "rank": "borac"
   },
   {
     "soldier_id": "0001010935",
@@ -378055,7 +378061,7 @@
     "last_name": "Scarzella",
     "middle_name": "Giuseppe",
     "first_name": "Teresio",
-    "additional_info": "Refrancore, Asti, Italija, Italijan, u NOB od septembra 1943, u brigadi od septembrav 1943, bataljon Garibaldi, borac, nestao 17. 12. 1943, Baljci, Šujice, Duvno",
+    "additional_info": "Refrancore, Asti, Italija, Italijan, u NOB od septembra 1943, u brigadi od septembra 1943, bataljon Garibaldi, borac, nestao 17. 12. 1943, Baljci, Šujice, Duvno",
     "fathers_name": "Giuseppe",
     "full_name": "Scarzella Giuseppe Teresio",
     "pdf_page": 166,
@@ -378064,13 +378070,6 @@
     "pdf_y_end": 351.3,
     "pdf_file": "prva-proleterska-3.pdf",
     "birth_year": "",
-    "birth_place": "Refrancore, Asti, Italija",
-    "ethnicity": "Italijan",
-    "death_type": "nestao",
-    "death_date": "17.12.1943",
-    "death_place": "Baljci, Šujica, Duvno",
-    "rank": "borac",
-    "unit_detail": "bataljon Garibaldi",
     "pdf_x_end": 371.3,
     "other_sources": [
       {
@@ -378084,7 +378083,14 @@
         "pdf_y_end": 402.2,
         "pdf_x_end": 336.7
       }
-    ]
+    ],
+    "birth_place": "Refrancore, Asti, Italija",
+    "ethnicity": "Italijan",
+    "death_type": "nestao",
+    "death_date": "17.12.1943",
+    "death_place": "Baljci, Šujica, Duvno",
+    "rank": "borac",
+    "unit_detail": "bataljon Garibaldi"
   },
   {
     "soldier_id": "0001010941",
@@ -380324,7 +380330,7 @@
       {
         "soldier_id": "0046000946",
         "name": "Serdarević Bože Luka",
-        "additional_info": "politički delegat voda u 3. četi 1. bataljona, ođen 1915, Neorić, Split, zemljoradnik, Jugosloven, u NOB od 1942, član CPJ od septembra 1942, krajem rata ;amenik komandira čete.",
+        "additional_info": "politički delegat voda u 3. četi 1. bataljona, ođen 1915, Neorić, Split, zemljoradnik, Jugosloven, u NOB od 1942, član CPJ od septembra 1942, krajem rata ;zamenik komandira čete.",
         "pdf_file": "borci-sutjeske-3-dalmatinska.pdf",
         "pdf_page": 56,
         "pdf_x": 6.4,
@@ -384252,7 +384258,7 @@
     "last_name": "Simonović",
     "middle_name": "Radomira",
     "first_name": "Đorđe",
-    "additional_info": "1918, Galibabinac, Srvrljig, Srbija, Srbin, zemljoradnik, u NOB od novembra 1944, u brigadi od novembra 1944, V bataljon, borac, poginuo 22. 01. 1945, Tovarnik, Vukovar",
+    "additional_info": "1918, Galibabinac, Svrljig, Srbija, Srbin, zemljoradnik, u NOB od novembra 1944, u brigadi od novembra 1944, V bataljon, borac, poginuo 22. 01. 1945, Tovarnik, Vukovar",
     "fathers_name": "Radomir",
     "full_name": "Simonović Radomira Đorđe",
     "birth_year": "1918",
@@ -384261,14 +384267,7 @@
     "pdf_x": 60.2,
     "pdf_y_end": 217.2,
     "pdf_file": "prva-proleterska-3.pdf",
-    "birth_place": "Galibabinac, Srvrljig, Srbija",
-    "ethnicity": "Srbin",
-    "occupation": "zemljoradnik",
-    "death_type": "poginuo",
-    "death_date": "22.01.1945",
-    "death_place": "Tovarnik, Vukovar",
-    "rank": "borac",
-    "unit_detail": "5. bataljon",
+    "birth_place": "Galibabinac, Svrljig, Srbija",
     "pdf_x_end": 367.2,
     "other_sources": [
       {
@@ -384304,7 +384303,14 @@
         "rank": "borac",
         "unit_file": "druga-licka-soldiers.json"
       }
-    ]
+    ],
+    "ethnicity": "Srbin",
+    "occupation": "zemljoradnik",
+    "death_type": "poginuo",
+    "death_date": "22.01.1945",
+    "death_place": "Tovarnik, Vukovar",
+    "rank": "borac",
+    "unit_detail": "5. bataljon"
   },
   {
     "soldier_id": "0001011131",
@@ -390111,7 +390117,7 @@
     "last_name": "Squarise",
     "middle_name": "Luigi",
     "first_name": "Ottavio",
-    "additional_info": "1923, San Giorgio Dele, Pertiche, Italija, Italijan, stolar, u NOB od oktobrra 1944, u brigadi od oktobra 1944, II bataljon, borac",
+    "additional_info": "1923, San Giorgio Dele, Pertiche, Italija, Italijan, stolar, u NOB od oktobra 1944, u brigadi od oktobra 1944, II bataljon, borac",
     "fathers_name": "Luigi",
     "full_name": "Squarise Luigi Ottavio",
     "birth_year": "1923",
@@ -390120,12 +390126,12 @@
     "pdf_x": 51.8,
     "pdf_y_end": 476.8,
     "pdf_file": "prva-proleterska-3.pdf",
+    "pdf_x_end": 358.8,
     "birth_place": "San Giorgio Dele, Pertiche, Italija",
     "ethnicity": "Italijan",
     "occupation": "stolar",
     "rank": "borac",
-    "unit_detail": "2. bataljon",
-    "pdf_x_end": 358.8
+    "unit_detail": "2. bataljon"
   },
   {
     "soldier_id": "0001011299",
@@ -393278,7 +393284,7 @@
     "last_name": "Stanić",
     "middle_name": "Đurđa",
     "first_name": "Đuro",
-    "additional_info": "1923, Potkalinje, Bosanska Krupa, BiH, Srbin, zemljoradnik, član SKOJ-a od 1943, u NOB od avgusa 1942, u brigadi od septembra 1943, II bataljon, borac, poginuo 00. 04. 1945, Bosanska Krupa",
+    "additional_info": "1923, Potkalinje, Bosanska Krupa, BiH, Srbin, zemljoradnik, član SKOJ-a od 1943, u NOB od avgusta 1942, u brigadi od septembra 1943, II bataljon, borac, poginuo 00. 04. 1945, Bosanska Krupa",
     "fathers_name": "Đurađ",
     "full_name": "Stanić Đurđa Đuro",
     "birth_year": "1923",
@@ -393287,6 +393293,8 @@
     "pdf_x": 62.8,
     "pdf_y_end": 183.3,
     "pdf_file": "prva-proleterska-3.pdf",
+    "pdf_x_end": 370.0,
+    "party": "SKOJ 1943",
     "birth_place": "Potkalinje, Bosanska Krupa, BiH",
     "ethnicity": "Srbin",
     "occupation": "zemljoradnik",
@@ -393294,9 +393302,7 @@
     "death_date": "04.1945",
     "death_place": "Bosanska Krupa",
     "rank": "borac",
-    "unit_detail": "2. bataljon",
-    "pdf_x_end": 370.0,
-    "party": "SKOJ 1943"
+    "unit_detail": "2. bataljon"
   },
   {
     "soldier_id": "0001011399",
@@ -394247,7 +394253,7 @@
     "last_name": "Stanisavljević",
     "middle_name": "Radoja",
     "first_name": "Miloš",
-    "additional_info": "1930, Vrutci, Titovo Užice, Srbija, Srbin, zemljoradnik, u NOB od septembra 1944, u brigai od septembra 1944, IV bataljon, borac",
+    "additional_info": "1930, Vrutci, Titovo Užice, Srbija, Srbin, zemljoradnik, u NOB od septembra 1944, u brigadi od septembra 1944, IV bataljon, borac",
     "fathers_name": "Radoje",
     "full_name": "Stanisavljević Radoja Miloš",
     "birth_year": "1930",
@@ -394256,12 +394262,12 @@
     "pdf_x": 65.9,
     "pdf_y_end": 276.9,
     "pdf_file": "prva-proleterska-3.pdf",
+    "pdf_x_end": 372.9,
     "birth_place": "Vrutci, Titovo Užice, Srbija",
     "ethnicity": "Srbin",
     "occupation": "zemljoradnik",
     "rank": "borac",
-    "unit_detail": "4. bataljon",
-    "pdf_x_end": 372.9
+    "unit_detail": "4. bataljon"
   },
   {
     "soldier_id": "0001011429",
@@ -399697,7 +399703,7 @@
     "last_name": "Stanojlović",
     "middle_name": "Save",
     "first_name": "Branko",
-    "additional_info": "1922, Kragujevac, Srbija, Srbin, učenik, član SKOJ-a od 1944, u NOB od avgusta 1941, u brigadi od decembera 1941, III bataljon, oficir OZNE",
+    "additional_info": "1922, Kragujevac, Srbija, Srbin, učenik, član SKOJ-a od 1944, u NOB od avgusta 1941, u brigadi od decembra 1941, III bataljon, oficir OZNE",
     "fathers_name": "Savo",
     "full_name": "Stanojlović Save Branko",
     "birth_year": "1922",
@@ -399706,10 +399712,6 @@
     "pdf_x": 54.1,
     "pdf_y_end": 118.0,
     "pdf_file": "prva-proleterska-3.pdf",
-    "birth_place": "Kragujevac, Srbija",
-    "ethnicity": "Srbin",
-    "occupation": "učenik",
-    "unit_detail": "3. bataljon",
     "pdf_x_end": 361.4,
     "other_sources": [
       {
@@ -399738,7 +399740,7 @@
       {
         "soldier_id": "0006006416",
         "name": "Stanojlović Save Branko",
-        "additional_info": "Kraguievac. Nestao 25. VI 1944. kod Gornjeg Vakufa.",
+        "additional_info": "Kragujevac. Nestao 25. VI 1944. kod Gornjeg Vakufa.",
         "pdf_file": "13-proleterska-spisak.pdf",
         "pdf_page": 88,
         "pdf_x": 295.9,
@@ -399750,6 +399752,10 @@
     ],
     "rank": "borac",
     "party": "SKOJ 1944, KPJ 1944",
+    "birth_place": "Kragujevac, Srbija",
+    "ethnicity": "Srbin",
+    "occupation": "učenik",
+    "unit_detail": "3. bataljon",
     "death_type": "nestao",
     "borrowed": [
       "death_date",
@@ -416159,10 +416165,11 @@
       {
         "soldier_id": "0041010510",
         "name": "Šeremet Saliha Naza",
-        "additional_info": "Rođena 1926. godine u Livnu; domaćica; Muslimanka. Pod uticajem KPJ i napredne omladine vrlo mlada se opredijelila za NOP. Potiče iz siromašne porodice koja se aktivno uključuje u NOB—u. Njeni, [brat i sestra od strica su takođe bili borci 5. ibrigade. Sa grupom fboraca iz jedinica Livanjskog NOP odreda „Vojin Zirojević” raspoređena je novembra 1942. u 5. proletersku crnogorsku Ibrigadu. Pošto je Ibila pionirka, u 16. godini života, raspoređena je u prištapske jedinice brigade. Učestvovala je u bonbama koje je Ibrigada vodila ozko Jajca, Mrkonjić—Grada i Skender Vakufa. Mada je bila veoma mlada i bez dovoljno ratno-lbonbenog iskustva, u borbama je bila hrabra i disciplinovana. Predano i sa ljubavlju učila se partizan-skoj etici i vještini ratovanja. Na žalost, ratni vihor joj nije dozvolio da se kao lborac razvija, ida ispolji svoj ·mladalački .polet ·u lborfbi za po— 'bjedu NOR-a ·i revolucije. Poginula je u 16. godini u borbama »koje je brigada vodila ·u rejonu Jajce – Skender Vakuf, krajem 1942. godine. Kao pripadnik NOP-a, dala je svoj mladi život u ibor-]bi za sldbodu i ljepšu (budućnost naših naroda, a njeno ime, zapisano na spomeniku revolucije, zračiće kao simlbol herojstva jedne mlade generacije koja se svjesno žrtvovala za svoje ideale.",
+        "additional_info": "Rođena 1926. godine u Livnu; domaćica; Muslimanka. Pod uticajem KPJ i napredne omladine vrlo mlada se opredijelila za NOP. Potiče iz siromašne porodice koja se aktivno uključuje u NOB—u. Njeni, [brat i sestra od strica su takođe bili borci 5. ibrigade. Sa grupom fboraca iz jedinica Livanjskog NOP odreda „Vojin Zirojević” raspoređena je novembra 1942. u 5. proletersku crnogorsku Ibrigadu. Pošto je Ibila pionirka, u 16. godini života, raspoređena je u prištapske jedinice brigade. Učestvovala je u borbama koje je Ibrigada vodila ozko Jajca, Mrkonjić—Grada i Skender Vakufa. Mada je bila veoma mlada i bez dovoljno ratno-lbonbenog iskustva, u borbama je bila hrabra i disciplinovana. Predano i sa ljubavlju učila se partizan-skoj etici i vještini ratovanja. Na žalost, ratni vihor joj nije dozvolio da se kao borac razvija, ida ispolji svoj ·mladalački .polet ·u lborfbi za po— 'bjedu NOR-a ·i revolucije. Poginula je u 16. godini u borbama »koje je brigada vodila ·u rejonu Jajce – Skender Vakuf, krajem 1942. godine. Kao pripadnik NOP-a, dala je svoj mladi život u ibor-]bi za sldbodu i ljepšu (budućnost naših naroda, a njeno ime, zapisano na spomeniku revolucije, zračiće kao simlbol herojstva jedne mlade generacije koja se svjesno žrtvovala za svoje ideale.",
         "source_url": "https://biblioteka.poreklo.rs/ResCarta/jsp/RcWebImageViewer.jsp?doc_id=6b106046-9636-495b-a1d2-ee797e7c60e3/00000001/00000001/00005897&pg_seq=236",
         "source_page": 232,
         "unit_detail": "prištapske jedinice",
+        "rank": "borac",
         "unit_file": "5-proleterska-soldiers.json"
       }
     ]
@@ -419426,13 +419433,13 @@
         "ref_book": "zrtve-rata-1964-hrv"
       }
     ],
-    "death_place": "Šuica, Duvno",
     "party": "SKOJ 1942, KPJ 1943",
     "birth_place": "Dubrava, Šibenik",
     "ethnicity": "Hrvat",
     "occupation": "zemljoradnik",
     "death_type": "poginuo",
     "death_date": "16.12.1943",
+    "death_place": "Šuica, Duvno",
     "rank": "borac",
     "unit_detail": "4. bataljon",
     "variants": {
@@ -420646,7 +420653,7 @@
       {
         "soldier_id": "0011001602",
         "name": "Šormaz Ilije Milan",
-        "additional_info": "borac, rođen 1925, Crni Lug, Bos. Grahovo, Srbin, zemljoradnik, u NOB od 9. IX 1942. poginuojuna 1943. na Zelengori.",
+        "additional_info": "borac, rođen 1925, Crni Lug, Bos. Grahovo, Srbin, zemljoradnik, u NOB od 9. IX 1942. poginuo juna 1943. na Zelengori.",
         "pdf_file": "4-krajiska.pdf",
         "pdf_page": 91,
         "pdf_x": 89.8,
@@ -428027,7 +428034,7 @@
     "last_name": "Tedeschi",
     "middle_name": "Sante",
     "first_name": "Natale",
-    "additional_info": "1911, Noto, Siracusa, Itaija, Italijan, mehaničar, u NOB od septembra 1943, u brigadi od oktobra 1943, bataljon Garibaldi, komandir čete",
+    "additional_info": "1911, Noto, Siracusa, Italija, Italijan, mehaničar, u NOB od septembra 1943, u brigadi od oktobra 1943, bataljon Garibaldi, komandir čete",
     "fathers_name": "Sante",
     "full_name": "Tedeschi Sante Natale",
     "birth_year": "1911",
@@ -428036,11 +428043,7 @@
     "pdf_x": 59.5,
     "pdf_y_end": 391.4,
     "pdf_file": "prva-proleterska-3.pdf",
-    "birth_place": "Noto, Siracusa, Itaija",
-    "ethnicity": "Italijan",
-    "occupation": "mehaničar",
-    "rank": "komandir čete",
-    "unit_detail": "bataljon Garibaldi",
+    "birth_place": "Noto, Siracusa, Italija",
     "pdf_x_end": 366.7,
     "other_sources": [
       {
@@ -428054,7 +428057,11 @@
         "pdf_y_end": 166.7,
         "pdf_x_end": 355.3
       }
-    ]
+    ],
+    "ethnicity": "Italijan",
+    "occupation": "mehaničar",
+    "rank": "komandir čete",
+    "unit_detail": "bataljon Garibaldi"
   },
   {
     "soldier_id": "0001012394",
@@ -447573,7 +447580,7 @@
     "last_name": "Vavić",
     "middle_name": "Krste",
     "first_name": "Nikola",
-    "additional_info": "1926, Titova Mitrovica, Kosovo i Metohija, Srbin, učenik, član SKOJ-a od 1942, u NOB od oktobra 1941, u brigadi od decembra 1941, IV bataljon, borac, poginuo 17. 07. 1942, Črniče, Bugojno",
+    "additional_info": "1926, Titova Mitrovica, Kosovo i Metohija, Srbin, učenik, član SKOJ-a od 1942, u NOB od oktobra 1941, u brigadi od decembra 1941, IV bataljon, borac, poginuo 17. 07. 1942, Crniče, Bugojno",
     "fathers_name": "Krsto",
     "full_name": "Vavić Krste Nikola",
     "birth_year": "1926",
@@ -447581,7 +447588,7 @@
     "pdf_y": 218.5,
     "pdf_x": 47.7,
     "pdf_file": "prva-proleterska-3.pdf",
-    "death_place": "Črniče, Bugojno",
+    "death_place": "Crniče, Bugojno",
     "other_sources": [
       {
         "soldier_id": "0001200991",
@@ -451950,7 +451957,7 @@
     "last_name": "Vidojković",
     "middle_name": "Gavrila",
     "first_name": "Zdravko",
-    "additional_info": "1920, Drainac, Svljig, Srbija, Srbin, zemljoradnik, u NOB od novembra 1944, u brigadi od novembra 1944, borac, poginuo 1945, na Sremskom frontu",
+    "additional_info": "1920, Drainac, Svrljig, Srbija, Srbin, zemljoradnik, u NOB od novembra 1944, u brigadi od novembra 1944, borac, poginuo 1945, na Sremskom frontu",
     "fathers_name": "Gavrilo",
     "full_name": "Vidojković Gavrila Zdravko",
     "birth_year": "1920",
@@ -451959,13 +451966,7 @@
     "pdf_x": 44.8,
     "pdf_y_end": 392.4,
     "pdf_file": "prva-proleterska-3.pdf",
-    "birth_place": "Drainac, Svljig, Srbija",
-    "ethnicity": "Srbin",
-    "occupation": "zemljoradnik",
-    "death_type": "poginuo",
-    "death_date": "1945",
-    "death_place": "Sremski front",
-    "rank": "borac",
+    "birth_place": "Drainac, Svrljig, Srbija",
     "pdf_x_end": 352.4,
     "other_sources": [
       {
@@ -451993,6 +451994,12 @@
         "unit_file": "13-proleterska-soldiers.json"
       }
     ],
+    "ethnicity": "Srbin",
+    "occupation": "zemljoradnik",
+    "death_type": "poginuo",
+    "death_date": "1945",
+    "death_place": "Sremski front",
+    "rank": "borac",
     "variants": {
       "born": [
         "1919"
@@ -462292,7 +462299,7 @@
     "last_name": "Vujinović",
     "middle_name": "Dake",
     "first_name": "Miloš",
-    "additional_info": "1920, Treskavac, Ključ, BiH, Srbin, zemljoradnik, član SKOJ-a od 1944, član KPJ od 1944, uNOB od oktobra 1942, u brigadi od 1943, II bataljon, borac",
+    "additional_info": "1920, Treskavac, Ključ, BiH, Srbin, zemljoradnik, član SKOJ-a od 1944, član KPJ od 1944, u NOB od oktobra 1942, u brigadi od 1943, II bataljon, borac",
     "fathers_name": "Dako",
     "full_name": "Vujinović Dake Miloš",
     "birth_year": "1920",
@@ -462301,13 +462308,13 @@
     "pdf_x": 61.4,
     "pdf_y_end": 474.5,
     "pdf_file": "prva-proleterska-3.pdf",
+    "pdf_x_end": 368.5,
+    "party": "SKOJ 1944, KPJ 1944",
     "birth_place": "Treskavac, Ključ, BiH",
     "ethnicity": "Srbin",
     "occupation": "zemljoradnik",
     "rank": "borac",
-    "unit_detail": "2. bataljon",
-    "pdf_x_end": 368.5,
-    "party": "SKOJ 1944, KPJ 1944"
+    "unit_detail": "2. bataljon"
   },
   {
     "soldier_id": "0001013414",
@@ -465617,7 +465624,7 @@
     "last_name": "Vukašinović",
     "middle_name": "Stojana",
     "first_name": "Vid",
-    "additional_info": "1900, Vel. Ilova, Prnjiavor, BiH, Srbin, zemljoradnik, u NOB od januara 1943, u brigadi od januara 1943, VI bataljon, borac",
+    "additional_info": "1900, Vel. Ilova, Prnjavor, BiH, Srbin, zemljoradnik, u NOB od januara 1943, u brigadi od januara 1943, VI bataljon, borac",
     "fathers_name": "Stojan",
     "full_name": "Vukašinović Stojana Vid",
     "birth_year": "1900",
@@ -465626,11 +465633,7 @@
     "pdf_x": 57.0,
     "pdf_y_end": 425.2,
     "pdf_file": "prva-proleterska-3.pdf",
-    "birth_place": "Vel. Ilova, Prnjiavor, BiH",
-    "ethnicity": "Srbin",
-    "occupation": "zemljoradnik",
-    "rank": "borac",
-    "unit_detail": "6. bataljon",
+    "birth_place": "Vel. Ilova, Prnjavor, BiH",
     "pdf_x_end": 364.6,
     "other_sources": [
       {
@@ -465646,7 +465649,11 @@
         "pdf_x_left": 231.5
       }
     ],
-    "death_type": "umro"
+    "death_type": "umro",
+    "ethnicity": "Srbin",
+    "occupation": "zemljoradnik",
+    "rank": "borac",
+    "unit_detail": "6. bataljon"
   },
   {
     "soldier_id": "0001013488",
@@ -469134,7 +469141,7 @@
     "last_name": "Vuković",
     "middle_name": "Mihaila",
     "first_name": "Uroš",
-    "additional_info": "Srbin, u NOB od 1944, u brigadi od 1944, II bataljon, borac, poginuo24. 01.1945, uBerkasovu, Sid",
+    "additional_info": "Srbin, u NOB od 1944, u brigadi od 1944, II bataljon, borac, poginuo 24. 01.1945, u Berkasovu, Sid",
     "fathers_name": "Mihailo",
     "full_name": "Vuković Mihaila Uroš",
     "pdf_page": 364,
@@ -469142,10 +469149,13 @@
     "pdf_x": 59.0,
     "pdf_y_end": 211.0,
     "pdf_file": "prva-proleterska-3.pdf",
+    "pdf_x_end": 366.4,
     "ethnicity": "Srbin",
+    "death_type": "poginuo",
+    "death_date": "24.01.1945",
+    "death_place": "Berkasovo, Sid",
     "rank": "borac",
     "unit_detail": "2. bataljon",
-    "pdf_x_end": 366.4,
     "other_sources": [
       {
         "soldier_id": "9014012240",
@@ -481774,7 +481784,7 @@
     "last_name": "Živković",
     "middle_name": "Riste",
     "first_name": "Milenko",
-    "additional_info": "1921, Mraviće, Prnjiavor, BiH, Srbin, zemljoradnik, u NOB od januara 1943, u brigadi od januara 1943, borac, poginuo 1943, na Šutjesci",
+    "additional_info": "1921, Mraviće, Prnjavor, BiH, Srbin, zemljoradnik, u NOB od januara 1943, u brigadi od januara 1943, borac, poginuo 1943, na Šutjesci",
     "fathers_name": "Risto",
     "full_name": "Živković Riste Milenko",
     "birth_year": "1921",
@@ -481783,13 +481793,7 @@
     "pdf_x": 47.9,
     "pdf_y_end": 461.7,
     "pdf_file": "prva-proleterska-3.pdf",
-    "birth_place": "Mraviće, Prnjiavor, BiH",
-    "ethnicity": "Srbin",
-    "occupation": "zemljoradnik",
-    "death_type": "poginuo",
-    "death_date": "1943",
-    "death_place": "na Šutjesci",
-    "rank": "borac",
+    "birth_place": "Mraviće, Prnjavor, BiH",
     "pdf_x_end": 354.9,
     "other_sources": [
       {
@@ -481812,7 +481816,13 @@
         "ref_book": "zrtve-rata-1964-bih"
       }
     ],
-    "unit_detail": "2. bataljon"
+    "unit_detail": "2. bataljon",
+    "ethnicity": "Srbin",
+    "occupation": "zemljoradnik",
+    "death_type": "poginuo",
+    "death_date": "03.06.1943",
+    "death_place": "Borovina, Tjentište",
+    "rank": "borac"
   },
   {
     "soldier_id": "0001013958",
@@ -483150,7 +483160,7 @@
     "last_name": "Živković",
     "middle_name": "",
     "first_name": "Velimir",
-    "additional_info": "Mačva, Šabac, Srbija, Srbin, zemljoradnik, član KPJ od 1942, u NOB od avgusta 1941, u briadi od februara 1942, VI bataljon, desetar, poginuo 16. 08.1942, Klenak, Posušje",
+    "additional_info": "Mačva, Šabac, Srbija, Srbin, zemljoradnik, član KPJ od 1942, u NOB od avgusta 1941, u brigadi od februara 1942, VI bataljon, desetar, poginuo 16. 08.1942, Klenak, Posušje",
     "fathers_name": "",
     "full_name": "Živković Velimir",
     "pdf_page": 394,
@@ -483158,14 +483168,6 @@
     "pdf_x": 61.9,
     "pdf_y_end": 479.4,
     "pdf_file": "prva-proleterska-3.pdf",
-    "birth_place": "Mačva, Šabac, Srbija",
-    "ethnicity": "Srbin",
-    "occupation": "zemljoradnik",
-    "death_type": "poginuo",
-    "death_date": "16.08.1942",
-    "death_place": "Klenak, Posušje",
-    "rank": "desetar",
-    "unit_detail": "6. bataljon",
     "pdf_x_end": 369.1,
     "party": "KPJ 1942",
     "other_sources": [
@@ -483181,7 +483183,15 @@
         "pdf_y_end": 695.5,
         "pdf_x_left": 70.7
       }
-    ]
+    ],
+    "birth_place": "Mačva, Šabac, Srbija",
+    "ethnicity": "Srbin",
+    "occupation": "zemljoradnik",
+    "death_type": "poginuo",
+    "death_date": "16.08.1942",
+    "death_place": "Klenak, Posušje",
+    "rank": "desetar",
+    "unit_detail": "6. bataljon"
   },
   {
     "soldier_id": "0001013998",
@@ -493465,7 +493475,7 @@
     "first_name": "Danica",
     "fathers_name": "Vaso",
     "full_name": "Vujović-Martinović Vasa Danica",
-    "additional_info": "bolničarka 1. bataljona, rođena 1913, Bajice, Cetinje, domaćica, Crnogorka, u NOB od 1942, član KPJ od 1944. Umrla 1991. uMeljinama.",
+    "additional_info": "bolničarka 1. bataljona, rođena 1913, Bajice, Cetinje, domaćica, Crnogorka, u NOB od 1942, član KPJ od 1944. Umrla 1991. u Meljinama.",
     "birth_year": "1913",
     "pdf_page": 105,
     "pdf_y": 229.3,
@@ -493473,15 +493483,16 @@
     "pdf_y_end": 283.6,
     "pdf_file": "borci-sutjeske-prva-proleterska.pdf",
     "soldier_id": "0001101582",
+    "pdf_x_end": 398.2,
+    "party": "KPJ 1944",
     "birth_place": "Bajice, Cetinje",
     "ethnicity": "Crnogorka",
     "occupation": "domaćica",
     "death_type": "umro",
     "death_date": "1991",
+    "death_place": "Meljine",
     "rank": "bolničarka",
-    "unit_detail": "1. bataljon",
-    "pdf_x_end": 398.2,
-    "party": "KPJ 1944"
+    "unit_detail": "1. bataljon"
   },
   {
     "last_name": "Vujošević",
@@ -494472,7 +494483,7 @@
     "occupation": "zemljoradnik",
     "death_type": "poginuo",
     "death_date": "19.04.1945",
-    "death_place": "Pleternica, Šlavonska Požega",
+    "death_place": "Pleternica, Slavonska Požega",
     "rank": "komandir voda",
     "unit_detail": "6. bataljon",
     "pdf_x_end": 371.8
@@ -497045,10 +497056,9 @@
     "first_name": "Boža",
     "fathers_name": "",
     "full_name": "Ivanović Boža",
-    "additional_info": "zvani Ara; borac, rođen 1920. u Kragujevcu, SRS, radnik. Poginuo juna 1943. na Sutjesoi.",
+    "additional_info": "zvani Ara; borac, rođen 1920. u Kragujevcu, SRS, radnik. Poginuo juna 1943. na Sutjesci.",
     "birth_year": "1920",
     "unit_detail": "1. četa, 5. bataljon",
-    "death_type": "poginuo",
     "pdf_page": 42,
     "pdf_y": 456.7,
     "pdf_x": 276.3,
@@ -497056,12 +497066,13 @@
     "pdf_file": "prva-proleterska-stroj-u-rudom.pdf",
     "soldier_id": "0001200258",
     "birth_place": "Kragujevac",
-    "occupation": "radnik",
-    "death_date": "06.1943",
-    "death_place": "na Sutjesoi",
-    "rank": "borac",
+    "death_place": "na Sutjesci",
     "pdf_x_end": 584.1,
-    "pdf_x_left": 251.6
+    "pdf_x_left": 251.6,
+    "occupation": "radnik",
+    "death_type": "poginuo",
+    "death_date": "06.1943",
+    "rank": "borac"
   },
   {
     "last_name": "Ivanović",
@@ -498184,10 +498195,9 @@
     "first_name": "Jovo",
     "fathers_name": "",
     "full_name": "Kojičić Jovo",
-    "additional_info": "borac, rođen 1919. u Sot oni cima, Bar, SRCG, stolar. Poginuo juna 1943. kod Suhe, Sutjeslka.",
+    "additional_info": "borac, rođen 1919. u Sot oni cima, Bar, SRCG, stolar. Poginuo juna 1943. kod Suhe, Sutjeska.",
     "birth_year": "1919",
     "unit_detail": "posavska četa, 6. bataljon",
-    "death_type": "poginuo",
     "pdf_page": 57,
     "pdf_y": 670.7,
     "pdf_x": 275.6,
@@ -498195,10 +498205,7 @@
     "pdf_file": "prva-proleterska-stroj-u-rudom.pdf",
     "soldier_id": "0001200394",
     "birth_place": "Sotonići, Bar",
-    "occupation": "stolar",
-    "death_date": "06.1943",
-    "death_place": "Suha, Sutjeslka",
-    "rank": "borac",
+    "death_place": "Suha, Sutjeska",
     "pdf_x_end": 584.0,
     "pdf_x_left": 251.9,
     "other_sources": [
@@ -498215,7 +498222,11 @@
         "pdf_x_left": 55.5
       }
     ],
-    "party": "KPJ 1942"
+    "party": "KPJ 1942",
+    "occupation": "stolar",
+    "death_type": "poginuo",
+    "death_date": "06.1943",
+    "rank": "borac"
   },
   {
     "last_name": "Kolarević",
@@ -501697,8 +501708,8 @@
     "first_name": "Jezdimir",
     "fathers_name": "",
     "full_name": "Tripković Jezdimir",
-    "additional_info": "borac, rođein 1908. u Bogojevićima, Arilje, SRS, opančar.",
-    "birth_year": "",
+    "additional_info": "borac, rođen 1908. u Bogojevićima, Arilje, SRS, opančar.",
+    "birth_year": "1908",
     "unit_detail": "1. četa, 4. bataljon",
     "pdf_page": 34,
     "pdf_y": 310.6,
@@ -501706,10 +501717,11 @@
     "pdf_y_end": 331.2,
     "pdf_file": "prva-proleterska-stroj-u-rudom.pdf",
     "soldier_id": "0001200977",
-    "occupation": "opančar",
-    "rank": "borac",
     "pdf_x_end": 586.0,
-    "pdf_x_left": 254.8
+    "pdf_x_left": 254.8,
+    "birth_place": "Bogojevići, Arilje",
+    "occupation": "opančar",
+    "rank": "borac"
   },
   {
     "last_name": "Tuoović",
@@ -508963,7 +508975,7 @@
       {
         "soldier_id": "0110000761",
         "name": "Jovičić Đorđa Milorad",
-        "additional_info": "zvani Minda; rođen 1920, Konatice, Obrenovac, Beograd, molersko-farbarski radnik u Beogrdu. Član SKOJ-a od 1941. Poginuo krajem novembra 1941. oko Užica.",
+        "additional_info": "zvani Minda; rođen 1920, Konatice, Obrenovac, Beograd, molersko-farbarski radnik u Beogradu. Član SKOJ-a od 1941. Poginuo krajem novembra 1941. oko Užica.",
         "pdf_file": "posavski-odred.pdf",
         "pdf_page": 64,
         "pdf_x": 97.2,
@@ -510841,7 +510853,7 @@
     "first_name": "Borisav",
     "fathers_name": "Vladimir",
     "full_name": "Mandić Vladimira Borisav",
-    "additional_info": "zvani Bora; politički delegat voda; Učitelj, rođen 1912, Poljane, Obrenovac; član KPJ 1939. Pognuo 14. oktobra 1941, Konatice, Obrenovac.",
+    "additional_info": "zvani Bora; politički delegat voda; Učitelj, rođen 1912, Poljane, Obrenovac; član KPJ 1939. Poginuo 14. oktobra 1941, Konatice, Obrenovac.",
     "birth_year": "1912",
     "pdf_page": 6,
     "pdf_y": 85.6,
@@ -510849,9 +510861,6 @@
     "pdf_y_end": 128.7,
     "pdf_file": "beogradski-bataljon.pdf",
     "soldier_id": "0001300872",
-    "birth_place": "Poljane, Obrenovac",
-    "occupation": "učitelj",
-    "rank": "politički delegat voda",
     "pdf_x_end": 217.0,
     "party": "KPJ 1939",
     "other_sources": [
@@ -510878,16 +510887,24 @@
         "unit_file": "posavski-odred-soldiers.json"
       }
     ],
+    "birth_place": "Poljane, Obrenovac",
+    "occupation": "učitelj",
     "death_type": "poginuo",
+    "death_date": "14.10.1941",
+    "death_place": "Konatice, Obrenovac",
+    "rank": "politički delegat voda",
+    "ethnicity": "Srbin",
     "borrowed": [
-      "death_date",
-      "death_place",
-      "death_type",
       "ethnicity"
     ],
-    "death_date": "14.10.1941",
-    "ethnicity": "Srbin",
-    "death_place": "Boljevac"
+    "variants": {
+      "death": [
+        {
+          "date": "1941",
+          "place": "Boljevac"
+        }
+      ]
+    }
   },
   {
     "last_name": "Mandić",
@@ -518009,7 +518026,7 @@
     "first_name": "Milovan",
     "fathers_name": "Stojan",
     "full_name": "Todorović Stojana Milovan",
-    "additional_info": "Zemljoradnik, rođen 1927, kodAleksinca. U NOB od 1944. Umro 27. aprila 1945. u Novoj Gradiški, od posledica ranjavanja.",
+    "additional_info": "Zemljoradnik, rođen 1927, kod Aleksinca. U NOB od 1944. Umro 27. aprila 1945. u Novoj Gradiški, od posledica ranjavanja.",
     "birth_year": "1927",
     "pdf_page": 50,
     "pdf_y": 433.4,
@@ -518017,10 +518034,10 @@
     "pdf_y_end": 477.5,
     "pdf_file": "beogradski-bataljon.pdf",
     "soldier_id": "0001301774",
+    "pdf_x_end": 208.4,
     "occupation": "zemljoradnik",
     "death_type": "umro",
     "death_date": "27.04.1945",
-    "pdf_x_end": 208.4,
     "death_place": "Nova Gradiška",
     "other_sources": [
       {
@@ -521439,7 +521456,7 @@
     "first_name": "Margarita",
     "fathers_name": "Nikola",
     "full_name": "Bratinić-Forean Nikole Margarita",
-    "additional_info": "rođena 1924 Vrbanj, Hvar, domaćica. Član SKOJ-a od 1942, a član KPJ od 1943. Bila je jedna od naprednih omladinki u svome selu. Krajem 1942. ušla je u bataljon »Vid Mihaljević« na Biokovu sa kojim ulazi u sastav 4. dalmatinske brigade. Nastavila je borbe u IV ofanzivi oko Imotskog, Vrgorca, Širokog Brijega, Posušja, Tihaljine, Klobuka i doline Neretve. Krajem travnja 1943. postaje borac-bolničarka 3. dalmatinske brigade i bori se u V ofanzivi oko Ćehotine, Ljubišnje, Čelebića, na Tari, Pivi i Mratinju, na Vučevu da bi početkom lipnja 1943. postala boracbolničarka 2. crnogorskog bataljona 1. proleterske NOU brigade. Nastavlja borbe u proboju obruča oko Renovice, na Vlasenici i Zvorniku, Capardu, Nemiloj, Turbetu, Dalmaciji, Duvnu, Travniku, Šuici, Kupresu, Komaru i Vlašiću, a studenoga prekomandovana kao četna bolničarka u Dalmaciju i postala kroz borbu načelnik saniteta prištapskih jedinica 20. divizije. Na toj dužnosti je zatekao kraj rata u. činu potporučnika. Poslije rata ostala u JNA iz koje je penzionirana u činu majora.",
+    "additional_info": "rođena 1924 Vrbanj, Hvar, domaćica. Član SKOJ-a od 1942, a član KPJ od 1943. Bila je jedna od naprednih omladinki u svome selu. Krajem 1942. ušla je u bataljon »Vid Mihaljević« na Biokovu sa kojim ulazi u sastav 4. dalmatinske brigade. Nastavila je borbe u IV ofanzivi oko Imotskog, Vrgorca, Širokog Brijega, Posušja, Tihaljine, Klobuka i doline Neretve. Krajem travnja 1943. postaje borac-bolničarka 3. dalmatinske brigade i bori se u V ofanzivi oko Ćehotine, Ljubišnje, Čelebića, na Tari, Pivi i Mratinju, na Vučevu da bi početkom lipnja 1943. postala borac bolničarka 2. crnogorskog bataljona 1. proleterske NOU brigade. Nastavlja borbe u proboju obruča oko Renovice, na Vlasenici i Zvorniku, Capardu, Nemiloj, Turbetu, Dalmaciji, Duvnu, Travniku, Šuici, Kupresu, Komaru i Vlašiću, a studenoga prekomandovana kao četna bolničarka u Dalmaciju i postala kroz borbu načelnik saniteta prištapskih jedinica 20. divizije. Na toj dužnosti je zatekao kraj rata u. činu potporučnika. Poslije rata ostala u JNA iz koje je penzionirana u činu majora.",
     "birth_year": "1924",
     "pdf_page": 33,
     "pdf_y": 333.3,
@@ -521462,11 +521479,11 @@
       ]
     ],
     "soldier_id": "0001400120",
+    "party": "SKOJ 1942, KPJ 1943",
     "birth_place": "Vrbanj, Hvar",
     "occupation": "domaćica",
     "rank": "bolničarka, načelnik saniteta",
-    "unit_detail": "prištapske jedinice",
-    "party": "SKOJ 1942, KPJ 1943"
+    "unit_detail": "prištapske jedinice"
   },
   {
     "last_name": "Braškin",
@@ -522126,7 +522143,7 @@
     "first_name": "Pavle",
     "fathers_name": "Ivan",
     "full_name": "Fistanić Ivana Pavle",
-    "additional_info": "rođen 1923, Zastražišće, Hvar, zemljoradnik. U prvim danima ustanka na otoku Hvaru pripadao je naprednoj omladini u čijoj kući su se sakupljali prvi partizani. Radio je na njihovom zbrinjavanju sa svojom porodicom, zbrinjavanju ranjenih i bolesnih boraca koji su se s Biokova prebacivali na Hvar. Obavljao je i kurirske dužnosti i sakupljao hranu. Na Hvaru je 1943. postao član SKOJ-a, a član KPJ 1943. U listopadu 1943. je prebačen u Bosnu kada je ušao u sastav Prateće čete 1. proleterske divizije. Borio se oko Travnika, Jajca, Mrkonjić-Grada, Mliništa, Vraniće, Bitovne, Sandžaka gdje je ranjen i prebačen 1944. u bolnicu. Po ozdravljenju i oslobođenjem Beograda krajem listopada 1944. postao je borac i politčki delegat voda 3. čete 2. crnogorskog bataljona 1. proleterske NOU brigade s kojim nastavlja borbu na Sremskom frontu na pravcu Ilok, Sid, Tovarnik, Sidski Banovci, Oriolik, Mehovi, Vukovar, Pleternica, Banova Jaruga i Vrbovec. Kraj rata gaje zatekao u činu zastavnika na dužnosti političkog delegata voda.",
+    "additional_info": "rođen 1923, Zastražišće, Hvar, zemljoradnik. U prvim danima ustanka na otoku Hvaru pripadao je naprednoj omladini u čijoj kući su se sakupljali prvi partizani. Radio je na njihovom zbrinjavanju sa svojom porodicom, zbrinjavanju ranjenih i bolesnih boraca koji su se s Biokova prebacivali na Hvar. Obavljao je i kurirske dužnosti i sakupljao hranu. Na Hvaru je 1943. postao član SKOJ-a, a član KPJ 1943. U listopadu 1943. je prebačen u Bosnu kada je ušao u sastav Prateće čete 1. proleterske divizije. Borio se oko Travnika, Jajca, Mrkonjić-Grada, Mliništa, Vraniće, Bitovne, Sandžaka gdje je ranjen i prebačen 1944. u bolnicu. Po ozdravljenju i oslobođenjem Beograda krajem listopada 1944. postao je borac i politički delegat voda 3. čete 2. crnogorskog bataljona 1. proleterske NOU brigade s kojim nastavlja borbu na Sremskom frontu na pravcu Ilok, Sid, Tovarnik, Sidski Banovci, Oriolik, Mehovi, Vukovar, Pleternica, Banova Jaruga i Vrbovec. Kraj rata gaje zatekao u činu zastavnika na dužnosti političkog delegata voda.",
     "birth_year": "1923",
     "pdf_page": 64,
     "pdf_y": 590.7,
@@ -522149,10 +522166,6 @@
       ]
     ],
     "soldier_id": "0001400212",
-    "birth_place": "Zastražišće, Hvar",
-    "occupation": "zemljoradnik",
-    "rank": "delegat voda",
-    "unit_detail": "prateća četa",
     "other_sources": [
       {
         "soldier_id": "0001500438",
@@ -522166,7 +522179,11 @@
         "pdf_x_end": 499.2
       }
     ],
-    "party": "SKOJ, KPJ 1943"
+    "party": "SKOJ, KPJ 1943",
+    "birth_place": "Zastražišće, Hvar",
+    "occupation": "zemljoradnik",
+    "rank": "politički delegat voda",
+    "unit_detail": "prateća četa"
   },
   {
     "last_name": "Franičević",
@@ -522714,17 +522731,12 @@
     "first_name": "Jozo",
     "fathers_name": "S.",
     "full_name": "Kardun S. Jozo",
-    "additional_info": "rođen 1910, Neorić, Split, 3. zemljoradnik. Potiče iz siromašne seljačke porodice. Odmah po okupaciji oredeljuje se za borbu protiv okupatora i priključuje se 3. dalmatinskoj brigadi od njenog osnutka, studenog 1942. godine. Učesnik je borbi briagade u Sinjskoj i Kninskoj krajini krajem 1942. i početkom 1943. godine. Zatim je u sastavu 9. divizije učestvovao u borbama IV neprijateljske ofanzive oko Imotskog, Posušja, Širokog Brijega, doline Neretve, Plasgrebena i Prenja, u naporima prenosa ranjenika i borbama Nevesinske kotline. Nastavio borbu u Crnoj Gori i Sandžaku. Početkom lipnja 1943, dolaskom u 3. kragujevački bataljon nastavio je borbu u proboju obruča V neprijateljskoj ofanzivi zatim preko istočne Bosne na Preči, Renovica, Vlasenica, Zvorniku, Vranduku, srednjoj Bosni, Turbetu, Dalamciji, Duvnu, Travniku Šuici. Iako nije bio član KP svojim iskustvom i staloženošću uvijek je pozitivno uticao na svoje mlade suborce. Sve teškoće je lako podnosio. Isticao se u borbama u VI neprijateljskoj ofanzive oko Ugra, Travnika i Jajca, Prelaskom rijeke Vrbas i dolaskom u rajon Mrkonjić-Grada poginuo je krajem marta 1944. godine.",
+    "additional_info": "rođen 1910, Neorić, Split, 3. zemljoradnik. Potiče iz siromašne seljačke porodice. Odmah po okupaciji oredeljuje se za borbu protiv okupatora i priključuje se 3. dalmatinskoj brigadi od njenog osnutka, studenog 1942. godine. Učesnik je borbi brigade u Sinjskoj i Kninskoj krajini krajem 1942. i početkom 1943. godine. Zatim je u sastavu 9. divizije učestvovao u borbama IV neprijateljske ofanzive oko Imotskog, Posušja, Širokog Brijega, doline Neretve, Plasgrebena i Prenja, u naporima prenosa ranjenika i borbama Nevesinske kotline. Nastavio borbu u Crnoj Gori i Sandžaku. Početkom lipnja 1943, dolaskom u 3. kragujevački bataljon nastavio je borbu u proboju obruča V neprijateljskoj ofanzivi zatim preko istočne Bosne na Preči, Renovica, Vlasenica, Zvorniku, Vranduku, srednjoj Bosni, Turbetu, Dalamciji, Duvnu, Travniku Šuici. Iako nije bio član KP svojim iskustvom i staloženošću uvijek je pozitivno uticao na svoje mlade suborce. Sve teškoće je lako podnosio. Isticao se u borbama u VI neprijateljskoj ofanzive oko Ugra, Travnika i Jajca, Prelaskom rijeke Vrbas i dolaskom u rajon Mrkonjić-Grada poginuo je krajem marta 1944. godine.",
     "birth_year": "1910",
     "pdf_file": "dalmatinci-prva-proleterska.pdf",
     "pdf_page": 101,
     "pdf_x": 286.1,
     "pdf_y": 468.5,
-    "birth_place": "Neorić, Split",
-    "occupation": "zemljoradnik",
-    "death_type": "poginuo",
-    "death_date": "krajem marta 1944",
-    "unit_detail": "3. kragujevački bataljon",
     "other_sources": [
       {
         "soldier_id": "0001500846",
@@ -522740,7 +522752,12 @@
     ],
     "death_place": "kod Nodrašnica",
     "pdf_x_end": 335.7,
-    "pdf_y_end": 476.0
+    "pdf_y_end": 476.0,
+    "birth_place": "Neorić, Split",
+    "occupation": "zemljoradnik",
+    "death_type": "poginuo",
+    "death_date": "krajem marta 1944",
+    "unit_detail": "3. kragujevački bataljon"
   },
   {
     "last_name": "Katić",
@@ -522766,7 +522783,7 @@
     "first_name": "Tonći",
     "fathers_name": "Tonča",
     "full_name": "Katunarić Tonča Tonći",
-    "additional_info": "rođen 1922. Split, zemljoradnik. Clan SKOJ-a od 1940. a član KPJ u toku rata. Do stupanja u NOB-u radio aktivno i organizirano za NOP. U NOV odlazi u listopadu 1942, u Mosećko-svilajski odred a iz njega u sastav 3. sandžake brigade, u kojoj se bori do kraja travnja 1943. Svibnja 1943. došao kao kurir u Prvu preletersku brigadu i ostao u sastavu 1. crnogorskog bataljona sa kojim se bori oko Lima, Čelebića, Zavajta, Zlatnom Boru, Tari, Vučevu i dolini Sutjeske, kada se vraća za kurira u 3. sandažku brigadu. Rujna 1943. dolazi u Dalmaciju u sastav udarnih bataljona i kao komandir voda artiljerije priključuje se artiljeriji 1. preoleterske divizije u čijem sastavu nastavlja borbe u Bosni, Sandžaku, Srbiji sve do Beograda. Bio je komesar PA baterije 1. artiljerijske brigade i nastavio borbu u Sremu i Slavoniji do Zagreba. Krai rata ga zatekao u činu poručnika. Ostao u JNA iz koje je penzioniran kao kapetan fregate.",
+    "additional_info": "rođen 1922. Split, zemljoradnik. Clan SKOJ-a od 1940. a član KPJ u toku rata. Do stupanja u NOB-u radio aktivno i organizirano za NOP. U NOV odlazi u listopadu 1942, u Mosećko-svilajski odred a iz njega u sastav 3. sandžake brigade, u kojoj se bori do kraja travnja 1943. Svibnja 1943. došao kao kurir u Prvu preletersku brigadu i ostao u sastavu 1. crnogorskog bataljona sa kojim se bori oko Lima, Čelebića, Zavajta, Zlatnom Boru, Tari, Vučevu i dolini Sutjeske, kada se vraća za kurira u 3. sandažku brigadu. Rujna 1943. dolazi u Dalmaciju u sastav udarnih bataljona i kao komandir voda artiljerije priključuje se artiljeriji 1. proleterske divizije u čijem sastavu nastavlja borbe u Bosni, Sandžaku, Srbiji sve do Beograda. Bio je komesar PA baterije 1. artiljerijske brigade i nastavio borbu u Sremu i Slavoniji do Zagreba. Krai rata ga zatekao u činu poručnika. Ostao u JNA iz koje je penzioniran kao kapetan fregate.",
     "birth_year": "1922",
     "pdf_page": 104,
     "pdf_y": 439.4,
@@ -522789,11 +522806,11 @@
       ]
     ],
     "soldier_id": "0001400358",
+    "party": "SKOJ 1940, KPJ",
     "birth_place": "Split",
     "occupation": "zemljoradnik",
     "rank": "kurir, komandir voda, kapetan",
-    "unit_detail": "1. crnogorski bataljon",
-    "party": "SKOJ 1940, KPJ"
+    "unit_detail": "1. crnogorski bataljon"
   },
   {
     "last_name": "Kaun",
@@ -522990,7 +523007,7 @@
     "first_name": "Andrija",
     "fathers_name": "Marin",
     "full_name": "Kovačević Marina Andrija",
-    "additional_info": "rođen, 1926, Žrnovica, Split, zidarski radnik. Od svojih mladih dana pomaže NOP novčano i materjalno. Po kapitulaciji Italije 1943. godine postao borac 2. crnogorskog bataliona 1. proleterske NOU brigade, u Bugojnu i nastavio borbu na Travniku, Turbetu, Vlašiću. Prosinca 1943. godina, u borbama s Nijemcima, kod Šuice Andriji su promrzle obe noge, odakle je prebače u bolnicu u Jajce, pa u Koričane, odakle je trebao biti prebačen za Italiju. Od desanta na Drvar, svibnja 1944. godine, priključio se bataljonu« Marko Orašković« u sastavu 6. divizije i s njim nastavio borbu sve do Palisada, u Srbiji, kada se vraća u sastav 2. crnogorskog bataljona i nastavlja borbu sve do teškog ranjavanja na Sremskom frontu početkom 1945. godine, da bi potom bio prebačen u bolnicu u Bačku Palanku, gdje je i dočakao kraj rata.",
+    "additional_info": "rođen, 1926, Žrnovica, Split, zidarski radnik. Od svojih mladih dana pomaže NOP novčano i materjalno. Po kapitulaciji Italije 1943. godine postao borac 2. crnogorskog bataljona 1. proleterske NOU brigade, u Bugojnu i nastavio borbu na Travniku, Turbetu, Vlašiću. Prosinca 1943. godina, u borbama s Nijemcima, kod Šuice Andriji su promrzle obe noge, odakle je prebače u bolnicu u Jajce, pa u Koričane, odakle je trebao biti prebačen za Italiju. Od desanta na Drvar, svibnja 1944. godine, priključio se bataljonu« Marko Orašković« u sastavu 6. divizije i s njim nastavio borbu sve do Palisada, u Srbiji, kada se vraća u sastav 2. crnogorskog bataljona i nastavlja borbu sve do teškog ranjavanja na Sremskom frontu početkom 1945. godine, da bi potom bio prebačen u bolnicu u Bačku Palanku, gdje je i dočakao kraj rata.",
     "birth_year": "1926",
     "pdf_page": 114,
     "pdf_y": 224.9,
@@ -523000,8 +523017,7 @@
     "pdf_x_end": 492.3,
     "soldier_id": "0001400401",
     "occupation": "zidarski radnik",
-    "rank": "borac",
-    "unit_detail": "2. crnogorski bataljon"
+    "rank": "borac"
   },
   {
     "last_name": "Kozlića",
@@ -523078,7 +523094,7 @@
     "first_name": "Mile",
     "fathers_name": "Petar",
     "full_name": "Kralendić Petra Mile",
-    "additional_info": "rođen 1923, Danilo-Biranj, Šibenik, zemljoradnik, iz siromašne seljačke obitelji. Napredan omladinac. Za NOP radi od početka 1942. godine a sredinom iste postaje član SKOJ-a, da bi prvih dan listopada 1942. godine otišao u partizane i u KLjuču ulazi u sastav 2. crnogorskog bataljoan 1. proleterske NOU brigade, učestvuje u borbama na Sitnici, Jajcu, preko centralne Bosne - Kotor-Varoš, Crni vrh, Jošavka, Devetine, Prnjavor i drugim mjestima, zatim kVoz IV i V neprijateljsku ofanzivu u teškim bitkama na Ivan-sedlu, G. Vakufu, Glavatičevu, Treskavici, po prelasku Drine (Ustikulina) - Krčinom brdu, Kapku, Ifsaru, na prostoru Čajniče-Goražde, kod PLjevalja, na Limu prilikom uništenja jedne talijanske motorizirane kolone 10. svibnja 1943. godine a zatitn kod Bijelog Polja, na pravcu Čelebić Zavajit, na Zlatnom boru, Tari (Uzlup), Vučevu, Borovnu u dolini Sutjeske, Zelengori-Balinovcu, sve do 11/12. lipnja 1943. godine kad je poginuo u borbi s Nijemcima u selu Rataj ispred Miljevine u V neprijateljskoj ofanzivi.",
+    "additional_info": "rođen 1923, Danilo-Biranj, Šibenik, zemljoradnik, iz siromašne seljačke obitelji. Napredan omladinac. Za NOP radi od početka 1942. godine a sredinom iste postaje član SKOJ-a, da bi prvih dan listopada 1942. godine otišao u partizane i u KLjuču ulazi u sastav 2. crnogorskog bataljon 1. proleterske NOU brigade, učestvuje u borbama na Sitnici, Jajcu, preko centralne Bosne - Kotor-Varoš, Crni vrh, Jošavka, Devetine, Prnjavor i drugim mjestima, zatim kVoz IV i V neprijateljsku ofanzivu u teškim bitkama na Ivan-sedlu, G. Vakufu, Glavatičevu, Treskavici, po prelasku Drine (Ustikulina) - Krčinom brdu, Kapku, Ifsaru, na prostoru Čajniče-Goražde, kod PLjevalja, na Limu prilikom uništenja jedne talijanske motorizirane kolone 10. svibnja 1943. godine a zatitn kod Bijelog Polja, na pravcu Čelebić Zavajit, na Zlatnom boru, Tari (Uzlup), Vučevu, Borovnu u dolini Sutjeske, Zelengori-Balinovcu, sve do 11/12. lipnja 1943. godine kad je poginuo u borbi s Nijemcima u selu Rataj ispred Miljevine u V neprijateljskoj ofanzivi.",
     "birth_year": "1923",
     "pdf_page": 115,
     "pdf_y": 481.9,
@@ -523757,7 +523773,7 @@
     "first_name": "Danica",
     "fathers_name": "Vicko",
     "full_name": "Lozić-Brašanac Vicka Danica",
-    "additional_info": "rođena 1920, Krilo Jesenice, Omiš, domaćica. Potječe iz siromašne seljačke porodice. Član SKOJ-a postala je 1941. a član KPJ 1943. godine. 1942. stupa u Mosorski odred, s kojim se bori po Zagori do ulaska u sastav 3. dalmatinske brigade sa kojom nastavlja borbe oko Knina i Vrlike; zatim u IV neprijateljskoj ofanzivi oko Imotskog, Širokog Brijega, Posušja, Plas-grebena, Neretve i Nevesinja; a u V neprijatljskoj ofenzivi na Čehotini, Čelebiću, Tari, Pivi, Vučevu, kada početkom lipnja 1943. postaje boracbolničarka 2. crnogorskog bataljona 1. proleterske NOU brif ade s kojim nastavlja borbe roz istočnu Bosnu oko Jahorine, Vlasenice, Zvornika, Caparda, Nemile; bori se u centralnoj Bosni, u Turbetu, Dalmaciji, Travniku, Šuici, Vlašiću, Mrkonjić-Gradu, Lisini, Mliništu, Vranići, Bašarincu, Bitovni, Sandžaku potom u Srbiji oko Zlatibora, Palisada, Karana, Bajine Bašte, Valjeva, Uba i Beograda, kada je listopada 1944. godine ušla ujiastav 5. šumadijskog bataljona, kao referent saniteta, i nastavila borbu na Sremskom frontu, gdje je 3. siječnja 1945. godine teško ranjena, a potom prenesena u bolnicu u Jagodinu, gdje ju je i zatekao kraj rata.",
+    "additional_info": "rođena 1920, Krilo Jesenice, Omiš, domaćica. Potječe iz siromašne seljačke porodice. Član SKOJ-a postala je 1941. a član KPJ 1943. godine. 1942. stupa u Mosorski odred, s kojim se bori po Zagori do ulaska u sastav 3. dalmatinske brigade sa kojom nastavlja borbe oko Knina i Vrlike; zatim u IV neprijateljskoj ofanzivi oko Imotskog, Širokog Brijega, Posušja, Plas-grebena, Neretve i Nevesinja; a u V neprijatljskoj ofenzivi na Čehotini, Čelebiću, Tari, Pivi, Vučevu, kada početkom lipnja 1943. postaje borac bolničarka 2. crnogorskog bataljona 1. proleterske NOU brif ade s kojim nastavlja borbe roz istočnu Bosnu oko Jahorine, Vlasenice, Zvornika, Caparda, Nemile; bori se u centralnoj Bosni, u Turbetu, Dalmaciji, Travniku, Šuici, Vlašiću, Mrkonjić-Gradu, Lisini, Mliništu, Vranići, Bašarincu, Bitovni, Sandžaku potom u Srbiji oko Zlatibora, Palisada, Karana, Bajine Bašte, Valjeva, Uba i Beograda, kada je listopada 1944. godine ušla ujiastav 5. šumadijskog bataljona, kao referent saniteta, i nastavila borbu na Sremskom frontu, gdje je 3. siječnja 1945. godine teško ranjena, a potom prenesena u bolnicu u Jagodinu, gdje ju je i zatekao kraj rata.",
     "birth_year": "1920",
     "pdf_file": "dalmatinci-prva-proleterska.pdf",
     "pdf_page": 134,
@@ -523765,12 +523781,12 @@
     "pdf_y": 281.5,
     "pdf_x_end": 372.8,
     "pdf_y_end": 598.1,
-    "birth_place": "Krilo Jesenice, Omiš",
-    "occupation": "domaćica",
-    "rank": "referent saniteta",
-    "unit_detail": "2. crnogorski bataljon",
     "ethnicity": "Hrvatica",
     "party": "SKOJ, KPJ 1943",
+    "birth_place": "Krilo Jesenice, Omiš",
+    "occupation": "domaćica",
+    "rank": "bolničarka, referent saniteta",
+    "unit_detail": "2. crnogorski bataljon",
     "other_sources": [
       {
         "soldier_id": "0046000588",
@@ -525208,7 +525224,7 @@
     "first_name": "Serbe",
     "fathers_name": "Spaso",
     "full_name": "Pupovac Spase Serbe",
-    "additional_info": "rođen Biljane Gornje, Benkovac, zemljoradnik. Godine 1943. stupa u Sjeverodalmatinski odred s kojim se bori do listopada 1943. godine, kada je u Bugojnu postao borac 4. kraljevačkog bataljona 1. proleterske NOU brigade. Bori se oko Travnika, Komara, Duvna, Šuice, Kupresa, Vlašića, Jajca, centralne Bosne, Mrkonjić-Grada, Lisine, za vrijeme desanta na Drvar, oko Mliništa, Vukovskom, Gornjeg-Vakufa, Vraniće, Bašarinca, Bitovna, u Sandžaku, oko Goražda i Pljevaja; u Srbiji na Zlatiboru, Palisadu, Kosjeriću, Valjevu, Ubu, Ralji, Beogradu; zatim učestvuje u svim borbama, na Sremskom frontu, u Srijemu i Slavoniji na Iloku, Sidu, Tovarniku, Sinskim Banovcima, Ilači, Orliku, Šaringradu, Sotinu, Vukovaru, Pleternici. Banovoj Jaruzi, Vrbovci i sv. Ivan-Zeleni. Poslije rata se demobilizirao i nastvio rad u privredi.",
+    "additional_info": "rođen Biljane Gornje, Benkovac, zemljoradnik. Godine 1943. stupa u Sjeverodalmatinski odred s kojim se bori do listopada 1943. godine, kada je u Bugojnu postao borac 4. kraljevačkog bataljona 1. proleterske NOU brigade. Bori se oko Travnika, Komara, Duvna, Šuice, Kupresa, Vlašića, Jajca, centralne Bosne, Mrkonjić-Grada, Lisine, za vrijeme desanta na Drvar, oko Mliništa, Vukovskom, Gornjeg-Vakufa, Vraniće, Bašarinca, Bitovna, u Sandžaku, oko Goražda i Pljevalja; u Srbiji na Zlatiboru, Palisadu, Kosjeriću, Valjevu, Ubu, Ralji, Beogradu; zatim učestvuje u svim borbama, na Sremskom frontu, u Srijemu i Slavoniji na Iloku, Sidu, Tovarniku, Sinskim Banovcima, Ilači, Orliku, Šaringradu, Sotinu, Vukovaru, Pleternici. Banovoj Jaruzi, Vrbovci i sv. Ivan-Zeleni. Poslije rata se demobilizirao i nastvio rad u privredi.",
     "birth_year": "",
     "pdf_page": 186,
     "pdf_y": 265.9,
@@ -525340,7 +525356,7 @@
     "first_name": "Niko",
     "fathers_name": "Jure",
     "full_name": "Rončević Jure Niko",
-    "additional_info": "rođen 1919. Danilo-Biranj, Šibenik, zemljoradniki- Potiče iz siromašne seljačke obitelji. Za NOP radi od druge polovine 1941. Clan SKOJ-a od početka 1942. godine, a član KPJ od 1944. Prvih dana listopada iste godine, odlazi u partizane i u Ključu stupa u 2. crnogorski bataljon 1. proleterske NOU brigade, s kojim učestvuje u borbama na Strmici, Sitnici, Jajcu, Kotor-Varoši, Crnom vrhu, Jošavki, Tesliću, Devetinama, Prnjavoru i drugim mjestima centralne Bosne; a zatim u IV i V neprijateljskoj ofanzivi u bitkama, oko Bojske, Kapka, Ifsara, Čajniča-Goražda, Lima, Kovrena, Celebića, Zavajta, Zlatnog bora, Tare, Vučeva, Sutjeske, Zelengore, Balinovca, Miljevine, Jahorine; zatim u našoj ofanzivi, preko istočne Bosne, kao puškomitraljezac, oko r. Prače, Renovice, Podromanije, Han-Pijeska, Vlasenice, Drinjače, Zvornika, Caparda, te preko Nemile i r. Bosne, u centralnu Bosnu do Dalmacije, kada kao komandir desetine odlazi krajem rujna 1943. godine u 8. šibensku brigadu, s .kojom nastavlja borbu po Dalmaciji, Bosni, Lici, Istri do Trsta, gdje i dočekuje kraj rata, kao vodnik. Demobilisan je krajem godine.",
+    "additional_info": "rođen 1919. Danilo-Biranj, Šibenik, zemljoradnik- Potiče iz siromašne seljačke obitelji. Za NOP radi od druge polovine 1941. Clan SKOJ-a od početka 1942. godine, a član KPJ od 1944. Prvih dana listopada iste godine, odlazi u partizane i u Ključu stupa u 2. crnogorski bataljon 1. proleterske NOU brigade, s kojim učestvuje u borbama na Strmici, Sitnici, Jajcu, Kotor-Varoši, Crnom vrhu, Jošavki, Tesliću, Devetinama, Prnjavoru i drugim mjestima centralne Bosne; a zatim u IV i V neprijateljskoj ofanzivi u bitkama, oko Bojske, Kapka, Ifsara, Čajniča-Goražda, Lima, Kovrena, Celebića, Zavajta, Zlatnog bora, Tare, Vučeva, Sutjeske, Zelengore, Balinovca, Miljevine, Jahorine; zatim u našoj ofanzivi, preko istočne Bosne, kao puškomitraljezac, oko r. Prače, Renovice, Podromanije, Han-Pijeska, Vlasenice, Drinjače, Zvornika, Caparda, te preko Nemile i r. Bosne, u centralnu Bosnu do Dalmacije, kada kao komandir desetine odlazi krajem rujna 1943. godine u 8. šibensku brigadu, s .kojom nastavlja borbu po Dalmaciji, Bosni, Lici, Istri do Trsta, gdje i dočekuje kraj rata, kao vodnik. Demobilisan je krajem godine.",
     "birth_year": "1919",
     "pdf_page": 213,
     "pdf_y": 267.1,
@@ -525349,8 +525365,6 @@
     "pdf_file": "dalmatinci-prva-proleterska.pdf",
     "pdf_x_end": 457.6,
     "soldier_id": "0001400780",
-    "birth_place": "Danilo-Biranj, Šibenik",
-    "rank": "puškomitraljezac, komandir desetine, vodnik",
     "other_sources": [
       {
         "soldier_id": "0001502046",
@@ -525365,7 +525379,9 @@
       }
     ],
     "occupation": "zemljoradnik",
-    "party": "SKOJ 1942, KPJ 1944"
+    "party": "SKOJ 1942, KPJ 1944",
+    "birth_place": "Danilo-Biranj, Šibenik",
+    "rank": "puškomitraljezac, komandir desetine, vodnik"
   },
   {
     "last_name": "Rožić",
@@ -526058,7 +526074,7 @@
     "first_name": "Zorka",
     "fathers_name": "Krsto",
     "full_name": "Lacmanović-Janković Krste Zorka",
-    "additional_info": "rođena 1923. Rakovo Selo. Dubrava, Šibenik, domaćica, iz siromašne seljačke obitelji. Za NOP radi od početka 1942. godine, a svibnja iste godine postaje član SKOJ-a, da bi početkom listopada otišla u partizane i u Ključu stupa u 1. crnogorski bataljon 1. proleterske NOU brigade, kojim učestvuje u borbama: Grahovo, Jajce, Kotor-Varoš, Crni Vrh, Jošavka, Čelinac, Jelah, Ivan-Sedlo, G. Vakuf, Čičevo, Drina, Krčino brdo, Kapak, Ifsar, Cajniče-Goražde, Bijelo Polje, Celebić-Borje-Zavajit, Zlatni bor, Tara, Vučevo, Maglić, Sutjeska, Zelengora, Miljevina, r. Prača, Vlasenica, Zvornik, Caparde, Nemila, Vranduk, Dalmacija, Travnik, Turbe, Šujica, centralna Bosna, Mrkonjić-Grad, Šipovo, Mliništa, Vranića, Bitovnja, Bjelašnica, Trnovo, Sandžak, Zlatibor, Palisad, Baiina Bašta, Kosjerić, Valjevo, Üb, Ralja, Beograd, zatim preko Šida, Šaren-grada, Vukovara, Borova, Pleternice do Okučana, kada je 25. travnja 1945. godine ranjena i upućena u bolnicu Novi Sad. Obavljala je dužnosti bolničarke voda, čete, hif ijeničarke i referent saniteta ataljona. Ranjavana dva puta, RVI 60%. Živi u Šibeniku. Cl. KPJ od travnja 1943.",
+    "additional_info": "rođena 1923. Rakovo Selo. Dubrava, Šibenik, domaćica, iz siromašne seljačke obitelji. Za NOP radi od početka 1942. godine, a svibnja iste godine postaje član SKOJ-a, da bi početkom listopada otišla u partizane i u Ključu stupa u 1. crnogorski bataljon 1. proleterske NOU brigade, kojim učestvuje u borbama: Grahovo, Jajce, Kotor-Varoš, Crni Vrh, Jošavka, Celinac, Jelah, Ivan-Sedlo, G. Vakuf, Čičevo, Drina, Krčino brdo, Kapak, Ifsar, Cajniče-Goražde, Bijelo Polje, Celebić-Borje-Zavajit, Zlatni bor, Tara, Vučevo, Maglić, Sutjeska, Zelengora, Miljevina, r. Prača, Vlasenica, Zvornik, Caparde, Nemila, Vranduk, Dalmacija, Travnik, Turbe, Šujica, centralna Bosna, Mrkonjić-Grad, Šipovo, Mliništa, Vranića, Bitovnja, Bjelašnica, Trnovo, Sandžak, Zlatibor, Palisad, Bajina Bašta, Kosjerić, Valjevo, Üb, Ralja, Beograd, zatim preko Šida, Šaren-grada, Vukovara, Borova, Pleternice do Okučana, kada je 25. travnja 1945. godine ranjena i upućena u bolnicu Novi Sad. Obavljala je dužnosti bolničarke voda, čete, hif ijeničarke i referent saniteta ataljona. Ranjavana dva puta, RVI 60%. Živi u Šibeniku. Cl. KPJ od travnja 1943.",
     "birth_year": "1923",
     "pdf_page": 127,
     "pdf_y": 577.2,
@@ -528186,7 +528202,7 @@
     "first_name": "Pero",
     "fathers_name": "Nikola",
     "full_name": "Bojanović Nikole Pero",
-    "additional_info": "u bataljon stupio 1943. godine; rođen 1926, Štrpca, Nrnjavor, SRBiH, zemljoradnik, u NOB od 1943, umro februara 1944. u bolnici u Prnjavoru.",
+    "additional_info": "u bataljon stupio 1943. godine; rođen 1926, Štrpca, Prnjavor, SRBiH, zemljoradnik, u NOB od 1943, umro februara 1944. u bolnici u Prnjavoru.",
     "birth_year": "1926",
     "pdf_page": 14,
     "pdf_y": 124.0,
@@ -528194,12 +528210,12 @@
     "pdf_y_end": 140.4,
     "pdf_file": "crnogorski-bataljon.pdf",
     "soldier_id": "0001500180",
-    "birth_place": "Štrpca, Nrnjavor",
+    "birth_place": "Štrpca, Prnjavor",
+    "pdf_x_end": 452.7,
     "occupation": "zemljoradnik",
     "death_type": "umro",
     "death_date": "02.1944",
     "death_place": "Prnjavor",
-    "pdf_x_end": 452.7,
     "other_sources": [
       {
         "soldier_id": "9022026889",
@@ -532421,7 +532437,7 @@
     "first_name": "Darinka",
     "fathers_name": "",
     "full_name": "Jovanović-Jordanović Darinka",
-    "additional_info": "u bataljon stupio 1944. godine; rođena 1927, Eeograd, SRS, u NOB od 23. septembra 1944. godine.",
+    "additional_info": "u bataljon stupio 1944. godine; rođena 1927, Beograd, SRS, u NOB od 23. septembra 1944. godine.",
     "birth_year": "1927",
     "pdf_page": 36,
     "pdf_y": 458.2,
@@ -532429,7 +532445,7 @@
     "pdf_y_end": 474.6,
     "pdf_file": "crnogorski-bataljon.pdf",
     "soldier_id": "0001500782",
-    "birth_place": "Eeograd",
+    "birth_place": "Beograd",
     "pdf_x_end": 453.2
   },
   {
@@ -537381,7 +537397,7 @@
     "first_name": "Manojlo",
     "fathers_name": "",
     "full_name": "Miljković Manojlo",
-    "additional_info": "ranjen 24. janauara 1945. Srem.",
+    "additional_info": "ranjen 24. januara 1945. Srem.",
     "birth_year": "",
     "pdf_page": 80,
     "pdf_y": 283.7,
@@ -541535,7 +541551,7 @@
     "first_name": "Bruno",
     "fathers_name": "",
     "full_name": "Radovanović Bruno",
-    "additional_info": "upućsn 5. oktobra 1944. u artiljeriju.",
+    "additional_info": "upućen 5. oktobra 1944. u artiljeriju.",
     "birth_year": "",
     "pdf_page": 81,
     "pdf_y": 500.7,
@@ -544015,7 +544031,7 @@
     "first_name": "Milorad",
     "fathers_name": "",
     "full_name": "Subotić Milorad",
-    "additional_info": "bio u boliici 1. divizije aprila 1945. godine.",
+    "additional_info": "bio u bolnici 1. divizije aprila 1945. godine.",
     "birth_year": "",
     "pdf_page": 82,
     "pdf_y": 477.6,
@@ -545549,7 +545565,7 @@
     "first_name": "Danilo",
     "fathers_name": "V",
     "full_name": "Vukelić V Danilo",
-    "additional_info": "u bataljon stupio 1944. godine; rođen Orah, Bileđa, SREiH, u NOB od 1944. godine.",
+    "additional_info": "u bataljon stupio 1944. godine; rođen Orah, Bileća, SREiH, u NOB od 1944. godine.",
     "birth_year": "",
     "pdf_page": 62,
     "pdf_y": 602.5,
@@ -545557,7 +545573,7 @@
     "pdf_y_end": 610.5,
     "pdf_file": "crnogorski-bataljon.pdf",
     "soldier_id": "0001502531",
-    "birth_place": "Orah, Bileđa, SREiH",
+    "birth_place": "Orah, Bileća, SREiH",
     "pdf_x_end": 456.0
   },
   {
@@ -547431,7 +547447,7 @@
     "first_name": "Maša",
     "fathers_name": "",
     "full_name": "Škara Maša",
-    "additional_info": "rođena u Šibeniku, SRH, poginula 1944. Bila u bataljonu juna 1943. na Sutjeeci.",
+    "additional_info": "rođena u Šibeniku, SRH, poginula 1944. Bila u bataljonu juna 1943. na Sutjesci.",
     "birth_year": "",
     "pdf_page": 83,
     "pdf_y": 126.4,
@@ -547440,9 +547456,9 @@
     "pdf_file": "crnogorski-bataljon.pdf",
     "soldier_id": "0001502760",
     "birth_place": "Šibenik",
+    "pdf_x_end": 499.4,
     "death_type": "poginuo",
-    "death_date": "1944",
-    "pdf_x_end": 499.4
+    "death_date": "1944"
   },
   {
     "last_name": "Škočić",
@@ -547722,7 +547738,7 @@
     "first_name": "Gavro",
     "fathers_name": "Tomo",
     "full_name": "Šćepović Toma Gavro",
-    "additional_info": "u bataljon stupio 1945. godine; rođen je 1918, Ceginje, SRCG, student, član KPJ-e, u NOB od 1941. godine.",
+    "additional_info": "u bataljon stupio 1945. godine; rođen je 1918, Cetinje, SRCG, student, član KPJ-e, u NOB od 1941. godine.",
     "birth_year": "1918",
     "pdf_page": 74,
     "pdf_y": 554.7,
@@ -547730,10 +547746,10 @@
     "pdf_y_end": 571.1,
     "pdf_file": "crnogorski-bataljon.pdf",
     "soldier_id": "0001502799",
-    "birth_place": "Ceginje",
-    "occupation": "student",
+    "birth_place": "Cetinje",
     "pdf_x_end": 455.4,
-    "party": "KPJ"
+    "party": "KPJ",
+    "occupation": "student"
   },
   {
     "last_name": "Žarković",
@@ -551049,19 +551065,19 @@
     "first_name": "Milorad",
     "fathers_name": "Jobana",
     "full_name": "Bojović Jobana Milorad",
-    "additional_info": "Poginuli borci: 37. Bojović (Jobana) Milorad, rođen 1913. godine y Bijelom Polju, pekarski radnik, član KPJ. U NOB-u odjula 1941. godine. Borac Prve proleterske brigade. Poginuo kao vodnik voda 16. maja 1942. godine na Markovom Brdu kod Kolašina.",
+    "additional_info": "Poginuli borci: 37. Bojović (Jobana) Milorad, rođen 1913. godine y Bijelom Polju, pekarski radnik, član KPJ. U NOB-u od jula 1941. godine. Borac Prve proleterske brigade. Poginuo kao vodnik voda 16. maja 1942. godine na Markovom Brdu kod Kolašina.",
     "birth_year": "1913",
     "source_url": "https://biblioteka.poreklo.rs/ResCarta/jsp/RcWebImageViewer.jsp?doc_id=1a30d6f1-5c88-4f72-b96a-2e0ec4b61bd9/00000001/00000001/00008716&pg_seq=785",
     "source_page": 782,
     "former_ids": [
       "0122954523"
     ],
+    "party": "KPJ",
     "occupation": "pekarski radnik",
     "death_type": "poginuo",
     "death_date": "16.05.1942",
     "death_place": "Markovo Brdo, Kolašin",
-    "rank": "vodnik",
-    "party": "KPJ"
+    "rank": "vodnik"
   },
   {
     "soldier_id": "0001900106",
@@ -551284,7 +551300,7 @@
     "occupation": "radnik",
     "death_type": "poginuo",
     "death_date": "09.05.1942",
-    "death_place": "Škare, Mojkovac",
+    "death_place": "Skare, Mojkovac",
     "rank": "borac",
     "unit_detail": "1. bataljon",
     "party": "KPJ 1940"
@@ -551658,7 +551674,7 @@
     "first_name": "Zora",
     "fathers_name": "I",
     "full_name": "Goldšmit-Štajner I Zora",
-    "additional_info": "Jevreji Jugoslavije, učesnici NOR: Goldšmit-štajner I. dr Zora, lekar iz Pakraca. Rođena 1902. u Novigradu. Medicinski fakultet završila 1928. u Zagrebu. Po dolasku ustaša na vlast premeštena u Podhumce (Hercegovina) u sastav ekipe za suzbijanje endemskog sifilisa. Jula 1942. prebegla u partizane. Bila je na sledećim dužnostima: lekar u bolnici 1. prolet. brigade; šef hirurškog odeljenja bolnice broj 1 Vrhovnog štaba; refer. saniteta 1. dalmatinske brigade; šef hirurške ekipe VII banijske divizije; šef hirurške ekipe X korpusa; refer. snaiteta 1. gardijske briade. dštajn Armina dr Aleksandar, diplomirani pravnik iz Osijeka. Rođen 1912. u Vinkovcima. Po dolasku ustaša na vlast prebegao na Hrvatsko pri morje, gde je interniran od Italijana u logor u Kraljevici, a početkom juna 1943. odveden u logor na Rabu. U logoru na Rabu bio je član ilegalnog logorsokg Izvršnog NOO. Po oslobođenju iz logora stupio septembra 1943. u NOP. Bio je član Komisije za zbrinjavanje jevrejskih izbeglica sa Raba u Liku, Kordunu i Baniji koju je formirao ZAVNOH. Kasnije je bio sekretar Sreskog narodnog suda u Glini, potpredsednik Okružnog NOO Banije, načelnik Povjereništva za pravosuđe pri ZAVNOH-u. Goldštajn-lvin Ive Daniel-Danko, učenik iz Karlovca, gde je rođen 1932. U NOV od maja 1942. Kurir u Gorskom kotaru; zatim u Štabu V operativne zone i Okružnom komitetu KPH, daktilograf u MK SKOJ-a Vojnić; na radu u telefonskoj centrali IV korpusa.",
+    "additional_info": "Jevreji Jugoslavije, učesnici NOR: Goldšmit-štajner I. dr Zora, lekar iz Pakraca. Rođena 1902. u Novigradu. Medicinski fakultet završila 1928. u Zagrebu. Po dolasku ustaša na vlast premeštena u Podhumce (Hercegovina) u sastav ekipe za suzbijanje endemskog sifilisa. Jula 1942. prebegla u partizane. Bila je na sledećim dužnostima: lekar u bolnici 1. prolet. brigade; šef hirurškog odeljenja bolnice broj 1 Vrhovnog štaba; refer. saniteta 1. dalmatinske brigade; šef hirurške ekipe VII banijske divizije; šef hirurške ekipe X korpusa; refer. snaiteta 1. gardijske brigade. dštajn Armina dr Aleksandar, diplomirani pravnik iz Osijeka. Rođen 1912. u Vinkovcima. Po dolasku ustaša na vlast prebegao na Hrvatsko pri morje, gde je interniran od Italijana u logor u Kraljevici, a početkom juna 1943. odveden u logor na Rabu. U logoru na Rabu bio je član ilegalnog logorsokg Izvršnog NOO. Po oslobođenju iz logora stupio septembra 1943. u NOP. Bio je član Komisije za zbrinjavanje jevrejskih izbeglica sa Raba u Liku, Kordunu i Baniji koju je formirao ZAVNOH. Kasnije je bio sekretar Sreskog narodnog suda u Glini, potpredsednik Okružnog NOO Banije, načelnik Povjereništva za pravosuđe pri ZAVNOH-u. Goldštajn-lvin Ive Daniel-Danko, učenik iz Karlovca, gde je rođen 1932. U NOV od maja 1942. Kurir u Gorskom kotaru; zatim u Štabu V operativne zone i Okružnom komitetu KPH, daktilograf u MK SKOJ-a Vojnić; na radu u telefonskoj centrali IV korpusa.",
     "birth_year": "1902",
     "pdf_file": "jevreji-jugoslavije-ucesnici-nor.pdf",
     "pdf_page": 70,
@@ -551669,10 +551685,10 @@
     "former_ids": [
       "0122959485"
     ],
+    "unit_detail": "1. dalmatinska brigada",
     "birth_place": "Novigrad",
     "occupation": "lekar",
-    "rank": "kurir",
-    "unit_detail": "1. dalmatinska brigada"
+    "rank": "kurir"
   },
   {
     "soldier_id": "0001900125",
@@ -553526,14 +553542,17 @@
     "first_name": "Radovan",
     "fathers_name": "Nikolin",
     "full_name": "Petrović Nikolin Radovan",
-    "additional_info": "Poginuli Kuči u NOR-u 1941-1945: narodni heroji: Petrović Nikolin Radovan, 14. 8. 1914. g. Bioče, 21. 1. 1842. Bijele Vode.. Kuči u Prvoj proleterskoj brigadi na dan njenog formiranja, 21. decembra 1941.: Petrović Nikolin Radovan rođen, 14. 8. 1914 Bioče, poginuo21.1.1942.BgđslsVode..",
+    "additional_info": "Poginuli Kuči u NOR-u 1941-1945: narodni heroji: Petrović Nikolin Radovan, 14. 8. 1914. g. Bioče, 21. 1. 1842. Bijele Vode.. Kuči u Prvoj proleterskoj brigadi na dan njenog formiranja, 21. decembra 1941.: Petrović Nikolin Radovan rođen, 14. 8. 1914 Bioče, poginuo 21.1.1942.BgđslsVode..",
     "birth_year": "1914",
     "source_url": "https://biblioteka.poreklo.rs/ResCarta/jsp/RcWebImageViewer.jsp?doc_id=324db83c-42bd-429c-80fc-afea5cb62257/00000001/00000001/00003507&pg_seq=887",
     "source_page": 886,
     "former_ids": [
       "0122963139"
     ],
-    "birth_place": "Bioče, Podgorica"
+    "birth_place": "Bioče, Podgorica",
+    "death_type": "poginuo",
+    "death_date": "21.01.1942",
+    "death_place": "BgđslsVode"
   },
   {
     "soldier_id": "0001900110",

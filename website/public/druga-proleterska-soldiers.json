@@ -9826,6 +9826,7 @@
     "pdf_x_end": 422.8,
     "pdf_y_end": 657.4,
     "soldier_id": "0039000241",
+    "birth_place": "Slatina, Pljevlja",
     "other_sources": [
       {
         "soldier_id": "9035011756",
@@ -9853,12 +9854,10 @@
         "ref_book": "prilog-u-krvi-pali-borci"
       }
     ],
-    "birth_place": "Slatiia, Pljevlja",
+    "birth_year": "1928",
     "borrowed": [
-      "birth_place",
       "birth_year"
-    ],
-    "birth_year": "1928"
+    ]
   },
   {
     "last_name": "Ivanović",
@@ -43952,7 +43951,7 @@
       {
         "soldier_id": "0011001602",
         "name": "Šormaz Ilije Milan",
-        "additional_info": "borac, rođen 1925, Crni Lug, Bos. Grahovo, Srbin, zemljoradnik, u NOB od 9. IX 1942. poginuojuna 1943. na Zelengori.",
+        "additional_info": "borac, rođen 1925, Crni Lug, Bos. Grahovo, Srbin, zemljoradnik, u NOB od 9. IX 1942. poginuo juna 1943. na Zelengori.",
         "pdf_file": "4-krajiska.pdf",
         "pdf_page": 91,
         "pdf_x": 89.8,
@@ -56952,7 +56951,7 @@
     "first_name": "Dušan",
     "fathers_name": "Vladimir",
     "full_name": "Mandić Vladimira Dušan",
-    "additional_info": "borac rođen 1924, Škare, Oločac, zemljoradnik, Srbin, u NOB od januara 1943, član SKOJ-a, poginuo u Prijepolju 4. decembra 1943. godine.",
+    "additional_info": "borac rođen 1924, Škare, Otočac, zemljoradnik, Srbin, u NOB od januara 1943, član SKOJ-a, poginuo u Prijepolju 4. decembra 1943. godine.",
     "birth_year": "1924",
     "pdf_page": 37,
     "pdf_y": 160.2,
@@ -56961,14 +56960,14 @@
     "pdf_file": "borci-sutjeske-druga-proleterska.pdf",
     "soldier_id": "0039100566",
     "pdf_x_end": 302.6,
-    "birth_place": "Škare, Oločac",
+    "birth_place": "Škare, Otočac",
+    "party": "SKOJ",
     "ethnicity": "Srbin",
     "occupation": "zemljoradnik",
     "death_type": "poginuo",
     "death_date": "04.12.1943",
     "death_place": "Prijepolje",
     "rank": "borac",
-    "party": "SKOJ",
     "other_sources": [
       {
         "soldier_id": "9021028824",
@@ -57071,7 +57070,7 @@
       {
         "soldier_id": "0126000512",
         "name": "Marinović Sretena Nikola",
-        "additional_info": "berberski radnik, rođen 1921. u Gornjem Milanovcu; borac Takovskog bataljona i Druge proleterske brigade; poginuo u borbi na Sutjeeci početkom juna 1943.",
+        "additional_info": "berberski radnik, rođen 1921. u Gornjem Milanovcu; borac Takovskog bataljona i Druge proleterske brigade; poginuo u borbi na Sutjesci početkom juna 1943.",
         "pdf_file": "cacanski-odred.pdf",
         "pdf_page": 42,
         "pdf_x": 58.0,
@@ -57088,7 +57087,7 @@
     "rank": "borac",
     "death_type": "poginuo",
     "death_date": "početkom juna 1943",
-    "death_place": "na Sutjeeci",
+    "death_place": "na Sutjesci",
     "ethnicity": "Srbin",
     "unit_detail": "3. četa, 2. bataljon",
     "party": "KPJ 1942"
@@ -60465,7 +60464,7 @@
     "first_name": "Radojko",
     "fathers_name": "Sreten",
     "full_name": "Novaković Sretena Radojko",
-    "additional_info": "borac 3. čete 2. bataljona, rođen 1923, Ozrem, Gornji Milanovac, zemljoradnik, Srbin, u NÒB od 1941, član SKOJ-a, poginuo naMilakovcu, kod Pljevalja, 5. marta 1944.",
+    "additional_info": "borac 3. čete 2. bataljona, rođen 1923, Ozrem, Gornji Milanovac, zemljoradnik, Srbin, u NÒB od 1941, član SKOJ-a, poginuo na Milakovcu, kod Pljevalja, 5. marta 1944.",
     "birth_year": "1923",
     "pdf_page": 45,
     "pdf_y": 564.6,
@@ -60474,13 +60473,6 @@
     "pdf_file": "borci-sutjeske-druga-proleterska.pdf",
     "soldier_id": "0039100727",
     "pdf_x_end": 487.3,
-    "birth_place": "Ozrem, Gornji Milanovac",
-    "ethnicity": "Srbin",
-    "occupation": "zemljoradnik",
-    "death_type": "poginuo",
-    "death_date": "05.03.1944",
-    "rank": "borac",
-    "unit_detail": "3. četa, 2. bataljon",
     "party": "SKOJ",
     "other_sources": [
       {
@@ -60519,10 +60511,14 @@
         "unit_file": "cacanski-odred-soldiers.json"
       }
     ],
+    "birth_place": "Ozrem, Gornji Milanovac",
+    "ethnicity": "Srbin",
+    "occupation": "zemljoradnik",
+    "death_type": "poginuo",
+    "death_date": "05.03.1944",
     "death_place": "Milakovac, Pljevalja",
-    "borrowed": [
-      "death_place"
-    ],
+    "rank": "borac",
+    "unit_detail": "3. četa, 2. bataljon",
     "variants": {
       "born": [
         "1924"
@@ -65986,7 +65982,7 @@
     "first_name": "Milka",
     "fathers_name": "Petar",
     "full_name": "Stojaković Petra Milka",
-    "additional_info": "borac 1. bataljona, rođena 1926, Sanski Most, domaćica, Srjpkinja, u NOB od 1942.",
+    "additional_info": "borac 1. bataljona, rođena 1926, Sanski Most, domaćica, Srpkinja, u NOB od 1942.",
     "birth_year": "1926",
     "pdf_page": 60,
     "pdf_y": 153.3,
@@ -65996,6 +65992,7 @@
     "soldier_id": "0039100988",
     "pdf_x_end": 270.2,
     "birth_place": "Sanski Most",
+    "ethnicity": "Srpkinja",
     "occupation": "domaćica",
     "rank": "borac",
     "unit_detail": "1. bataljon"
@@ -66360,7 +66357,7 @@
     "first_name": "Dragić",
     "fathers_name": "Simo",
     "full_name": "Studen Sime Dragić",
-    "additional_info": "zvani Draž; borac u intendanturi brigade, rođen /'iva pro 1897, Bugar, Bihać, zemljoradnik, Srbin, u NOB od 1941. Umro u Rumi 12. oktora 1976. godine.",
+    "additional_info": "zvani Draž; borac u intendanturi brigade, rođen /'iva pro 1897, Bugar, Bihać, zemljoradnik, Srbin, u NOB od 1941. Umro u Rumi 12. oktobra 1976. godine.",
     "birth_year": "",
     "pdf_page": 60,
     "pdf_y": 678.4,
@@ -66369,13 +66366,13 @@
     "pdf_file": "borci-sutjeske-druga-proleterska.pdf",
     "soldier_id": "0039101007",
     "pdf_x_end": 454.5,
+    "death_date": "1976",
     "ethnicity": "Srbin",
     "occupation": "zemljoradnik",
     "death_type": "umro",
-    "death_date": "1976",
+    "death_place": "Ruma",
     "rank": "borac",
-    "unit_detail": "intendantura",
-    "death_place": "Ruma"
+    "unit_detail": "intendantura"
   },
   {
     "last_name": "Studen-Stanić",
@@ -68198,7 +68195,7 @@
     "first_name": "Nikola",
     "fathers_name": "Savo",
     "full_name": "Uzelac Save Nikola",
-    "additional_info": "desetar u 2. četi 2. bataljona, rođen 1925, Staro Selo, Vrgjnmost, zemljoradnik, Srbin, u NOB od 1942, član SKOJ-a.",
+    "additional_info": "desetar u 2. četi 2. bataljona, rođen 1925, Staro Selo, Vrginmost, zemljoradnik, Srbin, u NOB od 1942, član SKOJ-a.",
     "birth_year": "1925",
     "pdf_page": 67,
     "pdf_y": 634.7,
@@ -68207,12 +68204,12 @@
     "pdf_file": "borci-sutjeske-druga-proleterska.pdf",
     "soldier_id": "0039101083",
     "pdf_x_end": 480.8,
-    "birth_place": "Staro Selo, Vrgjnmost",
+    "birth_place": "Staro Selo, Vrginmost",
+    "party": "SKOJ",
     "ethnicity": "Srbin",
     "occupation": "zemljoradnik",
     "rank": "desetar",
-    "unit_detail": "2. četa, 2. bataljon",
-    "party": "SKOJ"
+    "unit_detail": "2. četa, 2. bataljon"
   },
   {
     "last_name": "Vagić",
@@ -76673,7 +76670,7 @@
     "first_name": "Josif-Alma",
     "fathers_name": "Nisim",
     "full_name": "Almozlino Nisima Josif-Alma",
-    "additional_info": "Jevreji Jugoslavije, učesnici NOR: Almozlino Nisima Josif-Alma, student iz Beograda. Rođen 1917. u Vodeni (Grčka). Član SKOJ-a postao je 1935. u gimnaziji, a 1936. član KPJ. Po završetku gimnazije studirao je dve godine medicinu, a zatim prešao na pravne studije i zaposlio se u Gradskoj opštini u Beogradu. Vrlo aktivno je delovao u skautskoj organizaciji, a zatim u SBOTIČ-u. Godine 1940. učestvovao sa Ivom Lolom Ribarom ispred Beogradskog univerziteta via Međunarodnom omladinskom kongresu u Parizu. Neposredno po okupaciji pristupio je u NOP: skupljao je oružje i sanitetski materijal. Jula 1941. stupio u NOV. Bio je izabran za člana Sreskog komiteta KPJ Takovo. Od početka avgusta borac u čačanskom odredu, a zatim u 2. prolet. brigadi. Poginuo 3. VIII 1942. prilikom napada brigade na Kupres i sahranien u selu Blagaj.",
+    "additional_info": "Jevreji Jugoslavije, učesnici NOR: Almozlino Nisima Josif-Alma, student iz Beograda. Rođen 1917. u Vodeni (Grčka). Član SKOJ-a postao je 1935. u gimnaziji, a 1936. član KPJ. Po završetku gimnazije studirao je dve godine medicinu, a zatim prešao na pravne studije i zaposlio se u Gradskoj opštini u Beogradu. Vrlo aktivno je delovao u skautskoj organizaciji, a zatim u SBOTIČ-u. Godine 1940. učestvovao sa Ivom Lolom Ribarom ispred Beogradskog univerziteta via Međunarodnom omladinskom kongresu u Parizu. Neposredno po okupaciji pristupio je u NOP: skupljao je oružje i sanitetski materijal. Jula 1941. stupio u NOV. Bio je izabran za člana Sreskog komiteta KPJ Takovo. Od početka avgusta borac u čačanskom odredu, a zatim u 2. prolet. brigadi. Poginuo 3. VIII 1942. prilikom napada brigade na Kupres i sahranjen u selu Blagaj.",
     "birth_year": "1917",
     "pdf_file": "jevreji-jugoslavije-ucesnici-nor.pdf",
     "pdf_page": 10,
@@ -78280,7 +78277,7 @@
     "first_name": "Radenko",
     "fathers_name": "Dmitar",
     "full_name": "Dmitrović Dmitra Radenko",
-    "additional_info": "zemljoradnik, rođen 1926. u Grabovici; borac Druge proleterske brigade NOVJ; ranjen u borbi ppotiv neprijatelja; umro od zadobijenih rana u bolnici u Gornjem Milanovcu 19. maja 1945.",
+    "additional_info": "zemljoradnik, rođen 1926. u Grabovici; borac Druge proleterske brigade NOVJ; ranjen u borbi protiv neprijatelja; umro od zadobijenih rana u bolnici u Gornjem Milanovcu 19. maja 1945.",
     "birth_year": "1926",
     "pdf_file": "cacanski-kraj-pali.pdf",
     "pdf_page": 175,
@@ -80353,7 +80350,7 @@
     "first_name": "Žarko",
     "fathers_name": "Radenko",
     "full_name": "Karalazić Radenka Žarko",
-    "additional_info": "zemljooadnik, rođen 1918. u Nevadama; borac Druge proleterske brigade NOVJ; poginuo u borbi protiv nepritatelja kod Šida decembra 1944.",
+    "additional_info": "zemljoradnik, rođen 1918. u Nevadama; borac Druge proleterske brigade NOVJ; poginuo u borbi protiv nepritatelja kod Šida decembra 1944.",
     "birth_year": "1918",
     "pdf_file": "cacanski-kraj-pali.pdf",
     "pdf_page": 206,
@@ -80368,7 +80365,8 @@
     "birth_place": "Nevade",
     "death_type": "poginuo",
     "death_date": "12.1944",
-    "rank": "borac"
+    "rank": "borac",
+    "occupation": "zemljoradnik"
   },
   {
     "soldier_id": "0039900022",
@@ -80887,7 +80885,7 @@
     "first_name": "Taso",
     "fathers_name": "Miladin",
     "full_name": "Lazović Miladina Taso",
-    "additional_info": "zemljoradnik, rođen 1915. u Lipnici; borac Druge proleterske brigade NOVJ; poginuo u borbi protie Nemaca ko,a Bijeljine u Bosni 14. februara 1945.",
+    "additional_info": "zemljoradnik, rođen 1915. u Lipnici; borac Druge proleterske brigade NOVJ; poginuo u borbi protiv Nemaca ko,a Bijeljine u Bosni 14. februara 1945.",
     "birth_year": "1915",
     "pdf_file": "cacanski-kraj-pali.pdf",
     "pdf_page": 261,
@@ -81468,7 +81466,7 @@
     "first_name": "Miroslav",
     "fathers_name": "Velimipa",
     "full_name": "Melajac Velimipa Miroslav",
-    "additional_info": "učitelj, rođen 1920. u Slatini; član KPJ; borac Užičkog NOP odreda; omladinski rukovodilac bataljona u Drugoj proleterskoj brigadi; poginuo u borbi na Sutjespi 6. jula 1943.",
+    "additional_info": "učitelj, rođen 1920. u Slatini; član KPJ; borac Užičkog NOP odreda; omladinski rukovodilac bataljona u Drugoj proleterskoj brigadi; poginuo u borbi na Sutjesci 6. jula 1943.",
     "birth_year": "1920",
     "pdf_file": "cacanski-kraj-pali.pdf",
     "pdf_page": 272,
@@ -81493,7 +81491,7 @@
     "occupation": "učitelj",
     "death_type": "poginuo",
     "death_date": "06.07.1943",
-    "death_place": "na Sutjespi",
+    "death_place": "na Sutjesci",
     "rank": "omladinski rukovodilac bataljona",
     "party": "KPJ",
     "variants": {
@@ -82916,7 +82914,7 @@
     "first_name": "Andrija",
     "fathers_name": "Filip",
     "full_name": "Ponjavić Filipa Andrija",
-    "additional_info": "zemljoradnik, rođen 1922. u Brusnici; borac Druge proleteroke brigade NOVJ; pošnuo u borbi protiv neprijatelja kod Laćarka na oremskom frontu januara 1945.",
+    "additional_info": "zemljoradnik, rođen 1922. u Brusnici; borac Druge proleterske brigade NOVJ; pošnuo u borbi protiv neprijatelja kod Laćarka na oremskom frontu januara 1945.",
     "birth_year": "1922",
     "pdf_file": "cacanski-kraj-pali.pdf",
     "pdf_page": 156,
@@ -83060,7 +83058,7 @@
     "first_name": "Milica",
     "fathers_name": "Milutin",
     "full_name": "Radojević Milutina Milica",
-    "additional_info": "domapica, rođena 1923. u Pranjanima; član KPJ; borac -— bolničarka u Užičkom NOP odredu, zatim u Drugoj proleterskoj brigadi; poginula u borbi protiv neprijatelja na ^utJesci 14. juna 1943.",
+    "additional_info": "domaćica, rođena 1923. u Pranjanima; član KPJ; borac -— bolničarka u Užičkom NOP odredu, zatim u Drugoj proleterskoj brigadi; poginula u borbi protiv neprijatelja na ^utJesci 14. juna 1943.",
     "birth_year": "1923",
     "pdf_file": "cacanski-kraj-pali.pdf",
     "pdf_page": 215,
@@ -83093,6 +83091,7 @@
     ],
     "rank": "bolničarka",
     "party": "KPJ",
+    "occupation": "domaćica",
     "variants": {
       "born": [
         "1922"
@@ -83459,7 +83458,7 @@
     "first_name": "Lazo",
     "fathers_name": "Rade",
     "full_name": "Šegrt Rade Lazo",
-    "additional_info": "Šegrt Rade Lazo, rođen 1923., zemljoradnik. ·Stuiio januara 1943. u II Proletersku brigadu. Poginuo jula 1943. kod Kladnja, kao nišandžija na teškom mitraljezu.",
+    "additional_info": "Šegrt Rade Lazo, rođen 1923., zemljoradnik. ·Stupio januara 1943. u II Proletersku brigadu. Poginuo jula 1943. kod Kladnja, kao nišandžija na teškom mitraljezu.",
     "birth_year": "1923",
     "source_url": "https://biblioteka.poreklo.rs/ResCarta/jsp/RcWebImageViewer.jsp?doc_id=b6ed63f4-83a8-458b-80d7-1d3dff4a056f/00000001/00000001/00010313&pg_seq=714",
     "source_page": 685,
@@ -84212,7 +84211,7 @@
     "first_name": "Larisa",
     "fathers_name": "Aleksandra",
     "full_name": "Šugić Larisa",
-    "additional_info": "Spisak poginulih, umrlih ili nestalih učesnika NOR-a 1941-1945, Kotor-Varoš: Šugić Larisa, rođena 1927. godine u Kotor-Varošu.UNOVJ oddecembra 1941. godine kao borac Skendervakufske partizanske čete. Bila borac više jedinica u Bosanskoj krajini, a poginula kod Podravske Slatine 1945. godine kao rukovodilac SKOJ-a Druge proleterske brigade.",
+    "additional_info": "Spisak poginulih, umrlih ili nestalih učesnika NOR-a 1941-1945, Kotor-Varoš: Šugić Larisa, rođena 1927. godine u Kotor-Varošu.UNOVJ od decembra 1941. godine kao borac Skendervakufske partizanske čete. Bila borac više jedinica u Bosanskoj krajini, a poginula kod Podravske Slatine 1945. godine kao rukovodilac SKOJ-a Druge proleterske brigade.",
     "birth_year": "1927",
     "source_url": "https://biblioteka.poreklo.rs/ResCarta/jsp/RcWebImageViewer.jsp?doc_id=a6066c5f-b991-4ae6-a91a-8680f563062a/00000001/00000001/00002720&pg_seq=336",
     "source_page": 336,
@@ -85267,7 +85266,7 @@
     "first_name": "Danica",
     "fathers_name": "Nikola",
     "full_name": "Vukobrat Nikole Danica",
-    "additional_info": "Vukobrat Nikole Danica, rođena 1925., domaćica. Stupila 1942. u II Proletersku brigadu. P–oginula juna 1943. na Sutjesci kao bolničarka.",
+    "additional_info": "Vukobrat Nikole Danica, rođena 1925., domaćica. Stupila 1942. u II Proletersku brigadu. P–poginula juna 1943. na Sutjesci kao bolničarka.",
     "birth_year": "1925",
     "source_url": "https://biblioteka.poreklo.rs/ResCarta/jsp/RcWebImageViewer.jsp?doc_id=b6ed63f4-83a8-458b-80d7-1d3dff4a056f/00000001/00000001/00010313&pg_seq=687",
     "source_page": 658,
@@ -85298,6 +85297,12 @@
     "variants": {
       "born": [
         "1924"
+      ],
+      "death": [
+        {
+          "date": "06.1943",
+          "place": "Sutjeska"
+        }
       ]
     }
   },
@@ -85426,7 +85431,7 @@
     "first_name": "Radoslav",
     "fathers_name": "Vuka",
     "full_name": "Živković Vuka Radoslav",
-    "additional_info": "zemljooadnik, rođen 1925. u Prislonici; borac Druge proleterske brigade NOVJ; poginuo u borbi protiv neprijatelja u selu Katoličke Šimonice kod Gradačca u Bosni 28. marta 1945.",
+    "additional_info": "zemljoradnik, rođen 1925. u Prislonici; borac Druge proleterske brigade NOVJ; poginuo u borbi protiv neprijatelja u selu Katoličke Šimonice kod Gradačca u Bosni 28. marta 1945.",
     "birth_year": "1925",
     "pdf_file": "cacanski-kraj-pali.pdf",
     "pdf_page": 129,
@@ -85442,7 +85447,8 @@
     "death_type": "poginuo",
     "death_date": "28.03.1945",
     "death_place": "u selu Katoličke Šimonice kod Gradačca u Bosni",
-    "rank": "borac"
+    "rank": "borac",
+    "occupation": "zemljoradnik"
   },
   {
     "soldier_id": "0039900210",

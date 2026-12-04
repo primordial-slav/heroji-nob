@@ -47,9 +47,8 @@
     "first_name": "Petar",
     "fathers_name": "R",
     "full_name": "Anđelić R Petar",
-    "additional_info": "rođen u Dubočanima. Borac. Poginuo9. decembra 1944. god. u Radišićima-Ljubuški. terora stolačkog kraja 1941-1945«. Trebinje 1979.",
+    "additional_info": "rođen u Dubočanima. Borac. Poginuo 9. decembra 1944. god. u Radišićima-Ljubuški. terora stolačkog kraja 1941-1945«. Trebinje 1979.",
     "death_type": "poginuo",
-    "rank": "borac",
     "pdf_page": 8,
     "pdf_y": 490.8,
     "pdf_x": 34.3,
@@ -58,6 +57,8 @@
     "birth_place": "Dubočani, Trebinje",
     "soldier_id": "0101000003",
     "pdf_x_end": 364.5,
+    "death_date": "09.12.1944",
+    "rank": "borac",
     "other_sources": [
       {
         "soldier_id": "9003000011",
@@ -79,12 +80,10 @@
     "ethnicity": "Srbin",
     "borrowed": [
       "birth_year",
-      "death_date",
       "death_place",
       "ethnicity"
     ],
     "birth_year": "1925",
-    "death_date": "1944",
     "death_place": "Široki breg"
   },
   {
@@ -3222,11 +3221,8 @@
     "first_name": "Boriša",
     "fathers_name": "B",
     "full_name": "Kisin B Boriša",
-    "additional_info": "rođen 1914. god. uTulima. Borac. Ranjen2. februara 1945. god. kod Čapljine. Umro 4. februara 1945. god. u bolnici u Stocu.",
+    "additional_info": "rođen 1914. god. u Tulima. Borac. Ranjen 2. februara 1945. god. kod Čapljine. Umro 4. februara 1945. god. u bolnici u Stocu.",
     "birth_year": "1914",
-    "death_type": "umro",
-    "rank": "borac",
-    "death_date": "04.02.1945",
     "pdf_page": 10,
     "pdf_y": 379.7,
     "pdf_x": 36.5,
@@ -3234,8 +3230,11 @@
     "pdf_file": "12-hercegovacka.pdf",
     "soldier_id": "0101000100",
     "pdf_x_end": 367.0,
+    "birth_place": "Tuli",
+    "death_type": "umro",
+    "death_date": "04.02.1945",
     "death_place": "Stolac",
-    "birth_place": "Tuli"
+    "rank": "borac"
   },
   {
     "last_name": "Kojović",
@@ -8120,10 +8119,9 @@
     "first_name": "Spasoje",
     "fathers_name": "P",
     "full_name": "Vuković P Spasoje",
-    "additional_info": "rođen 1922. god. u Hodbini. Borac. Poginuo29. januara 1945. god. u Tasovčićima.",
+    "additional_info": "rođen 1922. god. u Hodbini. Borac. Poginuo 29. januara 1945. god. u Tasovčićima.",
     "birth_year": "1922",
     "death_type": "poginuo",
-    "rank": "borac",
     "pdf_page": 6,
     "pdf_y": 309.4,
     "pdf_x": 33.2,
@@ -8132,6 +8130,9 @@
     "birth_place": "Hodbina, Mostar",
     "soldier_id": "0101000236",
     "pdf_x_end": 363.0,
+    "death_date": "29.01.1945",
+    "death_place": "Tasovčići",
+    "rank": "borac",
     "other_sources": [
       {
         "soldier_id": "9022022988",
@@ -8144,12 +8145,8 @@
     ],
     "ethnicity": "Srbin",
     "borrowed": [
-      "death_date",
-      "death_place",
       "ethnicity"
-    ],
-    "death_date": "1945",
-    "death_place": "Čapljina"
+    ]
   },
   {
     "last_name": "Vuleta",
@@ -9335,12 +9332,9 @@
     "first_name": "Džemal",
     "fathers_name": "X",
     "full_name": "Šunje X Džemal",
-    "additional_info": "rođen 1925. god. uLokvama. Borac. Poginuo u januaru 1945. god. u Vitini.",
+    "additional_info": "rođen 1925. god. u Lokvama. Borac. Poginuo u januaru 1945. god. u Vitini.",
     "birth_year": "1925",
-    "death_type": "poginuo",
-    "rank": "borac",
     "death_date": "01.1945",
-    "death_place": "Vitina",
     "pdf_page": 14,
     "pdf_y": 365.0,
     "pdf_x": 38.4,
@@ -9348,7 +9342,10 @@
     "pdf_file": "12-hercegovacka.pdf",
     "soldier_id": "0101000272",
     "pdf_x_end": 368.5,
-    "birth_place": "Lokve"
+    "birth_place": "Lokve",
+    "death_type": "poginuo",
+    "death_place": "Vitina",
+    "rank": "borac"
   },
   {
     "last_name": "Šunjić",

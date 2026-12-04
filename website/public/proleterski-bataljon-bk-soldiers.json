@@ -111,7 +111,7 @@
     "first_name": "Đuro",
     "fathers_name": "Nikola",
     "full_name": "Anić Nikole Đuro",
-    "additional_info": "rođen 1914. Otiš-Lušci Palaka, Sanski Most. Srbin, šumarski radnik, u NOB-u od 1941. U Grmečku proletersku četu stupio je 27. 2. 1942. g. Desetar, komandir voda i komandant bataljona. Clan KPJ. Poginuo oktobra 1942. na Skupiduši — Bijela kod Daruvara u Slavoniji.",
+    "additional_info": "rođen 1914. Otiš-Lušci Palanka, Sanski Most. Srbin, šumarski radnik, u NOB-u od 1941. U Grmečku proletersku četu stupio je 27. 2. 1942. g. Desetar, komandir voda i komandant bataljona. Clan KPJ. Poginuo oktobra 1942. na Skupiduši — Bijela kod Daruvara u Slavoniji.",
     "birth_year": "1914",
     "pdf_page": 4,
     "pdf_y": 279.7,
@@ -121,13 +121,13 @@
     "pdf_x_end": 266.8,
     "soldier_id": "0163000004",
     "birth_place": "Otiš-Lušci Palanka, Sanski Most",
+    "death_place": "Bijela, Daruvar",
+    "party": "KPJ",
     "ethnicity": "Srbin",
     "occupation": "šumarski radnik",
     "death_type": "poginuo",
     "death_date": "10.1942",
-    "death_place": "Bijela, Daruvar",
     "rank": "desetar, komandir voda, komandant bataljona",
-    "party": "KPJ",
     "other_sources": [
       {
         "soldier_id": "0013000042",
@@ -150,7 +150,7 @@
     "first_name": "Đuran",
     "fathers_name": "Ilija",
     "full_name": "Arsenić Ilije Đuran",
-    "additional_info": "rođen 1911. Johova, Basanska Dubica, Srbin, zemljoradnik. U Kozaračku proletersku četu stupio je 9. 2. 1942. g. Desetar, a u brigadi komandant bataljona i sekretar opštinskog komiteta u pozadini. Član KPJ, nosilac partizanske Spomenice 1941. g.",
+    "additional_info": "rođen 1911. Johova, Bosanska Dubica, Srbin, zemljoradnik. U Kozaračku proletersku četu stupio je 9. 2. 1942. g. Desetar, a u brigadi komandant bataljona i sekretar opštinskog komiteta u pozadini. Član KPJ, nosilac partizanske Spomenice 1941. g.",
     "birth_year": "1911",
     "pdf_page": 5,
     "pdf_y": 286.9,
@@ -159,11 +159,11 @@
     "pdf_file": "proleterski-bataljon-bk.pdf",
     "pdf_x_end": 437.1,
     "soldier_id": "0163000005",
-    "birth_place": "Johova, Basanska Dubica",
+    "birth_place": "Johova, Bosanska Dubica",
+    "party": "KPJ",
     "ethnicity": "Srbin",
     "occupation": "zemljoradnik",
-    "rank": "desetar, komandant bataljona",
-    "party": "KPJ"
+    "rank": "desetar, komandant bataljona"
   },
   {
     "last_name": "Babić",
@@ -5779,7 +5779,7 @@
     "first_name": "Ljuban",
     "fathers_name": "Stanko",
     "full_name": "Obućina Stanka Ljuban",
-    "additional_info": "rođen 1917. g. Gunjani, Bosanska Dubica, Srbin, šumarski radnik, u NOB-u od 1941. g. U Kozaračku proletersku četu stupio 9. 2. 1942. g. Kandidat za člana KPJ. Poginuo 1943. g. na Sutješci.",
+    "additional_info": "rođen 1917. g. Gunjani, Bosanska Dubica, Srbin, šumarski radnik, u NOB-u od 1941. g. U Kozaračku proletersku četu stupio 9. 2. 1942. g. Kandidat za člana KPJ. Poginuo 1943. g. na Sutjesci.",
     "birth_year": "1917",
     "pdf_page": 67,
     "pdf_y": 391.2,
@@ -5793,7 +5793,7 @@
     "occupation": "šumarski radnik",
     "death_type": "poginuo",
     "death_date": "1943",
-    "death_place": "Sutješka"
+    "death_place": "Sutjeska"
   },
   {
     "last_name": "Ožegović",
@@ -8551,17 +8551,11 @@
     "first_name": "Milan",
     "fathers_name": "Bojica",
     "full_name": "Vukojević Bojice Milan",
-    "additional_info": "rođen 19X5. g. Majkić Japra, Bosanska Krupa, Srbin, radnik, u NOB-u od 1941. g. U Grmečku proletersku četu stupio 27. 2. 1942. g. Desetar, kandidat za člana KPJ. Ubijen na Vrbasu juna 1942. g. od strane četnika pri pokušaju prijelaska preko Vrbasa. Ranije vođen da je pognuo na Cemernici (zaklali ga četnici).",
+    "additional_info": "rođen 19X5. g. Majkić Japra, Bosanska Krupa, Srbin, radnik, u NOB-u od 1941. g. U Grmečku proletersku četu stupio 27. 2. 1942. g. Desetar, kandidat za člana KPJ. Ubijen na Vrbasu juna 1942. g. od strane četnika pri pokušaju prijelaska preko Vrbasa. Ranije vođen da je poginuo na Cemernici (zaklali ga četnici).",
     "pdf_file": "proleterski-bataljon-bk.pdf",
     "pdf_page": 98,
     "pdf_x": 134.0,
     "pdf_y": 263.7,
-    "ethnicity": "Srbin",
-    "occupation": "radnik",
-    "death_type": "ubijen",
-    "death_date": "06.1942",
-    "death_place": "Vrbas",
-    "rank": "desetar",
     "pdf_x_end": 261.9,
     "pdf_y_end": 367.2,
     "other_sources": [
@@ -8599,6 +8593,12 @@
         "unit_file": "6-krajiska-soldiers.json"
       }
     ],
+    "ethnicity": "Srbin",
+    "occupation": "radnik",
+    "death_type": "ubijen",
+    "death_date": "06.1942",
+    "death_place": "Vrbas",
+    "rank": "desetar",
     "birth_place": "Majkić-Japri, Sanski Most",
     "borrowed": [
       "birth_place",

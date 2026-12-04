@@ -2797,7 +2797,7 @@
     "last_name": "Vlasonjić",
     "middle_name": "",
     "first_name": "Predrag",
-    "additional_info": "komandan 1. zlaatrskog bataljona, rođen 1911, Bistrica, Nova Varoš pravnik; član KPJ od 1941.",
+    "additional_info": "komandant 1. zlaatrskog bataljona, rođen 1911, Bistrica, Nova Varoš pravnik; član KPJ od 1941.",
     "fathers_name": "",
     "full_name": "Vlasonjić Predrag",
     "birth_year": "1911",
@@ -2806,9 +2806,7 @@
     "pdf_x": 88.2,
     "pdf_y_end": 407.3,
     "pdf_file": "treca-proleterska-brigada.pdf",
-    "birth_place": "Bistrica, Nova Varoš",
     "pdf_x_end": 368.6,
-    "unit_detail": "1. zlaatrski bataljon",
     "other_sources": [
       {
         "soldier_id": "0005020743",
@@ -2823,7 +2821,9 @@
       }
     ],
     "occupation": "pravnik",
-    "party": "KPJ 1941"
+    "party": "KPJ 1941",
+    "birth_place": "Bistrica, Nova Varoš",
+    "unit_detail": "1. zlaatrski bataljon"
   },
   {
     "soldier_id": "0005000055",
@@ -3981,7 +3981,7 @@
     "last_name": "Drulović",
     "middle_name": "Mihajla",
     "first_name": "Gojko",
-    "additional_info": "politički komesar, rođen 1912, Vraneša, Nova Varoš, profesor; član KPJ od 1941. Poginuo kao zamenih komesara 3. proleterske (sandžačke) brigade 4. novembra 1943. kod Prijepolja; narodni heroj.",
+    "additional_info": "politički komesar, rođen 1912, Vraneša, Nova Varoš, profesor; član KPJ od 1941. Poginuo kao zamenik komesara 3. proleterske (sandžačke) brigade 4. novembra 1943. kod Prijepolja; narodni heroj.",
     "fathers_name": "Mihajlo",
     "full_name": "Drulović Mihajla Gojko",
     "birth_year": "1912",
@@ -3990,11 +3990,6 @@
     "pdf_x": 93.9,
     "pdf_y_end": 430.7,
     "pdf_file": "treca-proleterska-brigada.pdf",
-    "birth_place": "Vraneša, Nova Varoš",
-    "occupation": "profesor",
-    "death_type": "poginuo",
-    "death_date": "04.11.1943",
-    "rank": "politički komesar",
     "pdf_x_end": 375.4,
     "other_sources": [
       {
@@ -4057,9 +4052,14 @@
       }
     ],
     "ethnicity": "Srbin",
-    "death_place": "Prijepolje",
     "unit_detail": "4. bataljon",
-    "party": "KPJ 1941"
+    "party": "KPJ 1941",
+    "birth_place": "Vraneša, Nova Varoš",
+    "occupation": "profesor",
+    "death_type": "poginuo",
+    "death_date": "04.11.1943",
+    "death_place": "Prijepolje",
+    "rank": "politički komesar, zamenik komesara"
   },
   {
     "soldier_id": "0005000082",
@@ -9400,7 +9400,7 @@
     "last_name": "Dumbelović",
     "middle_name": "Ljuba",
     "first_name": "Đorđe",
-    "additional_info": "borrac, rođen 1925, Vilovi, Nova Varoš, zemljoradnik. Poginuo novembra 1943. kod Brodareva.",
+    "additional_info": "borac, rođen 1925, Vilovi, Nova Varoš, zemljoradnik. Poginuo novembra 1943. kod Brodareva.",
     "fathers_name": "Ljubo",
     "full_name": "Dumbelović Ljuba Đorđe",
     "birth_year": "1925",
@@ -9409,11 +9409,6 @@
     "pdf_x": 80.8,
     "pdf_y_end": 168.4,
     "pdf_file": "treca-proleterska-brigada.pdf",
-    "birth_place": "Vilovi, Nova Varoš",
-    "occupation": "zemljoradnik",
-    "death_type": "poginuo",
-    "death_date": "11.1943",
-    "death_place": "Brodarevo",
     "pdf_x_end": 360.9,
     "other_sources": [
       {
@@ -9441,7 +9436,12 @@
     ],
     "rank": "borac",
     "unit_detail": "1. bataljon",
-    "party": "SKOJ"
+    "party": "SKOJ",
+    "birth_place": "Vilovi, Nova Varoš",
+    "occupation": "zemljoradnik",
+    "death_type": "poginuo",
+    "death_date": "11.1943",
+    "death_place": "Brodarevo"
   },
   {
     "soldier_id": "0005000176",
@@ -18127,9 +18127,9 @@
     "death_place": "Sutjeska, Tjentište",
     "ethnicity": "Crnogorac",
     "party": "KPJ",
+    "death_date": "13.06.1943",
     "occupation": "zemljoradnik",
     "death_type": "poginuo",
-    "death_date": "13.06.1943",
     "rank": "borac"
   },
   {
@@ -20911,7 +20911,7 @@
     "last_name": "Šarac",
     "middle_name": "Milovana",
     "first_name": "Milinko",
-    "additional_info": "borac, rođen 1913, Meljak, Pljevlja, zemljoradniik. Poginuo 14 avgusta 1942. u Kupresu.",
+    "additional_info": "borac, rođen 1913, Meljak, Pljevlja, zemljoradnik. Poginuo 14 avgusta 1942. u Kupresu.",
     "fathers_name": "Milovan",
     "full_name": "Šarac Milovana Milinko",
     "birth_year": "1913",
@@ -20920,11 +20920,6 @@
     "pdf_x": 82.7,
     "pdf_y_end": 173.4,
     "pdf_file": "treca-proleterska-brigada.pdf",
-    "birth_place": "Meljak, Pljevlja",
-    "death_type": "poginuo",
-    "death_date": "14.08.1942",
-    "death_place": "Kupres",
-    "rank": "borac",
     "pdf_x_end": 362.5,
     "other_sources": [
       {
@@ -20989,7 +20984,12 @@
       }
     ],
     "occupation": "zemljoradnik",
-    "unit_detail": "2. bataljon"
+    "unit_detail": "2. bataljon",
+    "birth_place": "Meljak, Pljevlja",
+    "death_type": "poginuo",
+    "death_date": "14.08.1942",
+    "death_place": "Kupres",
+    "rank": "borac"
   },
   {
     "soldier_id": "0005000373",
@@ -48177,7 +48177,7 @@
     "last_name": "Mitrović",
     "middle_name": "Boja",
     "first_name": "Mirko",
-    "additional_info": "borac, rođen 1921, Boljanići, Pljevlja, zemljradnik; član SKOJ-a. Teško ranjen januara 1943. kod Kotor-Varoši, gde je zarobljen i potom streljan od Nemaca u Celincu, kod Banja Luke.",
+    "additional_info": "borac, rođen 1921, Boljanići, Pljevlja, zemljoradnik; član SKOJ-a. Teško ranjen januara 1943. kod Kotor-Varoši, gde je zarobljen i potom streljan od Nemaca u Celincu, kod Banja Luke.",
     "fathers_name": "Boja",
     "full_name": "Mitrović Boja Mirko",
     "birth_year": "1921",
@@ -48186,11 +48186,7 @@
     "pdf_x": 74.2,
     "pdf_y_end": 422.0,
     "pdf_file": "treca-proleterska-brigada.pdf",
-    "birth_place": "Boljanići, Pljevlja",
-    "occupation": "zemljoradnik",
-    "death_type": "streljan",
     "death_place": "Čelinac, kod Banja Luke",
-    "rank": "borac",
     "pdf_x_end": 354.5,
     "other_sources": [
       {
@@ -48251,6 +48247,10 @@
     ],
     "unit_detail": "5. bataljon",
     "party": "SKOJ",
+    "birth_place": "Boljanići, Pljevlja",
+    "occupation": "zemljoradnik",
+    "death_type": "streljan",
+    "rank": "borac",
     "ethnicity": "Crnogorac",
     "borrowed": [
       "death_date",
@@ -59778,7 +59778,7 @@
     "first_name": "Savo",
     "fathers_name": "",
     "full_name": "Javor Savo",
-    "additional_info": "desetar, Medna, Mrkonjnć-Grad. Poginuo 1943. n; Zečjem Brdu, kod Foče. Ostao na položaju.",
+    "additional_info": "desetar, Medna, Mrkonjić-Grad. Poginuo 1943. n; Zečjem Brdu, kod Foče. Ostao na položaju.",
     "birth_year": "",
     "pdf_page": 29,
     "pdf_y": 66.3,
@@ -59787,10 +59787,10 @@
     "pdf_file": "treca-proleterska-poginuli-knj3.pdf",
     "soldier_id": "0005010380",
     "pdf_x_end": 326.2,
+    "birth_place": "Medna, Mrkonjić-Grad",
     "death_type": "poginuo",
     "death_date": "1943",
-    "rank": "desetar",
-    "birth_place": "Medna, Mrkonjnć-Grad"
+    "rank": "desetar"
   },
   {
     "last_name": "Jekić",
@@ -59945,7 +59945,7 @@
     "first_name": "Miroslav",
     "fathers_name": "Bogumil",
     "full_name": "Jelić Bogumila Miroslav",
-    "additional_info": "borac, 4. bat., 1926, Murter, Šibenik, zemljoradnik, član SKOJ-a i u NOB od sredine 1942, a boran 3. brigade od 14. oktobra 1942. Poginuo na Sugjesci juna 1943.",
+    "additional_info": "borac, 4. bat., 1926, Murter, Šibenik, zemljoradnik, član SKOJ-a i u NOB od sredine 1942, a boran 3. brigade od 14. oktobra 1942. Poginuo na Sutjesci juna 1943.",
     "birth_year": "1926",
     "pdf_page": 29,
     "pdf_y": 129.9,
@@ -59953,12 +59953,7 @@
     "pdf_y_end": 155.6,
     "pdf_file": "treca-proleterska-poginuli-knj3.pdf",
     "soldier_id": "0005010386",
-    "occupation": "zemljoradnik",
-    "death_type": "poginuo",
-    "death_date": "06.1943",
-    "death_place": "na Sugjesci",
-    "rank": "borac",
-    "unit_detail": "4. bataljon",
+    "death_place": "na Sutjesci",
     "pdf_x_end": 327.6,
     "other_sources": [
       {
@@ -59983,7 +59978,12 @@
     ],
     "birth_place": "Murter, Šibenik",
     "ethnicity": "Hrvat",
-    "party": "SKOJ 1942"
+    "party": "SKOJ 1942",
+    "occupation": "zemljoradnik",
+    "death_type": "poginuo",
+    "death_date": "06.1943",
+    "rank": "borac",
+    "unit_detail": "4. bataljon"
   },
   {
     "last_name": "Jelovac",
@@ -60642,7 +60642,7 @@
     "first_name": "Jagoda",
     "fathers_name": "Mileta",
     "full_name": "Jovanović Milete Jagoda",
-    "additional_info": "borac, 1925, Slatiia, Prijepolje, Rovci, Šavnik, domaćica. V NOB od 1942, borac 3. brigade od aprila 1943. Poginula na Sutjesci kod Tjentišta, 13. juna 1943.",
+    "additional_info": "borac, 1925, Slatina, Prijepolje, Rovci, Šavnik, domaćica. V NOB od 1942, borac 3. brigade od aprila 1943. Poginula na Sutjesci kod Tjentišta, 13. juna 1943.",
     "birth_year": "1925",
     "pdf_page": 30,
     "pdf_y": 65.8,
@@ -60650,11 +60650,6 @@
     "pdf_y_end": 91.8,
     "pdf_file": "treca-proleterska-poginuli-knj3.pdf",
     "soldier_id": "0005010406",
-    "occupation": "domaćica",
-    "death_type": "poginuo",
-    "death_date": "13.06.1943",
-    "death_place": "Sutjeska, Tjentište",
-    "rank": "borac",
     "pdf_x_end": 356.8,
     "other_sources": [
       {
@@ -60695,6 +60690,11 @@
     ],
     "birth_place": "Slatina, Prijepolje",
     "ethnicity": "Srpkinja",
+    "occupation": "domaćica",
+    "death_type": "poginuo",
+    "death_date": "13.06.1943",
+    "death_place": "Sutjeska, Tjentište",
+    "rank": "borac",
     "variants": {
       "born": [
         "1923"
@@ -61250,7 +61250,7 @@
     "first_name": "Mile",
     "fathers_name": "Milun",
     "full_name": "Juruković Miluna Mile",
-    "additional_info": "borac, 3. bat., 1927, Burašići, Prijeiolje, zemljoradnik, u NOB od septembra 1943. Poginuo u borbi protiv Nijemaca 12. novembra 1943. na Golom Brdu, Aljinovići-Prijepolje. Sahranjen na Golom Brdu.",
+    "additional_info": "borac, 3. bat., 1927, Burašići, Prijepolje, zemljoradnik, u NOB od septembra 1943. Poginuo u borbi protiv Nijemaca 12. novembra 1943. na Golom Brdu, Aljinovići-Prijepolje. Sahranjen na Golom Brdu.",
     "birth_year": "1927",
     "pdf_page": 31,
     "pdf_y": 107.6,
@@ -61258,13 +61258,13 @@
     "pdf_y_end": 143.0,
     "pdf_file": "treca-proleterska-poginuli-knj3.pdf",
     "soldier_id": "0005010428",
+    "pdf_x_end": 334.3,
     "occupation": "zemljoradnik",
     "death_type": "poginuo",
     "death_date": "12.11.1943",
+    "death_place": "Golo Brdo, Aljinovići-Prijepolje",
     "rank": "borac",
     "unit_detail": "3. bataljon",
-    "pdf_x_end": 334.3,
-    "death_place": "Golo Brdo, Aljinovići-Prijepolje",
     "other_sources": [
       {
         "soldier_id": "9113000412",
@@ -61818,7 +61818,7 @@
     "first_name": "Katarina",
     "fathers_name": "Jevstatije",
     "full_name": "Karamatijević Jevstatija Katarina",
-    "additional_info": "zvana Kaja; bolničarka, 1. bat., Nova Varoš, učiteljica, kandidat za člana KPJ. U NOB od 1941, borac 3. brigade od 5. juna 1942. Poginula na Sutjesci, kod Tjentiša, 13. juna 1943.",
+    "additional_info": "zvana Kaja; bolničarka, 1. bat., Nova Varoš, učiteljica, kandidat za člana KPJ. U NOB od 1941, borac 3. brigade od 5. juna 1942. Poginula na Sutjesci, kod Tjentišta, 13. juna 1943.",
     "birth_year": "1919",
     "pdf_page": 31,
     "pdf_y": 323.1,
@@ -61826,12 +61826,7 @@
     "pdf_y_end": 358.5,
     "pdf_file": "treca-proleterska-poginuli-knj3.pdf",
     "soldier_id": "0005010450",
-    "occupation": "učiteljica",
-    "death_type": "poginuo",
-    "death_date": "13.06.1943",
-    "death_place": "Sutjeska, kod Tjentiša",
-    "rank": "bolničarka",
-    "unit_detail": "1. bataljon",
+    "death_place": "Sutjeska, kod Tjentišta",
     "pdf_x_end": 334.4,
     "other_sources": [
       {
@@ -61847,7 +61842,12 @@
       }
     ],
     "birth_place": "Nova Varoš",
-    "ethnicity": "Srpkinja"
+    "ethnicity": "Srpkinja",
+    "occupation": "učiteljica",
+    "death_type": "poginuo",
+    "death_date": "13.06.1943",
+    "rank": "bolničarka",
+    "unit_detail": "1. bataljon"
   },
   {
     "last_name": "Karača",
@@ -61855,7 +61855,7 @@
     "first_name": "Mihajlo",
     "fathers_name": "Milan",
     "full_name": "Karača Milana Mihajlo",
-    "additional_info": "borac, 1925, Čadinje, Prijepolje, zemljoradnik, borac 3. brigade od septembra 1943. Ranjen u borbi protiv Nnjemaca, 8. maja 1944. na Bijelom Borju, Kamena Gora, umro i sahranjen 9. maja 1944. u Lekovini, Bijelo Polje.",
+    "additional_info": "borac, 1925, Čadinje, Prijepolje, zemljoradnik, borac 3. brigade od septembra 1943. Ranjen u borbi protiv Nijemaca, 8. maja 1944. na Bijelom Borju, Kamena Gora, umro i sahranjen 9. maja 1944. u Lekovini, Bijelo Polje.",
     "birth_year": "1925",
     "pdf_page": 69,
     "pdf_y": 479.4,
@@ -61863,13 +61863,13 @@
     "pdf_y_end": 515.0,
     "pdf_file": "treca-proleterska-poginuli-knj3.pdf",
     "soldier_id": "0005010453",
-    "occupation": "zemljoradnik",
-    "death_type": "umro",
-    "rank": "borac",
     "pdf_x_end": 334.1,
+    "occupation": "zemljoradnik",
+    "birth_place": "Čadinje, Prijepolje",
+    "death_type": "umro",
     "death_date": "09.05.1944",
     "death_place": "Lekovina, Bijelo Polje",
-    "birth_place": "Čadinje, Prijepolje",
+    "rank": "borac",
     "other_sources": [
       {
         "soldier_id": "9187090003",
@@ -65987,7 +65987,7 @@
     "first_name": "Tahir",
     "fathers_name": "Redžep",
     "full_name": "Manić Redžepa Tahir",
-    "additional_info": "borac 1. bat., 1918, Boroštica, Tutin, zemljoradnik. Borac 3. brigade od 11. novembra 1944. Poginuo u borbi protiv četnika, maja 1945, na Sugjesci.",
+    "additional_info": "borac 1. bat., 1918, Boroštica, Tutin, zemljoradnik. Borac 3. brigade od 11. novembra 1944. Poginuo u borbi protiv četnika, maja 1945, na Sutjesci.",
     "birth_year": "1918",
     "pdf_page": 100,
     "pdf_y": 66.5,
@@ -65995,14 +65995,14 @@
     "pdf_y_end": 92.8,
     "pdf_file": "treca-proleterska-poginuli-knj3.pdf",
     "soldier_id": "0005010610",
+    "pdf_x_end": 359.1,
+    "death_place": "na Sutjesci",
     "occupation": "zemljoradnik",
+    "birth_place": "Boroštica, Tutin",
     "death_type": "poginuo",
     "death_date": "05.1945",
     "rank": "borac",
     "unit_detail": "1. bataljon",
-    "pdf_x_end": 359.1,
-    "death_place": "na Sugjesci",
-    "birth_place": "Boroštica, Tutin",
     "other_sources": [
       {
         "soldier_id": "9147000039",
@@ -66352,7 +66352,7 @@
     "first_name": "Roko",
     "fathers_name": "Stipe",
     "full_name": "Markov Stipa Roko",
-    "additional_info": "zvani Bogudinov; borac 4. bat., 1926, Murter, Šibeiik, zemljoradnik - ribar, član SKOJ-a od aprila, a borac 3. brigade od 14. oktobra 1942. Pogiiuo u bici na Sutjesci, sredinom juna 1943.",
+    "additional_info": "zvani Bogudinov; borac 4. bat., 1926, Murter, Šibenik, zemljoradnik - ribar, član SKOJ-a od aprila, a borac 3. brigade od 14. oktobra 1942. Pogiiuo u bici na Sutjesci, sredinom juna 1943.",
     "birth_year": "1926",
     "pdf_page": 38,
     "pdf_y": 69.9,
@@ -75700,7 +75700,7 @@
     "first_name": "Budimir",
     "fathers_name": "Dragomir",
     "full_name": "Rajanović Dragomira Budimir",
-    "additional_info": "borac 1. bat., 1926, Draževići, Nova Varoš, zemljoradnik, član SKOJ-a. U NOB od 1941, borac 3. brigade od oktobora 1943. Poginuo u borbi protiv Nijemaca, 18. aprila 1944. na Gradini (Pape), Bijelo Polje, sahranjen na Gradini.",
+    "additional_info": "borac 1. bat., 1926, Draževići, Nova Varoš, zemljoradnik, član SKOJ-a. U NOB od 1941, borac 3. brigade od oktobra 1943. Poginuo u borbi protiv Nijemaca, 18. aprila 1944. na Gradini (Pape), Bijelo Polje, sahranjen na Gradini.",
     "birth_year": "1926",
     "pdf_page": 78,
     "pdf_y": 112.4,
@@ -75708,15 +75708,15 @@
     "pdf_y_end": 156.9,
     "pdf_file": "treca-proleterska-poginuli-knj3.pdf",
     "soldier_id": "0005010933",
+    "pdf_x_end": 357.9,
+    "party": "SKOJ",
     "occupation": "zemljoradnik",
+    "birth_place": "Draževići, Nova Varoš",
     "death_type": "poginuo",
     "death_date": "18.04.1944",
-    "rank": "borac",
-    "unit_detail": "1. bataljon",
-    "pdf_x_end": 357.9,
     "death_place": "Gradina, Pape, Bijelo Polje",
-    "party": "SKOJ",
-    "birth_place": "Draževići, Nova Varoš"
+    "rank": "borac",
+    "unit_detail": "1. bataljon"
   },
   {
     "last_name": "Rajanović",
@@ -76991,7 +76991,7 @@
     "first_name": "Dragutin",
     "fathers_name": "Šime",
     "full_name": "Roca Šime Dragutin",
-    "additional_info": "borac, 1910, Vodice, Šibeiik, zemljoradnik, član KŠ od 1942. U NOP od 1941, borac 3. brigade od novembra 1942. Poginuo u borbi protiv ustaša, 10. marta 1943.",
+    "additional_info": "borac, 1910, Vodice, Šibenik, zemljoradnik, član KŠ od 1942. U NOP od 1941, borac 3. brigade od novembra 1942. Poginuo u borbi protiv ustaša, 10. marta 1943.",
     "birth_year": "1910",
     "pdf_page": 50,
     "pdf_y": 68.7,
@@ -76999,12 +76999,12 @@
     "pdf_y_end": 94.9,
     "pdf_file": "treca-proleterska-poginuli-knj3.pdf",
     "soldier_id": "0005010973",
+    "pdf_x_end": 359.7,
     "occupation": "zemljoradnik",
+    "birth_place": "Vodice, Šibenik",
     "death_type": "poginuo",
     "death_date": "10.03.1943",
     "rank": "borac",
-    "pdf_x_end": 359.7,
-    "birth_place": "Vodice, Šibenik",
     "other_sources": [
       {
         "soldier_id": "9021038427",
@@ -78834,7 +78834,7 @@
     "first_name": "Jefto",
     "fathers_name": "Pete",
     "full_name": "Stanivuk Pete Jefto",
-    "additional_info": "borac-puškomitraljezac, 1923, Prijani Glamoč, zemljoradnik, član SKOJ-a, borac 3. brigade od oktobr; Poginuo na Gornjem Vakufu, marta 1943.",
+    "additional_info": "borac-puškomitraljezac, 1923, Prijani Glamoč, zemljoradnik, član SKOJ-a, borac 3. brigade od oktobra; Poginuo na Gornjem Vakufu, marta 1943.",
     "birth_year": "1923",
     "pdf_page": 51,
     "pdf_y": 373.2,
@@ -78842,14 +78842,14 @@
     "pdf_y_end": 399.5,
     "pdf_file": "treca-proleterska-poginuli-knj3.pdf",
     "soldier_id": "0005011022",
-    "occupation": "zemljoradnik",
-    "death_type": "poginuo",
-    "death_date": "03.1943",
-    "death_place": "Gornji Vakuf",
     "rank": "borac",
     "pdf_x_end": 326.9,
     "party": "SKOJ",
-    "birth_place": "Prijani Glamoč"
+    "occupation": "zemljoradnik",
+    "birth_place": "Prijani Glamoč",
+    "death_type": "poginuo",
+    "death_date": "03.1943",
+    "death_place": "Gornji Vakuf"
   },
   {
     "last_name": "Stanivuk",
@@ -79137,7 +79137,7 @@
     "first_name": "Dušan",
     "fathers_name": "Đuro",
     "full_name": "Stanišić Đure Dušan",
-    "additional_info": "borac 4. bat„ 1925, Radošin, Babušnica, zemljoradnik. U NOB od 15. novembra 1944, borac 3. brigade od 27. decembra 1944. Poginuo u borbi protiv Nijemaca, januara 1945, na Goraždu, sahranjen u Goraždu.",
+    "additional_info": "borac 4. bat„ 1925, Radosin, Babušnica, zemljoradnik. U NOB od 15. novembra 1944, borac 3. brigade od 27. decembra 1944. Poginuo u borbi protiv Nijemaca, januara 1945, na Goraždu, sahranjen u Goraždu.",
     "birth_year": "1925",
     "pdf_page": 108,
     "pdf_y": 99.1,
@@ -79146,7 +79146,7 @@
     "pdf_file": "treca-proleterska-poginuli-knj3.pdf",
     "soldier_id": "0005011030",
     "pdf_x_end": 360.0,
-    "birth_place": "Radošin, Babušnica",
+    "birth_place": "Radosin, Babušnica",
     "occupation": "zemljoradnik",
     "death_type": "poginuo",
     "death_date": "01.1945",
@@ -80025,7 +80025,7 @@
     "first_name": "Hakija",
     "fathers_name": "Jusuf",
     "full_name": "Strujić Jusufa Hakija",
-    "additional_info": "borac 2. bat., 1914, Maoče, Pljemlja, zemljoradnik. U NOB od decembra 1944. Poginuo u borbi protiv Nijemaca, januara 1945. u Jasenu, kod Prijepolja.",
+    "additional_info": "borac 2. bat., 1914, Maoče, Pljevlja, zemljoradnik. U NOB od decembra 1944. Poginuo u borbi protiv Nijemaca, januara 1945. u Jasenu, kod Prijepolja.",
     "birth_year": "1914",
     "pdf_page": 109,
     "pdf_y": 66.8,
@@ -80033,14 +80033,14 @@
     "pdf_y_end": 93.1,
     "pdf_file": "treca-proleterska-poginuli-knj3.pdf",
     "soldier_id": "0005011064",
+    "pdf_x_end": 330.6,
     "occupation": "zemljoradnik",
+    "birth_place": "Maoče, Pljevlja",
     "death_type": "poginuo",
     "death_date": "01.1945",
+    "death_place": "Jasen, Prijepolje",
     "rank": "borac",
     "unit_detail": "2. bataljon",
-    "pdf_x_end": 330.6,
-    "death_place": "Jasen, Prijepolje",
-    "birth_place": "Maoče, Pljevlja",
     "other_sources": [
       {
         "soldier_id": "9035012948",
@@ -81861,7 +81861,7 @@
     "first_name": "Milovan",
     "fathers_name": "Jovan",
     "full_name": "Vasiljević Jovana Milovan",
-    "additional_info": "borac, 5. bat., 1923, Kakmuži, Pljevlja, zemljoradnik, u NOB i borac 3. brigade od aprila 1943. Poginuo na Sutjeci kod Tjentišta, 13. juna 1943.",
+    "additional_info": "borac, 5. bat., 1923, Kakmuži, Pljevlja, zemljoradnik, u NOB i borac 3. brigade od aprila 1943. Poginuo na Sutjesci kod Tjentišta, 13. juna 1943.",
     "birth_year": "1923",
     "pdf_page": 57,
     "pdf_y": 95.1,
@@ -81869,13 +81869,13 @@
     "pdf_y_end": 121.3,
     "pdf_file": "treca-proleterska-poginuli-knj3.pdf",
     "soldier_id": "0005011133",
+    "death_place": "na Sutjesci kod Tjentišta",
+    "pdf_x_end": 330.6,
     "occupation": "zemljoradnik",
     "death_type": "poginuo",
     "death_date": "13.06.1943",
-    "death_place": "na Sutjeci kod Tjentišta",
     "rank": "borac",
     "unit_detail": "5. bataljon",
-    "pdf_x_end": 330.6,
     "other_sources": [
       {
         "soldier_id": "9023005035",
@@ -87249,7 +87249,7 @@
     "first_name": "Milija",
     "fathers_name": "Filip",
     "full_name": "Šćepanović Filipa Milija",
-    "additional_info": "borac 4. bat., 1923, Rovci, Kolašnn, zemljoradnik, član KPJ. Poginuo u borbi protiv Nijemaca, 19. oktobra 1943, na Polici, Berane, ostao nesahranjen.",
+    "additional_info": "borac 4. bat., 1923, Rovci, Kolašin, zemljoradnik, član KPJ. Poginuo u borbi protiv Nijemaca, 19. oktobra 1943, na Polici, Berane, ostao nesahranjen.",
     "birth_year": "1923",
     "pdf_page": 54,
     "pdf_y": 140.3,
@@ -87257,15 +87257,15 @@
     "pdf_y_end": 166.7,
     "pdf_file": "treca-proleterska-poginuli-knj3.pdf",
     "soldier_id": "0005011318",
+    "pdf_x_end": 360.2,
+    "party": "KPJ",
+    "birth_place": "Rovci, Kolašin",
     "occupation": "zemljoradnik",
     "death_type": "poginuo",
     "death_date": "19.10.1943",
-    "rank": "borac",
-    "unit_detail": "4. bataljon",
-    "pdf_x_end": 360.2,
     "death_place": "Police, Berane",
-    "party": "KPJ",
-    "birth_place": "Rovci, Kolašnn"
+    "rank": "borac",
+    "unit_detail": "4. bataljon"
   },
   {
     "last_name": "Šćepanović",
@@ -98622,19 +98622,20 @@
     "first_name": "Slava",
     "fathers_name": "Milutin",
     "full_name": "Pejanović-Bugarinović Milutina Slava",
-    "additional_info": "bolničarka 2. čete 5. bataljona, rođena 1924, Prizren, učenica, Črnogorka, član SKOJ-a.",
+    "additional_info": "bolničarka 2. čete 5. bataljona, rođena 1924, Prizren, učenica, Crnogorka, član SKOJ-a.",
     "birth_year": "1924",
     "pdf_file": "borci-sutjeske-treca-proleterska.pdf",
     "pdf_page": 42,
     "pdf_y": 219.5,
     "pdf_x": 22.8,
-    "birth_place": "Prizren",
-    "occupation": "učenica",
-    "rank": "bolničarka",
-    "unit_detail": "2. četa, 5. bataljon",
     "pdf_x_end": 193.1,
     "pdf_y_end": 261.1,
-    "party": "SKOJ"
+    "party": "SKOJ",
+    "birth_place": "Prizren",
+    "ethnicity": "Crnogorka",
+    "occupation": "učenica",
+    "rank": "bolničarka",
+    "unit_detail": "2. četa, 5. bataljon"
   },
   {
     "last_name": "Pejić",
@@ -102872,7 +102873,7 @@
     "first_name": "Jagoš",
     "fathers_name": "R",
     "full_name": "Vlahović R Jagoš",
-    "additional_info": "borac 4. bataljona, rođen 1890, Kolašin, zemljoradnik, Crnojgorac.",
+    "additional_info": "borac 4. bataljona, rođen 1890, Kolašin, zemljoradnik, Crnogorac.",
     "birth_year": "1890",
     "pdf_page": 59,
     "pdf_y": 393.9,
@@ -102880,11 +102881,12 @@
     "pdf_y_end": 424.2,
     "pdf_file": "borci-sutjeske-treca-proleterska.pdf",
     "soldier_id": "0005100972",
+    "pdf_x_end": 211.5,
     "birth_place": "Kolašin",
+    "ethnicity": "Crnogorac",
     "occupation": "zemljoradnik",
     "rank": "borac",
-    "unit_detail": "4. bataljon",
-    "pdf_x_end": 211.5
+    "unit_detail": "4. bataljon"
   },
   {
     "last_name": "Vesić",
@@ -106457,15 +106459,12 @@
     "first_name": "Munir",
     "fathers_name": "Huso",
     "full_name": "Bećirović Husa Munir",
-    "additional_info": "Učesnici narodnooslobodilačkog pokreta iz Mileševskog sreza poginuli u toku Drugog svetskog rata, Brodarevo: Bećirović Husa Munir, zemljoradnik, rođen 1923. godineu Brodarevu. Stupio novembra 1944. godine u Treću sandžačku brigadu. Poginuo marta 1945. godine na ROManiji u borbi protiv NemaCa.",
+    "additional_info": "Učesnici narodnooslobodilačkog pokreta iz Mileševskog sreza poginuli u toku Drugog svetskog rata, Brodarevo: Bećirović Husa Munir, zemljoradnik, rođen 1923. godine u Brodarevu. Stupio novembra 1944. godine u Treću sandžačku brigadu. Poginuo marta 1945. godine na ROManiji u borbi protiv NemaCa.",
     "birth_year": "1923",
     "source_url": "https://biblioteka.poreklo.rs/ResCarta/jsp/RcWebImageViewer.jsp?doc_id=16413af8-faa0-473d-b37a-f6c31262ee55/00000001/00000001/00007006&pg_seq=147",
     "source_page": 156,
     "birth_place": "Brodarevo, Prijepolje",
     "ethnicity": "Srbin",
-    "death_type": "poginuo",
-    "death_date": "03.1945",
-    "death_place": "na ROManiji",
     "from_columns": [
       "death_type",
       "death_date",
@@ -106491,6 +106490,9 @@
       "0122958391"
     ],
     "occupation": "zemljoradnik",
+    "death_type": "poginuo",
+    "death_date": "03.1945",
+    "death_place": "na ROManiji",
     "variants": {
       "born": [
         "1922"
@@ -106847,7 +106849,7 @@
     "first_name": "Nedeljko",
     "fathers_name": "Boško",
     "full_name": "Đuković Boška Nedeljko",
-    "additional_info": "Učesnici narodnooslobodilačkog pokreta iz Mileševskog sreza poginuli u toku Drugog svetskog rata, Velika Župa: Đuković Boška Nedeljko, zemljoradnik, rođen 1927. godine u Gurdićima. Stupio u Treću sandžačku brigadu 16. novedmbra 1944. godine. Poginuo februara 1945. kod Goražda u borbi protiv Nemaca.",
+    "additional_info": "Učesnici narodnooslobodilačkog pokreta iz Mileševskog sreza poginuli u toku Drugog svetskog rata, Velika Župa: Đuković Boška Nedeljko, zemljoradnik, rođen 1927. godine u Gurdićima. Stupio u Treću sandžačku brigadu 16. novembra 1944. godine. Poginuo februara 1945. kod Goražda u borbi protiv Nemaca.",
     "birth_year": "1927",
     "source_url": "https://biblioteka.poreklo.rs/ResCarta/jsp/RcWebImageViewer.jsp?doc_id=16413af8-faa0-473d-b37a-f6c31262ee55/00000001/00000001/00007006&pg_seq=156",
     "source_page": 165,
@@ -106876,7 +106878,7 @@
     "first_name": "Mule",
     "fathers_name": "Alija",
     "full_name": "Đurđević Alije Mule",
-    "additional_info": "Učesnici narodnooslobodilačkog pokreta iz Mileševskog sreza poginuli u toku Drugog svetskog rata, Brodarevo: Đurđević Alije Mule, zemljoradnik rođen 1921. godine u Kolašinu. Stupio u Treću sandžačku brigadu avgusta 1943. godine. Pognuo kod Goražda februara 1945. u borbi protiv Nemada.",
+    "additional_info": "Učesnici narodnooslobodilačkog pokreta iz Mileševskog sreza poginuli u toku Drugog svetskog rata, Brodarevo: Đurđević Alije Mule, zemljoradnik rođen 1921. godine u Kolašinu. Stupio u Treću sandžačku brigadu avgusta 1943. godine. Poginuo kod Goražda februara 1945. u borbi protiv Nemaca.",
     "birth_year": "1921",
     "source_url": "https://biblioteka.poreklo.rs/ResCarta/jsp/RcWebImageViewer.jsp?doc_id=16413af8-faa0-473d-b37a-f6c31262ee55/00000001/00000001/00007006&pg_seq=150",
     "source_page": 159,
@@ -106893,7 +106895,10 @@
       "0122958424"
     ],
     "birth_place": "Kolašin",
-    "occupation": "zemljoradnik"
+    "occupation": "zemljoradnik",
+    "death_type": "poginuo",
+    "death_date": "02.1945",
+    "death_place": "Goražde"
   },
   {
     "soldier_id": "0005900059",
@@ -107060,7 +107065,7 @@
     "first_name": "Šećo",
     "fathers_name": "Mujo",
     "full_name": "Hadžalić Muja Šećo",
-    "additional_info": "Učesnici narodnooslobodilačkog pokreta iz Mileševskog sreza poginuli u toku Drugog svetskog rata, Velika Župa: Hadžalić Muja Šećo, zemljoradnik, rođen 1924. godine u Velikoj Župi. Stupio u Treću sandžačku brigadu januara 1945. godine. Poginuo marta 1945. godinv u Kučinu kod Prijepolja u borbi protiv četnika.",
+    "additional_info": "Učesnici narodnooslobodilačkog pokreta iz Mileševskog sreza poginuli u toku Drugog svetskog rata, Velika Župa: Hadžalić Muja Šećo, zemljoradnik, rođen 1924. godine u Velikoj Župi. Stupio u Treću sandžačku brigadu januara 1945. godine. Poginuo marta 1945. godine u Kučinu kod Prijepolja u borbi protiv četnika.",
     "birth_year": "1924",
     "source_url": "https://biblioteka.poreklo.rs/ResCarta/jsp/RcWebImageViewer.jsp?doc_id=16413af8-faa0-473d-b37a-f6c31262ee55/00000001/00000001/00007006&pg_seq=155",
     "source_page": 164,
@@ -107099,6 +107104,10 @@
         "1920"
       ],
       "death": [
+        {
+          "date": "03.1945",
+          "place": "Kučin, Prijepolje"
+        },
         {
           "date": "1944",
           "place": "Pale sarajevo"
@@ -107174,14 +107183,12 @@
     "first_name": "Džanko",
     "fathers_name": "Fejzo",
     "full_name": "Kapidžić Fejza Džanko",
-    "additional_info": "Učesnici narodnooslobodilačkog pokreta iz Mileševskog sreza poginuli u toku Drugog svetskog rata, Mileševa: Kapidžić Fejza Džanko, zemljoradnik, rođen 1923. godine u Kosatici. Stupio u Treću sandžačku brigadu oktobra 1943. godine. Poginuo početkom decembra 1943. kodine kod Brodareva u borbi protiv Nemaca.",
+    "additional_info": "Učesnici narodnooslobodilačkog pokreta iz Mileševskog sreza poginuli u toku Drugog svetskog rata, Mileševa: Kapidžić Fejza Džanko, zemljoradnik, rođen 1923. godine u Kosatici. Stupio u Treću sandžačku brigadu oktobra 1943. godine. Poginuo početkom decembra 1943. godine kod Brodareva u borbi protiv Nemaca.",
     "birth_year": "1923",
     "source_url": "https://biblioteka.poreklo.rs/ResCarta/jsp/RcWebImageViewer.jsp?doc_id=16413af8-faa0-473d-b37a-f6c31262ee55/00000001/00000001/00007006&pg_seq=165",
     "source_page": 174,
     "birth_place": "Kosatica, Prijepolje",
     "ethnicity": "Srbin",
-    "death_type": "poginuo",
-    "death_date": "početkom decembra 1943",
     "death_place": "Jasen brodarevo",
     "from_columns": [
       "death_type",
@@ -107208,6 +107215,8 @@
       "0122958542"
     ],
     "occupation": "zemljoradnik",
+    "death_type": "poginuo",
+    "death_date": "početkom decembra 1943",
     "variants": {
       "born": [
         "1926"
@@ -107618,7 +107627,7 @@
     "first_name": "Amir",
     "fathers_name": "Fajka",
     "full_name": "Mehonić Fajka Amir",
-    "additional_info": "Učesnici narodnooslobodilačkog pokreta iz Mileševskog sreza poginuli u toku Drugog svetskog rata, Velika Župa: Mehonić Fajka Amir, zemljoradnik, rođen 1919. godine u Velikoj Župi. Stupio u Treću sandžačku brigadu septembra 1943. godine Pognuo marta 1945. godine u Kučinu kod Prijepolja u borbi protiv Nemaca",
+    "additional_info": "Učesnici narodnooslobodilačkog pokreta iz Mileševskog sreza poginuli u toku Drugog svetskog rata, Velika Župa: Mehonić Fajka Amir, zemljoradnik, rođen 1919. godine u Velikoj Župi. Stupio u Treću sandžačku brigadu septembra 1943. godine Poginuo marta 1945. godine u Kučinu kod Prijepolja u borbi protiv Nemaca",
     "birth_year": "1919",
     "source_url": "https://biblioteka.poreklo.rs/ResCarta/jsp/RcWebImageViewer.jsp?doc_id=16413af8-faa0-473d-b37a-f6c31262ee55/00000001/00000001/00007006&pg_seq=153",
     "source_page": 162,
@@ -107635,7 +107644,10 @@
       "0122958450"
     ],
     "birth_place": "Velika Župa",
-    "occupation": "zemljoradnik"
+    "occupation": "zemljoradnik",
+    "death_type": "poginuo",
+    "death_date": "03.1945",
+    "death_place": "Kučin, Prijepolje"
   },
   {
     "soldier_id": "0005900031",
@@ -107673,7 +107685,7 @@
     "first_name": "Slobodan",
     "fathers_name": "Gerasima",
     "full_name": "Minić Gerasima Slobodan",
-    "additional_info": "Učesnici narodnooslobodilačkog pokreta iz Mileševskog sreza poginuli u toku Drugog svetskog rata, Prijepolje: Minić Gerasima Slobodan, učvnik, rođen 1922. godine u Kolovratu. Stupio u Treću sandžačku brigadu septembra 1943. godine. Poginuo u Babinama 5. novembra 1944. u borbi protiv NemaCa.",
+    "additional_info": "Učesnici narodnooslobodilačkog pokreta iz Mileševskog sreza poginuli u toku Drugog svetskog rata, Prijepolje: Minić Gerasima Slobodan, učenik, rođen 1922. godine u Kolovratu. Stupio u Treću sandžačku brigadu septembra 1943. godine. Poginuo u Babinama 5. novembra 1944. u borbi protiv NemaCa.",
     "birth_year": "1922",
     "source_url": "https://biblioteka.poreklo.rs/ResCarta/jsp/RcWebImageViewer.jsp?doc_id=16413af8-faa0-473d-b37a-f6c31262ee55/00000001/00000001/00007006&pg_seq=176",
     "source_page": 185,
@@ -107690,6 +107702,7 @@
       "0122959240"
     ],
     "birth_place": "Kolovrat",
+    "occupation": "učenik",
     "death_type": "poginuo",
     "death_date": "05.11.1944",
     "death_place": "Babine"
@@ -107825,7 +107838,7 @@
     "first_name": "Nedeljko",
     "fathers_name": "Tola",
     "full_name": "Parandilović Tola Nedeljko",
-    "additional_info": "Učesnici narodnooslobodilačkog pokreta iz Mileševskog sreza poginuli u toku Drugog svetskog rata, Ivanje: Parandilović Tola Nedeljko, zemljoradnik, rođen 1925. godine u Lučicama. Stupio u Treću sandžačku brigadu oktobra 1944. godine. Poginuo 1. janauara 1945. na Savinu Laktu u borbi protiv Nemaca.",
+    "additional_info": "Učesnici narodnooslobodilačkog pokreta iz Mileševskog sreza poginuli u toku Drugog svetskog rata, Ivanje: Parandilović Tola Nedeljko, zemljoradnik, rođen 1925. godine u Lučicama. Stupio u Treću sandžačku brigadu oktobra 1944. godine. Poginuo 1. januara 1945. na Savinu Laktu u borbi protiv Nemaca.",
     "birth_year": "1925",
     "source_url": "https://biblioteka.poreklo.rs/ResCarta/jsp/RcWebImageViewer.jsp?doc_id=16413af8-faa0-473d-b37a-f6c31262ee55/00000001/00000001/00007006&pg_seq=163",
     "source_page": 172,
@@ -108256,15 +108269,13 @@
     "first_name": "Vuk",
     "fathers_name": "Milinko",
     "full_name": "Tomašević Milinka Vuk",
-    "additional_info": "Učesnici narodnooslobodilačkog pokreta iz Mileševskog sreza poginuli u toku Drugog svetskog rata, Velika Župa: Tomašević Milinka Vuk, zemljoradnik, rođen 1926. godine u Žitinu_ Stupio u Treću sandžačku brigadu septembra 1943. godine. Ranjen decembra 1944. godine kod Pljevalja u brobi protiv Nemada i umro u bolnici u Novoj Varoši.",
+    "additional_info": "Učesnici narodnooslobodilačkog pokreta iz Mileševskog sreza poginuli u toku Drugog svetskog rata, Velika Župa: Tomašević Milinka Vuk, zemljoradnik, rođen 1926. godine u Žitinu_ Stupio u Treću sandžačku brigadu septembra 1943. godine. Ranjen decembra 1944. godine kod Pljevalja u brobi protiv Nemaca i umro u bolnici u Novoj Varoši.",
     "birth_year": "1926",
     "source_url": "https://biblioteka.poreklo.rs/ResCarta/jsp/RcWebImageViewer.jsp?doc_id=16413af8-faa0-473d-b37a-f6c31262ee55/00000001/00000001/00007006&pg_seq=155",
     "source_page": 164,
     "birth_place": "Žitinje, Podujevo",
     "ethnicity": "Srbin",
-    "death_type": "umro",
     "death_date": "1944",
-    "death_place": "Nova Varoš",
     "from_columns": [
       "death_type",
       "death_date",
@@ -108290,6 +108301,8 @@
       "0122958465"
     ],
     "occupation": "zemljoradnik",
+    "death_type": "umro",
+    "death_place": "Nova Varoš",
     "variants": {
       "death": [
         {
@@ -108326,7 +108339,7 @@
     "first_name": "Đuka",
     "fathers_name": "Đorđe",
     "full_name": "Topisirović Đorđa Đuka",
-    "additional_info": "Učesnici narodnooslobodilačkog pokreta iz Mileševskog sreza poginuli u toku Drugog svetskog rata, Seljašnica: Topisirović Đorđa Đuka, Comaćica, rođena 1926. godine u Seljašnici. Stupila u Treću sandžačku brigadu avgusta 1944. godine, Poginula 11. oktobra 1944. godine u Bistrici na Limu u borbi prtotiv Nemaca.",
+    "additional_info": "Učesnici narodnooslobodilačkog pokreta iz Mileševskog sreza poginuli u toku Drugog svetskog rata, Seljašnica: Topisirović Đorđa Đuka, Comaćica, rođena 1926. godine u Seljašnici. Stupila u Treću sandžačku brigadu avgusta 1944. godine, Poginula 11. oktobra 1944. godine u Bistrici na Limu u borbi protiv Nemaca.",
     "birth_year": "1926",
     "source_url": "https://biblioteka.poreklo.rs/ResCarta/jsp/RcWebImageViewer.jsp?doc_id=16413af8-faa0-473d-b37a-f6c31262ee55/00000001/00000001/00007006&pg_seq=179",
     "source_page": 188,
@@ -108345,7 +108358,7 @@
     "birth_place": "Seljašnica",
     "death_type": "poginuo",
     "death_date": "11.10.1944",
-    "death_place": "u Bistrici na Limu prtotiv Nemaca"
+    "death_place": "u Bistrici na Limu"
   },
   {
     "soldier_id": "0005900006",

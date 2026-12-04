@@ -1357,9 +1357,8 @@
     "first_name": "Milovan",
     "fathers_name": "",
     "full_name": "Andrić Milovan",
-    "additional_info": "rođen 1919, Jasenak, Obrenovac. Tekstilni radnik na Umci. U bataljonuo ostao do 20. 10. 1941. Proganjan od četnika i ubio se marta 1942.",
+    "additional_info": "rođen 1919, Jasenak, Obrenovac. Tekstilni radnik na Umci. U bataljonu ostao do 20. 10. 1941. Proganjan od četnika i ubio se marta 1942.",
     "birth_year": "1919",
-    "birth_place": "Jasenak, Obrenovac",
     "unit_detail": "2. posavski (beogradski) bataljon",
     "pdf_page": 48,
     "pdf_y": 44.2,
@@ -1368,6 +1367,7 @@
     "pdf_file": "posavski-odred.pdf",
     "soldier_id": "0110000053",
     "pdf_x_end": 378.4,
+    "birth_place": "Jasenak, Obrenovac",
     "occupation": "tekstilni radnik"
   },
   {
@@ -1457,9 +1457,8 @@
     "first_name": "Radovan",
     "fathers_name": "Milorad",
     "full_name": "Andrić Milorada Radovan",
-    "additional_info": "rođen 1923, Jasenak, Obrenovac, tekstilni radnik na Umci. U bataljonu ostao do 20. 10. 1941. Ponovo stupiio u NOVJ oktobra 1944. Nestao u borbama na sremskom frontu.",
+    "additional_info": "rođen 1923, Jasenak, Obrenovac, tekstilni radnik na Umci. U bataljonu ostao do 20. 10. 1941. Ponovo stupio u NOVJ oktobra 1944. Nestao u borbama na sremskom frontu.",
     "birth_year": "1923",
-    "birth_place": "Jasenak, Obrenovac",
     "unit_detail": "2. posavski (beogradski) bataljon",
     "pdf_page": 48,
     "pdf_y": 77.6,
@@ -1467,7 +1466,6 @@
     "pdf_y_end": 103.8,
     "pdf_file": "posavski-odred.pdf",
     "soldier_id": "0110000057",
-    "death_type": "nestao",
     "pdf_x_end": 378.6,
     "occupation": "zemljoradnik",
     "other_sources": [
@@ -1493,6 +1491,8 @@
         "unit_file": "4-srpska-soldiers.json"
       }
     ],
+    "birth_place": "Jasenak, Obrenovac",
+    "death_type": "nestao",
     "death_place": "Sremski front",
     "death_date": "15.04.1945",
     "borrowed": [
@@ -2500,9 +2500,8 @@
     "first_name": "Nada",
     "fathers_name": "",
     "full_name": "Babić Nada",
-    "additional_info": "rođena 1920, Zabrežje, Obrenovac, domaćica. Član SKOJ-a od pre rata. U sanitetu bataljona bila do novembra 1941. a zatim bila u zatvoru u Veljevu odakle je 1942. puštena kući.",
+    "additional_info": "rođena 1920, Zabrežje, Obrenovac, domaćica. Član SKOJ-a od pre rata. U sanitetu bataljona bila do novembra 1941. a zatim bila u zatvoru u Valjevu odakle je 1942. puštena kući.",
     "birth_year": "1920",
-    "birth_place": "Zabrežje, Obrenovac",
     "unit_detail": "2. posavski (beogradski) bataljon",
     "pdf_page": 48,
     "pdf_y": 242.0,
@@ -2510,9 +2509,10 @@
     "pdf_y_end": 267.7,
     "pdf_file": "posavski-odred.pdf",
     "soldier_id": "0110000098",
-    "occupation": "domaćica",
     "pdf_x_end": 379.2,
-    "party": "SKOJ"
+    "party": "SKOJ",
+    "birth_place": "Zabrežje, Obrenovac",
+    "occupation": "domaćica"
   },
   {
     "last_name": "Babić",
@@ -15741,7 +15741,7 @@
       {
         "soldier_id": "0080000305",
         "name": "Jelić Jovana Radisav",
-        "additional_info": "borac, rođen 1923. u Velikom Borku, Barajevo, zemljoradnik, Srbin, član KPJ od 1946, u NOP-u od 1941, u 1. četi 2. bataljona od 22. 12. 1943. do 25. 10. 1944, potom radio na terenu. Živi u Veliiom Borku.",
+        "additional_info": "borac, rođen 1923. u Velikom Borku, Barajevo, zemljoradnik, Srbin, član KPJ od 1946, u NOP-u od 1941, u 1. četi 2. bataljona od 22. 12. 1943. do 25. 10. 1944, potom radio na terenu. Živi u Velikom Borku.",
         "pdf_file": "21-srpska.pdf",
         "pdf_page": 45,
         "pdf_x": 57.5,
@@ -15966,7 +15966,7 @@
     "first_name": "Ilija",
     "fathers_name": "",
     "full_name": "Jeremić Ilija",
-    "additional_info": "desetar, rođen 1904. G. Mušić, Mionica, mašinbravar. Borac 3. bataljona do kraja novembra 1941. Zzrobljen i streljan u logoru na Banjici 1942.",
+    "additional_info": "desetar, rođen 1904. G. Mušić, Mionica, mašinbravar. Borac 3. bataljona do kraja novembra 1941. Zarobljen i streljan u logoru na Banjici 1942.",
     "birth_year": "1904",
     "unit_detail": "3. tamnavski i 4. posavotamnavski bataljon",
     "pdf_page": 122,
@@ -15975,13 +15975,13 @@
     "pdf_y_end": 209.2,
     "pdf_file": "posavski-odred.pdf",
     "soldier_id": "0110000599",
+    "pdf_x_end": 373.9,
     "birth_place": "G. Mušić, Mionica",
     "occupation": "mašinbravar",
     "death_type": "streljan",
     "death_date": "1942",
     "death_place": "Banjica",
-    "rank": "desetar",
-    "pdf_x_end": 373.9
+    "rank": "desetar"
   },
   {
     "last_name": "Jeremić",
@@ -20339,7 +20339,7 @@
     "first_name": "Milorad",
     "fathers_name": "Đorđe",
     "full_name": "Jovičić Đorđa Milorad",
-    "additional_info": "zvani Minda; rođen 1920, Konatice, Obrenovac, Beograd, molersko-farbarski radnik u Beogrdu. Član SKOJ-a od 1941. Poginuo krajem novembra 1941. oko Užica.",
+    "additional_info": "zvani Minda; rođen 1920, Konatice, Obrenovac, Beograd, molersko-farbarski radnik u Beogradu. Član SKOJ-a od 1941. Poginuo krajem novembra 1941. oko Užica.",
     "birth_year": "1920",
     "birth_place": "Konatice, Obrenovac",
     "unit_detail": "2. posavski (beogradski) bataljon",
@@ -20349,9 +20349,6 @@
     "pdf_y_end": 463.8,
     "pdf_file": "posavski-odred.pdf",
     "soldier_id": "0110000761",
-    "death_type": "poginuo",
-    "death_date": "krajem novembra 1941",
-    "death_place": "Užice",
     "pdf_x_end": 379.2,
     "party": "SKOJ 1941",
     "other_sources": [
@@ -20376,6 +20373,9 @@
         "unit_file": "prva-proleterska-soldiers.json"
       }
     ],
+    "death_type": "poginuo",
+    "death_date": "krajem novembra 1941",
+    "death_place": "Užice",
     "ethnicity": "Srbin",
     "borrowed": [
       "ethnicity"
@@ -26930,7 +26930,7 @@
       {
         "soldier_id": "0001300872",
         "name": "Mandić Vladimira Borisav",
-        "additional_info": "zvani Bora; politički delegat voda; Učitelj, rođen 1912, Poljane, Obrenovac; član KPJ 1939. Pognuo 14. oktobra 1941, Konatice, Obrenovac.",
+        "additional_info": "zvani Bora; politički delegat voda; Učitelj, rođen 1912, Poljane, Obrenovac; član KPJ 1939. Poginuo 14. oktobra 1941, Konatice, Obrenovac.",
         "pdf_file": "beogradski-bataljon.pdf",
         "pdf_page": 6,
         "pdf_x": 63.8,
@@ -26941,12 +26941,20 @@
         "unit_file": "prva-proleterska-soldiers.json"
       }
     ],
-    "ethnicity": "Srbin",
+    "death_place": "Konatice, Obrenovac",
     "borrowed": [
       "death_place",
       "ethnicity"
     ],
-    "death_place": "Boljevac"
+    "ethnicity": "Srbin",
+    "variants": {
+      "death": [
+        {
+          "date": "1941",
+          "place": "Boljevac"
+        }
+      ]
+    }
   },
   {
     "last_name": "Mandić",
@@ -31215,7 +31223,7 @@
       {
         "soldier_id": "0001006912",
         "name": "Matić Milijana Života",
-        "additional_info": "1922, Vranić, Brajevo, Beograd, Srbija, Srbin, radnik, član KPJ od 1941, u NOB od avgusta 1941, u brigadi od decembra 1941, VI bataljon, prištapske jedinice, vodnik",
+        "additional_info": "1922, Vranić, Barajevo, Beograd, Srbija, Srbin, radnik, član KPJ od 1941, u NOB od avgusta 1941, u brigadi od decembra 1941, VI bataljon, prištapske jedinice, vodnik",
         "pdf_file": "prva-proleterska-2.pdf",
         "pdf_page": 221,
         "pdf_x": 49.3,
@@ -34573,9 +34581,8 @@
     "first_name": "Boško",
     "fathers_name": "",
     "full_name": "Milovanović Boško",
-    "additional_info": "rođen 1918, Vrbovno, Lazarevac, zemljoranik. U bataljonu ostao do kraja oktobra 1941. Ponovo stupio u NOVJ oktobra 1944. Umro 1978.",
+    "additional_info": "rođen 1918, Vrbovno, Lazarevac, zemljoradnik. U bataljonu ostao do kraja oktobra 1941. Ponovo stupio u NOVJ oktobra 1944. Umro 1978.",
     "birth_year": "1918",
-    "birth_place": "Vrbovno, Lazarevac",
     "unit_detail": "2. posavski (beogradski) bataljon",
     "pdf_page": 72,
     "pdf_y": 220.6,
@@ -34583,10 +34590,11 @@
     "pdf_y_end": 246.8,
     "pdf_file": "posavski-odred.pdf",
     "soldier_id": "0110001284",
+    "pdf_x_end": 375.1,
+    "birth_place": "Vrbovno, Lazarevac",
     "occupation": "zemljoradnik",
     "death_type": "umro",
-    "death_date": "1978",
-    "pdf_x_end": 375.1
+    "death_date": "1978"
   },
   {
     "last_name": "Milovanović",
@@ -37921,7 +37929,7 @@
     "first_name": "Čedomir",
     "fathers_name": "",
     "full_name": "Nešić Čedomir",
-    "additional_info": "rođen u Boždarevcu, Barajevo, Bbograd, zemljoradnik. U bataljonu bio do 28. novembra 1941. Sarađivao sa NOP do oktobra 1944. kada je stupio u NOVJ.",
+    "additional_info": "rođen u Boždarevcu, Barajevo, Beograd, zemljoradnik. U bataljonu bio do 28. novembra 1941. Sarađivao sa NOP do oktobra 1944. kada je stupio u NOVJ.",
     "birth_year": "",
     "unit_detail": "2. posavski (beogradski) bataljon",
     "pdf_page": 75,
@@ -37930,9 +37938,9 @@
     "pdf_y_end": 132.9,
     "pdf_file": "posavski-odred.pdf",
     "soldier_id": "0110001409",
-    "birth_place": "Boždarevac, Barajevo, Bbograd",
-    "occupation": "zemljoradnik",
-    "pdf_x_end": 340.3
+    "birth_place": "Boždarevac, Barajevo, Beograd",
+    "pdf_x_end": 340.3,
+    "occupation": "zemljoradnik"
   },
   {
     "last_name": "Nešković",
@@ -39355,7 +39363,7 @@
     "first_name": "Tihomir",
     "fathers_name": "",
     "full_name": "Nikolić Tihomir",
-    "additional_info": "rođen 1914. Draževac, Obrenovac, podoficir BJV. U ovoj jedinicie bio do početka septembra kada je zbog nediscipline prekomandovan u 1. četu gde je opet zbog težih moralnih grešaka osuđen i streljan.",
+    "additional_info": "rođen 1914. Draževac, Obrenovac, podoficir BJV. U ovoj jedinice bio do početka septembra kada je zbog nediscipline prekomandovan u 1. četu gde je opet zbog težih moralnih grešaka osuđen i streljan.",
     "birth_year": "1914",
     "unit_detail": "2. posavski (beogradski) bataljon",
     "pdf_page": 77,
@@ -39364,10 +39372,10 @@
     "pdf_y_end": 77.5,
     "pdf_file": "posavski-odred.pdf",
     "soldier_id": "0110001457",
-    "birth_place": "Draževac, Obrenovac",
     "occupation": "podoficir bjv",
-    "death_type": "streljan",
-    "pdf_x_end": 342.1
+    "pdf_x_end": 342.1,
+    "birth_place": "Draževac, Obrenovac",
+    "death_type": "streljan"
   },
   {
     "last_name": "Nikolić",
@@ -42594,7 +42602,7 @@
       {
         "soldier_id": "0021003775",
         "name": "Petković Milorada Dušan",
-        "additional_info": "rođen 1919, Takovo, Gornji Milanovac, zemljoradnik. U Brigadi od 26. novembra 1944, 2. bataljon. Pogpnuo 13. aprila 1945. godine kod Vinkovaca.",
+        "additional_info": "rođen 1919, Takovo, Gornji Milanovac, zemljoradnik. U Brigadi od 26. novembra 1944, 2. bataljon. Poginuo 13. aprila 1945. godine kod Vinkovaca.",
         "pdf_file": "4-srpska.pdf",
         "pdf_page": 285,
         "pdf_x": 53.9,
@@ -58457,7 +58465,7 @@
     "first_name": "Drago",
     "fathers_name": "",
     "full_name": "Tomić Drago",
-    "additional_info": "Bosanska Gradiška. Politički delegat voda, student prava. Član KPJ od pre rata. Borac bataljona do 30. 8. 1941. Poganuo u borbi sa Nemcima na Ubu.",
+    "additional_info": "Bosanska Gradiška. Politički delegat voda, student prava. Član KPJ od pre rata. Borac bataljona do 30. 8. 1941. Poginuo u borbi sa Nemcima na Ubu.",
     "birth_year": "",
     "unit_detail": "3. tamnavski i 4. posavotamnavski bataljon",
     "pdf_page": 174,
@@ -58466,11 +58474,13 @@
     "pdf_y_end": 400.5,
     "pdf_file": "posavski-odred.pdf",
     "soldier_id": "0110002181",
+    "pdf_x_end": 380.1,
+    "party": "KPJ",
     "birth_place": "Bosanska Gradiška",
     "occupation": "student prava",
-    "rank": "politički delegat voda",
-    "pdf_x_end": 380.1,
-    "party": "KPJ"
+    "death_type": "poginuo",
+    "death_place": "Ub",
+    "rank": "politički delegat voda"
   },
   {
     "last_name": "Tomić",
@@ -60509,7 +60519,7 @@
     "first_name": "Jovan",
     "fathers_name": "",
     "full_name": "Veljanović Jovan",
-    "additional_info": "rođen 1900, kod Obrenovca, radnik. Borac olreda do početka januara 1942. Ponovo stupio u NOVJ oktobra 1944.",
+    "additional_info": "rođen 1900, kod Obrenovca, radnik. Borac odreda do početka januara 1942. Ponovo stupio u NOVJ oktobra 1944.",
     "birth_year": "1900",
     "unit_detail": "3. tamnavski i 4. posavotamnavski bataljon",
     "pdf_page": 104,
@@ -60518,9 +60528,9 @@
     "pdf_y_end": 84.5,
     "pdf_file": "posavski-odred.pdf",
     "soldier_id": "0110002266",
+    "pdf_x_end": 376.0,
     "occupation": "radnik",
-    "rank": "borac",
-    "pdf_x_end": 376.0
+    "rank": "borac"
   },
   {
     "last_name": "Veselinović",
