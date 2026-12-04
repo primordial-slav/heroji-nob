@@ -338,7 +338,7 @@
     "first_name": "Čedomir",
     "fathers_name": "V",
     "full_name": "Aiimović V Čedomir",
-    "additional_info": "rođen 1925. Progar, Zemun, zemljoradnik, ranjen 1944. istočna Boona.",
+    "additional_info": "rođen 1925. Progar, Zemun, zemljoradnik, ranjen 1944. istočna Bosna.",
     "birth_year": "1925",
     "pdf_page": 66,
     "pdf_y": 260.8,
@@ -922,7 +922,7 @@
     "first_name": "Vidosava",
     "fathers_name": "",
     "full_name": "Anokić Vidosava",
-    "additional_info": "rođena 1924. Zemun, radnica, bolničarka, ranjena 11. 5. 1944. kod Teočaka, istočna Boona.",
+    "additional_info": "rođena 1924. Zemun, radnica, bolničarka, ranjena 11. 5. 1944. kod Teočaka, istočna Bosna.",
     "birth_year": "1924",
     "pdf_page": 67,
     "pdf_y": 212.4,
@@ -14999,7 +14999,7 @@
     "first_name": "Gojko",
     "fathers_name": "M",
     "full_name": "Džakula M Gojko",
-    "additional_info": "rođen 1924. Dobro Selo, Bosanska Krupa, borac, pogknuo 19. 4. 1945. Brezovljani, Podravina.",
+    "additional_info": "rođen 1924. Dobro Selo, Bosanska Krupa, borac, poginuo 19. 4. 1945. Brezovljani, Podravina.",
     "birth_year": "1924",
     "pdf_page": 9,
     "pdf_y": 224.6,
@@ -15009,6 +15009,9 @@
     "soldier_id": "0057000725",
     "pdf_x_end": 331.3,
     "birth_place": "Dobro Selo, Bosanska Krupa",
+    "death_type": "poginuo",
+    "death_date": "19.04.1945",
+    "death_place": "Brezovljani, Podravina",
     "rank": "borac"
   },
   {
@@ -15732,7 +15735,7 @@
     "first_name": "Omer",
     "fathers_name": "B",
     "full_name": "Fačić B Omer",
-    "additional_info": "rođen 1928. s. Brka, Brčko, zemljoradnik, borac, pogknuo 1945. u Baranji.",
+    "additional_info": "rođen 1928. s. Brka, Brčko, zemljoradnik, borac, poginuo 1945. u Baranji.",
     "birth_year": "1928",
     "pdf_page": 9,
     "pdf_y": 343.0,
@@ -15743,6 +15746,9 @@
     "pdf_x_end": 332.0,
     "birth_place": "Brka, Brčko",
     "occupation": "zemljoradnik",
+    "death_type": "poginuo",
+    "death_date": "1945",
+    "death_place": "Baranja",
     "rank": "borac",
     "other_sources": [
       {
@@ -15756,17 +15762,17 @@
     ],
     "ethnicity": "Musliman",
     "borrowed": [
-      "death_date",
-      "death_place",
-      "death_type",
       "ethnicity"
     ],
-    "death_type": "poginuo",
-    "death_date": "1943",
-    "death_place": "Brčko",
     "variants": {
       "born": [
         "1927"
+      ],
+      "death": [
+        {
+          "date": "1943",
+          "place": "Brčko"
+        }
       ]
     }
   },
@@ -16996,7 +17002,7 @@
     "first_name": "Iso",
     "fathers_name": "",
     "full_name": "Galić Iso",
-    "additional_info": "rođen u Ilincima, Šid, borac, pogknuo u istočnoj Bosni.",
+    "additional_info": "rođen u Ilincima, Šid, borac, poginuo u istočnoj Bosni.",
     "birth_year": "",
     "pdf_page": 10,
     "pdf_y": 209.0,
@@ -17006,6 +17012,8 @@
     "soldier_id": "0057000821",
     "pdf_x_end": 354.4,
     "birth_place": "Ilinci, Šid",
+    "death_type": "poginuo",
+    "death_place": "Istočna Bosna",
     "rank": "borac"
   },
   {
@@ -17203,7 +17211,7 @@
     "first_name": "Mile",
     "fathers_name": "",
     "full_name": "Garunović Mile",
-    "additional_info": "rođen 1922. Krušedol, Irig, komandir čete, ranjen 26. 3. kod Rahića i 8. 4. 1944. na Orloviku, ietočna Bosna i 21. 1. 1945. Otrovanec, Podravina.",
+    "additional_info": "rođen 1922. Krušedol, Irig, komandir čete, ranjen 26. 3. kod Rahića i 8. 4. 1944. na Orloviku, istočna Bosna i 21. 1. 1945. Otrovanec, Podravina.",
     "birth_year": "1922",
     "pdf_page": 91,
     "pdf_y": 299.5,
@@ -18614,7 +18622,7 @@
     "first_name": "Trivo",
     "fathers_name": "Rade",
     "full_name": "Grbatinić Rade Trivo",
-    "additional_info": "rođen 1924. Adaševci, Šid, zemljoradnik, borac, pogknuo 27. 8. 1944. cesta Gacko — Nevesinje.",
+    "additional_info": "rođen 1924. Adaševci, Šid, zemljoradnik, borac, poginuo 27. 8. 1944. cesta Gacko — Nevesinje.",
     "birth_year": "1924",
     "pdf_page": 11,
     "pdf_y": 181.9,
@@ -18625,6 +18633,8 @@
     "pdf_x_end": 336.1,
     "birth_place": "Adaševci, Šid",
     "occupation": "zemljoradnik",
+    "death_type": "poginuo",
+    "death_date": "27.08.1944",
     "rank": "borac"
   },
   {
@@ -19403,7 +19413,7 @@
     "first_name": "Milan",
     "fathers_name": "S",
     "full_name": "Gudurić S Milan",
-    "additional_info": "rođen 1927. u Irigu, zemljoradnik, borac, pogknuo 5 9. 1944. Borike Ergela, istočna Bosna.",
+    "additional_info": "rođen 1927. u Irigu, zemljoradnik, borac, poginuo 5 9. 1944. Borike Ergela, istočna Bosna.",
     "birth_year": "1927",
     "pdf_page": 11,
     "pdf_y": 418.5,
@@ -19414,6 +19424,8 @@
     "pdf_x_end": 336.4,
     "birth_place": "Irig",
     "occupation": "zemljoradnik",
+    "death_type": "poginuo",
+    "death_date": "1944",
     "rank": "borac"
   },
   {
@@ -21585,7 +21597,7 @@
     "first_name": "Vojin",
     "fathers_name": "",
     "full_name": "Ijšjić Vojin",
-    "additional_info": "rođen 1928. Crnjelovo, zemljoradnik, borac, pogknuo 16. 4. 1945. s. Vukojevica, Podravina.",
+    "additional_info": "rođen 1928. Crnjelovo, zemljoradnik, borac, poginuo 16. 4. 1945. s. Vukojevica, Podravina.",
     "birth_year": "1928",
     "pdf_page": 13,
     "pdf_y": 86.9,
@@ -21596,6 +21608,9 @@
     "pdf_x_end": 341.5,
     "birth_place": "Crnjelovo",
     "occupation": "zemljoradnik",
+    "death_type": "poginuo",
+    "death_date": "16.04.1945",
+    "death_place": "Vukojevica, Podravina",
     "rank": "borac"
   },
   {
@@ -22020,7 +22035,7 @@
     "first_name": "Radovan",
     "fathers_name": "",
     "full_name": "Ilić Radovan",
-    "additional_info": "rođen 1924. s. Barič, Obrenovac, zemljoradnik, borac, pogknuo 11. 12. 1944. u s. Burinu, Bačka.",
+    "additional_info": "rođen 1924. s. Barič, Obrenovac, zemljoradnik, borac, poginuo 11. 12. 1944. u s. Burinu, Bačka.",
     "birth_year": "1924",
     "pdf_page": 12,
     "pdf_y": 455.2,
@@ -22031,6 +22046,9 @@
     "pdf_x_end": 363.3,
     "birth_place": "Barič, Obrenovac",
     "occupation": "zemljoradnik",
+    "death_type": "poginuo",
+    "death_date": "11.12.1944",
+    "death_place": "u s. Burinu, Bačka",
     "rank": "borac",
     "other_sources": [
       {
@@ -24292,7 +24310,7 @@
     "first_name": "Tadija",
     "fathers_name": "",
     "full_name": "Janković Tadija",
-    "additional_info": "rođen 1914. Kupinovo, Pećinci, zemljoradnik, borac, pogknuo 8. 8. 1944. cesta Sarajevo — Višegrad.",
+    "additional_info": "rođen 1914. Kupinovo, Pećinci, zemljoradnik, borac, poginuo 8. 8. 1944. cesta Sarajevo — Višegrad.",
     "birth_year": "1914",
     "pdf_page": 13,
     "pdf_y": 498.0,
@@ -24303,6 +24321,8 @@
     "pdf_x_end": 342.7,
     "birth_place": "Kupinovo, Pećinci",
     "occupation": "zemljoradnik",
+    "death_type": "poginuo",
+    "death_date": "08.08.1944",
     "rank": "borac"
   },
   {
@@ -25183,7 +25203,7 @@
     "first_name": "Đuro",
     "fathers_name": "",
     "full_name": "Jocić Đuro",
-    "additional_info": "rođen 1924. u s. Bukovcu, Novi Sad, borac, pogknuo na Prečaničkom mostu u istočnoj Bosni.",
+    "additional_info": "rođen 1924. u s. Bukovcu, Novi Sad, borac, poginuo na Prečaničkom mostu u istočnoj Bosni.",
     "birth_year": "1924",
     "pdf_page": 14,
     "pdf_y": 368.1,
@@ -25193,6 +25213,8 @@
     "soldier_id": "0057001207",
     "pdf_x_end": 359.7,
     "birth_place": "Bukovac, Novi Sad",
+    "death_type": "poginuo",
+    "death_place": "na Prečaničkom mostu u istočnoj Bosni",
     "rank": "borac",
     "other_sources": [
       {
@@ -25207,13 +25229,9 @@
     "ethnicity": "Srbin",
     "borrowed": [
       "death_date",
-      "death_place",
-      "death_type",
       "ethnicity"
     ],
-    "death_type": "poginuo",
     "death_date": "1944",
-    "death_place": "Prnjavor",
     "variants": {
       "born": [
         "1923"
@@ -25737,7 +25755,7 @@
     "first_name": "Bogoljub",
     "fathers_name": "",
     "full_name": "Jovanović Bogoljub",
-    "additional_info": "rođen 1926. Jakovo, Zemun, zemljoradnnk, borac, ranjen 29. 4. 1944. Milića stena, Birač, istočpa Bosna.",
+    "additional_info": "rođen 1926. Jakovo, Zemun, zemljoradnnk, borac, ranjen 29. 4. 1944. Milića stena, Birač, istočna Bosna.",
     "birth_year": "1926",
     "pdf_page": 102,
     "pdf_y": 93.8,
@@ -25870,7 +25888,7 @@
     "first_name": "Bogoljub",
     "fathers_name": "",
     "full_name": "Jovanović Bogoljub",
-    "additional_info": "rođen 1914. s. Popinci, Ruma, zemljoradnik, borac, pogknuo 26. 3. 1944. s. Rahići, istočna Bosna.",
+    "additional_info": "rođen 1914. s. Popinci, Ruma, zemljoradnik, borac, poginuo 26. 3. 1944. s. Rahići, istočna Bosna.",
     "birth_year": "1914",
     "pdf_page": 15,
     "pdf_y": 129.6,
@@ -25881,6 +25899,8 @@
     "pdf_x_end": 338.6,
     "birth_place": "Popinci, Ruma",
     "occupation": "zemljoradnik",
+    "death_type": "poginuo",
+    "death_date": "26.03.1944",
     "rank": "borac",
     "other_sources": [
       {
@@ -25894,13 +25914,9 @@
     ],
     "ethnicity": "Srbin",
     "borrowed": [
-      "death_date",
       "death_place",
-      "death_type",
       "ethnicity"
     ],
-    "death_type": "poginuo",
-    "death_date": "1944",
     "death_place": "Brka, Brčko"
   },
   {
@@ -26371,7 +26387,7 @@
     "first_name": "Ignjat",
     "fathers_name": "",
     "full_name": "Jovanović Ignjat",
-    "additional_info": "rođen 1923. s. Beška, Inđija, zemljoradnik, borac, pogknuo 6. 12. 1944. kod s. Opatovca, Slavonija.",
+    "additional_info": "rođen 1923. s. Beška, Inđija, zemljoradnik, borac, poginuo 6. 12. 1944. kod s. Opatovca, Slavonija.",
     "birth_year": "1923",
     "pdf_page": 15,
     "pdf_y": 283.0,
@@ -26382,6 +26398,9 @@
     "pdf_x_end": 339.1,
     "birth_place": "Beška, Inđija",
     "occupation": "zemljoradnik",
+    "death_type": "poginuo",
+    "death_date": "06.12.1944",
+    "death_place": "Opatovac, Slavonija",
     "rank": "borac",
     "other_sources": [
       {
@@ -26407,14 +26426,8 @@
     ],
     "ethnicity": "Srbin",
     "borrowed": [
-      "death_date",
-      "death_place",
-      "death_type",
       "ethnicity"
-    ],
-    "death_type": "poginuo",
-    "death_date": "1944",
-    "death_place": "Srem"
+    ]
   },
   {
     "last_name": "Jovanović",
@@ -30537,7 +30550,7 @@
     "first_name": "Ivan",
     "fathers_name": "",
     "full_name": "Klajin Ivan",
-    "additional_info": "rođen 1925. u Zemunu, radnik, borac, pogknuo 29. 4. 1944. na Miletića stijeni istočnoj Bosni.",
+    "additional_info": "rođen 1925. u Zemunu, radnik, borac, poginuo 29. 4. 1944. na Miletića stijeni istočnoj Bosni.",
     "birth_year": "1925",
     "pdf_page": 16,
     "pdf_y": 447.3,
@@ -30548,6 +30561,9 @@
     "pdf_x_end": 353.2,
     "birth_place": "Zemun",
     "occupation": "radnik",
+    "death_type": "poginuo",
+    "death_date": "29.04.1944",
+    "death_place": "na Miletića stijeni istočnoj Bosni",
     "rank": "borac"
   },
   {
@@ -35032,7 +35048,7 @@
     "first_name": "Vasa",
     "fathers_name": "",
     "full_name": "Krstić Vasa",
-    "additional_info": "rođen 1917. Beograd, zidar, borac, pogknuo 26. 10. 1944. u Irigu.",
+    "additional_info": "rođen 1917. Beograd, zidar, borac, poginuo 26. 10. 1944. u Irigu.",
     "birth_year": "1917",
     "pdf_page": 18,
     "pdf_y": 503.4,
@@ -35043,6 +35059,9 @@
     "pdf_x_end": 353.8,
     "birth_place": "Beograd",
     "occupation": "zidar",
+    "death_type": "poginuo",
+    "death_date": "26.10.1944",
+    "death_place": "Irig",
     "rank": "borac",
     "other_sources": [
       {
@@ -36038,7 +36057,7 @@
     "first_name": "Todor",
     "fathers_name": "N",
     "full_name": "Lagarac N Todor",
-    "additional_info": "zemljoradnik, borac, pogknuo 1944. u istočnoj Bosni.",
+    "additional_info": "zemljoradnik, borac, poginuo 1944. u istočnoj Bosni.",
     "birth_year": "",
     "pdf_page": 19,
     "pdf_y": 297.2,
@@ -36048,6 +36067,9 @@
     "soldier_id": "0057001700",
     "pdf_x_end": 330.8,
     "occupation": "zemljoradnik",
+    "death_type": "poginuo",
+    "death_date": "1944",
+    "death_place": "Istočna Bosna",
     "rank": "borac"
   },
   {
@@ -36298,7 +36320,7 @@
     "first_name": "Aca",
     "fathers_name": "B",
     "full_name": "Lastin B Aca",
-    "additional_info": "rođen 1907- Irig, opančar, borac, pogknuo 1944. u Trnovi, istočna Bosna.",
+    "additional_info": "rođen 1907- Irig, opančar, borac, poginuo 1944. u Trnovi, istočna Bosna.",
     "birth_year": "1907",
     "pdf_page": 19,
     "pdf_y": 374.0,
@@ -36309,6 +36331,8 @@
     "pdf_x_end": 330.8,
     "birth_place": "Irig",
     "occupation": "opančar",
+    "death_type": "poginuo",
+    "death_date": "1944",
     "rank": "borac"
   },
   {
@@ -38338,7 +38362,7 @@
     "first_name": "Stevan",
     "fathers_name": "",
     "full_name": "Majinski Stevan",
-    "additional_info": "rođen 1926. s. Stejanovci, Ruma, zemljoradnik, komandir voda, pogknuo na Meljaku kraj Beograda.",
+    "additional_info": "rođen 1926. s. Stejanovci, Ruma, zemljoradnik, komandir voda, poginuo na Meljaku kraj Beograda.",
     "birth_year": "1926",
     "pdf_page": 20,
     "pdf_y": 315.9,
@@ -38349,6 +38373,8 @@
     "pdf_x_end": 357.7,
     "birth_place": "Stejanovci, Ruma",
     "occupation": "zemljoradnik",
+    "death_type": "poginuo",
+    "death_place": "Meljak, Beograd",
     "rank": "komandir voda",
     "other_sources": [
       {
@@ -38363,13 +38389,9 @@
     "ethnicity": "Srbin",
     "borrowed": [
       "death_date",
-      "death_place",
-      "death_type",
       "ethnicity"
     ],
-    "death_type": "poginuo",
-    "death_date": "1944",
-    "death_place": "Sremčica"
+    "death_date": "1944"
   },
   {
     "last_name": "Majkić",
@@ -41106,7 +41128,7 @@
     "first_name": "Vukašin",
     "fathers_name": "M",
     "full_name": "Matić M Vukašin",
-    "additional_info": "rođen 1923. Irig, zemljoradnik, borac, pogknuo 1943. u istočnoj Bosni.",
+    "additional_info": "rođen 1923. Irig, zemljoradnik, borac, poginuo 1943. u istočnoj Bosni.",
     "birth_year": "1923",
     "pdf_page": 21,
     "pdf_y": 508.0,
@@ -41117,6 +41139,9 @@
     "pdf_x_end": 338.0,
     "birth_place": "Irig",
     "occupation": "zemljoradnik",
+    "death_type": "poginuo",
+    "death_date": "1943",
+    "death_place": "Istočna Bosna",
     "rank": "borac"
   },
   {
@@ -42551,7 +42576,7 @@
     "first_name": "Živan",
     "fathers_name": "S",
     "full_name": "Mikić S Živan",
-    "additional_info": "rođen 1922. Deliblato, Kovin, zemljoradnik, borac, ranjen 15. 4. 1945. Stipanovci, Nodravina.",
+    "additional_info": "rođen 1922. Deliblato, Kovin, zemljoradnik, borac, ranjen 15. 4. 1945. Stipanovci, Podravina.",
     "birth_year": "1922",
     "pdf_page": 120,
     "pdf_y": 136.8,
@@ -43125,7 +43150,7 @@
     "first_name": "Iikola",
     "fathers_name": "",
     "full_name": "Miletić Iikola",
-    "additional_info": "rođen 1922. Kraljevci, Ruma, berberin, borac, ranjen 28. 3. 1944. Šatorović, ietočna Bosna.",
+    "additional_info": "rođen 1922. Kraljevci, Ruma, berberin, borac, ranjen 28. 3. 1944. Šatorović, istočna Bosna.",
     "birth_year": "1922",
     "pdf_page": 121,
     "pdf_y": 91.3,
@@ -46554,7 +46579,7 @@
     "first_name": "Radovan",
     "fathers_name": "",
     "full_name": "Mišković Radovan",
-    "additional_info": "rođen 1915. Veliki Radinci, Sremska Mitrovica, desetar, ranjen januara 1945. kod Nitomače, Nodravina.",
+    "additional_info": "rođen 1915. Veliki Radinci, Sremska Mitrovica, desetar, ranjen januara 1945. kod Nitomače, Podravina.",
     "birth_year": "1915",
     "pdf_page": 125,
     "pdf_y": 116.4,
@@ -46608,7 +46633,7 @@
     "first_name": "Vasa",
     "fathers_name": "",
     "full_name": "Mišković Vasa",
-    "additional_info": "rođen 1917. Veliki Radinci, Sremska Mitrovica, zemljoradnik, borac, ranjen 18. 1. 1945. Otrovanec, Nodravina.",
+    "additional_info": "rođen 1917. Veliki Radinci, Sremska Mitrovica, zemljoradnik, borac, ranjen 18. 1. 1945. Otrovanec, Podravina.",
     "birth_year": "1917",
     "pdf_page": 125,
     "pdf_y": 151.2,
@@ -48700,7 +48725,7 @@
     "first_name": "Milan",
     "fathers_name": "",
     "full_name": "Nedeljković Milan",
-    "additional_info": "iz Sremeke Mitrovice.",
+    "additional_info": "iz Sremske Mitrovice.",
     "birth_year": "",
     "pdf_page": 128,
     "pdf_y": 96.3,
@@ -49342,7 +49367,7 @@
     "first_name": "Sava",
     "fathers_name": "S",
     "full_name": "Nešić S Sava",
-    "additional_info": "rođen 1923. Ugrinovci, Zemun, zemljoradnik, borac, pogknuo 20. oktobra 1943. kod Brčkog, istočna Bosna",
+    "additional_info": "rođen 1923. Ugrinovci, Zemun, zemljoradnik, borac, poginuo 20. oktobra 1943. kod Brčkog, istočna Bosna",
     "birth_year": "1923",
     "pdf_page": 25,
     "pdf_y": 114.8,
@@ -49353,6 +49378,8 @@
     "pdf_x_end": 333.2,
     "birth_place": "Ugrinovci, Zemun",
     "occupation": "zemljoradnik",
+    "death_type": "poginuo",
+    "death_date": "20.10.1943",
     "rank": "borac"
   },
   {
@@ -49778,7 +49805,7 @@
     "first_name": "Ivan",
     "fathers_name": "",
     "full_name": "Nikolić Ivan",
-    "additional_info": "rođen 1926. Deliblato, Kovin, borac, ranjen tašgara 1945. kod Pitomače, Nodravina.",
+    "additional_info": "rođen 1926. Deliblato, Kovin, borac, ranjen tašgara 1945. kod Pitomače, Podravina.",
     "birth_year": "1926",
     "pdf_page": 129,
     "pdf_y": 410.9,
@@ -52372,7 +52399,7 @@
     "first_name": "Janko",
     "fathers_name": "",
     "full_name": "Ostojić Janko",
-    "additional_info": "rođen u Dolovu, Pančevo, borac, pogknuo, 12. 4- 1945. na Dravi kod Narda.",
+    "additional_info": "rođen u Dolovu, Pančevo, borac, poginuo, 12. 4- 1945. na Dravi kod Narda.",
     "birth_year": "",
     "pdf_page": 26,
     "pdf_y": 148.1,
@@ -52382,6 +52409,8 @@
     "soldier_id": "0057002428",
     "pdf_x_end": 350.5,
     "birth_place": "Dolovo, Pančevo",
+    "death_type": "poginuo",
+    "death_date": "1945",
     "rank": "borac",
     "other_sources": [
       {
@@ -53074,7 +53103,7 @@
     "first_name": "Ivan",
     "fathers_name": "",
     "full_name": "Panić Ivan",
-    "additional_info": "rođen 1925. Bavanište, Kovin, zemljoradnik, borac, pogknuo 11. 3. 1945- Bolman, Baranja.",
+    "additional_info": "rođen 1925. Bavanište, Kovin, zemljoradnik, borac, poginuo 11. 3. 1945- Bolman, Baranja.",
     "birth_year": "1925",
     "pdf_page": 26,
     "pdf_y": 305.9,
@@ -53085,6 +53114,9 @@
     "pdf_x_end": 349.8,
     "birth_place": "Bavanište, Kovin",
     "occupation": "zemljoradnik",
+    "death_type": "poginuo",
+    "death_date": "11.03.1945",
+    "death_place": "Bolman, Baranja",
     "rank": "borac",
     "other_sources": [
       {
@@ -53110,14 +53142,8 @@
     ],
     "ethnicity": "Srbin",
     "borrowed": [
-      "death_date",
-      "death_place",
-      "death_type",
       "ethnicity"
-    ],
-    "death_type": "poginuo",
-    "death_date": "1945",
-    "death_place": "Stari bolman"
+    ]
   },
   {
     "last_name": "Panić",
@@ -55204,7 +55230,7 @@
     "first_name": "Dušan",
     "fathers_name": "",
     "full_name": "Perišić Dušan",
-    "additional_info": "rođen 1923. u s. Veliki Radinci, Sremska Mitrovica, zemljoradnik, borac, pogknuo juna 1944. na Krastavoj kosi u istočnoj Bosni (Majevica).",
+    "additional_info": "rođen 1923. u s. Veliki Radinci, Sremska Mitrovica, zemljoradnik, borac, poginuo juna 1944. na Krastavoj kosi u istočnoj Bosni (Majevica).",
     "birth_year": "1923",
     "pdf_page": 27,
     "pdf_y": 439.2,
@@ -55215,6 +55241,9 @@
     "pdf_x_end": 333.6,
     "birth_place": "Veliki Radinci, Sremska Mitrovica",
     "occupation": "zemljoradnik",
+    "death_type": "poginuo",
+    "death_date": "06.1944",
+    "death_place": "na Krastavoj kosi u istočnoj Bosni (Majevica)",
     "rank": "borac"
   },
   {
@@ -55722,7 +55751,7 @@
     "first_name": "Aleksa",
     "fathers_name": "",
     "full_name": "Petrić Aleksa",
-    "additional_info": "rođen 1926. Gardinovci, Titel, politički delegat voda, pogknuo 27. 1. 1945- Otrovanec, Podravina.",
+    "additional_info": "rođen 1926. Gardinovci, Titel, politički delegat voda, poginuo 27. 1. 1945- Otrovanec, Podravina.",
     "birth_year": "1926",
     "pdf_page": 28,
     "pdf_y": 101.4,
@@ -55732,6 +55761,9 @@
     "soldier_id": "0057002586",
     "pdf_x_end": 358.4,
     "birth_place": "Gardinovci, Titel",
+    "death_type": "poginuo",
+    "death_date": "27.01.1945",
+    "death_place": "Otrovanec, Podravina",
     "rank": "politički delegat voda",
     "other_sources": [
       {
@@ -56842,7 +56874,7 @@
     "first_name": "Žarko",
     "fathers_name": "",
     "full_name": "Petrović Žarko",
-    "additional_info": "rođen 1905. Zemun, borac, ranjen 16. 1. 1944. Orahovica, ietočna Boena.",
+    "additional_info": "rođen 1905. Zemun, borac, ranjen 16. 1. 1944. Orahovica, istočna Boena.",
     "birth_year": "1905",
     "pdf_page": 136,
     "pdf_y": 94.1,
@@ -59444,7 +59476,7 @@
     "first_name": "Milan",
     "fathers_name": "",
     "full_name": "Postolović Milan",
-    "additional_info": "borac, ranjen 22. 1. 1945. Otrovanec, Nodravina.",
+    "additional_info": "borac, ranjen 22. 1. 1945. Otrovanec, Podravina.",
     "birth_year": "",
     "pdf_page": 140,
     "pdf_y": 287.9,
@@ -61427,7 +61459,7 @@
     "first_name": "Dušan",
     "fathers_name": "",
     "full_name": "Radmanović Dušan",
-    "additional_info": "rođen 1922. Sibač, Pećinci, berberin, komandir čete, pogknuo 11. 3 1945. kod Bolmana, Baranja.",
+    "additional_info": "rođen 1922. Sibač, Pećinci, berberin, komandir čete, poginuo 11. 3 1945. kod Bolmana, Baranja.",
     "birth_year": "1922",
     "pdf_page": 30,
     "pdf_y": 435.7,
@@ -61438,6 +61470,9 @@
     "pdf_x_end": 353.6,
     "birth_place": "Sibač, Pećinci",
     "occupation": "berberin",
+    "death_type": "poginuo",
+    "death_date": "11.03.1945",
+    "death_place": "Bolman, Baranja",
     "rank": "komandir čete",
     "other_sources": [
       {
@@ -62366,7 +62401,7 @@
     "first_name": "Živan",
     "fathers_name": "",
     "full_name": "Radovan Živan",
-    "additional_info": "rođen 1920. Dobrinci, Ruma, zemljoradnik, borac, pogknuo 5. 9. 1944. kod s- Borike Ergela u istočnoj Bosni.",
+    "additional_info": "rođen 1920. Dobrinci, Ruma, zemljoradnik, borac, poginuo 5. 9. 1944. kod s- Borike Ergela u istočnoj Bosni.",
     "birth_year": "1920",
     "pdf_page": 31,
     "pdf_y": 361.4,
@@ -62377,6 +62412,8 @@
     "pdf_x_end": 327.6,
     "birth_place": "Dobrinci, Ruma",
     "occupation": "zemljoradnik",
+    "death_type": "poginuo",
+    "death_date": "05.09.1944",
     "rank": "borac"
   },
   {
@@ -62892,7 +62929,7 @@
     "first_name": "Filip",
     "fathers_name": "",
     "full_name": "Raf Filip",
-    "additional_info": "komandir voda u Izviđačkoj četi, pogknuo 20. 4. 1945. kod s. Mikleuš, Podravina.",
+    "additional_info": "komandir voda u Izviđačkoj četi, poginuo 20. 4. 1945. kod s. Mikleuš, Podravina.",
     "birth_year": "",
     "pdf_page": 31,
     "pdf_y": 501.8,
@@ -62901,6 +62938,9 @@
     "pdf_file": "3-vojvodjanska.pdf",
     "soldier_id": "0057002925",
     "pdf_x_end": 328.4,
+    "death_type": "poginuo",
+    "death_date": "20.04.1945",
+    "death_place": "Mikleuš, Podravina",
     "rank": "komandir voda",
     "unit_detail": "izviđačka četa"
   },
@@ -65915,7 +65955,7 @@
     "first_name": "Joška",
     "fathers_name": "",
     "full_name": "Sajdl Joška",
-    "additional_info": "rođen 1924. Gaj, Kovin, zemljoradnik, borac, pogknuo 16. 4. 1945. u s Vukojevica, Podravina",
+    "additional_info": "rođen 1924. Gaj, Kovin, zemljoradnik, borac, poginuo 16. 4. 1945. u s Vukojevica, Podravina",
     "birth_year": "1924",
     "pdf_page": 33,
     "pdf_y": 238.8,
@@ -65926,6 +65966,8 @@
     "pdf_x_end": 329.0,
     "birth_place": "Gaj, Kovin",
     "occupation": "zemljoradnik",
+    "death_type": "poginuo",
+    "death_date": "16.04.1945",
     "rank": "borac"
   },
   {
@@ -66078,7 +66120,7 @@
     "first_name": "Živko",
     "fathers_name": "",
     "full_name": "Samardžić Živko",
-    "additional_info": "rođen 1921- Alibunar, đak, borac, pogknuo 6- 12 1944. kod s. Opatovac, Slavonija.",
+    "additional_info": "rođen 1921- Alibunar, đak, borac, poginuo 6- 12 1944. kod s. Opatovac, Slavonija.",
     "birth_year": "1921",
     "pdf_page": 33,
     "pdf_y": 272.4,
@@ -66089,6 +66131,8 @@
     "pdf_x_end": 329.2,
     "birth_place": "Alibunar",
     "occupation": "đak",
+    "death_type": "poginuo",
+    "death_date": "1944",
     "rank": "borac"
   },
   {
@@ -66168,7 +66212,7 @@
     "first_name": "Rudolf",
     "fathers_name": "",
     "full_name": "Sanodiš Rudolf",
-    "additional_info": "rođen 1927. Adaševci, Šid, zemljoradnik, borac, pogknuo 1943. kod s. Caparde, istočna Bosna.",
+    "additional_info": "rođen 1927. Adaševci, Šid, zemljoradnik, borac, poginuo 1943. kod s. Caparde, istočna Bosna.",
     "birth_year": "1927",
     "pdf_page": 33,
     "pdf_y": 348.7,
@@ -66179,6 +66223,8 @@
     "pdf_x_end": 329.2,
     "birth_place": "Adaševci, Šid",
     "occupation": "zemljoradnik",
+    "death_type": "poginuo",
+    "death_date": "1943",
     "rank": "borac"
   },
   {
@@ -66583,7 +66629,7 @@
     "first_name": "Vasilije",
     "fathers_name": "",
     "full_name": "Savić Vasilije",
-    "additional_info": "rođen 1918. Grabovci, Ruma, muzičar, komandir čete, ranjen 11. 4. 1944. na brdu Jašteriku, ietočna Bosna.",
+    "additional_info": "rođen 1918. Grabovci, Ruma, muzičar, komandir čete, ranjen 11. 4. 1944. na brdu Jašteriku, istočna Bosna.",
     "birth_year": "1918",
     "pdf_page": 148,
     "pdf_y": 231.0,
@@ -67866,7 +67912,7 @@
     "first_name": "Sulejman",
     "fathers_name": "",
     "full_name": "Sklonon Sulejman",
-    "additional_info": "rođen 1922. Banja Luka, podnarednik bivše jugoeloveneke vojske, nestao 25. 3. 1944. u Rahiću, istočna Bosna.",
+    "additional_info": "rođen 1922. Banja Luka, podnarednik bivše jugoslovenske vojske, nestao 25. 3. 1944. u Rahiću, istočna Bosna.",
     "birth_year": "1922",
     "pdf_page": 60,
     "pdf_y": 467.0,
@@ -67875,10 +67921,10 @@
     "pdf_file": "3-vojvodjanska.pdf",
     "soldier_id": "0057003144",
     "pdf_x_end": 347.6,
+    "death_place": "Rahić, istočna Bosna",
     "birth_place": "Banja Luka",
     "death_type": "nestao",
     "death_date": "25.03.1944",
-    "death_place": "Rahić, istočna Bosna",
     "rank": "podnarednik"
   },
   {
@@ -71499,7 +71545,7 @@
     "first_name": "Cveja",
     "fathers_name": "",
     "full_name": "Stojković Cveja",
-    "additional_info": "rođen 1925. u s. Šimanovci, zemljoradnik, borac, pogknuo 10. 6. 1944. na Majevici, istočna Bosna.",
+    "additional_info": "rođen 1925. u s. Šimanovci, zemljoradnik, borac, poginuo 10. 6. 1944. na Majevici, istočna Bosna.",
     "birth_year": "1925",
     "pdf_page": 36,
     "pdf_y": 275.3,
@@ -71510,6 +71556,8 @@
     "pdf_x_end": 352.3,
     "birth_place": "Šimanovci",
     "occupation": "zemljoradnik",
+    "death_type": "poginuo",
+    "death_date": "10.06.1944",
     "rank": "borac"
   },
   {
@@ -71556,7 +71604,7 @@
     "first_name": "Petar",
     "fathers_name": "M",
     "full_name": "Stojković M Petar",
-    "additional_info": "rođen 1924. Krušedol, Irig, zemljoradnik, borac, pogknuo 1943. u istočnoj Bosni.",
+    "additional_info": "rođen 1924. Krušedol, Irig, zemljoradnik, borac, poginuo 1943. u istočnoj Bosni.",
     "birth_year": "1924",
     "pdf_page": 36,
     "pdf_y": 216.5,
@@ -71565,11 +71613,12 @@
     "pdf_file": "3-vojvodjanska.pdf",
     "soldier_id": "0057003308",
     "pdf_x_end": 352.0,
-    "birth_place": "Krušedol, Irig",
-    "occupation": "zemljoradnik",
-    "rank": "borac",
     "death_type": "poginuo",
     "death_date": "13.08.1944",
+    "birth_place": "Krušedol, Irig",
+    "occupation": "zemljoradnik",
+    "death_place": "Istočna Bosna",
+    "rank": "borac",
     "other_sources": [
       {
         "soldier_id": "0076000993",
@@ -71802,7 +71851,7 @@
     "first_name": "Slavko",
     "fathers_name": "S",
     "full_name": "Stojčević S Slavko",
-    "additional_info": "rođen 1921. Buđanovci, Ruma, zemljoradnik, borac, pogknuo 15. 4. 1945. Stipanovci, Podravina",
+    "additional_info": "rođen 1921. Buđanovci, Ruma, zemljoradnik, borac, poginuo 15. 4. 1945. Stipanovci, Podravina",
     "birth_year": "1921",
     "pdf_page": 36,
     "pdf_y": 132.5,
@@ -71813,6 +71862,9 @@
     "pdf_x_end": 352.0,
     "birth_place": "Buđanovci, Ruma",
     "occupation": "zemljoradnik",
+    "death_type": "poginuo",
+    "death_date": "15.04.1945",
+    "death_place": "Stipanovci, Podravina",
     "rank": "borac",
     "other_sources": [
       {
@@ -71826,14 +71878,8 @@
     ],
     "ethnicity": "Srbin",
     "borrowed": [
-      "death_date",
-      "death_place",
-      "death_type",
       "ethnicity"
-    ],
-    "death_type": "poginuo",
-    "death_date": "1945",
-    "death_place": "Laćin"
+    ]
   },
   {
     "last_name": "Stojčinov",
@@ -80578,7 +80624,7 @@
     "first_name": "Zagorka",
     "fathers_name": "",
     "full_name": "Vujčić Zagorka",
-    "additional_info": "rođena 1925. Laćarak, Sremska Mitrovica, politički delegat voda, ranjena 25. 12. 1943. Kožuh, Trebava, istočna Boona.",
+    "additional_info": "rođena 1925. Laćarak, Sremska Mitrovica, politički delegat voda, ranjena 25. 12. 1943. Kožuh, Trebava, istočna Bosna.",
     "birth_year": "1925",
     "pdf_page": 166,
     "pdf_y": 285.3,
@@ -80745,7 +80791,7 @@
     "first_name": "Bora",
     "fathers_name": "",
     "full_name": "Vukajlov Bora",
-    "additional_info": "rođen 1920. s. Ilinci, Šid, zemljoradnik, borac, pogknuo 27. 8. 1944- na cesti Gacko — Nevesinje kod Fojnice.",
+    "additional_info": "rođen 1920. s. Ilinci, Šid, zemljoradnik, borac, poginuo 27. 8. 1944- na cesti Gacko — Nevesinje kod Fojnice.",
     "birth_year": "1920",
     "pdf_page": 41,
     "pdf_y": 242.8,
@@ -80756,6 +80802,8 @@
     "pdf_x_end": 334.7,
     "birth_place": "Ilinci, Šid",
     "occupation": "zemljoradnik",
+    "death_type": "poginuo",
+    "death_date": "27.08.1944",
     "rank": "borac"
   },
   {
@@ -85939,11 +85987,11 @@
     "rank": "borac"
   },
   {
-    "last_name": "Šeiić",
+    "last_name": "Šehić",
     "middle_name": "",
     "first_name": "Salih",
     "fathers_name": "",
-    "full_name": "Šeiić Salih",
+    "full_name": "Šehić Salih",
     "additional_info": "nestao decembra 1943. u istočnoj Bosni.",
     "birth_year": "",
     "pdf_page": 62,
@@ -86039,17 +86087,17 @@
     "first_name": "Joda",
     "fathers_name": "",
     "full_name": "Šivin Joda",
-    "additional_info": "rođen 1925. Ruma, đak, sekretar SKOJ-a- ranjen 8. o. 1944. Bare, istočna Boona.",
+    "additional_info": "rođen 1925. Ruma, đak, sekretar SKOJ-a- ranjen 8. o. 1944. Bare, istočna Bosna.",
     "birth_year": "1925",
     "pdf_file": "3-vojvodjanska.pdf",
     "pdf_page": 156,
     "pdf_y": 107.9,
     "pdf_x": 70.7,
-    "birth_place": "Ruma",
-    "occupation": "đak",
     "pdf_x_end": 352.0,
     "pdf_y_end": 126.4,
-    "party": "SKOJ"
+    "party": "SKOJ",
+    "birth_place": "Ruma",
+    "occupation": "đak"
   },
   {
     "last_name": "Šeremešin",
@@ -87831,7 +87879,7 @@
     "first_name": "Đura",
     "fathers_name": "",
     "full_name": "Ždražanov Đura",
-    "additional_info": "rođen 1922. Gaj, Kovin, radnik, borac, ranjen 21. 1. 1945. Otrovanec, Nodravina.",
+    "additional_info": "rođen 1922. Gaj, Kovin, radnik, borac, ranjen 21. 1. 1945. Otrovanec, Podravina.",
     "birth_year": "1922",
     "pdf_page": 170,
     "pdf_y": 201.1,

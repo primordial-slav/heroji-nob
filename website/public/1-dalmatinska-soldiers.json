@@ -5923,13 +5923,10 @@
     "first_name": "Mario",
     "fathers_name": "M",
     "full_name": "Bašić M Mario",
-    "additional_info": "rođen 1921. godine u Klisu — Split, borac 1 bat, poginuokod Klisa septembra 1943. godine.",
+    "additional_info": "rođen 1921. godine u Klisu — Split, borac 1 bat, poginuo kod Klisa septembra 1943. godine.",
     "birth_year": "1921",
     "source_url": "https://znaci.org/00001/32_1.htm",
     "soldier_id": "0036000135",
-    "birth_place": "Klis, Split",
-    "rank": "borac",
-    "unit_detail": "1. bataljon",
     "other_sources": [
       {
         "soldier_id": "0036010150",
@@ -5943,7 +5940,13 @@
         "pdf_x_end": 417.2,
         "pdf_x_left": 64.4
       }
-    ]
+    ],
+    "birth_place": "Klis, Split",
+    "death_type": "poginuo",
+    "death_date": "09.1943",
+    "death_place": "Klis",
+    "rank": "borac",
+    "unit_detail": "1. bataljon"
   },
   {
     "last_name": "Bašić",
@@ -9648,12 +9651,9 @@
     "first_name": "Luka",
     "fathers_name": "",
     "full_name": "Blažević Luka",
-    "additional_info": "rođen u Maovice — Vrlika — Sinj, vodnik 1 bat, poginuona Sumarnnu — Brač septembra 1944. godine.",
+    "additional_info": "rođen u Maovice — Vrlika — Sinj, vodnik 1 bat, poginuo na Sumarnnu — Brač septembra 1944. godine.",
     "source_url": "https://znaci.org/00001/32_1.htm",
     "soldier_id": "0036000214",
-    "birth_place": "Maovice, Vrlika, Sinj",
-    "rank": "vodnik",
-    "unit_detail": "1. bataljon",
     "other_sources": [
       {
         "soldier_id": "0036010241",
@@ -9676,18 +9676,26 @@
         "ref_book": "zrtve-rata-1964-hrv"
       }
     ],
+    "birth_place": "Maovice, Vrlika, Sinj",
+    "death_type": "poginuo",
+    "death_date": "09.1944",
+    "death_place": "na Sumarnnu, Brač",
+    "rank": "vodnik",
+    "unit_detail": "1. bataljon",
     "ethnicity": "Hrvat",
     "borrowed": [
       "birth_year",
-      "death_date",
-      "death_place",
-      "death_type",
       "ethnicity"
     ],
     "birth_year": "1921",
-    "death_type": "poginuo",
-    "death_date": "1943",
-    "death_place": "Vis"
+    "variants": {
+      "death": [
+        {
+          "date": "1943",
+          "place": "Vis"
+        }
+      ]
+    }
   },
   {
     "last_name": "Blečić",
@@ -11774,12 +11782,10 @@
     "first_name": "Mirko",
     "fathers_name": "",
     "full_name": "Bošnjak Mirko",
-    "additional_info": "rođen 1922. godine u Hrvace — Sinj, zamjenik kom. četi 1 bat, pogmuo kod Knina novembra 1943. godine.",
+    "additional_info": "rođen 1922. godine u Hrvace — Sinj, zamjenik kom. četi 1 bat, poginuo kod Knina novembra 1943. godine.",
     "birth_year": "1922",
     "source_url": "https://znaci.org/00001/32_1.htm",
     "soldier_id": "0036000265",
-    "birth_place": "Hrvace, Sinj",
-    "unit_detail": "1. bataljon",
     "other_sources": [
       {
         "soldier_id": "0036010295",
@@ -11805,6 +11811,8 @@
     "death_type": "poginuo",
     "death_date": "11.1943",
     "death_place": "Knin",
+    "birth_place": "Hrvace, Sinj",
+    "unit_detail": "1. bataljon",
     "ethnicity": "Hrvat",
     "borrowed": [
       "ethnicity"
@@ -14200,13 +14208,10 @@
     "first_name": "Šimun",
     "fathers_name": "J",
     "full_name": "Bulić J Šimun",
-    "additional_info": "rođen 1922. godine u Ogorju — Split, borac 1 bat, pogim u V ofanzivi.",
+    "additional_info": "rođen 1922. godine u Ogorju — Split, borac 1 bat, poginuo u V ofanzivi.",
     "birth_year": "1922",
     "source_url": "https://znaci.org/00001/32_1.htm",
     "soldier_id": "0036000324",
-    "birth_place": "Ogorje, Split",
-    "rank": "borac",
-    "unit_detail": "1. bataljon",
     "other_sources": [
       {
         "soldier_id": "0036100225",
@@ -14244,6 +14249,9 @@
     "occupation": "zemljoradnik",
     "death_type": "poginuo",
     "death_place": "Sutjeska",
+    "birth_place": "Ogorje, Split",
+    "rank": "borac",
+    "unit_detail": "1. bataljon",
     "death_date": "1943",
     "borrowed": [
       "death_date"
@@ -14263,14 +14271,10 @@
     "first_name": "Ignacije",
     "fathers_name": "A",
     "full_name": "Buličić A Ignacije",
-    "additional_info": "roden 1922. godine u Trogiru, zamjenik komandn čete 1 bat, poginuo na Braču juna 1944. godine.",
+    "additional_info": "roden 1922. godine u Trogiru, zamjenik komandi čete 1 bat, poginuo na Braču juna 1944. godine.",
     "birth_year": "1922",
     "source_url": "https://znaci.org/00001/32_1.htm",
     "soldier_id": "0036000325",
-    "death_type": "poginuo",
-    "death_date": "06.1944",
-    "death_place": "Brač",
-    "unit_detail": "1. bataljon",
     "other_sources": [
       {
         "soldier_id": "0036010359",
@@ -14285,8 +14289,12 @@
         "pdf_x_left": 63.0
       }
     ],
+    "rank": "komandir čete",
     "birth_place": "Trogir",
-    "rank": "komandir čete"
+    "death_type": "poginuo",
+    "death_date": "06.1944",
+    "death_place": "Brač",
+    "unit_detail": "1. bataljon"
   },
   {
     "last_name": "Buljan",
@@ -17157,13 +17165,10 @@
     "first_name": "Josip",
     "fathers_name": "A",
     "full_name": "Delale A Josip",
-    "additional_info": "rođen 1921. godine u Solinu — Split, borac IV bat, pogim na Braču juna 1944. godine.",
+    "additional_info": "rođen 1921. godine u Solinu — Split, borac IV bat, poginuo na Braču juna 1944. godine.",
     "birth_year": "1921",
     "source_url": "https://znaci.org/00001/32_1.htm",
     "soldier_id": "0036000397",
-    "birth_place": "Solin, Split",
-    "rank": "borac",
-    "unit_detail": "4. bataljon",
     "other_sources": [
       {
         "soldier_id": "0036010437",
@@ -17177,7 +17182,13 @@
         "pdf_x_end": 415.7,
         "pdf_x_left": 64.0
       }
-    ]
+    ],
+    "birth_place": "Solin, Split",
+    "death_type": "poginuo",
+    "death_date": "06.1944",
+    "death_place": "Brač",
+    "rank": "borac",
+    "unit_detail": "4. bataljon"
   },
   {
     "last_name": "Delaš",
@@ -17451,13 +17462,10 @@
     "first_name": "Marin",
     "fathers_name": "I",
     "full_name": "Delić I Marin",
-    "additional_info": "rođen 1913. godine u Broćancu — Split, borac 1 bat, pogim na Pelješcu septembra 1943. gođine.",
+    "additional_info": "rođen 1913. godine u Broćancu — Split, borac 1 bat, poginuo na Pelješcu septembra 1943. gođine.",
     "birth_year": "1913",
     "source_url": "https://znaci.org/00001/32_1.htm",
     "soldier_id": "0036000404",
-    "birth_place": "Broćanac, Split",
-    "rank": "borac",
-    "unit_detail": "1. bataljon",
     "other_sources": [
       {
         "soldier_id": "0036010444",
@@ -17471,7 +17479,13 @@
         "pdf_x_end": 416.8,
         "pdf_x_left": 63.7
       }
-    ]
+    ],
+    "birth_place": "Broćanac, Split",
+    "death_type": "poginuo",
+    "death_date": "09.1943",
+    "death_place": "Pelješac",
+    "rank": "borac",
+    "unit_detail": "1. bataljon"
   },
   {
     "last_name": "Delić",
@@ -17532,15 +17546,10 @@
     "first_name": "Nedeljko",
     "fathers_name": "J",
     "full_name": "Delić J Nedeljko",
-    "additional_info": "rođen u Drveniku — Makarska, zamjenik komandn čete 4. bat, poginuo kod Knina novembra 1944. godine.",
+    "additional_info": "rođen u Drveniku — Makarska, zamjenik komandi čete 4. bat, poginuo kod Knina novembra 1944. godine.",
     "birth_year": "",
     "source_url": "https://znaci.org/00001/32_1.htm",
     "soldier_id": "0036000406",
-    "birth_place": "Drvenik, Makarska",
-    "death_type": "poginuo",
-    "death_date": "11.1944",
-    "death_place": "Knin",
-    "unit_detail": "4. bataljon",
     "other_sources": [
       {
         "soldier_id": "0036010446",
@@ -17554,7 +17563,12 @@
         "pdf_x_end": 416.1,
         "pdf_x_left": 64.0
       }
-    ]
+    ],
+    "birth_place": "Drvenik, Makarska",
+    "death_type": "poginuo",
+    "death_date": "11.1944",
+    "death_place": "Knin",
+    "unit_detail": "4. bataljon"
   },
   {
     "last_name": "Delić",
@@ -19920,13 +19934,10 @@
     "first_name": "Zoran",
     "fathers_name": "",
     "full_name": "Drašković Zoran",
-    "additional_info": "rođen u Solinu — Split, borac — kurir 1 bat, poginuokod Jajca novembra 1942. godine.",
+    "additional_info": "rođen u Solinu — Split, borac — kurir 1 bat, poginuo kod Jajca novembra 1942. godine.",
     "birth_year": "",
     "source_url": "https://znaci.org/00001/32_1.htm",
     "soldier_id": "0036000464",
-    "birth_place": "Solin, Split",
-    "rank": "kurir",
-    "unit_detail": "1. bataljon",
     "other_sources": [
       {
         "soldier_id": "0036010509",
@@ -19940,7 +19951,13 @@
         "pdf_x_end": 418.8,
         "pdf_x_left": 65.3
       }
-    ]
+    ],
+    "birth_place": "Solin, Split",
+    "death_type": "poginuo",
+    "death_date": "11.1942",
+    "death_place": "Jajce",
+    "rank": "kurir",
+    "unit_detail": "1. bataljon"
   },
   {
     "last_name": "Dražin",
@@ -20992,13 +21009,10 @@
     "first_name": "Mate",
     "fathers_name": "J",
     "full_name": "Elez J Mate",
-    "additional_info": "rođen 1903. godine u Ogorju — Split, borac III bat, poginuokod Nevesinja marta 1943. godine.",
+    "additional_info": "rođen 1903. godine u Ogorju — Split, borac III bat, poginuo kod Nevesinja marta 1943. godine.",
     "birth_year": "1903",
     "source_url": "https://znaci.org/00001/32_1.htm",
     "soldier_id": "0036000491",
-    "birth_place": "Ogorje, Split",
-    "rank": "borac",
-    "unit_detail": "3. bataljon",
     "other_sources": [
       {
         "soldier_id": "0036010537",
@@ -21021,16 +21035,16 @@
         "ref_book": "zrtve-rata-1964-hrv"
       }
     ],
+    "birth_place": "Ogorje, Split",
+    "death_type": "poginuo",
+    "death_date": "03.1943",
+    "death_place": "Nevesinje",
+    "rank": "borac",
+    "unit_detail": "3. bataljon",
     "ethnicity": "Hrvat",
     "borrowed": [
-      "death_date",
-      "death_place",
-      "death_type",
       "ethnicity"
-    ],
-    "death_type": "poginuo",
-    "death_date": "1943",
-    "death_place": "Bare"
+    ]
   },
   {
     "last_name": "Enkić",
@@ -21792,12 +21806,10 @@
     "first_name": "Josip",
     "fathers_name": "I",
     "full_name": "Ercegović I Josip",
-    "additional_info": "rođen 1922. godine u S. Doci — Šibenik, IV bat, pogim kod Prozora februara 1943. godine.",
+    "additional_info": "rođen 1922. godine u S. Doci — Šibenik, IV bat, poginuo kod Prozora februara 1943. godine.",
     "birth_year": "1922",
     "source_url": "https://znaci.org/00001/32_1.htm",
     "soldier_id": "0036000508",
-    "birth_place": "S. Doca, Šibenik",
-    "unit_detail": "4. bataljon",
     "other_sources": [
       {
         "soldier_id": "0036010554",
@@ -21820,16 +21832,23 @@
         "ref_book": "zrtve-rata-1964-hrv"
       }
     ],
+    "birth_place": "S. Doca, Šibenik",
+    "death_type": "poginuo",
+    "death_date": "02.1943",
+    "death_place": "Prozor",
+    "unit_detail": "4. bataljon",
     "ethnicity": "Hrvat",
     "borrowed": [
-      "death_date",
-      "death_place",
-      "death_type",
       "ethnicity"
     ],
-    "death_type": "poginuo",
-    "death_date": "1942",
-    "death_place": "Zalengora"
+    "variants": {
+      "death": [
+        {
+          "date": "1942",
+          "place": "Zalengora"
+        }
+      ]
+    }
   },
   {
     "last_name": "Ercegović",
@@ -26313,12 +26332,10 @@
     "first_name": "Edo",
     "fathers_name": "J",
     "full_name": "Gregorec J Edo",
-    "additional_info": "rođen 1921. godine u Zagrebu, desetar N bat, pogmuo na Klisu septembra 1943. godine.",
+    "additional_info": "rođen 1921. godine u Zagrebu, desetar N bat, poginuo na Klisu septembra 1943. godine.",
     "birth_year": "1921",
     "source_url": "https://znaci.org/00001/32_1.htm",
     "soldier_id": "0036000620",
-    "birth_place": "Zagreb",
-    "rank": "desetar",
     "other_sources": [
       {
         "soldier_id": "0036010673",
@@ -26336,7 +26353,9 @@
     "death_type": "poginuo",
     "death_date": "09.1943",
     "death_place": "Klis",
-    "unit_detail": "2. bataljon"
+    "unit_detail": "2. bataljon",
+    "birth_place": "Zagreb",
+    "rank": "desetar"
   },
   {
     "last_name": "Gregorović",
@@ -29449,13 +29468,10 @@
     "first_name": "Toma",
     "fathers_name": "T",
     "full_name": "Ivanković T Toma",
-    "additional_info": "rođen u Bogomolji — Hvar, borac III bat, poginuona o. Šolti maja 1944. godine.",
+    "additional_info": "rođen u Bogomolji — Hvar, borac III bat, poginuo na o. Šolti maja 1944. godine.",
     "birth_year": "",
     "source_url": "https://znaci.org/00001/32_1.htm",
     "soldier_id": "0036000693",
-    "birth_place": "Bogomolje, Hvar",
-    "rank": "borac",
-    "unit_detail": "3. bataljon",
     "other_sources": [
       {
         "soldier_id": "0036010754",
@@ -29469,7 +29485,12 @@
         "pdf_x_end": 412.3,
         "pdf_x_left": 60.0
       }
-    ]
+    ],
+    "birth_place": "Bogomolje, Hvar",
+    "death_type": "poginuo",
+    "death_date": "05.1944",
+    "rank": "borac",
+    "unit_detail": "3. bataljon"
   },
   {
     "last_name": "Ivanović",
@@ -31056,7 +31077,7 @@
       {
         "soldier_id": "0148000912",
         "name": "Jaman Marina Mate",
-        "additional_info": "zvani Krabo; borac Mosorske čete (II MPO). Rođen 1915, Klis-Kosa, Split, radnik, Hrvat. U Mosorsku četu stupio početkom svibnja 1942, sa kojom je polovinom lipnja ušao u sastav 2. udarnog bataljona NOPO za srednju Dalmaciju. Od rujna 1942. je glazbar Klis-Kose u 1. dalmatinskoj brigadi. Poginuo polovinom ožujka 1943. na padinama Prenja, kao rnitraljezac 4. bataljona 1. dalmatinske brigade (ranjenik u Centralnoj bolnici VS).",
+        "additional_info": "zvani Krabo; borac Mosorske čete (II MPO). Rođen 1915, Klis-Kosa, Split, radnik, Hrvat. U Mosorsku četu stupio početkom svibnja 1942, sa kojom je polovinom lipnja ušao u sastav 2. udarnog bataljona NOPO za srednju Dalmaciju. Od rujna 1942. je glazbar Klis-Kose u 1. dalmatinskoj brigadi. Poginuo polovinom ožujka 1943. na padinama Prenja, kao mitraljezac 4. bataljona 1. dalmatinske brigade (ranjenik u Centralnoj bolnici VS).",
         "pdf_file": "mosorski-odred.pdf",
         "pdf_page": 63,
         "pdf_x": 263.8,
@@ -31065,7 +31086,7 @@
         "pdf_y_end": 576.8,
         "pdf_x_left": 246.8,
         "unit_detail": "4. bataljon",
-        "rank": "borac",
+        "rank": "mitraljezac",
         "unit_file": "mosorski-odred-soldiers.json"
       }
     ],
@@ -32312,12 +32333,10 @@
     "first_name": "Marko",
     "fathers_name": "Ante",
     "full_name": "Jerković Ante Marko",
-    "additional_info": "rođen u Zinovici — Split, komesar čete N bat, pogim na Klisu septembra 1943. godine.",
+    "additional_info": "rođen u Zinovici — Split, komesar čete N bat, poginuo na Klisu septembra 1943. godine.",
     "birth_year": "1920",
     "source_url": "https://znaci.org/00001/32_1.htm",
     "soldier_id": "0036000767",
-    "birth_place": "Zinovici, Split",
-    "rank": "komesar čete",
     "other_sources": [
       {
         "soldier_id": "0036100484",
@@ -32383,7 +32402,9 @@
     "death_date": "09.1943",
     "death_place": "Klis, Split",
     "ethnicity": "Hrvat",
-    "party": "KPJ"
+    "party": "KPJ",
+    "birth_place": "Zinovici, Split",
+    "rank": "komesar čete"
   },
   {
     "last_name": "Jerković",
@@ -37571,12 +37592,9 @@
     "first_name": "Vinko",
     "fathers_name": "P",
     "full_name": "Klarić P Vinko",
-    "additional_info": "rođen u Draga Voda — Brač, borac IV bat, poginuona Visu aprila 1944. godine, pad aviona.",
+    "additional_info": "rođen u Draga Voda — Brač, borac IV bat, poginuo na Visu aprila 1944. godine, pad aviona.",
     "source_url": "https://znaci.org/00001/32_1.htm",
     "soldier_id": "0036000887",
-    "birth_place": "Draga Voda, Brač",
-    "rank": "borac",
-    "unit_detail": "4. bataljon",
     "other_sources": [
       {
         "soldier_id": "0036010961",
@@ -37599,17 +37617,18 @@
         "ref_book": "zrtve-rata-1964-hrv"
       }
     ],
+    "birth_place": "Draga Voda, Brač",
+    "death_type": "poginuo",
+    "death_date": "04.1944",
+    "rank": "borac",
+    "unit_detail": "4. bataljon",
     "ethnicity": "Hrvat",
     "borrowed": [
       "birth_year",
-      "death_date",
       "death_place",
-      "death_type",
       "ethnicity"
     ],
     "birth_year": "1922",
-    "death_type": "poginuo",
-    "death_date": "1944",
     "death_place": "Vis"
   },
   {
@@ -38036,13 +38055,11 @@
     "first_name": "Petar",
     "fathers_name": "S",
     "full_name": "Kokan S Petar",
-    "additional_info": "rođen 1913. godine u Mući — Split, borac IV bat, poginuokod Bihaća marta 1945. godine.",
+    "additional_info": "rođen 1913. godine u Mući — Split, borac IV bat, poginuo kod Bihaća marta 1945. godine.",
     "birth_year": "1913",
     "source_url": "https://znaci.org/00001/32_1.htm",
     "soldier_id": "0036000900",
     "birth_place": "Muć, Split",
-    "rank": "borac",
-    "unit_detail": "4. bataljon",
     "other_sources": [
       {
         "soldier_id": "0036010974",
@@ -38056,7 +38073,12 @@
         "pdf_x_end": 414.4,
         "pdf_x_left": 60.9
       }
-    ]
+    ],
+    "death_type": "poginuo",
+    "death_date": "03.1945",
+    "death_place": "Bihać",
+    "rank": "borac",
+    "unit_detail": "4. bataljon"
   },
   {
     "last_name": "Kokan",
@@ -40328,12 +40350,10 @@
     "first_name": "Vladimir",
     "fathers_name": "S",
     "full_name": "Kočevar S Vladimir",
-    "additional_info": "rođen 1925. gođine u Osijeku, borac 1 bat, poginuona Hvaru februara 1943. godine.",
+    "additional_info": "rođen 1925. gođine u Osijeku, borac 1 bat, poginuo na Hvaru februara 1943. godine.",
     "birth_year": "1925",
     "source_url": "https://znaci.org/00001/32_1.htm",
     "soldier_id": "0036000950",
-    "rank": "borac",
-    "unit_detail": "1. bataljon",
     "other_sources": [
       {
         "soldier_id": "0036011026",
@@ -40348,7 +40368,12 @@
         "pdf_x_left": 60.6
       }
     ],
-    "birth_place": "Osijek"
+    "birth_place": "Osijek",
+    "death_type": "poginuo",
+    "death_date": "02.1943",
+    "death_place": "Hvar",
+    "rank": "borac",
+    "unit_detail": "1. bataljon"
   },
   {
     "last_name": "Kragić",
@@ -40934,13 +40959,10 @@
     "first_name": "Mirko",
     "fathers_name": "",
     "full_name": "Križanac Mirko",
-    "additional_info": "rođen u Radošći — Split, borac 1 bataljona, poginuokod Šibenika novembra 1944. godine.",
+    "additional_info": "rođen u Radošći — Split, borac 1 bataljona, poginuo kod Šibenika novembra 1944. godine.",
     "birth_year": "1919",
     "source_url": "https://znaci.org/00001/32_1.htm",
     "soldier_id": "0036000965",
-    "birth_place": "Radošći, Split",
-    "rank": "borac",
-    "unit_detail": "1. bataljon",
     "other_sources": [
       {
         "soldier_id": "0036011041",
@@ -40957,7 +40979,10 @@
     ],
     "death_type": "poginuo",
     "death_date": "01.1944",
-    "death_place": "Hercegovina"
+    "death_place": "Hercegovina",
+    "birth_place": "Radošći, Split",
+    "rank": "borac",
+    "unit_detail": "1. bataljon"
   },
   {
     "last_name": "Krkljaša",
@@ -49608,13 +49633,10 @@
     "first_name": "Ante",
     "fathers_name": "A",
     "full_name": "Martinac A Ante",
-    "additional_info": "rođen 1912. godine u Vrgorcu, vodnik III bat, pogim u V ofanzivi.",
+    "additional_info": "rođen 1912. godine u Vrgorcu, vodnik III bat, poginuo u V ofanzivi.",
     "birth_year": "1912",
     "source_url": "https://znaci.org/00001/32_1.htm",
     "soldier_id": "0036001163",
-    "birth_place": "Vrgorac",
-    "rank": "vodnik",
-    "unit_detail": "3. bataljon",
     "other_sources": [
       {
         "soldier_id": "0036100713",
@@ -49645,7 +49667,10 @@
     "death_type": "poginuo",
     "death_date": "06.1943",
     "death_place": "Zelengora",
-    "party": "KPJ 1942"
+    "party": "KPJ 1942",
+    "birth_place": "Vrgorac",
+    "rank": "vodnik",
+    "unit_detail": "3. bataljon"
   },
   {
     "last_name": "Martinac",
@@ -52261,13 +52286,10 @@
     "first_name": "Pave",
     "fathers_name": "L",
     "full_name": "Medić L Pave",
-    "additional_info": "rođen 1926. godine u Segetu, Trogir, borac 1 bat, pogim na Braču juna 1944. godine.",
+    "additional_info": "rođen 1926. godine u Segetu, Trogir, borac 1 bat, poginuo na Braču juna 1944. godine.",
     "birth_year": "1926",
     "source_url": "https://znaci.org/00001/32_1.htm",
     "soldier_id": "0036001224",
-    "birth_place": "Seget, Trogir",
-    "rank": "borac",
-    "unit_detail": "1. bataljon",
     "other_sources": [
       {
         "soldier_id": "0036100748",
@@ -52298,7 +52320,10 @@
     "death_type": "poginuo",
     "death_date": "06.1944",
     "death_place": "Brač",
-    "party": "SKOJ"
+    "party": "SKOJ",
+    "birth_place": "Seget, Trogir",
+    "rank": "borac",
+    "unit_detail": "1. bataljon"
   },
   {
     "last_name": "Meić",
@@ -52566,13 +52591,10 @@
     "first_name": "Viktor",
     "fathers_name": "M",
     "full_name": "Merkaš M Viktor",
-    "additional_info": "rođen 1923. godine u Sv. Križu — Krapina, borac III bat, pogmuo kod Lapca marta 1945. godine.",
+    "additional_info": "rođen 1923. godine u Sv. Križu — Krapina, borac III bat, poginuo kod Lapca marta 1945. godine.",
     "birth_year": "1923",
     "source_url": "https://znaci.org/00001/32_1.htm",
     "soldier_id": "0036001232",
-    "birth_place": "Sv. Križ, Krapina",
-    "rank": "borac",
-    "unit_detail": "3. bataljon",
     "other_sources": [
       {
         "soldier_id": "0036011324",
@@ -52589,7 +52611,10 @@
     ],
     "death_type": "poginuo",
     "death_date": "03.1945",
-    "death_place": "Lapac"
+    "death_place": "Lapac",
+    "birth_place": "Sv. Križ, Krapina",
+    "rank": "borac",
+    "unit_detail": "3. bataljon"
   },
   {
     "last_name": "Metličić",
@@ -56945,13 +56970,10 @@
     "first_name": "Vladimir",
     "fathers_name": "",
     "full_name": "Mršić Vladimir",
-    "additional_info": "rođen 1912. godine u Olibu — Zadar, borac 1 bat, poginuona Šolti maja 1944. godine.",
+    "additional_info": "rođen 1912. godine u Olibu — Zadar, borac 1 bat, poginuo na Šolti maja 1944. godine.",
     "birth_year": "1912",
     "source_url": "https://znaci.org/00001/32_1.htm",
     "soldier_id": "0036001339",
-    "birth_place": "Olib, Zadar",
-    "rank": "borac",
-    "unit_detail": "1. bataljon",
     "other_sources": [
       {
         "soldier_id": "0036011437",
@@ -56965,7 +56987,13 @@
         "pdf_x_end": 411.8,
         "pdf_x_left": 58.2
       }
-    ]
+    ],
+    "birth_place": "Olib, Zadar",
+    "death_type": "poginuo",
+    "death_date": "05.1944",
+    "death_place": "Šolta",
+    "rank": "borac",
+    "unit_detail": "1. bataljon"
   },
   {
     "last_name": "Muftić",
@@ -57004,13 +57032,10 @@
     "first_name": "Mehmed",
     "fathers_name": "A",
     "full_name": "Muftić A Mehmed",
-    "additional_info": "rođen 1911. godine u Livnu, borac IV bat, poginuokod G. Vakufa, februara 1943. godine.",
+    "additional_info": "rođen 1911. godine u Livnu, borac IV bat, poginuo kod G. Vakufa, februara 1943. godine.",
     "birth_year": "1911",
     "source_url": "https://znaci.org/00001/32_1.htm",
     "soldier_id": "0036001341",
-    "birth_place": "Livno",
-    "rank": "borac",
-    "unit_detail": "4. bataljon",
     "other_sources": [
       {
         "soldier_id": "0036011439",
@@ -57033,19 +57058,25 @@
         "ref_book": "zrtve-rata-1964-bih"
       }
     ],
+    "birth_place": "Livno",
+    "death_type": "poginuo",
+    "death_date": "02.1943",
+    "death_place": "G. Vakuf",
+    "rank": "borac",
+    "unit_detail": "4. bataljon",
     "ethnicity": "ostalo",
     "borrowed": [
-      "death_date",
-      "death_place",
-      "death_type",
       "ethnicity"
     ],
-    "death_type": "poginuo",
-    "death_date": "1943",
-    "death_place": "Sutjeska",
     "variants": {
       "born": [
         "1912"
+      ],
+      "death": [
+        {
+          "date": "1943",
+          "place": "Sutjeska"
+        }
       ]
     }
   },
@@ -57507,12 +57538,10 @@
     "first_name": "Nikolica",
     "fathers_name": "",
     "full_name": "Nenadić Nikolica",
-    "additional_info": "rođen u Dabru — Sinj, kurir štaba brigade, pogim u Jajcu decembra 1942. godine.",
+    "additional_info": "rođen u Dabru — Sinj, kurir štaba brigade, poginuo u Jajcu decembra 1942. godine.",
     "birth_year": "",
     "source_url": "https://znaci.org/00001/32_1.htm",
     "soldier_id": "0036001353",
-    "birth_place": "Dabar, Sinj",
-    "rank": "kurir",
     "other_sources": [
       {
         "soldier_id": "0036011451",
@@ -57526,7 +57555,12 @@
         "pdf_x_end": 410.8,
         "pdf_x_left": 58.9
       }
-    ]
+    ],
+    "birth_place": "Dabar, Sinj",
+    "death_type": "poginuo",
+    "death_date": "12.1942",
+    "death_place": "Jajce",
+    "rank": "kurir"
   },
   {
     "last_name": "Ninić",
@@ -62222,18 +62256,15 @@
     "first_name": "Božidar",
     "fathers_name": "A",
     "full_name": "Perlain A Božidar",
-    "additional_info": "rođen 1921. godine u Splitu, borac 1 bat, poginuokod G. Vakufa, marta 1943. goćnne.",
+    "additional_info": "rođen 1921. godine u Splitu, borac 1 bat, poginuo kod G. Vakufa, marta 1943. goćnne.",
     "birth_year": "1921",
     "source_url": "https://znaci.org/00001/32_1.htm",
     "soldier_id": "0036001472",
-    "birth_place": "Split",
-    "rank": "borac",
     "ethnicity": "Hrvat",
     "occupation": "student",
     "death_type": "poginuo",
     "death_date": "18.06.1943",
     "death_place": "Sinjajevina",
-    "unit_detail": "1. bataljon",
     "other_sources": [
       {
         "soldier_id": "0036011575",
@@ -62260,7 +62291,10 @@
         "since": "1943-04",
         "unit_file": "2-dalmatinska-soldiers.json"
       }
-    ]
+    ],
+    "birth_place": "Split",
+    "rank": "borac",
+    "unit_detail": "1. bataljon"
   },
   {
     "last_name": "Perić",
@@ -62268,13 +62302,10 @@
     "first_name": "Đorđe",
     "fathers_name": "D",
     "full_name": "Perić D Đorđe",
-    "additional_info": "rođen 1925. godine u Drnišu, borac IV bat, poginuokod Prozora februara 1943. godine.",
+    "additional_info": "rođen 1925. godine u Drnišu, borac IV bat, poginuo kod Prozora februara 1943. godine.",
     "birth_year": "1925",
     "source_url": "https://znaci.org/00001/32_1.htm",
     "soldier_id": "0036001473",
-    "birth_place": "Drniš",
-    "rank": "borac",
-    "unit_detail": "4. bataljon",
     "other_sources": [
       {
         "soldier_id": "0036011576",
@@ -62288,7 +62319,13 @@
         "pdf_x_end": 415.4,
         "pdf_x_left": 59.7
       }
-    ]
+    ],
+    "birth_place": "Drniš",
+    "death_type": "poginuo",
+    "death_date": "02.1943",
+    "death_place": "Prozor",
+    "rank": "borac",
+    "unit_detail": "4. bataljon"
   },
   {
     "last_name": "Peroš",
@@ -67500,13 +67537,10 @@
     "first_name": "Duško",
     "fathers_name": "M",
     "full_name": "Radečić M Duško",
-    "additional_info": "rođen 1927. godine u Šibeniku, borac IV bat, poginuokod Prozora februara 1943. godine.",
+    "additional_info": "rođen 1927. godine u Šibeniku, borac IV bat, poginuo kod Prozora februara 1943. godine.",
     "birth_year": "1927",
     "source_url": "https://znaci.org/00001/32_1.htm",
     "soldier_id": "0036001600",
-    "birth_place": "Šibenik",
-    "rank": "borac",
-    "unit_detail": "4. bataljon",
     "other_sources": [
       {
         "soldier_id": "0036011711",
@@ -67520,7 +67554,13 @@
         "pdf_x_end": 411.2,
         "pdf_x_left": 57.5
       }
-    ]
+    ],
+    "birth_place": "Šibenik",
+    "death_type": "poginuo",
+    "death_date": "02.1943",
+    "death_place": "Prozor",
+    "rank": "borac",
+    "unit_detail": "4. bataljon"
   },
   {
     "last_name": "Radinović",
@@ -73047,13 +73087,10 @@
     "first_name": "Ivan",
     "fathers_name": "",
     "full_name": "Sarić Ivan",
-    "additional_info": "rođen u Kistanju — Knin, borac 1 bat, pogmuo kod Visa,maja 1944. godine na \"Marin 2\".",
+    "additional_info": "rođen u Kistanju — Knin, borac 1 bat, poginuo kod Visa,maja 1944. godine na \"Marin 2\".",
     "birth_year": "",
     "source_url": "https://znaci.org/00001/32_1.htm",
     "soldier_id": "0036001734",
-    "birth_place": "Kistanje, Knin",
-    "rank": "borac",
-    "unit_detail": "1. bataljon",
     "other_sources": [
       {
         "soldier_id": "0036019013",
@@ -73069,7 +73106,10 @@
       }
     ],
     "death_type": "poginuo",
-    "death_date": "05.1944"
+    "death_date": "05.1944",
+    "birth_place": "Kistanje, Knin",
+    "rank": "borac",
+    "unit_detail": "1. bataljon"
   },
   {
     "last_name": "Sarić",
@@ -73077,12 +73117,10 @@
     "first_name": "Jure",
     "fathers_name": "I",
     "full_name": "Sarić I Jure",
-    "additional_info": "rođen na Visu, borac IV bat, pogmuo na Šolti maja 1944.",
+    "additional_info": "rođen na Visu, borac IV bat, poginuo na Šolti maja 1944.",
     "birth_year": "",
     "source_url": "https://znaci.org/00001/32_1.htm",
     "soldier_id": "0036001735",
-    "rank": "borac",
-    "unit_detail": "4. bataljon",
     "other_sources": [
       {
         "soldier_id": "0036019020",
@@ -73100,7 +73138,9 @@
     "death_type": "poginuo",
     "death_date": "05.1944",
     "death_place": "Šolta",
-    "birth_place": "Vis"
+    "birth_place": "Vis",
+    "rank": "borac",
+    "unit_detail": "4. bataljon"
   },
   {
     "last_name": "Sarolić",
@@ -73827,13 +73867,10 @@
     "first_name": "Antun",
     "fathers_name": "M",
     "full_name": "Separović M Antun",
-    "additional_info": "rođen u Blatu — Korčula, borac 1 bat, poginuokod Jajca novembra 1942. godine.",
+    "additional_info": "rođen u Blatu — Korčula, borac 1 bat, poginuo kod Jajca novembra 1942. godine.",
     "birth_year": "",
     "source_url": "https://znaci.org/00001/32_1.htm",
     "soldier_id": "0036001756",
-    "birth_place": "Blato, Korčula",
-    "rank": "borac",
-    "unit_detail": "1. bataljon",
     "other_sources": [
       {
         "soldier_id": "0036011864",
@@ -73847,7 +73884,13 @@
         "pdf_x_end": 411.7,
         "pdf_x_left": 57.6
       }
-    ]
+    ],
+    "birth_place": "Blato, Korčula",
+    "death_type": "poginuo",
+    "death_date": "11.1942",
+    "death_place": "Jajce",
+    "rank": "borac",
+    "unit_detail": "1. bataljon"
   },
   {
     "last_name": "Separović",
@@ -77370,13 +77413,10 @@
     "first_name": "Milivoje",
     "fathers_name": "",
     "full_name": "Srdanović Milivoje",
-    "additional_info": "rođen u Bukoviku — Savnik, borac 1 bat, poginuokod Bihaća marta 1945. godine.",
+    "additional_info": "rođen u Bukoviku — Savnik, borac 1 bat, poginuo kod Bihaća marta 1945. godine.",
     "birth_year": "",
     "source_url": "https://znaci.org/00001/32_1.htm",
     "soldier_id": "0036001841",
-    "birth_place": "Bukovik, Savnik",
-    "rank": "borac",
-    "unit_detail": "1. bataljon",
     "other_sources": [
       {
         "soldier_id": "0036011943",
@@ -77390,7 +77430,13 @@
         "pdf_x_end": 413.8,
         "pdf_x_left": 59.2
       }
-    ]
+    ],
+    "birth_place": "Bukovik, Savnik",
+    "death_type": "poginuo",
+    "death_date": "03.1945",
+    "death_place": "Bihać",
+    "rank": "borac",
+    "unit_detail": "1. bataljon"
   },
   {
     "last_name": "Srdar",
@@ -77398,12 +77444,10 @@
     "first_name": "Ante",
     "fathers_name": "J",
     "full_name": "Srdar J Ante",
-    "additional_info": "roden 1908. godine u K. Gomilici — Split, intcndantura bat, poginuo u Raškom Polju oktobra 1943. godine.",
+    "additional_info": "roden 1908. godine u K. Gomilici — Split, intendantura bat, poginuo u Raškom Polju oktobra 1943. godine.",
     "birth_year": "1908",
     "source_url": "https://znaci.org/00001/32_1.htm",
     "soldier_id": "0036001842",
-    "death_type": "poginuo",
-    "death_date": "10.1943",
     "death_place": "u Raškom Polj",
     "other_sources": [
       {
@@ -77427,8 +77471,10 @@
         "ref_book": "zrtve-rata-1964-hrv"
       }
     ],
-    "birth_place": "K. Gomilica, Split",
     "unit_detail": "intendantura",
+    "birth_place": "K. Gomilica, Split",
+    "death_type": "poginuo",
+    "death_date": "10.1943",
     "ethnicity": "Hrvat",
     "borrowed": [
       "ethnicity"
@@ -77526,13 +77572,10 @@
     "first_name": "Frane",
     "fathers_name": "S",
     "full_name": "Srzić S Frane",
-    "additional_info": "rođen 1921. godine u Makarskoj, borac III bat, poginuokod Jajca decembra 1942. godine.",
+    "additional_info": "rođen 1921. godine u Makarskoj, borac III bat, poginuo kod Jajca decembra 1942. godine.",
     "birth_year": "1921",
     "source_url": "https://znaci.org/00001/32_1.htm",
     "soldier_id": "0036001845",
-    "birth_place": "Makarska",
-    "rank": "borac",
-    "unit_detail": "3. bataljon",
     "other_sources": [
       {
         "soldier_id": "0036011947",
@@ -77550,7 +77593,12 @@
     "death_type": "ubijen",
     "family_fields": [
       "death_type"
-    ]
+    ],
+    "birth_place": "Makarska",
+    "death_date": "12.1942",
+    "death_place": "Jajce",
+    "rank": "borac",
+    "unit_detail": "3. bataljon"
   },
   {
     "last_name": "Srzić",
@@ -78078,13 +78126,10 @@
     "first_name": "Marko",
     "fathers_name": "",
     "full_name": "Stanković Marko",
-    "additional_info": "rođen u Kotezi — Vrgorac, borac III bat, pogim 1944. godine.",
+    "additional_info": "rođen u Kotezi — Vrgorac, borac III bat, poginuo 1944. godine.",
     "birth_year": "",
     "source_url": "https://znaci.org/00001/32_1.htm",
     "soldier_id": "0036001855",
-    "birth_place": "Kotezi",
-    "rank": "borac",
-    "unit_detail": "3. bataljon",
     "other_sources": [
       {
         "soldier_id": "0036011957",
@@ -78098,7 +78143,12 @@
         "pdf_x_end": 411.8,
         "pdf_x_left": 60.4
       }
-    ]
+    ],
+    "birth_place": "Kotezi",
+    "death_type": "poginuo",
+    "death_date": "1944",
+    "rank": "borac",
+    "unit_detail": "3. bataljon"
   },
   {
     "last_name": "Stančić",
@@ -80339,17 +80389,14 @@
     "first_name": "Veljko",
     "fathers_name": "Petar",
     "full_name": "Tica Petra Veljko",
-    "additional_info": "rođen u Kninu, pomoćnik komesara čete 1 bat, pogim kod Banovića jula 1943. godine.",
+    "additional_info": "rođen u Kninu, pomoćnik komesara čete 1 bat, poginuo kod Banovića jula 1943. godine.",
     "birth_year": "1916",
     "source_url": "https://znaci.org/00001/32_1.htm",
     "soldier_id": "0036001906",
-    "birth_place": "Knin",
-    "rank": "pomoćnik komesara čete",
     "ethnicity": "Srbin",
     "death_type": "poginuo",
     "death_date": "10.07.1943",
     "death_place": "Ozren, Istočna Bosna",
-    "unit_detail": "1. bataljon",
     "other_sources": [
       {
         "soldier_id": "0036012009",
@@ -80378,7 +80425,10 @@
         "unit_file": "2-dalmatinska-soldiers.json"
       }
     ],
-    "party": "KPJ"
+    "party": "KPJ",
+    "birth_place": "Knin",
+    "rank": "pomoćnik komesara čete",
+    "unit_detail": "1. bataljon"
   },
   {
     "last_name": "Uvodić",
@@ -82484,13 +82534,10 @@
     "first_name": "Stanislav",
     "fathers_name": "P",
     "full_name": "Vranac P Stanislav",
-    "additional_info": "rođen u Turbe — Travnik, vodnik 1 bat, pogim na Braču juna 1944. godine.",
+    "additional_info": "rođen u Turbe — Travnik, vodnik 1 bat, poginuo na Braču juna 1944. godine.",
     "birth_year": "1921",
     "source_url": "https://znaci.org/00001/32_1.htm",
     "soldier_id": "0036001955",
-    "birth_place": "Turbe, Travnik",
-    "rank": "vodnik",
-    "unit_detail": "1. bataljon",
     "other_sources": [
       {
         "soldier_id": "0036012066",
@@ -82507,7 +82554,10 @@
     ],
     "death_type": "poginuo",
     "death_date": "02.1945",
-    "death_place": "Široki Brijeg"
+    "death_place": "Široki Brijeg",
+    "birth_place": "Turbe, Travnik",
+    "rank": "vodnik",
+    "unit_detail": "1. bataljon"
   },
   {
     "last_name": "Vranješ",
@@ -85606,13 +85656,10 @@
     "first_name": "Luka",
     "fathers_name": "I",
     "full_name": "Zoričić I Luka",
-    "additional_info": "rođen u Petrovu Selu — Drniš. borac IV bat,. poginuona Širokom Brijegu februara 1945. godine.",
+    "additional_info": "rođen u Petrovu Selu — Drniš. borac IV bat,. poginuo na Širokom Brijegu februara 1945. godine.",
     "birth_year": "",
     "source_url": "https://znaci.org/00001/32_1.htm",
     "soldier_id": "0036002032",
-    "birth_place": "Petrovo Selo",
-    "rank": "borac",
-    "unit_detail": "4. bataljon",
     "other_sources": [
       {
         "soldier_id": "0036012152",
@@ -85626,7 +85673,13 @@
         "pdf_x_end": 411.3,
         "pdf_x_left": 56.1
       }
-    ]
+    ],
+    "birth_place": "Petrovo Selo",
+    "death_type": "poginuo",
+    "death_date": "02.1945",
+    "death_place": "Široki Brijeg",
+    "rank": "borac",
+    "unit_detail": "4. bataljon"
   },
   {
     "last_name": "Zorzin",
@@ -88990,13 +89043,10 @@
     "first_name": "Gojko",
     "fathers_name": "B",
     "full_name": "Šerbo B Gojko",
-    "additional_info": "rođen 1920. godine Dicmo — Sinj, borac IV bat, poginuokod Konjica marta 1943. godine.",
+    "additional_info": "rođen 1920. godine Dicmo — Sinj, borac IV bat, poginuo kod Konjica marta 1943. godine.",
     "birth_year": "1920",
     "source_url": "https://znaci.org/00001/32_1.htm",
     "soldier_id": "0036002113",
-    "birth_place": "Dicmo, Sinj",
-    "rank": "borac",
-    "unit_detail": "4. bataljon",
     "other_sources": [
       {
         "soldier_id": "0036012243",
@@ -89010,7 +89060,13 @@
         "pdf_x_end": 411.8,
         "pdf_x_left": 57.9
       }
-    ]
+    ],
+    "birth_place": "Dicmo, Sinj",
+    "death_type": "poginuo",
+    "death_date": "03.1943",
+    "death_place": "Konjic",
+    "rank": "borac",
+    "unit_detail": "4. bataljon"
   },
   {
     "last_name": "Ševo",
@@ -91378,7 +91434,7 @@
     "first_name": "Frane",
     "fathers_name": "",
     "full_name": "Žuvić Frane",
-    "additional_info": "rođen u Skripu — Brač, borac 1 bat, pogmuo u V ofan.",
+    "additional_info": "rođen u Skripu — Brač, borac 1 bat, poginuo u V ofan.",
     "birth_year": "",
     "source_url": "https://znaci.org/00001/32_1.htm",
     "soldier_id": "0036002164",
@@ -105781,7 +105837,7 @@
       {
         "soldier_id": "0007004152",
         "name": "Pivac Jure Ivan",
-        "additional_info": "1914. Podgora, Makarska. Hrvat, ribar. UNOVod 1942. Ubat. »Josip Jurčević« u 1. dalm. i 10. hercegovačkoj brigadi. U 2. dalm. brigadi od 13. 3. 1943. Umro 1981.",
+        "additional_info": "1914. Podgora, Makarska. Hrvat, ribar. U NOV od 1942. Ubat. »Josip Jurčević« u 1. dalm. i 10. hercegovačkoj brigadi. U 2. dalm. brigadi od 13. 3. 1943. Umro 1981.",
         "pdf_file": "2-dalmatinska-proleterska.pdf",
         "pdf_page": 140,
         "pdf_x": 120.6,

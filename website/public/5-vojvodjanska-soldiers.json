@@ -767,14 +767,14 @@
       {
         "soldier_id": "0021000083",
         "name": "Alić Svetislava Stevan",
-        "additional_info": "rođen 1926. Osečina, zemljoradnik. Bio u Mitraljeskoj četiZ. bataljona. Ranjen 15. aprila 1945. kodĆakova.",
+        "additional_info": "rođen 1926. Osečina, zemljoradnik. Bio u Mitraljeskoj četi. bataljona. Ranjen 15. aprila 1945. kodĆakova.",
         "pdf_file": "4-srpska.pdf",
         "pdf_page": 6,
         "pdf_x": 57.7,
         "pdf_y": 341.0,
         "pdf_x_end": 362.8,
         "pdf_y_end": 361.8,
-        "unit_detail": "3. bataljon, mitraljeska četa",
+        "unit_detail": "mitraljeska četa",
         "unit_file": "4-srpska-soldiers.json"
       }
     ]
@@ -30999,7 +30999,7 @@
     "first_name": "Dragan",
     "fathers_name": "Miša",
     "full_name": "Juhazović Miše Dragan",
-    "additional_info": "1920, Subotištc, Ruma, zemljoradnik, borac.",
+    "additional_info": "1920, Subotište, Ruma, zemljoradnik, borac.",
     "birth_year": "1920",
     "pdf_page": 57,
     "pdf_y": 163.8,
@@ -31008,9 +31008,9 @@
     "pdf_file": "5-vojvodjanska.pdf",
     "birth_place": "Subotište, Ruma",
     "soldier_id": "0082001341",
+    "pdf_x_end": 352.6,
     "occupation": "zemljoradnik",
-    "rank": "borac",
-    "pdf_x_end": 352.6
+    "rank": "borac"
   },
   {
     "last_name": "Juhazović",
@@ -49589,9 +49589,8 @@
     "first_name": "Ljubisav",
     "fathers_name": "",
     "full_name": "Milovanović Ljubisav",
-    "additional_info": "1925, Brdaricc, Vladimirci, bcrberin, borac, nestao 9. XII 1944. u Vukovaru.",
+    "additional_info": "1925, Brdaricc, Vladimirci, berberin, borac, nestao 9. XII 1944. u Vukovaru.",
     "birth_year": "1925",
-    "death_type": "nestao",
     "pdf_page": 87,
     "pdf_y": 316.6,
     "pdf_x": 70.3,
@@ -49599,10 +49598,12 @@
     "pdf_file": "5-vojvodjanska.pdf",
     "birth_place": "Brdarice, Vladimirci",
     "soldier_id": "0082002163",
+    "pdf_x_end": 351.6,
+    "occupation": "berberin",
+    "death_type": "nestao",
     "death_date": "09.12.1944",
     "death_place": "Vukovar",
     "rank": "borac",
-    "pdf_x_end": 351.6,
     "other_sources": [
       {
         "soldier_id": "9025013251",
@@ -51054,9 +51055,8 @@
     "first_name": "Momčilo",
     "fathers_name": "",
     "full_name": "Mitrović Momčilo",
-    "additional_info": "1927, Velika Moštanica, Obrcnovac, zemljoradnik, borac, nestao 7. XII 1944. u Vukovaru.",
+    "additional_info": "1927, Velika Moštanica, Obrenovac, zemljoradnik, borac, nestao 7. XII 1944. u Vukovaru.",
     "birth_year": "1927",
-    "death_type": "nestao",
     "pdf_page": 90,
     "pdf_y": 327.7,
     "pdf_x": 105.2,
@@ -51064,11 +51064,12 @@
     "pdf_file": "5-vojvodjanska.pdf",
     "birth_place": "Velika Moštanica, Obrenovac",
     "soldier_id": "0082002228",
+    "pdf_x_end": 387.4,
     "occupation": "zemljoradnik",
+    "death_type": "nestao",
     "death_date": "07.12.1944",
     "death_place": "Vukovar",
-    "rank": "borac",
-    "pdf_x_end": 387.4
+    "rank": "borac"
   },
   {
     "last_name": "Mitrović",

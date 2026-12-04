@@ -636,9 +636,8 @@
     "first_name": "Mihailo",
     "fathers_name": "D",
     "full_name": "Bjelović D Mihailo",
-    "additional_info": "3. bataljon, rođn u selu Presjeka — Herceg-Novi, umro od posljedica ranjavanja novembra 1944. godine u",
+    "additional_info": "3. bataljon, rođen u selu Presjeka — Herceg-Novi, umro od posljedica ranjavanja novembra 1944. godine u",
     "birth_year": "",
-    "death_type": "umro",
     "pdf_page": 1,
     "pdf_y": 499.0,
     "pdf_x": 99.8,
@@ -646,8 +645,6 @@
     "pdf_file": "1-bokeljska.pdf",
     "birth_place": "Presjeka, Herceg-Novi",
     "soldier_id": "0102000015",
-    "death_date": "11.1944",
-    "unit_detail": "3. bataljon",
     "pdf_x_end": 453.0,
     "other_sources": [
       {
@@ -662,7 +659,10 @@
         "pdf_y_end": 338.0
       }
     ],
-    "rank": "borac"
+    "rank": "borac",
+    "death_type": "umro",
+    "death_date": "11.1944",
+    "unit_detail": "3. bataljon"
   },
   {
     "last_name": "Bobetić",
@@ -718,19 +718,19 @@
     "first_name": "Anton",
     "fathers_name": "",
     "full_name": "Bogovac Anton",
-    "additional_info": "2. bataljon, rođn ?, poginuo na Grkavcu 27. 10. 1944. godine.",
+    "additional_info": "2. bataljon, rođen ?, poginuo na Grkavcu 27. 10. 1944. godine.",
     "birth_year": "",
-    "death_type": "poginuo",
     "pdf_page": 1,
     "pdf_y": 533.3,
     "pdf_x": 100.0,
     "pdf_y_end": 540.8,
     "pdf_file": "1-bokeljska.pdf",
     "soldier_id": "0102000017",
+    "pdf_x_end": 435.1,
+    "death_type": "poginuo",
     "death_date": "27.10.1944",
     "death_place": "Grkavac",
-    "unit_detail": "2. bataljon",
-    "pdf_x_end": 435.1
+    "unit_detail": "2. bataljon"
   },
   {
     "last_name": "Bokulić",
@@ -5278,8 +5278,7 @@
     "first_name": "Gojko",
     "fathers_name": "N",
     "full_name": "Milović N Gojko",
-    "additional_info": "2. bataljon, rođn u Mojdžu — Herceg-Novi, poginuo na Ldenicama 29. 10. 1944. godine.",
-    "death_type": "poginuo",
+    "additional_info": "2. bataljon, rođen u Mojdžu — Herceg-Novi, poginuo na Ldenicama 29. 10. 1944. godine.",
     "pdf_page": 5,
     "pdf_y": 132.0,
     "pdf_x": 127.0,
@@ -5287,9 +5286,6 @@
     "pdf_file": "1-bokeljska.pdf",
     "birth_place": "Herceg-Novi",
     "soldier_id": "0102000105",
-    "death_date": "29.10.1944",
-    "death_place": "na Ldenicama",
-    "unit_detail": "2. bataljon",
     "pdf_x_end": 483.0,
     "other_sources": [
       {
@@ -5337,6 +5333,10 @@
       }
     ],
     "rank": "borac",
+    "death_type": "poginuo",
+    "death_date": "29.10.1944",
+    "death_place": "na Ldenicama",
+    "unit_detail": "2. bataljon",
     "ethnicity": "Crnogorac",
     "borrowed": [
       "birth_year",
@@ -8102,8 +8102,7 @@
     "first_name": "Maksim",
     "fathers_name": "T",
     "full_name": "Sijerković T Maksim",
-    "additional_info": "2. bataljon, rođn u Bijeloj — Herceg-Novi, poginuo u Drenici 10. 9. 1945. godine.",
-    "death_type": "poginuo",
+    "additional_info": "2. bataljon, rođen u Bijeloj — Herceg-Novi, poginuo u Drenici 10. 9. 1945. godine.",
     "pdf_page": 6,
     "pdf_y": 483.2,
     "pdf_x": 113.3,
@@ -8111,9 +8110,6 @@
     "pdf_file": "1-bokeljska.pdf",
     "birth_place": "Bijela, Herceg-Novi",
     "soldier_id": "0102000159",
-    "death_date": "10.09.1945",
-    "death_place": "Drenica",
-    "unit_detail": "2. bataljon",
     "pdf_x_end": 468.9,
     "other_sources": [
       {
@@ -8149,6 +8145,10 @@
       }
     ],
     "rank": "vodnik",
+    "death_type": "poginuo",
+    "death_date": "10.09.1945",
+    "death_place": "Drenica",
+    "unit_detail": "2. bataljon",
     "ethnicity": "Crnogorac",
     "borrowed": [
       "birth_year",
@@ -8280,9 +8280,8 @@
     "first_name": "Veselin",
     "fathers_name": "B",
     "full_name": "Subotić B Veselin",
-    "additional_info": "1. bataljon, rođn na Ledenicama — Kotor, zarobljen od Njemaca i strijeljan u Risnu 16. 11. 1944. godine.",
+    "additional_info": "1. bataljon, rođen na Ledenicama — Kotor, zarobljen od Njemaca i strijeljan u Risnu 16. 11. 1944. godine.",
     "birth_year": "",
-    "death_type": "streljan",
     "pdf_page": 6,
     "pdf_y": 551.8,
     "pdf_x": 113.0,
@@ -8290,9 +8289,7 @@
     "pdf_file": "1-bokeljska.pdf",
     "birth_place": "Ledenice, Kotor",
     "soldier_id": "0102000163",
-    "death_date": "16.11.1944",
     "death_place": "Risan",
-    "unit_detail": "1. bataljon",
     "pdf_x_end": 468.9,
     "other_sources": [
       {
@@ -8307,7 +8304,10 @@
         "pdf_y_end": 681.6
       }
     ],
-    "rank": "borac"
+    "rank": "borac",
+    "death_type": "streljan",
+    "death_date": "16.11.1944",
+    "unit_detail": "1. bataljon"
   },
   {
     "last_name": "Todorović",
@@ -8437,9 +8437,8 @@
     "first_name": "Vukota",
     "fathers_name": "M",
     "full_name": "Tošić M Vukota",
-    "additional_info": "1. bataljon, rođn u selu Bjeloš, Konjuša — Prokuplje, poginuo u Drenici 10. 9. 1945. godine.",
+    "additional_info": "1. bataljon, rođen u selu Bjeloš, Konjuša — Prokuplje, poginuo u Drenici 10. 9. 1945. godine.",
     "birth_year": "",
-    "death_type": "poginuo",
     "pdf_page": 6,
     "pdf_y": 622.2,
     "pdf_x": 113.3,
@@ -8447,9 +8446,6 @@
     "pdf_file": "1-bokeljska.pdf",
     "birth_place": "Bjeloš",
     "soldier_id": "0102000167",
-    "death_date": "10.09.1945",
-    "death_place": "Drenica",
-    "unit_detail": "1. bataljon",
     "pdf_x_end": 469.4,
     "other_sources": [
       {
@@ -8464,7 +8460,11 @@
         "pdf_y_end": 334.6
       }
     ],
-    "rank": "borac"
+    "rank": "borac",
+    "death_type": "poginuo",
+    "death_date": "10.09.1945",
+    "death_place": "Drenica",
+    "unit_detail": "1. bataljon"
   },
   {
     "last_name": "Tučar",
@@ -8773,8 +8773,7 @@
     "first_name": "Vaso",
     "fathers_name": "J",
     "full_name": "Vuković J Vaso",
-    "additional_info": "3. bataljon, rođn u selu Ubli — Herceg-Novi, poginuo u Istoku — Kosovo, 7. 2. 1945. godine.",
-    "death_type": "poginuo",
+    "additional_info": "3. bataljon, rođen u selu Ubli — Herceg-Novi, poginuo u Istoku — Kosovo, 7. 2. 1945. godine.",
     "pdf_page": 2,
     "pdf_y": 249.7,
     "pdf_x": 113.4,
@@ -8782,9 +8781,7 @@
     "pdf_file": "1-bokeljska.pdf",
     "birth_place": "Herceg-Novi",
     "soldier_id": "0102000176",
-    "death_date": "07.02.1945",
     "death_place": "u Istoku — Kosovo",
-    "unit_detail": "3. bataljon",
     "pdf_x_end": 466.8,
     "other_sources": [
       {
@@ -8820,6 +8817,9 @@
       }
     ],
     "rank": "borac",
+    "death_type": "poginuo",
+    "death_date": "07.02.1945",
+    "unit_detail": "3. bataljon",
     "ethnicity": "Crnogorac",
     "borrowed": [
       "birth_year",

@@ -122,7 +122,7 @@
     "first_name": "Jakov",
     "fathers_name": "Josip",
     "full_name": "Albahari Jasipa Jakov",
-    "additional_info": "službenik, rođen 1917. u Beogradu; član KPJ; borac Ljubićkog bataljona i zamenik političkog komeeara Četvrte ljubićke čete; borac Užičkog bataljona Druge proleterske brigade; pogršuo u borbi na planini Manjači u Bosanskoj Krajini 9. septembra 1942.",
+    "additional_info": "službenik, rođen 1917. u Beogradu; član KPJ; borac Ljubićkog bataljona i zamenik političkog komesara Četvrte ljubićke čete; borac Užičkog bataljona Druge proleterske brigade; pogršuo u borbi na planini Manjači u Bosanskoj Krajini 9. septembra 1942.",
     "birth_year": "1917",
     "pdf_page": 67,
     "pdf_y": 24.3,
@@ -132,10 +132,10 @@
     "soldier_id": "0126000004",
     "pdf_x_end": 396.9,
     "pdf_x_left": 38.5,
+    "party": "KPJ",
     "birth_place": "Beograd",
     "occupation": "službenik",
-    "rank": "borac",
-    "party": "KPJ",
+    "rank": "zamenik političkog komesara",
     "death_type": "poginuo",
     "borrowed": [
       "death_date",
@@ -936,7 +936,7 @@
     "first_name": "Aleksandar",
     "fathers_name": "Trajko",
     "full_name": "Antić Trajka Aleksandar",
-    "additional_info": "pekar, rođen 1910. u Jagodini (Svetozarevo), živeo u Čačku; borac Čačanekog NOP odreda; streljali ga Nemci u Pakovraću 4. decembra 1941.",
+    "additional_info": "pekar, rođen 1910. u Jagodini (Svetozarevo), živeo u Čačku; borac Čačanskog NOP odreda; streljali ga Nemci u Pakovraću 4. decembra 1941.",
     "birth_year": "1910",
     "pdf_page": 67,
     "pdf_y": 211.5,
@@ -948,10 +948,10 @@
     "pdf_x_left": 38.2,
     "birth_place": "Jagodina (Svetozarevo)",
     "occupation": "pekar",
-    "rank": "borac",
     "death_type": "streljan",
     "death_date": "04.12.1941",
     "death_place": "u Pakovraću",
+    "rank": "borac",
     "other_sources": [
       {
         "soldier_id": "9016004120",
@@ -1826,7 +1826,7 @@
     "first_name": "Nestor",
     "fathers_name": "Velimir",
     "full_name": "Belić Velimira Nestor",
-    "additional_info": "zemljoradnik, rođen 1914. u Ostri; član KPJ; borac Ljubićkog bataljona i Čačanekog bataljona Druge proleterske brigade; poginuo u borbi protiv neprijatelja u Omerovim vodama na planini Ozren u Bosni 22. jula 1943.",
+    "additional_info": "zemljoradnik, rođen 1914. u Ostri; član KPJ; borac Ljubićkog bataljona i Čačanskog bataljona Druge proleterske brigade; poginuo u borbi protiv neprijatelja u Omerovim vodama na planini Ozren u Bosni 22. jula 1943.",
     "birth_year": "1914",
     "pdf_page": 24,
     "pdf_y": 350.5,
@@ -1836,12 +1836,6 @@
     "soldier_id": "0126000040",
     "pdf_x_end": 386.6,
     "pdf_x_left": 27.4,
-    "birth_place": "Ostra",
-    "occupation": "zemljoradnik",
-    "death_type": "poginuo",
-    "death_date": "22.07.1943",
-    "rank": "borac",
-    "death_place": "u Omerovim vodama na planini Ozren u Bosni",
     "party": "KPJ",
     "other_sources": [
       {
@@ -1892,6 +1886,12 @@
         "unit_file": "vrhovni-stab-soldiers.json"
       }
     ],
+    "birth_place": "Ostra",
+    "occupation": "zemljoradnik",
+    "death_type": "poginuo",
+    "death_date": "22.07.1943",
+    "death_place": "u Omerovim vodama na planini Ozren u Bosni",
+    "rank": "borac",
     "ethnicity": "Srbin",
     "borrowed": [
       "ethnicity"
@@ -2329,7 +2329,7 @@
     "first_name": "Miroslav",
     "fathers_name": "Ivan",
     "full_name": "Bjeličić Ivana Miroslav",
-    "additional_info": "zemljoradnik, rođen 1920. u Mrčajevcima; član KPJ; borac Ljubićkog bataljona i Čačanekog bataljona Druge proleterske brigade; poginuo u borbi protiv neprijatelja na Pidrišu kod Prozora 4. marta 1943.",
+    "additional_info": "zemljoradnik, rođen 1920. u Mrčajevcima; član KPJ; borac Ljubićkog bataljona i Čačanskog bataljona Druge proleterske brigade; poginuo u borbi protiv neprijatelja na Pidrišu kod Prozora 4. marta 1943.",
     "birth_year": "1920",
     "pdf_page": 22,
     "pdf_y": 354.2,
@@ -2339,13 +2339,13 @@
     "soldier_id": "0126000051",
     "pdf_x_end": 378.2,
     "pdf_x_left": 19.2,
+    "party": "KPJ",
     "birth_place": "Mrčajevci",
     "occupation": "zemljoradnik",
     "death_type": "poginuo",
     "death_date": "04.03.1943",
-    "rank": "borac",
     "death_place": "na Pidrišu kod Prozora",
-    "party": "KPJ",
+    "rank": "borac",
     "other_sources": [
       {
         "soldier_id": "9025021084",
@@ -4233,7 +4233,7 @@
     "first_name": "Miloš",
     "fathers_name": "Zdravko",
     "full_name": "Božović Zdravka Miloš",
-    "additional_info": "kovač, rođen 1922. u Preljini, član KPJ; borac Ljubićkog bataljona i Čačanekog bataljona Druge proleterske brigade; poginuo u borbi protiv neprijatelja na Sutjesci 12. juna 1943.",
+    "additional_info": "kovač, rođen 1922. u Preljini, član KPJ; borac Ljubićkog bataljona i Čačanskog bataljona Druge proleterske brigade; poginuo u borbi protiv neprijatelja na Sutjesci 12. juna 1943.",
     "birth_year": "1922",
     "pdf_page": 25,
     "pdf_y": 296.3,
@@ -4292,14 +4292,14 @@
         "unit_file": "druga-proleterska-soldiers.json"
       }
     ],
+    "death_place": "dolina Sutjeske",
+    "ethnicity": "Srbin",
+    "party": "KPJ",
     "birth_place": "Preljina",
     "occupation": "kovač",
     "death_type": "poginuo",
     "death_date": "12.06.1943",
     "rank": "borac",
-    "death_place": "dolina Sutjeske",
-    "ethnicity": "Srbin",
-    "party": "KPJ",
     "variants": {
       "death": [
         {
@@ -4906,7 +4906,7 @@
     "first_name": "Radonja",
     "fathers_name": "Mladen",
     "full_name": "Carević Mladena Radonja",
-    "additional_info": "zemljoradnik, rođen 1922. u Velereči; borac Takovskog bataljona i Šeete krajiške brigade NOVJ; poginuo u borbi protiv neprijatelja u Brusnici 23. septembra 1944.",
+    "additional_info": "zemljoradnik, rođen 1922. u Velereči; borac Takovskog bataljona i Šeste krajiške brigade NOVJ; poginuo u borbi protiv neprijatelja u Brusnici 23. septembra 1944.",
     "birth_year": "1922",
     "pdf_page": 39,
     "pdf_y": 180.6,
@@ -4920,8 +4920,8 @@
     "occupation": "zemljoradnik",
     "death_type": "poginuo",
     "death_date": "23.09.1944",
-    "rank": "borac",
     "death_place": "Brusnice",
+    "rank": "borac",
     "other_sources": [
       {
         "soldier_id": "9025011520",
@@ -5657,7 +5657,7 @@
     "first_name": "Aleksandar",
     "fathers_name": "Momčilo",
     "full_name": "Delić Momčila Aleksandar",
-    "additional_info": "zemljoradnik, rođen 1920. u Lipnici; član KPJ; borac Trnavskog bataljona, a od decembra 1944. Druge proleterske divizije NOVJ; poginuo u borbi protiv Nemaca na sremekom frontu januara 1945.",
+    "additional_info": "zemljoradnik, rođen 1920. u Lipnici; član KPJ; borac Trnavskog bataljona, a od decembra 1944. Druge proleterske divizije NOVJ; poginuo u borbi protiv Nemaca na sremskom frontu januara 1945.",
     "birth_year": "1920",
     "pdf_page": 61,
     "pdf_y": 309.6,
@@ -5672,6 +5672,7 @@
     "occupation": "zemljoradnik",
     "death_type": "poginuo",
     "death_date": "01.1945",
+    "death_place": "Sremski front",
     "rank": "borac",
     "other_sources": [
       {
@@ -6086,7 +6087,7 @@
     "first_name": "Svetomir",
     "fathers_name": "Milutin",
     "full_name": "Domanović Milutina Svetomir",
-    "additional_info": "zvani Janjovac; zemljoradnik, rođen 1920. u Prislonici; borac Ljubićkog bataljona i Čačanskog bataljona Druge pooletevske brigade; ranjen u borbi protiv nepršatelja; umro od zadobijenih rana u Vitgovu kod Bosanskog Gvahova 27. oktobra 1942.",
+    "additional_info": "zvani Janjovac; zemljoradnik, rođen 1920. u Prislonici; borac Ljubićkog bataljona i Čačanskog bataljona Druge pooletevske brigade; ranjen u borbi protiv neprijatelja; umro od zadobijenih rana u Vitgovu kod Bosanskog Gvahova 27. oktobra 1942.",
     "birth_year": "1920",
     "pdf_page": 30,
     "pdf_y": 205.6,
@@ -7167,7 +7168,7 @@
     "first_name": "Milan",
     "fathers_name": "Mladomir",
     "full_name": "Filipović Mladomira Milan",
-    "additional_info": "student g.rava, rođen 1912. u Ježevici; član KPJ; učestvovao u pripremi uetanka; borac i intendant Trnavskog bataljona; poginuo u Dobračama kod Arilja u borbi protiv Nemaca i četnika 15. decembra 1941.",
+    "additional_info": "student g.rava, rođen 1912. u Ježevici; član KPJ; učestvovao u pripremi ustanka; borac i intendant Trnavskog bataljona; poginuo u Dobračama kod Arilja u borbi protiv Nemaca i četnika 15. decembra 1941.",
     "birth_year": "1912",
     "pdf_page": 60,
     "pdf_y": 58.9,
@@ -7177,12 +7178,12 @@
     "soldier_id": "0126000167",
     "pdf_x_end": 388.3,
     "pdf_x_left": 29.9,
+    "party": "KPJ",
     "birth_place": "Ježevica",
     "death_type": "poginuo",
     "death_date": "15.12.1941",
     "death_place": "Dobrače, Arilje",
     "rank": "intendant",
-    "party": "KPJ",
     "other_sources": [
       {
         "soldier_id": "9016003751",
@@ -10067,7 +10068,7 @@
     "first_name": "Svetomir",
     "fathers_name": "Radomir",
     "full_name": "Ilić Radomira Svetomir",
-    "additional_info": "zvani Patak; zemljoradnik, rođen 1923. u Prielonici; član KPJ; borac Ljubićkog bataljona i Čačanekog bataljona Druge proletereke brigade; poginuo u borbi protiv neprijatelja u Aljinovićima kod Sjenice 10. novembra 1943.",
+    "additional_info": "zvani Patak; zemljoradnik, rođen 1923. u Prielonici; član KPJ; borac Ljubićkog bataljona i Čačanskog bataljona Druge proleterske brigade; poginuo u borbi protiv neprijatelja u Aljinovićima kod Sjenice 10. novembra 1943.",
     "birth_year": "1923",
     "pdf_page": 31,
     "pdf_y": 6.0,
@@ -10077,11 +10078,6 @@
     "soldier_id": "0126000229",
     "pdf_x_end": 401.7,
     "pdf_x_left": 42.9,
-    "birth_place": "Prielonici",
-    "occupation": "zemljoradnik",
-    "death_type": "poginuo",
-    "death_date": "10.11.1943",
-    "rank": "borac",
     "death_place": "u Aljinovićima kod Sjenice",
     "party": "KPJ",
     "other_sources": [
@@ -10113,6 +10109,11 @@
         "unit_file": "druga-proleterska-soldiers.json"
       }
     ],
+    "birth_place": "Prielonici",
+    "occupation": "zemljoradnik",
+    "death_type": "poginuo",
+    "death_date": "10.11.1943",
+    "rank": "borac",
     "ethnicity": "Srbin",
     "borrowed": [
       "ethnicity"
@@ -10135,7 +10136,7 @@
     "first_name": "Đorđe",
     "fathers_name": "Vasilije",
     "full_name": "Ilić Vasilija Đorđe",
-    "additional_info": "zemljoradnik, rođen 1919. u Prislonici; borac Ljubićkog bataljona i Čačanekog bataljona Druge proleterske brigade; poginuo u borbi PROTIV neprijatelja u Dobrom Dolu pod Durmitorom 7. juna 1942.",
+    "additional_info": "zemljoradnik, rođen 1919. u Prislonici; borac Ljubićkog bataljona i Čačanskog bataljona Druge proleterske brigade; poginuo u borbi PROTIV neprijatelja u Dobrom Dolu pod Durmitorom 7. juna 1942.",
     "birth_year": "1919",
     "pdf_page": 30,
     "pdf_y": 490.5,
@@ -10754,7 +10755,7 @@
     "first_name": "Radosav",
     "fathers_name": "Mile",
     "full_name": "Jakovljević Mila Radosav",
-    "additional_info": "kovač, rođen 1920. u Jančićima, živeo u Čačku; borac Čačanekog NOP odreda; umro do posledica zlostavljanja i mučenja 1944.",
+    "additional_info": "kovač, rođen 1920. u Jančićima, živeo u Čačku; borac Čačanskog NOP odreda; umro do posledica zlostavljanja i mučenja 1944.",
     "birth_year": "1920",
     "pdf_page": 71,
     "pdf_y": 9.2,
@@ -11922,7 +11923,7 @@
     "first_name": "Mileta",
     "fathers_name": "Milić",
     "full_name": "Jevtović Milića Mileta",
-    "additional_info": "svršeni maturant, rođen 1920. u Atenici; član SKOJ-a; borac Trnavskog bataljona; zarobšš ga četnici i predali Nemcima, koji su ga oterali u logor na Banjicu; interniran u Norvešku, gde je stradao 25. januara 1943.",
+    "additional_info": "svršeni maturant, rođen 1920. u Atenici; član SKOJ-a; borac Trnavskog bataljona; zarobili ga četnici i predali Nemcima, koji su ga oterali u logor na Banjicu; interniran u Norvešku, gde je stradao 25. januara 1943.",
     "birth_year": "1920",
     "pdf_page": 53,
     "pdf_y": 473.1,
@@ -11932,10 +11933,10 @@
     "soldier_id": "0126000272",
     "pdf_x_end": 395.4,
     "pdf_x_left": 36.1,
+    "party": "SKOJ",
     "birth_place": "Atenica",
     "occupation": "svršeni maturant",
     "rank": "borac",
-    "party": "SKOJ",
     "other_sources": [
       {
         "soldier_id": "9016003477",
@@ -12742,7 +12743,7 @@
     "first_name": "Gvozden",
     "fathers_name": "Života",
     "full_name": "Joksić Živote Gvozden",
-    "additional_info": "zemljoradnik, rođen 1920. u Donjoj Vrbavi; borac Takovekog bataljona; uhvatili ga žandarmi i predali Nemcima, koji eu ga streljali u Kragujevcu 8. aprila 1943.",
+    "additional_info": "zemljoradnik, rođen 1920. u Donjoj Vrbavi; borac Takovskog bataljona; uhvatili ga žandarmi i predali Nemcima, koji eu ga streljali u Kragujevcu 8. aprila 1943.",
     "birth_year": "1920",
     "pdf_page": 45,
     "pdf_y": 6.3,
@@ -12754,10 +12755,10 @@
     "pdf_x_left": 34.3,
     "birth_place": "Donja Vrbava",
     "occupation": "zemljoradnik",
-    "rank": "borac",
     "death_type": "streljan",
     "death_date": "08.04.1943",
     "death_place": "Kragujevac",
+    "rank": "borac",
     "other_sources": [
       {
         "soldier_id": "9025011114",
@@ -14258,7 +14259,7 @@
     "first_name": "Pantelija",
     "fathers_name": "",
     "full_name": "Jovanović-Cukavac Pantelija",
-    "additional_info": "zvani Panto; pekar, rođen 1916. u Močiocima kod Ivanjice, živeo u Čačku; borac Čačanekog NOP odreda; streljali ga Nemci kod VTZ u Čačku 8. decembra 1941.",
+    "additional_info": "zvani Panto; pekar, rođen 1916. u Močiocima kod Ivanjice, živeo u Čačku; borac Čačanskog NOP odreda; streljali ga Nemci kod VTZ u Čačku 8. decembra 1941.",
     "birth_year": "1916",
     "pdf_page": 71,
     "pdf_y": 417.2,
@@ -14270,10 +14271,10 @@
     "pdf_x_left": 31.9,
     "birth_place": "Močioci, Ivanjica",
     "occupation": "pekar",
-    "rank": "borac",
     "death_type": "streljan",
     "death_date": "08.12.1941",
     "death_place": "Čačak",
+    "rank": "borac",
     "other_sources": [
       {
         "soldier_id": "9016004274",
@@ -15026,7 +15027,7 @@
     "first_name": "Ljubisav",
     "fathers_name": "Veljko",
     "full_name": "Jovičić Veljka Ljubisav",
-    "additional_info": "stolar, rođen 1890. u Grabu, živeo u Čačku; borac Čačanskog NOP odreda; radio u partizanekoj radionici; uhvatila ga specijalna policija i oterala u Banjički logor, gde je streljan 7. maja 1943.",
+    "additional_info": "stolar, rođen 1890. u Grabu, živeo u Čačku; borac Čačanskog NOP odreda; radio u partizanskoj radionici; uhvatila ga specijalna policija i oterala u Banjički logor, gde je streljan 7. maja 1943.",
     "birth_year": "1890",
     "pdf_page": 72,
     "pdf_y": 6.7,
@@ -15110,7 +15111,7 @@
     "first_name": "Milutin",
     "fathers_name": "Bogić",
     "full_name": "Jovičić Bogića Milutin",
-    "additional_info": "službenik, rođen 1900. u Bresnici; nosilac Albanske spomenice; član KPJ; organizator uetanka u ovom kraju; zamenik političkog komesara čete u Ljubićkom bataljonu; poginuo u borbi protiv Nemaca i četnika u Markovici decembra 1941.",
+    "additional_info": "službenik, rođen 1900. u Bresnici; nosilac Albanske spomenice; član KPJ; organizator ustanka u ovom kraju; zamenik političkog komesara čete u Ljubićkom bataljonu; poginuo u borbi protiv Nemaca i četnika u Markovici decembra 1941.",
     "birth_year": "1900",
     "pdf_page": 12,
     "pdf_y": 397.7,
@@ -15120,13 +15121,13 @@
     "soldier_id": "0126000343",
     "pdf_x_end": 382.5,
     "pdf_x_left": 23.2,
+    "party": "KPJ",
     "birth_place": "Bresnica",
     "occupation": "službenik",
     "death_type": "poginuo",
     "death_date": "12.1941",
-    "rank": "zamenik političkog komesara čete",
     "death_place": "Markovici",
-    "party": "KPJ",
+    "rank": "zamenik političkog komesara čete",
     "other_sources": [
       {
         "soldier_id": "9016001065",
@@ -15249,7 +15250,7 @@
     "first_name": "Dobrivoje",
     "fathers_name": "Milorad",
     "full_name": "Kalojević Milorada Dobrivoje",
-    "additional_info": "stolar, rođen 1910. u Grabovici; borac Takovskog bataljona i Čačanskog bataljona Druge proletereke brigade; nestao na Sutjesci 8. juna 1943.",
+    "additional_info": "stolar, rođen 1910. u Grabovici; borac Takovskog bataljona i Čačanskog bataljona Druge proleterske brigade; nestao na Sutjesci 8. juna 1943.",
     "birth_year": "1910",
     "pdf_page": 44,
     "pdf_y": 83.6,
@@ -15315,14 +15316,14 @@
         "unit_file": "druga-proleterska-soldiers.json"
       }
     ],
+    "ethnicity": "Srbin",
+    "party": "KPJ",
     "birth_place": "Grabovica",
     "occupation": "stolar",
     "death_type": "nestao",
     "death_date": "08.06.1943",
     "death_place": "Sutjeska",
     "rank": "borac",
-    "ethnicity": "Srbin",
-    "party": "KPJ",
     "variants": {
       "death": [
         {
@@ -19723,7 +19724,7 @@
     "first_name": "Marko",
     "fathers_name": "Petar",
     "full_name": "Lelović Petra Marko",
-    "additional_info": "građevineki preduzimač, rođen 1897. u Gornjem Milanovcu; borac Takovskog bataljona i Druge proleterske brigade; poginuo u borbi protiv Nemaca u Prijepolju 4. decembra 1943.",
+    "additional_info": "građevinski preduzimač, rođen 1897. u Gornjem Milanovcu; borac Takovskog bataljona i Druge proleterske brigade; poginuo u borbi protiv Nemaca u Prijepolju 4. decembra 1943.",
     "birth_year": "1897",
     "pdf_page": 42,
     "pdf_y": 111.5,
@@ -19733,11 +19734,6 @@
     "soldier_id": "0126000450",
     "pdf_x_end": 391.4,
     "pdf_x_left": 32.8,
-    "birth_place": "Gornji Milanovac",
-    "death_type": "poginuo",
-    "death_date": "04.12.1943",
-    "rank": "borac",
-    "death_place": "Prijepolje",
     "other_sources": [
       {
         "soldier_id": "9016002555",
@@ -19779,6 +19775,11 @@
         "unit_file": "druga-proleterska-soldiers.json"
       }
     ],
+    "birth_place": "Gornji Milanovac",
+    "death_type": "poginuo",
+    "death_date": "04.12.1943",
+    "death_place": "Prijepolje",
+    "rank": "borac",
     "ethnicity": "Srbin",
     "borrowed": [
       "ethnicity"
@@ -20437,7 +20438,7 @@
     "first_name": "Miodrag",
     "fathers_name": "Kostadin",
     "full_name": "Lukić Kostadina Miodrag",
-    "additional_info": "zemljoradnik, rođen 1926. u Leušićima; od juna 1943. borac Čačanekog NOP odreda, a zatim Prve šumadijske NOU brigade, ranjen u borbama protiv Nemaca kod Prijepolja; umro od zadobijenih rana u Močiocima kod Ivanjice 18. januara 1944.",
+    "additional_info": "zemljoradnik, rođen 1926. u Leušićima; od juna 1943. borac Čačanskog NOP odreda, a zatim Prve šumadijske NOU brigade, ranjen u borbama protiv Nemaca kod Prijepolja; umro od zadobijenih rana u Močiocima kod Ivanjice 18. januara 1944.",
     "birth_year": "1926",
     "pdf_page": 47,
     "pdf_y": 101.3,
@@ -20447,11 +20448,7 @@
     "soldier_id": "0126000467",
     "pdf_x_end": 400.6,
     "pdf_x_left": 42.1,
-    "birth_place": "Leušići",
     "ethnicity": "Srbin",
-    "occupation": "zemljoradnik",
-    "rank": "borac",
-    "death_type": "umro",
     "death_date": "07.01.1944",
     "other_sources": [
       {
@@ -20478,7 +20475,11 @@
         "unit_file": "1-sumadijska-soldiers.json"
       }
     ],
+    "birth_place": "Leušići",
+    "occupation": "zemljoradnik",
+    "death_type": "umro",
     "death_place": "Močioci, Ivanjica",
+    "rank": "borac",
     "variants": {
       "born": [
         "1927"
@@ -21205,7 +21206,7 @@
     "first_name": "Nadežda",
     "fathers_name": "Mihailo",
     "full_name": "Majstorović Mihaila Nadežda",
-    "additional_info": "zvana Nada; svršeni maturant, rođena 1923. u Čačku; član KPJ; učestvovala u pripremi uetanka i radila kao partizanska bolničarka u Čačku; uhapsila je Specijalna policija i oterala u Banjički logor; isečena u logoru 11. septembra 1944.",
+    "additional_info": "zvana Nada; svršeni maturant, rođena 1923. u Čačku; član KPJ; učestvovala u pripremi ustanka i radila kao partizanska bolničarka u Čačku; uhapsila je Specijalna policija i oterala u Banjički logor; isečena u logoru 11. septembra 1944.",
     "birth_year": "1923",
     "pdf_page": 73,
     "pdf_y": 118.3,
@@ -21215,10 +21216,10 @@
     "soldier_id": "0126000486",
     "pdf_x_end": 392.1,
     "pdf_x_left": 33.2,
+    "party": "KPJ",
     "birth_place": "Čačak",
     "occupation": "svršeni maturant",
     "rank": "bolničarka",
-    "party": "KPJ",
     "other_sources": [
       {
         "soldier_id": "9016004334",
@@ -22265,7 +22266,7 @@
     "first_name": "Nikola",
     "fathers_name": "Sreten",
     "full_name": "Marinović Sretena Nikola",
-    "additional_info": "berberski radnik, rođen 1921. u Gornjem Milanovcu; borac Takovekog bataljona i Druge proleterske brigade; poginuo u borbi na Sutjeeci početkom juna 1943.",
+    "additional_info": "berberski radnik, rođen 1921. u Gornjem Milanovcu; borac Takovskog bataljona i Druge proleterske brigade; poginuo u borbi na Sutjeeci početkom juna 1943.",
     "birth_year": "1921",
     "pdf_page": 42,
     "pdf_y": 398.0,
@@ -22312,14 +22313,14 @@
         "unit_file": "druga-proleterska-soldiers.json"
       }
     ],
+    "ethnicity": "Srbin",
+    "party": "KPJ 1942",
     "birth_place": "Gornji Milanovac",
     "occupation": "berberski radnik",
     "death_type": "poginuo",
     "death_date": "početkom juna 1943",
     "death_place": "na Sutjeeci",
-    "rank": "borac",
-    "ethnicity": "Srbin",
-    "party": "KPJ 1942"
+    "rank": "borac"
   },
   {
     "last_name": "Marinović",
@@ -24586,7 +24587,7 @@
     "first_name": "Svetolik",
     "fathers_name": "Milan",
     "full_name": "Mijailović Milana Svetolik",
-    "additional_info": "zemljoradnik, rođen 1917. u Grabovici; borac Takovekog bataljona; poginuo u borbi protiv Nemaca na Rudniku 28. decembra 1941.",
+    "additional_info": "zemljoradnik, rođen 1917. u Grabovici; borac Takovskog bataljona; poginuo u borbi protiv Nemaca na Rudniku 28. decembra 1941.",
     "birth_year": "1917",
     "pdf_page": 44,
     "pdf_y": 189.2,
@@ -24600,8 +24601,8 @@
     "occupation": "zemljoradnik",
     "death_type": "poginuo",
     "death_date": "28.12.1941",
-    "rank": "borac",
     "death_place": "Rudnik",
+    "rank": "borac",
     "other_sources": [
       {
         "soldier_id": "9016002634",
@@ -25538,7 +25539,7 @@
     "first_name": "Ratomir",
     "fathers_name": "Branko",
     "full_name": "Milisavljević Branka Ratomir",
-    "additional_info": "zvani Rade Grebić; potkivač, rođen 1913. u Ljubiću; kurir u partizanekoj Komandi mesta u Čačku; uhvatili ga četnici i predali Nemcima, koji su ga streljali kod VTZ u Čačku 23. decembra 1941.",
+    "additional_info": "zvani Rade Grebić; potkivač, rođen 1913. u Ljubiću; kurir u partizanskoj Komandi mesta u Čačku; uhvatili ga četnici i predali Nemcima, koji su ga streljali kod VTZ u Čačku 23. decembra 1941.",
     "birth_year": "1913",
     "pdf_page": 20,
     "pdf_y": 214.3,
@@ -25550,10 +25551,10 @@
     "pdf_x_left": 32.5,
     "birth_place": "Ljubić",
     "occupation": "potkivač",
-    "rank": "kurir",
     "death_type": "streljan",
     "death_date": "23.12.1941",
     "death_place": "Čačak",
+    "rank": "kurir",
     "other_sources": [
       {
         "soldier_id": "9016001496",
@@ -25900,7 +25901,7 @@
     "first_name": "Razumenka",
     "fathers_name": "Milentije",
     "full_name": "Milić-Karličić Milentija Razumenka",
-    "additional_info": "domaćica, rođena 1921. u Čačku; borac Čačanekog NOP odreda; poginula u Trbušanima prilikom bombardovanja partizanskog voza od nemačke avijacije 9. novembra 1941.",
+    "additional_info": "domaćica, rođena 1921. u Čačku; borac Čačanskog NOP odreda; poginula u Trbušanima prilikom bombardovanja partizanskog voza od nemačke avijacije 9. novembra 1941.",
     "birth_year": "1921",
     "pdf_page": 74,
     "pdf_y": 354.2,
@@ -25914,8 +25915,8 @@
     "occupation": "domaćica",
     "death_type": "poginuo",
     "death_date": "09.11.1941",
-    "rank": "borac",
     "death_place": "u Trbušanima prilikom bombardovanja partizanskog voza avijacije",
+    "rank": "borac",
     "other_sources": [
       {
         "soldier_id": "9016004370",
@@ -27065,7 +27066,7 @@
     "first_name": "Marko",
     "fathers_name": "Milovan",
     "full_name": "Milošević Milovana Marko",
-    "additional_info": "automehaničar, rođen 1908. u Prislonici; borac Čačanekog NOP odreda; zarobili ga četnici kod Kosjerića i predali Nemcima, koji su ga streljali na Krušiku u Valjevu 27. novembra 1941.",
+    "additional_info": "automehaničar, rođen 1908. u Prislonici; borac Čačanskog NOP odreda; zarobili ga četnici kod Kosjerića i predali Nemcima, koji su ga streljali na Krušiku u Valjevu 27. novembra 1941.",
     "birth_year": "1908",
     "pdf_page": 31,
     "pdf_y": 324.3,
@@ -27164,7 +27165,7 @@
     "first_name": "Milorad",
     "fathers_name": "Petar",
     "full_name": "Milošević Petra Milorad",
-    "additional_info": "zvani Mićo; zemljoradnik, rođen 1924. u Prislonici; član KPJ; borac Ljubićkog bataljona i Čačanekog bataljona Druge proleterske brigade; poginuo u borbi protiv neprijatelja na Limu kod Prijepolja kao komandir voda 4. decembra 1943.",
+    "additional_info": "zvani Mićo; zemljoradnik, rođen 1924. u Prislonici; član KPJ; borac Ljubićkog bataljona i Čačanskog bataljona Druge proleterske brigade; poginuo u borbi protiv neprijatelja na Limu kod Prijepolja kao komandir voda 4. decembra 1943.",
     "birth_year": "1924",
     "pdf_page": 31,
     "pdf_y": 361.0,
@@ -27225,14 +27226,14 @@
         "unit_file": "druga-proleterska-soldiers.json"
       }
     ],
+    "death_place": "Lim",
+    "ethnicity": "Srbin",
+    "party": "KPJ",
     "birth_place": "Prislonica",
     "occupation": "zemljoradnik",
     "death_type": "poginuo",
     "death_date": "04.12.1943",
     "rank": "komandir voda",
-    "death_place": "Lim",
-    "ethnicity": "Srbin",
-    "party": "KPJ",
     "variants": {
       "born": [
         "1923"
@@ -27684,7 +27685,7 @@
     "first_name": "Radoslav",
     "fathers_name": "Vladimir",
     "full_name": "Minić Vladimira Radoslav",
-    "additional_info": "obućar, rođen 1910. u Preljini, živeo u Čačku; član NOO grada Čačka; organizator uetanka 1941. u čačanekom kraju; sekretar Okružnog komiteta KPJ za Čačak; uhvatili ga nedićevci u bunkeru u Vapi 27. februara 1943. i oterali u Banjički logor, gde je streljan 14. maja 1943.",
+    "additional_info": "obućar, rođen 1910. u Preljini, živeo u Čačku; član NOO grada Čačka; organizator ustanka 1941. u čačanekom kraju; sekretar Okružnog komiteta KPJ za Čačak; uhvatili ga nedićevci u bunkeru u Vapi 27. februara 1943. i oterali u Banjički logor, gde je streljan 14. maja 1943.",
     "birth_year": "1910",
     "pdf_page": 75,
     "pdf_y": 68.0,
@@ -27694,11 +27695,11 @@
     "soldier_id": "0126000639",
     "pdf_x_end": 400.3,
     "pdf_x_left": 40.7,
+    "party": "KPJ",
     "birth_place": "Preljina",
     "occupation": "obućar",
     "death_type": "streljan",
-    "death_date": "14.05.1943",
-    "party": "KPJ"
+    "death_date": "14.05.1943"
   },
   {
     "last_name": "Mirković",
@@ -28581,7 +28582,7 @@
     "first_name": "Ljubiša",
     "fathers_name": "Milan",
     "full_name": "Naumović Milana Ljubiša",
-    "additional_info": "radnik, rođen 1911. u Čačku; borac Čačanekog NOP odreda; streljali ga Nemci kod VTZ u Čačku 15. decembra 1941.",
+    "additional_info": "radnik, rođen 1911. u Čačku; borac Čačanskog NOP odreda; streljali ga Nemci kod VTZ u Čačku 15. decembra 1941.",
     "birth_year": "1911",
     "pdf_page": 75,
     "pdf_y": 434.1,
@@ -28593,10 +28594,10 @@
     "pdf_x_left": 41.3,
     "birth_place": "Čačak",
     "occupation": "radnik",
-    "rank": "borac",
     "death_type": "streljan",
     "death_date": "15.12.1941",
-    "death_place": "Čačak"
+    "death_place": "Čačak",
+    "rank": "borac"
   },
   {
     "last_name": "Nedeljković",
@@ -30858,7 +30859,7 @@
     "first_name": "Živko",
     "fathers_name": "Svetolik",
     "full_name": "Ognjanović Svetolika Živko",
-    "additional_info": "sedlar, rođen 1922. u Gornjoj Crnući; borac Takovekog bataljona; uhvaćen i oteran u Kragujevac, gde je streljan 22. marta 1942.",
+    "additional_info": "sedlar, rođen 1922. u Gornjoj Crnući; borac Takovskog bataljona; uhvaćen i oteran u Kragujevac, gde je streljan 22. marta 1942.",
     "birth_year": "1922",
     "pdf_page": 40,
     "pdf_y": 111.7,
@@ -32685,7 +32686,7 @@
     "first_name": "Dragoman",
     "fathers_name": "Pavle",
     "full_name": "Pavlović Pavla Dragoman",
-    "additional_info": "zvani Kuman; zemljoradnik, rođen 1919. u Prislonici; član KPJ od 1943; borac Ljubićkog bataljona i Čačanekog bataljona Druge proleterske brigade; poginuo u borbi protiv neprijatelja u Šekovićima kod Vlasenice jula 1943.",
+    "additional_info": "zvani Kuman; zemljoradnik, rođen 1919. u Prislonici; član KPJ od 1943; borac Ljubićkog bataljona i Čačanskog bataljona Druge proleterske brigade; poginuo u borbi protiv neprijatelja u Šekovićima kod Vlasenice jula 1943.",
     "birth_year": "1919",
     "pdf_page": 31,
     "pdf_y": 535.4,
@@ -32695,12 +32696,6 @@
     "soldier_id": "0126000752",
     "pdf_x_end": 403.8,
     "pdf_x_left": 44.7,
-    "birth_place": "Prislonica",
-    "occupation": "zemljoradnik",
-    "death_type": "poginuo",
-    "death_date": "07.1943",
-    "rank": "borac",
-    "death_place": "Šekovići, Vlasenica",
     "party": "KPJ 1943",
     "other_sources": [
       {
@@ -32751,6 +32746,12 @@
         "unit_file": "druga-proleterska-soldiers.json"
       }
     ],
+    "birth_place": "Prislonica",
+    "occupation": "zemljoradnik",
+    "death_type": "poginuo",
+    "death_date": "07.1943",
+    "death_place": "Šekovići, Vlasenica",
+    "rank": "borac",
     "ethnicity": "Srbin",
     "borrowed": [
       "ethnicity"
@@ -34086,7 +34087,7 @@
     "first_name": "Dojčilo",
     "fathers_name": "Miloš",
     "full_name": "Petronijević Miloša Dojčilo",
-    "additional_info": "učenik gimkazije, rođen 1923. u Atenici; član KPJ; učestvovao u pripremama uetanka i prvim diverzantskim akcijama 1941; borac u Drugoj čačanskoj četi; 1942. lnterniran u Smederevsku Palanku; od 1943. borac Prve šumadijske NOU brrhgade; umro u bolnici u selu Štrbcima od posledica ranjavanja u borbi protiv neprijatelja na Bijelim brdima kod Rudog 2. marta 1944.",
+    "additional_info": "učenik gimkazije, rođen 1923. u Atenici; član KPJ; učestvovao u pripremama ustanka i prvim diverzantskim akcijama 1941; borac u Drugoj čačanskoj četi; 1942. lnterniran u Smederevsku Palanku; od 1943. borac Prve šumadijske NOU brrhgade; umro u bolnici u selu Štrbcima od posledica ranjavanja u borbi protiv neprijatelja na Bijelim brdima kod Rudog 2. marta 1944.",
     "birth_year": "1923",
     "pdf_page": 54,
     "pdf_y": 152.8,
@@ -34099,8 +34100,6 @@
     "birth_place": "Atenica, Čačak",
     "ethnicity": "Srbin",
     "occupation": "učenik gimnazije",
-    "rank": "borac",
-    "death_type": "umro",
     "death_date": "18.03.1944",
     "death_place": "Rijeka, srez Priboj",
     "other_sources": [
@@ -34142,6 +34141,8 @@
       }
     ],
     "party": "KPJ",
+    "death_type": "umro",
+    "rank": "borac",
     "birth_date": "10.1923",
     "variants": {
       "death": [
@@ -37635,7 +37636,7 @@
     "first_name": "Dušan",
     "fathers_name": "Svetozar",
     "full_name": "Radojević Svetozara Dušan",
-    "additional_info": "zemljoradnik, rođen 1892. u Lunjevici; borac Takovekog bataljona; uhvatili ga četnici i predali Nemcima, koji su ga streljali u Kragujevcu 22. marta 1942.",
+    "additional_info": "zemljoradnik, rođen 1892. u Lunjevici; borac Takovskog bataljona; uhvatili ga četnici i predali Nemcima, koji su ga streljali u Kragujevcu 22. marta 1942.",
     "birth_year": "1892",
     "pdf_page": 49,
     "pdf_y": 5.8,
@@ -37647,10 +37648,10 @@
     "pdf_x_left": 39.7,
     "birth_place": "Lunjevica",
     "occupation": "zemljoradnik",
-    "rank": "borac",
     "death_type": "streljan",
     "death_date": "22.03.1942",
     "death_place": "Kragujevac",
+    "rank": "borac",
     "other_sources": [
       {
         "soldier_id": "9016003004",
@@ -37979,7 +37980,7 @@
     "first_name": "Slavomir",
     "fathers_name": "Velimir",
     "full_name": "Radonjić Velimira Slavomir",
-    "additional_info": "mašinbravar, rođen 1914. u Guči, živeo u Čačku; šef u partizanekoj radionici u Vojnotehničkom zavodu u Čačku; zarobili ga četnici u Guči i predali Nemcima, koji su ga streljali u Mišovića gaju u Kulinovcima 4. decembra 1941.",
+    "additional_info": "mašinbravar, rođen 1914. u Guči, živeo u Čačku; šef u partizanskoj radionici u Vojnotehničkom zavodu u Čačku; zarobili ga četnici u Guči i predali Nemcima, koji su ga streljali u Mišovića gaju u Kulinovcima 4. decembra 1941.",
     "birth_year": "1914",
     "pdf_page": 76,
     "pdf_y": 518.4,
@@ -39649,7 +39650,7 @@
     "first_name": "Milan",
     "fathers_name": "Branko",
     "full_name": "Rakić Branka Milan",
-    "additional_info": "zvani Lačo; podoficir BJV, rođen 1916. u Donjem Milanovcu; član KPJ; borac Takovskog bataljona; komandant Čačanekog bataljona Druge proleterske brigade; poginuo u borbi protiv Nemaca u Prijepolju 4. decembra 1943.",
+    "additional_info": "zvani Lačo; podoficir BJV, rođen 1916. u Donjem Milanovcu; član KPJ; borac Takovskog bataljona; komandant Čačanskog bataljona Druge proleterske brigade; poginuo u borbi protiv Nemaca u Prijepolju 4. decembra 1943.",
     "birth_year": "1916",
     "pdf_page": 43,
     "pdf_y": 339.7,
@@ -39659,11 +39660,6 @@
     "soldier_id": "0126000908",
     "pdf_x_end": 401.2,
     "pdf_x_left": 42.3,
-    "birth_place": "Donji Milanovac",
-    "death_type": "poginuo",
-    "death_date": "04.12.1943",
-    "rank": "borac",
-    "death_place": "Prijepolje",
     "party": "KPJ",
     "other_sources": [
       {
@@ -39694,6 +39690,11 @@
         "unit_file": "druga-proleterska-soldiers.json"
       }
     ],
+    "birth_place": "Donji Milanovac",
+    "death_type": "poginuo",
+    "death_date": "04.12.1943",
+    "death_place": "Prijepolje",
+    "rank": "borac",
     "ethnicity": "Srbin",
     "borrowed": [
       "ethnicity"
@@ -43844,7 +43845,7 @@
     "first_name": "Vartolomej",
     "fathers_name": "Jovan",
     "full_name": "Strugar Jovana Vartolomej",
-    "additional_info": "zubni lekar, rođen 1919. u Budimpešti, živeo u Čačku; borac Čačanekog NOP odreda; zarobili ga Nemci u Užicu novembra 1941. i oterali u logor, gde mu se gubi svaki trag.",
+    "additional_info": "zubni lekar, rođen 1919. u Budimpešti, živeo u Čačku; borac Čačanskog NOP odreda; zarobili ga Nemci u Užicu novembra 1941. i oterali u logor, gde mu se gubi svaki trag.",
     "birth_year": "1919",
     "pdf_page": 78,
     "pdf_y": 497.7,
@@ -44171,20 +44172,20 @@
     "first_name": "Slavoljub",
     "fathers_name": "",
     "full_name": "Slavković Slavoljub",
-    "additional_info": "mehaničar, rođen 1915, živeo u Čačku; borac Čačanekog NOP odreda; streljali ga Nemci u Mišovića gaju u Kulinovcima 5. decembra 1941.",
+    "additional_info": "mehaničar, rođen 1915, živeo u Čačku; borac Čačanskog NOP odreda; streljali ga Nemci u Mišovića gaju u Kulinovcima 5. decembra 1941.",
     "birth_year": "1915",
     "pdf_file": "cacanski-odred.pdf",
     "pdf_page": 77,
     "pdf_y": 460.5,
     "pdf_x": 68.2,
+    "pdf_x_end": 402.5,
+    "pdf_y_end": 486.5,
+    "pdf_x_left": 42.2,
     "occupation": "mehaničar",
     "death_type": "streljan",
     "death_date": "05.12.1941",
     "death_place": "u Mišovića gaju u Kulinovcima",
     "rank": "borac",
-    "pdf_x_end": 402.5,
-    "pdf_y_end": 486.5,
-    "pdf_x_left": 42.2,
     "other_sources": [
       {
         "soldier_id": "9016004501",
@@ -45785,7 +45786,7 @@
     "first_name": "Tihomir",
     "fathers_name": "Dragoljub",
     "full_name": "Topalović Dragoljuba Tihomir",
-    "additional_info": "podoficir BJV, rođen 1922. u Preljini; vodnik u Petoj četi Ljubićkog bataljona; poginuo u borbi protiv muslimaneke fašističke milicije u Sjenici 22. decembra 1941.",
+    "additional_info": "podoficir BJV, rođen 1922. u Preljini; vodnik u Petoj četi Ljubićkog bataljona; poginuo u borbi protiv muslimanske fašističke milicije u Sjenici 22. decembra 1941.",
     "birth_year": "1922",
     "pdf_page": 28,
     "pdf_y": 144.6,
@@ -47988,7 +47989,7 @@
     "first_name": "Momčilo",
     "fathers_name": "Nedeljko",
     "full_name": "Vilimanović Nedeljka Momčilo",
-    "additional_info": "student prava, rođen 1914. u Atenici, živeo u Čačku; učeetvovao u pripremi ustanka 1941; sekretar Gradskog NOO u oslobođenom Čačku; član Okružnog komiteta KPJ za Čačak; uhvatili ga nedićevci u bunkeru u Vapi 27. februara 1943. i posle mučenja oterali u Banjički logor; streljan u Malom Požarevcu kod Beograda 26. maja 1943.",
+    "additional_info": "student prava, rođen 1914. u Atenici, živeo u Čačku; učestvovao u pripremi ustanka 1941; sekretar Gradskog NOO u oslobođenom Čačku; član Okružnog komiteta KPJ za Čačak; uhvatili ga nedićevci u bunkeru u Vapi 27. februara 1943. i posle mučenja oterali u Banjički logor; streljan u Malom Požarevcu kod Beograda 26. maja 1943.",
     "birth_year": "1914",
     "pdf_page": 68,
     "pdf_y": 472.5,
@@ -47998,12 +47999,12 @@
     "soldier_id": "0126001110",
     "pdf_x_end": 389.8,
     "pdf_x_left": 30.1,
+    "party": "KPJ",
     "birth_place": "Atenica",
     "occupation": "student prava",
     "death_type": "streljan",
     "death_date": "26.05.1943",
     "death_place": "Mali Požarevac, Beograd",
-    "party": "KPJ",
     "other_sources": [
       {
         "soldier_id": "9016004161",
@@ -48300,7 +48301,7 @@
     "first_name": "Dragan",
     "fathers_name": "Todor",
     "full_name": "Vranić Todora Dragan",
-    "additional_info": "opančar, rođen 1917. u Lopižama kod Sjenice, živeo u Čačku; član KPJ; poslat u Dragačevo kao instruktor Okružnog komiteta KPJ za Čačak da pomogne u organizovanju uetanka; poginuo u borbi protiv žandarma u dragačevskom selu Rogači 22. avgusta 1941.",
+    "additional_info": "opančar, rođen 1917. u Lopižama kod Sjenice, živeo u Čačku; član KPJ; poslat u Dragačevo kao instruktor Okružnog komiteta KPJ za Čačak da pomogne u organizovanju ustanka; poginuo u borbi protiv žandarma u dragačevskom selu Rogači 22. avgusta 1941.",
     "birth_year": "1917",
     "pdf_page": 68,
     "pdf_y": 517.5,
@@ -48310,11 +48311,11 @@
     "soldier_id": "0126001118",
     "pdf_x_end": 390.0,
     "pdf_x_left": 30.2,
+    "party": "KPJ",
     "birth_place": "Lopiže, Sjenica",
     "occupation": "opančar",
     "death_type": "poginuo",
     "death_date": "22.08.1941",
-    "party": "KPJ",
     "other_sources": [
       {
         "soldier_id": "9016004167",
@@ -48505,7 +48506,7 @@
     "first_name": "Radomir",
     "fathers_name": "Selomira",
     "full_name": "Vujović Selomira Radomir",
-    "additional_info": "krojač, rođen 1921. u Parmencu; borac Dragačevskog bataljona; prisilno mobilisan od četnika i poginuo neerećnim slučajem u selu Lopatnici kod Kraljeva 2. aprila 1944.",
+    "additional_info": "krojač, rođen 1921. u Parmencu; borac Dragačevskog bataljona; prisilno mobilisan od četnika i poginuo nesrećnim slučajem u selu Lopatnici kod Kraljeva 2. aprila 1944.",
     "birth_year": "1921",
     "pdf_page": 63,
     "pdf_y": 143.0,
@@ -49204,7 +49205,7 @@
     "first_name": "Dragoljub",
     "fathers_name": "Milivoje",
     "full_name": "Vuković Milivoja Dragoljub",
-    "additional_info": "radnik, rođen 1921. u Jezdini; član SKOJ-a; radio u partizanekoj Komandi mesta u Čačku; ^hvatili ga četnici i predali Nemcima, koji su ga streljali kod VTZ u Čačku 14. decembra 1941.",
+    "additional_info": "radnik, rođen 1921. u Jezdini; član SKOJ-a; radio u partizanskoj Komandi mesta u Čačku; ^hvatili ga četnici i predali Nemcima, koji su ga streljali kod VTZ u Čačku 14. decembra 1941.",
     "birth_year": "1921",
     "pdf_page": 60,
     "pdf_y": 119.3,
@@ -49214,12 +49215,12 @@
     "soldier_id": "0126001136",
     "pdf_x_end": 389.9,
     "pdf_x_left": 30.0,
+    "party": "SKOJ",
     "birth_place": "Jezdina",
     "occupation": "radnik",
     "death_type": "streljan",
     "death_date": "14.12.1941",
     "death_place": "Čačak",
-    "party": "SKOJ",
     "other_sources": [
       {
         "soldier_id": "9016003753",
@@ -52129,7 +52130,7 @@
     "first_name": "Borisav",
     "fathers_name": "Božidar",
     "full_name": "Đorđević Božidara Borisav",
-    "additional_info": "zemljoradnik, rođen 1923. u Donjoj Vrbavi; član SKOJ-a; borac Takovskog bataljona i Čačanekog bataljona Druge proleterske brigade; poginuo u borbi protiv Italijana i četnika kod Knina 25. januara 1943.",
+    "additional_info": "zemljoradnik, rođen 1923. u Donjoj Vrbavi; član SKOJ-a; borac Takovskog bataljona i Čačanskog bataljona Druge proleterske brigade; poginuo u borbi protiv Italijana i četnika kod Knina 25. januara 1943.",
     "birth_year": "1923",
     "pdf_page": 44,
     "pdf_y": 479.9,
@@ -52139,13 +52140,13 @@
     "soldier_id": "0126001201",
     "pdf_x_end": 390.4,
     "pdf_x_left": 31.7,
+    "party": "SKOJ",
     "birth_place": "Donja Vrbava",
     "occupation": "zemljoradnik",
     "death_type": "poginuo",
     "death_date": "25.01.1943",
-    "rank": "borac",
     "death_place": "Knin",
-    "party": "SKOJ",
+    "rank": "borac",
     "other_sources": [
       {
         "soldier_id": "9025011111",
@@ -53021,7 +53022,7 @@
     "first_name": "Petar",
     "fathers_name": "Tomo",
     "full_name": "Đuretić Toma Petar",
-    "additional_info": "radnik, rođen 1912. u Golubovcima kod Podgorice (Titograd), živeo u Guči; član Sreekog NOO u Guči, borac u Dragačevskom bataljonu; uhvatili ga četnici i predali ljotićevcima; streljan kod VTZ u Čačku 22. decembra 1941.",
+    "additional_info": "radnik, rođen 1912. u Golubovcima kod Podgorice (Titograd), živeo u Guči; član Sreskog NOO u Guči, borac u Dragačevskom bataljonu; uhvatili ga četnici i predali ljotićevcima; streljan kod VTZ u Čačku 22. decembra 1941.",
     "birth_year": "1912",
     "pdf_page": 70,
     "pdf_y": 379.3,
@@ -53031,11 +53032,11 @@
     "soldier_id": "0126001221",
     "pdf_x_end": 401.4,
     "pdf_x_left": 41.8,
+    "death_place": "kod VTZ u Čačku",
     "birth_place": "Golubovci, Podgorica (Titograd)",
     "occupation": "radnik",
     "death_type": "streljan",
     "death_date": "22.12.1941",
-    "death_place": "kod VTZ u Čačku",
     "rank": "borac",
     "other_sources": [
       {

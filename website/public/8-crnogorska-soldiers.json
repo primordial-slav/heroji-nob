@@ -2718,7 +2718,7 @@
     "first_name": "Živojin",
     "fathers_name": "Blagoje",
     "full_name": "Branković Blagoja Živojin",
-    "additional_info": "rođen 1923. u Bošnjacima, zemljoradnik, zastavnnk, komandir čete, u brigadi od aprila 1944, poginuo 12. januara 1945. kod Čakovaca.",
+    "additional_info": "rođen 1923. u Bošnjacima, zemljoradnik, zastavnik, komandir čete, u brigadi od aprila 1944, poginuo 12. januara 1945. kod Čakovaca.",
     "birth_year": "1923",
     "pdf_page": 5,
     "pdf_y": 188.5,
@@ -2726,13 +2726,13 @@
     "pdf_y_end": 214.3,
     "pdf_file": "8-crnogorska.pdf",
     "soldier_id": "0038000067",
+    "pdf_x_end": 454.9,
     "birth_place": "Bošnjaci",
     "occupation": "zemljoradnik",
     "death_type": "poginuo",
     "death_date": "12.01.1945",
     "death_place": "Čakovci",
-    "rank": "komandir čete",
-    "pdf_x_end": 454.9,
+    "rank": "zastavnik, komandir čete",
     "other_sources": [
       {
         "soldier_id": "9014002286",
@@ -11510,7 +11510,7 @@
     "first_name": "Savo",
     "fathers_name": "Đorđije",
     "full_name": "Mandić Đorđije Savo",
-    "additional_info": "rođen 1926. u Mrkama, zemljoradnik, komanlpr mptraljeskog odeljenja, u brigadi od februara 1944, poginuo septembra 1944. na Šarganu.",
+    "additional_info": "rođen 1926. u Mrkama, zemljoradnik, komanlpr mitraljeskog odeljenja, u brigadi od februara 1944, poginuo septembra 1944. na Šarganu.",
     "birth_year": "1926",
     "pdf_page": 17,
     "pdf_y": 245.5,
@@ -11518,12 +11518,12 @@
     "pdf_y_end": 271.3,
     "pdf_file": "8-crnogorska.pdf",
     "soldier_id": "0038000272",
+    "pdf_x_end": 457.4,
     "birth_place": "Mrke",
     "occupation": "zemljoradnik",
     "death_type": "poginuo",
     "death_date": "09.1944",
-    "death_place": "Šargan",
-    "pdf_x_end": 457.4
+    "death_place": "Šargan"
   },
   {
     "last_name": "Mandić",
@@ -16447,7 +16447,7 @@
     "first_name": "Božidar",
     "fathers_name": "Marko",
     "full_name": "Mrvaljević Marka Božidar",
-    "additional_info": "rođen 1922. na Cetinju, maturant, poručnnk, politički komesar čete, u brigadi od februara 1944, poginuo 16. oktobra 1944. kod Rakovice.",
+    "additional_info": "rođen 1922. na Cetinju, maturant, poručnik, politički komesar čete, u brigadi od februara 1944, poginuo 16. oktobra 1944. kod Rakovice.",
     "birth_year": "1922",
     "pdf_page": 21,
     "pdf_y": 501.6,
@@ -16455,11 +16455,6 @@
     "pdf_y_end": 527.4,
     "pdf_file": "8-crnogorska.pdf",
     "soldier_id": "0038000385",
-    "occupation": "maturant",
-    "death_type": "poginuo",
-    "death_date": "16.10.1944",
-    "death_place": "Rakovica",
-    "rank": "politički komesar čete",
     "pdf_x_end": 460.6,
     "birth_place": "Cetinje, Crna Gora",
     "ethnicity": "Crnogorac",
@@ -16525,6 +16520,11 @@
         "unit_file": "prva-proleterska-soldiers.json"
       }
     ],
+    "occupation": "maturant",
+    "death_type": "poginuo",
+    "death_date": "16.10.1944",
+    "death_place": "Rakovica",
+    "rank": "poručnik, politički komesar čete",
     "party": "SKOJ",
     "borrowed": [
       "party"
