@@ -189,7 +189,7 @@ Read by OCR (scans with no text layer; Tesseract on this machine, see docs/claud
 | Treća krajiška (10) | Zbornik sjećanja knj. 1–2; knj. 3 | roster XI 1942 ([31_263.htm](https://znaci.org/00001/31_263.htm); **done**, `parse_3_krajiska_sastav_1942.py`); **everyone who served in the war** (knj. 3, p. 579) | [00001/31](https://znaci.org/00001/31.htm), [00003/394](https://znaci.org/00003/394.htm) |
 | Šesta krajiška (13) | *Ratna sjećanja* | wartime cadre 1942–43 (p. 739; **done**, `6-krajiska-kadar.pdf`), **survivors** (p. 747) | [00001/147](https://znaci.org/00001/147.htm) |
 | Osma krajiška (14) | *Sjećanja boraca* | fallen and died (p. 689; on the site as `8-krajiska-sjecanja-poginuli.pdf`, a second book: **done**, `parse_8_krajiska_sjecanja.py`), corrections to the monograph (p. 743) | [00001/68](https://znaci.org/00001/68.htm) |
-| Prva vojvođanska (9) | *Mladost slobodi darovana* | roster ([132_7.pdf](https://znaci.org/00001/132_7.pdf), 33 pp.) | [00001/132](https://znaci.org/00001/132.htm) |
+| Prva vojvođanska (9) | *Mladost slobodi darovana* | roster ([132_7.pdf](https://znaci.org/00001/132_7.pdf), 33 pp.; **on the site already**: it is `prva-vojvodjanska.pdf`, the unit's own book, checked 2026-12-04) | [00001/132](https://znaci.org/00001/132.htm) |
 | 7. crnogorska omladinska (28) | Zbornik sjećanja | fallen (p. 709, 26 pp.; a second book: **done**, `parse_7_crnogorska_zbornik.py`) | [00003/471](https://znaci.org/00003/471.htm) |
 | 32. divizija (35) | *32. divizija NOVJ* | **Borci 32. divizije** (p. 431, ~220 pp.), incomplete (p. 653), the command (PDF pp. 373-382, book pp. 286-295; **done**, `32-divizija-kadar.pdf`) | [00003/542](https://znaci.org/00003/542.htm) |
 | Tuzlanski odred (25) | companion volume | roster (p. 325, 114 pp.; the same list as the site’s, not added) | [00003/469](https://znaci.org/00003/469.htm) |
@@ -250,4 +250,4 @@ Camp inmates (the Jasenovac document volumes), civilians killed (Čačak, Bojnik
 
 ## Already used on the site
 
-znaci.org books behind units 1–39: 00001/32, 33, 55, 64, 66, 69, 72, 73, 89, 94, 97, 101, 102, 110, 123, 131, 133, 137, 146, 149, 160, 163, 164, 188, 196, 205, 206, 215, 224, 250, 254, 262, 267, 275; 00002/403, 407; 00003/375, 567, 613, 711, 712. Ljubljanska is Borivoj Lah's *Ljubljanska brigada* ([768](https://znaci.org/00003/768.php), roster at PDF p. 394).
+znaci.org books behind units 1–39: 00001/32, 33, 55, 64, 66, 69, 72, 73, 89, 94, 97, 101, 102, 110, 123, 131, 133, 137, 146, 149, 160, 163, 164, 188, 196, 205, 206, 215, 224, 250, 254, 262, 267, 275, and 00001/132 (*Mladost slobodi darovana*, the Prva vojvođanska's `prva-vojvodjanska.pdf`); 00002/403, 407; 00003/375, 567, 613, 711, 712. Ljubljanska is Borivoj Lah's *Ljubljanska brigada* ([768](https://znaci.org/00003/768.php), roster at PDF p. 394).

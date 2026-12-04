@@ -1511,6 +1511,10 @@ def main():
     for e in entries:
         if e.get('first_name'):
             book_given[e['_book']][e['first_name']] += 1
+    # an entry its parser found to be one man with another book's entry (`same_as`), held as ONE_MAN: Sećanja učesnika's
+    # list of Prijepolje's fallen against Mileševski kraj's, whose names the scan spoiled ("Stašššć", "Đaković")
+    SAME_AS = {frozenset((e['soldier_id'], e['same_as'])) for e in entries if e.get('same_as')}
+    ONE_MAN_PAIRS.update(SAME_AS)
     by_name = defaultdict(list)
     for e in entries:
         # one name alone is too little to make two books' entries one man: such an entry stays apart
@@ -1530,7 +1534,7 @@ def main():
             for b in group[i + 1:]:
                 if (a['_book'] != b['_book'] and same_man(a, b)) or printed_twice(a, b):
                     parent[find(a['soldier_id'])] = find(b['soldier_id'])
-    for x, y, _ in ONE_MAN:
+    for x, y in [p[:2] for p in ONE_MAN] + [tuple(p) for p in SAME_AS]:
         if x in parent and y in parent:
             parent[find(x)] = find(y)
     HERO_PAIRS.clear()
