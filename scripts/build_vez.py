@@ -13,7 +13,7 @@ where the GeoNames cache is (data-extraction/.cache/map1941/geonames/, local) an
 
 Writes website/data/vez-sets.json (soldier id -> set number, the neutral left out; the record dialog gets a shard of
 it with its place files, app/lib/placeFiles.ts) and website/app/data/railVez.json (the same for the home page's
-margin portraits, data/wartimePortraits.ts). Run after build_relations.py, and after make_vez_frames.py changed the
+margin portraits, data/wartimePortraits.ts and the families' photos of data/family.ts). Run after build_relations.py, and after make_vez_frames.py changed the
 sets:
     python scripts/build_vez.py              # counts
     python scripts/build_vez.py --write
@@ -45,6 +45,17 @@ SETS = ROOT / 'data-extraction' / 'places' / 'vez_sets.json'
 OUT = ROOT / 'website' / 'data' / 'vez-sets.json'
 RAIL = ROOT / 'website' / 'app' / 'data' / 'railVez.json'
 WARTIME = ROOT / 'website' / 'app' / 'data' / 'wartimePortraits.ts'
+FAMILY = ROOT / 'website' / 'app' / 'data' / 'family.ts'
+
+
+def family_photo_ids() -> list[str]:
+    """The soldiers with a family's photo (data/family.ts): the margins show them too (lib/homePictures.ts, RAIL_IDS)."""
+    ids = []
+    for block in FAMILY.read_text(encoding='utf-8').split('\n  {'):
+        sid = re.search(r"soldierId:\s*'(\d{10})'", block)
+        if sid and re.search(r"\bphoto:\s*'", block) and sid.group(1) not in ids:
+            ids.append(sid.group(1))
+    return ids
 
 # the nationality a record prints (folded) -> its set
 NATIONALITY = [
@@ -286,6 +297,7 @@ def main():
     print('by set:', ', '.join(f'{k} {v}' for k, v in sets_count.most_common()))
 
     wartime = re.findall(r"'(\d{10})'", WARTIME.read_text(encoding='utf-8'))
+    wartime += [i for i in family_photo_ids() if i not in wartime]
     rail = {i: out[alias.get(i, i)] for i in wartime if alias.get(i, i) in out}
     print(f'margin portraits {len(wartime)}, with a set {len(rail)}:',
           ', '.join(f'{k} {v}' for k, v in Counter(names[n] for n in rail.values()).most_common()))

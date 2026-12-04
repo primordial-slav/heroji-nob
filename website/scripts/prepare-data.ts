@@ -3,7 +3,8 @@ import fs from 'fs'
 import path from 'path'
 import { units, type Unit } from '@/app/data/units'
 import portraitIndex from '@/app/data/portrait-index.json'
-import { WARTIME_PORTRAITS } from '@/app/data/wartimePortraits'
+import { RAIL_IDS } from '@/app/lib/homePictures'
+import { FAMILY_PHOTO_IDS, familyPhotoOf } from '@/app/lib/railPhotos'
 import {
   DATA_DIR, PORTRAIT_PEOPLE_PATH, RECORDS_PER_PART, onThisDayPath, placesChunkPath, placesOfPath, recordsPath, wherePath,
 } from '@/app/lib/dataFiles'
@@ -275,7 +276,7 @@ function writePortraitPeople(files: Soldier[][]) {
     for (const o of soldier.other_sources ?? []) if (o.soldier_id && !byId.has(o.soldier_id)) byId.set(o.soldier_id, k)
   })
   // In the order of the list, so the page's own lookup among them finds each as it would among everyone
-  const wanted = [...new Set(WARTIME_PORTRAITS.map((id) => byId.get(id)).filter((k): k is number => k !== undefined))]
+  const wanted = [...new Set(RAIL_IDS.map((id) => byId.get(id)).filter((k): k is number => k !== undefined))]
     .sort((a, b) => a - b)
   writeJson(publicFile(PORTRAIT_PEOPLE_PATH), wanted.map((k) => {
     const { soldier, also, at } = listed[k]
@@ -289,14 +290,22 @@ function writePortraitPeople(files: Soldier[][]) {
 // What the pages read while they are built: each unit's count and its list's first records (views/unitPage.tsx), and
 // the Galerija's portraits, each knowing which slice of its unit's records holds the soldier (views/GalleryPage.tsx).
 // A man with a portrait under several records (one in each unit or book that prints him) is shown once, by the record
-// `same` names.
+// `same` names. A family's photo shows too, as his record shows it, in place of his book's portrait (the user,
+// 2026-12-04): his books' portraits then stay out under every record of his.
 function writePages(files: Soldier[][]) {
   const portraits = portraitIndex as Record<string, { f: string; same?: string }>
   const gallery: GalleryItem[] = []
+  const familyPhoto = new Map(FAMILY_PHOTO_IDS.map((id) => [id, familyPhotoOf(id) as string]))
+  // the people shown by a family's photo, by the record their books' portraits point at
+  const familyPeople = new Set(FAMILY_PHOTO_IDS.map((id) => portraits[id]?.same ?? id))
   units.forEach((unit, u) => files[u].forEach((s, i) => {
+    const part = Math.floor(i / RECORDS_PER_PART)
+    const family = familyPhoto.get(s.soldier_id)
     const portrait = portraits[s.soldier_id]
-    if (portrait && !portrait.same) {
-      gallery.push({ id: s.soldier_id, name: s.full_name, unit: unit.id, part: Math.floor(i / RECORDS_PER_PART), file: portrait.f })
+    if (family) {
+      gallery.push({ id: s.soldier_id, name: s.full_name, unit: unit.id, part, file: family, family: true })
+    } else if (portrait && !portrait.same && !familyPeople.has(s.soldier_id)) {
+      gallery.push({ id: s.soldier_id, name: s.full_name, unit: unit.id, part, file: portrait.f })
     }
   }))
   const pages: GeneratedPages = { counts: Object.fromEntries(units.map((unit, u) => [unit.id, files[u].length])), gallery }

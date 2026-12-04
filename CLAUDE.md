@@ -58,7 +58,7 @@ Corrections run LAST before build so they always win over automated pipeline out
 - **The main checkout** holds other sessions' uncommitted work: stage only your own files.
 - **Local only, never on the site:** `/sastav`, `/problemi`, `docs/ENTRY_PROBLEMS.md`, `quality/`, the JNA topographic maps.
 - **A link to a record** is a plain `<a>`, never `next/link`, whose prefetch would run `/borac/<id>` for every record in sight; that route never reads the search's data or renders a PDF (`docs/claude/site.md`).
-- **Photos.** The home page's rails show wartime portraits only; a unit's card photo shows a group of that unit's own soldiers, and its description names the unit.
+- **Photos.** The home page's rails show wartime portraits, and every soldier with a family's photo, wartime or not (the user, 2026-12-04; the Galerija shows those too); a unit's card photo shows a group of that unit's own soldiers, and its description names the unit.
 
 ## Adding a unit
 

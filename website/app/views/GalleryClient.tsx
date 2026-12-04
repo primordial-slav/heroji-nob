@@ -17,7 +17,8 @@ export interface GalleryItem {
   name: string
   unit: string     // the unit's id
   part: number     // the slice of the unit's records that holds him (recordsPath)
-  file: string     // in /portreti/
+  file: string     // in /portreti/, or in /porodica/ for a family's photo
+  family?: true    // a family's photo (data/family.ts)
 }
 
 // A new order on every visit, so no face is always first
@@ -74,7 +75,7 @@ export default function GalleryClient({ items }: { items: GalleryItem[] }) {
                   open(item)
                 }}
               >
-                <img src={`/portreti/${item.file}`} alt={item.name} loading="lazy" />
+                <img src={`/${item.family ? 'porodica' : 'portreti'}/${item.file}`} alt={item.name} loading="lazy" />
                 <span className="gallery-name">{item.name}</span>
               </a>
             </li>
