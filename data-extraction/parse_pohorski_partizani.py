@@ -10,10 +10,11 @@ then the birth, the home and what became of each:
 
 Two years joined are the birth and the year of death in the war; an entry says how only now and then (padel,
 ustreljen, pogrešan). One who lived says so by "živi", "sedaj", "po vojni", a rank in the JLA or a death after the war
-(survived); an entry with a birth and a home alone states no fate. The roster names fighters, and all go in but the 17
+(survived); an entry with a birth and a home alone states no fate. The roster names fighters, and all go in but the 15
 whom it calls deserters or traitors (the rule: no record): dezerter, izdajalec, raztrganec (the Gestapo's men in
-partisan clothes), one who deserted, one sent to Vienna who would not come back, Valenčak Ivan-Lord, who after his
-capture "izdajal", and Kožuh Stanko, "ustreljen v Šlandrovi brigadi 1944", shot by his own. Those of the roster known by
+partisan clothes), one who deserted, one sent to Vienna who would not come back. Two more stay by the user's word of
+2026-12-04, as Peternelj Jože did: Valenčak Ivan-Lord, who after his capture "izdajal" and was killed in a camp, and
+Kožuh Stanko, "ustreljen v Šlandrovi brigadi 1944", shot by his own with no reason given. Those of the roster known by
 a war name alone (»Bill«, Hari, Maro, Miha, Samo, Štefan, »Tarzan«, ...) have it as their name, as Šentjur's Krim.
 
 dLib's OCR of the roster is good but for the letters with a mark: the Serbian and Croatian surnames, which the book
@@ -50,7 +51,9 @@ LIST = 'Seznam borcev pohorskih enot od 5. aprila 1943 do 8. januarja 1944'
 # deserters and traitors (the start of their entry): no record
 LEFT_OUT = ('Asnik Venca', 'Bohak Alojz', 'Kokotovič Andrija', 'Koudela Kamil', 'Kranjc Ivan, Šentilj', 'Malec Jože',
             'Marovšek Adolf', 'Memišević Reša', 'Mithans Rajko', 'Nataša,', 'Prevolšek Norbert', 'Pupis Anica',
-            'Šiker Rudolf', 'Štifter Franc-Andrej', 'Vukovič Vinko', 'Valenčak Ivan-Lord', 'Kožuh Stanko')
+            'Šiker Rudolf', 'Štifter Franc-Andrej', 'Vukovič Vinko')
+# Valenčak Ivan-Lord ("prijet, izdajal, ubit v nacističnem koncentracijskem taborišču") and Kožuh Stanko ("ustreljen v
+# Šlandrovi brigadi 1944") stay: the user's decision of 2026-12-04, an exception to the rule (docs/claude/corrections.md)
 # homes the reading below can't take: a locative ("1914 v Hambornu"), "iz X" in the name, two cities where the second
 # is where he lived (Čepič, Danko), a nationality before the place (Hari, "Nemec, Wroclaw"; »Bill«, "Zagrebčan")
 HOME = {'Babšek Franc': 'Hamborn', 'Ertl Miloš': 'Ljubljana', 'Čepič Maks': 'Ljubljana', 'Danko Jože': 'Zagreb',
@@ -63,7 +66,8 @@ DIED_AT = {'Babšek Franc': 'Dachau', 'Miha': 'Luže, Peca', 'Jeza Janez': 'Pese
            'Vraber Franjo': 'Pesek', 'Horvat Ivan': 'Pohorje', 'Štrajher Milan': 'Pohorje'}
 # a year the reading below would take wrongly: Liplin, missing, "razglašen za mrtvega 1947"; Šel "še isto leto padel"
 DEATH_YEAR = {'Liplin Maks': '', 'Šel Đuro': '1943', 'Tarzan': ''}
-HOW = [(r'\bpadel\b', 'poginuo'), (r'\bustreljen\b', 'streljan'), (r'\bpogrešan\b', 'nestao'), (r'\bumrl\b', 'umro')]
+HOW = [(r'\bpadel\b', 'poginuo'), (r'\bustreljen\b', 'streljan'), (r'\bpogrešan\b', 'nestao'), (r'\bumrl\b', 'umro'),
+       (r'\bubit\b', 'ubijen')]
 MONTHS = {m: i for i, m in enumerate(('januarja', 'februarja', 'marca', 'aprila', 'maja', 'junija', 'julija',
                                       'avgusta', 'septembra', 'oktobra', 'novembra', 'decembra'), 1)}
 ALIVE = re.compile(r'\b(?:živi|sedaj|JLA|podpolkovnik)\b|[Pp]o vojni')
