@@ -12,7 +12,7 @@ sys.stdout.reconfigure(encoding='utf-8')
 ROOT = Path(sys.argv[1])
 KEEP_TEXT = {341834, 341835}                      # the page prints Čačak
 KEEP_FIELD = {'Boboljusci', 'Cačak', 'Cokrlije', 'Dedovača', 'Podobzir', 'Suica', 'Suljkovac', 'Zagrović', 'Savnik',
-              'Sekovići', 'Zivinice', 'Rudinci', 'Ridevštica', 'Sizje', 'Cačinci'}
+              'Sekovići', 'Zivinice', 'Rudinci', 'Ridevštica', 'Sizje', 'Cačinci', 'Masnica'}   # Mašnica: Radovan Zogović's village
 rows = [l.split('\t') for l in Path(sys.argv[2]).read_text(encoding='utf-8').splitlines() if l.strip()]
 C = json.loads((ROOT / 'corrections.json').read_text(encoding='utf-8'))
 byid = {c['id']: c for c in C}
