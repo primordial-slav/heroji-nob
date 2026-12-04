@@ -2080104,9 +2080104,9 @@
     "action": "edit",
     "soldier_id": "0021003496",
     "fields": {
-      "additional_info": "). rođen 1927. Bojin Dol. Vrnnje. zemljoradnik. U Brigadi od marta 1945. Mitraljeska četa 1. bataljona. Ranjen 5. maja 1945. kod Križa."
+      "additional_info": "rođen 1927. Bojin Dol. Vrnnje. zemljoradnik. U Brigadi od marta 1945. Mitraljeska četa 1. bataljona. Ranjen 5. maja 1945. kod Križa."
     },
-    "reason": "OCR error in the entry: \"Krpža\"/\"Krnža\" for Križa, where the brigade fought on 5-7 May 1945 (88 of its entries say \"kod Križa\"); \"Brigadp\", \"Mggtraljeska\" for Brigadi, Mitraljeska (checked on the page; the retyped books print some of these slips themselves). Sweep 2026-12-04"
+    "reason": "OCR error in the entry: \"Krpža\"/\"Krnža\" for Križa, where the brigade fought on 5-7 May 1945 (88 of its entries say \"kod Križa\"); a stray \").\" opening the text, \"Brigadp\", \"Mggtraljeska\" for Brigadi, Mitraljeska (checked on the page; the retyped books print some of these slips themselves). Sweep 2026-12-04"
   },
   {
     "id": 319651,
@@ -2090778,5 +2090778,14 @@
       "additional_info": "Sijerina, Medveđa. U Brigadi od decembra 1943. desetar u 3. četi 2. bataljona. Na Kopaoniku jula 1944. ranjen."
     },
     "reason": "OCR error in the entry: \"Bršadi\" Brigadi (the 4. srpska's scan reads li, il or i as š, i or n as gg, i as p or n; scripts/fix_4_srpska_text.py, 2026-12-04)"
+  },
+  {
+    "id": 320824,
+    "action": "edit",
+    "soldier_id": "0057003943",
+    "fields": {
+      "last_name": "Šehić"
+    },
+    "reason": "OCR error in the surname: \"Šeiić\" for Šehić (the retyped page prints ШЕИИИ, its ИИ the book's ИЋ and the middle И a broken Х; the user's reading, 2026-12-04)"
   }
 ]
