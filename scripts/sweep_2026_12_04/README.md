@@ -34,7 +34,8 @@ takes the project root and writes nothing without `--write`.
    order below, after any chain that takes correction ids, with `scripts/safe_write.write_text`.
 8. **Ids**: 05's block below 322000 filled on 2026-12-04; the writers' `--hi` takes 340001-344999 (322001 on belongs to 03
    and 08, a worktree reached 334076). Check every worktree's highest id before taking a new block.
-9. **After the batch:** `apply_corrections.py --apply --brigade <the units touched>` under the watchdog (:3000
+9. **A village needs its place.** A census village with the caron is evidence only where it lies in the općina or region the entry names after it (or the old srez that held it); the form without one may be a real village the census misses (Radosin in Babušnica is not Svilajnac's Radošin, Maglenca in the 3. makedonska is not Maglenča near Bjelovar, Brezice by Doboj is not Brežice). The Cyrillic books' text layers are OCR too (they read ж ш ђ as з с ћ), so a page set in Cyrillic proves nothing by itself. Batch A missed this; `cyrillic_revert.py` and `geo_revert.py` undid 68 of its edits (343995-344063).
+10. **After the batch:** `apply_corrections.py --apply --brigade <the units touched>` under the watchdog (:3000
    stopped), then `quality/sanity_release.py HEAD` before the lead gets the hash.
 
 ## The methods, in the order they ran
@@ -57,6 +58,7 @@ takes the project root and writes nothing without `--write`.
 | One letter off a common word | A lowercase word ≤ 5 times on the site, one edit (a letter changed, dropped or added) from exactly one word printed 1,500+ times (pogiuo, zemljoradnmik, bolnnci, oktoba) | `common_scan.py`, `common_write.py` | 342994-343392 |
 | One letter off a common place | A capitalized word ≤ 5 times, one edit from exactly one word printed 400+ times, and no census place, no GeoNames name in any case, no case ending of the common word (Vlasotipce, Sremska Mitrovipa, Smederevska Palaika, Ćentralnoj, Mosoirskog) | `cap_scan.py`, `cap_write.py` | 343393-343994 |
 | The Zidanškova's Ž section | 03's note: the book's Ž names after Zupanič Alojz, every Ž dropped by the text layer; the alphabetical order is the evidence | `zidanskova_z.py` | 321822-321841 |
+| The census village where the entry says | 00's check: each caron edit's census općina against the place the entry names after the word; back to the scan's form where the village lies elsewhere and no source decides | `cyrillic_revert.py`, `geo_revert.py` | 343995-344063 |
 
 ## Running it again
 
