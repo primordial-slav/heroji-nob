@@ -1,9 +1,10 @@
-"""Batch A's lost-caron edits on Cyrillic pages (the lead's check of 2026-12-04): text transliterated from Cyrillic cannot
-lose a caron (ч ћ ш ж ђ come through as č ć š ž đ), so the form without one is what the book prints. The entry text goes
-back to it, except where the page prints the caron (Čačak, 0126). The birthplace or place of death keeps the caron where
-the 1964 census's village of that name lies in the općina or region the entry names, or is a town; elsewhere it goes back
-too (Radosin is a village of Babušnica, the census's Radošin is in Svilajnac; Maglenca is Macedonian, Maglenča near
-Bjelovar). Each revert replaces the word in the latest text, so batch B's edits of the same records stay.
+"""Batch A's lost-caron edits on pages set in Cyrillic (the lead's check of 2026-12-04). Those pages' text layers are OCR
+of Cyrillic scans and misread ж ш ђ as з с ћ too ("КАРАНОВИН", "роћен", 4-krajiska.pdf p. 39), so a form without a caron
+proves nothing there by itself. Batch A stays, text and field, where the 1964 census's village of that name lies in the
+općina or region the entry names, or is a town (KEEP_FIELD). Where the form without a caron is a real place where the
+entry says, both go back: Radosin is a village of Babušnica (Lužnica), the census's Radošin is in Svilajnac; Maglenca is
+Macedonian, Maglenča near Bjelovar. Each revert replaces the word in the latest text, so batch B's edits of the same
+records stay. (First written 2026-12-04 as an undo of every text edit, a4eb5a46; narrowed the same evening.)
 python cyrillic_revert.py <root> <the lead's tsv> [--write]"""
 import json, sys, re, glob, subprocess, collections, difflib
 from pathlib import Path
@@ -43,7 +44,7 @@ for cid, sid, where, change, verdict in rows:
     for k, after in c['fields'].items():
         if k == 'additional_info' and cid in KEEP_TEXT:
             continue
-        if k != 'additional_info' and old_w in KEEP_FIELD:
+        if old_w in KEEP_FIELD:                    # batch A was right, text and field (the OCR misreads ж ш ђ too)
             continue
         before = value(sid, k, cid)
         latest = value(sid, k, 10 ** 9)
