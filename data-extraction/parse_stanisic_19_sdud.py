@@ -23,8 +23,9 @@ the index and the captions are typed here from the page images (fetched 2026-12-
 images/stanisic/`), in Latin as printed; a blotted typewriter "o" that reads as "e" at a word's end (Marke, Vlade,
 Đure) is the "o" the captions print (Marko, Vlado, Đuro). The book prints "Komozec" throughout (the village
 "Komozeci"); the name is Komazec, kept in `also`. Birthplaces only where a questionnaire's answer or a biography's
-first sentence reads clearly in the scan's text (BORN_IN, 23 people); the rest of the questionnaires are left to the
-reader (each entry links the index page). Street addresses (1982) are left out.
+first sentence reads clearly, in the scan's text or the page images (BORN_IN, 82 people); the questionnaires whose
+faint typed answers the 1-bit scan erased are left to the reader (each entry links the index page). Street addresses
+(1982) are left out.
 
 An entry's text is its group's heading as printed (no colon after it, so that scripts/unit_named.py reads the unit:
 the 19. divizija, 79, for the brigades' men, whose brigades are not on the site but the 6. dalmatinska, which the
@@ -174,7 +175,7 @@ ROWS = '''
 99|Maksimović||Miloša|Momir|
 100|Crnogorac||Miloša|Jovo|
 101|Aćimović||Aćima|Anđa|
-102|Kopačević|Marinković||Đuka|
+102|Marinković|Kopačević||Đuka|
 103|Gnječ||Mije|Mate|
 104|Oruč||Dmitra|Rade|
 105|Bokun||Ilije|Luka|
@@ -267,9 +268,18 @@ CAPTIONS = {
     68: ('19.XII.1921', '25.II.1942', 'borac pri štabu 19. SDUD'),
     69: ('10.VIII.1915', '15.X.1942', 'borac u bol. 19. divizije'),
 }
-# birthplaces read in the scan's text: a questionnaire's answer ("19.III.1922, Vodice, Hrvatska"; its scan page) or a
-# biography's first sentence ("Rođen sam u selu Muškovci od Luke i majke Đurđije"), the person known by the father,
-# the mother or the birth date the caption gives
+# birthplaces: a questionnaire's answer ("19.III.1922, Vodice, Hrvatska"; its scan page) or a biography's first
+# sentence ("Rođen sam u selu Muškovci od Luke i majke Đurđije"), the person known by the name in the questionnaire's
+# first field (surname, the father in the genitive, the given name), the father, the mother or the caption's birth
+# date; the 2. dalmatinska's forms (97-120) carry the index number by hand. The first 23 were read in the scan's text,
+# the rest from the page images (2026-12-04): the 1-bit scan lost most strokes of the faint typed answers, so a place
+# goes in only where the village reads whole (Bilišani, as the forms write it, is Bilišane; "u Ceranjama" Ceranje;
+# "Ićevo- Rupe" Rupe; "Selo Hrgar kod Bihaća" Hrgar, Bihać); two struck through by the form's ruling, Ergić's (109)
+# "Gaćeleze" and Bogovac's (115) "Laktac", are so printed in their records of the 2. dalmatinska (0007001541,
+# 0007000553). Left empty where the village doesn't read: 5, 10, 11, 29, 47 ("?aučić, Knin"), 50, 53-55, 58 ("Velik?
+# Glav?, Šibenik"), 60, 64, 68, 75, 76, 80, and those with no questionnaire found. The questionnaire of 48, whom the index prints "Banić (Jandrije) Janko", poginuo 1944, names
+# "Banić (Jandrije) Marko", with the data given by "brat Banić Janko"; the entry stays as printed, the brothers' Brgud
+# holds either way. Vlajić Dušan's (110) names his father Đuro, the index Dušan.
 BORN_IN = {
     1: ('Mokro Polje, Knin', 31), 3: ('Vrsi, Zadar', 39), 7: ('Plavno, Knin', 53), 12: ('Plavno, Knin', 71),
     15: ('Zaton, Šibenik', 81), 18: ('Vrlika, Sinj', 92), 20: ('Muškovci, Obrovac', 97),
@@ -278,6 +288,27 @@ BORN_IN = {
     31: ('Bilišane, Obrovac', 153), 34: ('Muškovci, Obrovac', 163), 35: ('Karin, Obrovac', 169),
     38: ('Plavno, Knin', 179), 46: ('Brgud, Benkovac', 205), 52: ('Parčić', 225), 62: ('Miočić', 265),
     65: ('Primošten, Šibenik', 275), 67: ('New York, SAD', 283), 94: ('Bitelić, Sinj', 356),
+    # from the page images
+    2: ('Raštević, Benkovac', 35), 6: ('Gornji Zemunik, Zadar', 47), 8: ('Kistanje, Knin', 55),
+    9: ('Raslina, Šibenik', 59), 13: ('Ervenik, Knin', 73), 14: ('Plavno, Knin', 77),
+    17: ('Bilišane, Obrovac', 89), 19: ('Bilišane, Obrovac', 93), 26: ('Kruševo, Obrovac', 135),
+    28: ('Žegar, Obrovac', 143), 30: ('Bilišane, Obrovac', 149), 33: ('Žegar, Obrovac', 157),
+    36: ('Karin, Obrovac', 171), 37: ('Karin, Obrovac', 175), 40: ('Žegar, Obrovac', 185),
+    41: ('Muškovci, Obrovac', 189), 42: ('Muškovci, Obrovac', 193), 43: ('Muškovci, Obrovac', 195),
+    44: ('Muškovci, Obrovac', 199), 45: ('Muškovci, Obrovac', 203), 48: ('Brgud, Benkovac', 213),
+    49: ('Dubravica, Šibenik', 215), 56: ('Preko, Zadar', 239), 57: ('Plavno, Knin', 243),
+    59: ('Ceranje, Benkovac', 253), 61: ('Ervenik, Knin', 259), 63: ('Dobropoljci, Benkovac', 267),
+    70: ('Bilišane, Obrovac', 293), 72: ('Bilišane, Obrovac', 299), 73: ('Muškovci, Obrovac', 301),
+    74: ('Muškovci, Obrovac', 305), 77: ('Bilišane, Obrovac', 315), 78: ('Žegar, Obrovac', 317),
+    82: ('Žegar, Obrovac', 327), 84: ('Muškovci, Obrovac', 331), 86: ('Žegar, Obrovac', 335),
+    87: ('Muškovci, Obrovac', 337), 88: ('Muškovci, Obrovac', 339), 89: ('Muškovci, Obrovac', 341),
+    90: ('Žegar, Obrovac', 343), 91: ('Muškovci, Obrovac', 345), 93: ('Bitelić, Sinj', 353),
+    97: ('Bitelić, Sinj', 368), 98: ('Plavno, Knin', 370), 99: ('Biskupija, Knin', 372),
+    100: ('Polača, Knin', 374), 101: ('Glavina, Imotski', 376), 103: ('Pasičina, Ploče', 380),
+    105: ('Koljane, Sinj', 384), 107: ('Raslina, Šibenik', 388), 108: ('Koljane, Sinj', 390),
+    109: ('Gaćelezi, Šibenik', 392), 110: ('Hrgar, Bihać', 394), 114: ('Koljane, Sinj', 402),
+    115: ('Laktac, Sinj', 404), 116: ('Rupe, Šibenik', 406),
+    117: ('Bitelić, Sinj', 408), 118: ('Plavno, Knin', 410), 119: ('Nebriževac, Imotski', 412),
 }
 ROMAN = {'I': 1, 'II': 2, 'III': 3, 'IV': 4, 'V': 5, 'VI': 6, 'VII': 7, 'VIII': 8, 'IX': 9, 'X': 10, 'XI': 11,
          'XII': 12}
