@@ -25,7 +25,7 @@ Ranked within each country by the usable lists found that the site doesn't have 
 
 | # | Library | Owner | Access | Text | WWII holdings | New usable lists |
 |---|---|---|---|---|---|---|
-| SI-1 | [dLib.si](https://www.dlib.si) | NUK (Narodna in univerzitetna knjižnica), Ljubljana | open, no account | PDF + OCR text for most items | hundreds of NOB books, local zborniki and periodicals; part of the Knjižnica NOV in POS series since 2024 | 4 found (Pohorje 1943, Šentjur, Škofja Loka, Gabrovica), more likely |
+| SI-1 | [dLib.si](https://www.dlib.si) | NUK (Narodna in univerzitetna knjižnica), Ljubljana | open, no account | PDF + OCR text for most items | hundreds of NOB books, local zborniki and periodicals; part of the Knjižnica NOV in POS series since 2024 | 4 found and parsed 2026-12-04 (Pohorje 1943, Šentjur, Škofja Loka, Gabrovica: 9189-9192), more likely |
 | SI-2 | [SIstory.si](https://www.sistory.si) | INZ (Inštitut za novejšo zgodovino) | open in an ordinary browser (Brave); a Cloudflare loop in the app's pane | PDF | 27 NOB books: 6 volumes of the Knjižnica NOV in POS (the same as dLib's, plus Zidanškova), the rest general histories; the INZ war-dead database | none new (1 small lead: Šmartno ob Paki's memorials) |
 | SI-3 | [partizanstvo.si](https://partizanstvo.si) | volunteers (CTK) | open, JSON API | inscriptions as text | 10,650 memorials | names on memorials: `OTHER_SOURCES_CATALOG.md` §2 |
 | SI-4 | [Kamra.si](https://www.kamra.si) | Slovene public libraries | open | web pages | local heritage pages | none (2 exhibitions) |
@@ -60,10 +60,10 @@ Ranked within each country by the usable lists found that the site doesn't have 
 
 | Book | Author / editor, year, place | List | Size | Record |
 |---|---|---|---|---|
-| ✚ *Šentjur skozi borbo v svobodo* | ed. Marjan Žagar, 1956, Šentjur (from the Osrednja knjižnica Celje) | "Za svobodo so dali svoja življenja": the fallen of the Šentjur area, numbered, with birth date and place, occupation, and where and in which unit each fell | 84 pp.; ~129 entries, nearly all partisans ("padel" 66×, "partizan" 88×), some civilians | [DOC-DGPTPYGN](https://www.dlib.si/details/URN:NBN:SI:DOC-DGPTPYGN) |
-| ✚ Franc Vidmar, "Nosilci »Partizanskega znaka 1941« v škofjeloški občini" | *Loški razgledi* 21, 1974, Škofja Loka | the living Spomenica 1941 holders born in or living in the municipality: a short biography each (birth date and village, when and where they joined: Cankarjev bataljon, Loška četa…, wartime duties) | ~20 people; text 19 kB | [DOC-KUBC4DEE](https://www.dlib.si/details/URN:NBN:SI:DOC-KUBC4DEE) |
-| ✚ *Ko so v Gabrovici zorele češnje* | 2023 | "Seznam žrtev iz Gabrovice" (p. 108), with "Padli borci in aktivisti v NOB" | 122 pp.; a short list | [DOC-SFFO3BY5](https://www.dlib.si/details/URN:NBN:SI:DOC-SFFO3BY5) |
-| Mirko Fajdiga, *Pohorski partizani 1943* | Knjižnica NOV in POS 29/1, Obzorja / Partizanska knjiga 1985 | "Seznam borcev pohorskih enot od 5. aprila 1943 do 8. januarja 1944" (book p. 442), survivors included | 499 pp.; 336 names | [DOC-PP6NT9BC](https://www.dlib.si/details/URN:NBN:SI:DOC-PP6NT9BC); in `OTHER_SOURCES_CATALOG.md` §2, not on the site |
+| ✚ *Šentjur skozi borbo v svobodo* | ed. Marjan Žagar, 1956, Šentjur (from the Osrednja knjižnica Celje) | "Za svobodo so dali svoja življenja": the fallen of the Šentjur area, numbered, with birth date and place, occupation, and where and in which unit each fell | 84 pp.; ~129 entries, nearly all partisans ("padel" 66×, "partizan" 88×), some civilians | [DOC-DGPTPYGN](https://www.dlib.si/details/URN:NBN:SI:DOC-DGPTPYGN); parsed 2026-12-04: 9189 |
+| ✚ Franc Vidmar, "Nosilci »Partizanskega znaka 1941« v škofjeloški občini" | *Loški razgledi* 21, 1974, Škofja Loka | the living Spomenica 1941 holders born in or living in the municipality: a short biography each (birth date and village, when and where they joined: Cankarjev bataljon, Loška četa…, wartime duties) | ~20 people; text 19 kB | [DOC-KUBC4DEE](https://www.dlib.si/details/URN:NBN:SI:DOC-KUBC4DEE); parsed 2026-12-04: 9190 |
+| ✚ *Ko so v Gabrovici zorele češnje* | 2023 | "Seznam žrtev iz Gabrovice" (p. 108), with "Padli borci in aktivisti v NOB" | 122 pp.; a short list | [DOC-SFFO3BY5](https://www.dlib.si/details/URN:NBN:SI:DOC-SFFO3BY5); parsed 2026-12-04: 9191 |
+| Mirko Fajdiga, *Pohorski partizani 1943* | Knjižnica NOV in POS 29/1, Obzorja / Partizanska knjiga 1985 | "Seznam borcev pohorskih enot od 5. aprila 1943 do 8. januarja 1944" (book p. 442), survivors included | 499 pp.; 336 names | [DOC-PP6NT9BC](https://www.dlib.si/details/URN:NBN:SI:DOC-PP6NT9BC); parsed 2026-12-04: 9192 |
 | *Zbornik žrtev 2. svetovne vojne v občini Kamnik* | ed. Milan Šuštar, Občina Kamnik, 2nd ed. 2004 | every victim by parish and village, both sides; fighters marked | 174 pp.; "partizan" 921× | [DOC-QOV8O1ZW](https://www.dlib.si/details/URN:NBN:SI:DOC-QOV8O1ZW); in `OTHER_SOURCES_CATALOG.md` §2 |
 | Tone Teropšič, *Kozjanski odred II* | 1993 | "Seznam borcev in bork" | 3,495 people | [DOC-0SQ5PCQ4](https://www.dlib.si/details/URN:NBN:SI:DOC-0SQ5PCQ4); already unit 164 |
 | Mirko Fajdiga, *Bračičeva brigada* | 1994, two volumes | the fallen and the survivors | 2,223 | [DOC-HHBEM106](https://www.dlib.si/details/URN:NBN:SI:DOC-HHBEM106); already on the site |
@@ -95,7 +95,7 @@ survivors for units the site doesn't have.
   Brave, through the Claude extension, one page at a time.
 - **Holdings:** the site does **not** have the whole Knjižnica NOV in POS series, as earlier notes supposed. Its books
   with the keyword "NOB" are 27; the series' volumes among them are six, all PDFs under CC BY-NC-ND 4.0:
-  - Fajdiga, *Pohorski partizani 1943* (29/1, Obzorja 1985): also on dLib, not on the site (§1 above).
+  - Fajdiga, *Pohorski partizani 1943* (29/1, Obzorja 1985): also on dLib, parsed from there (9192; §1 above).
   - Teropšič, *Kozjanski odred* I and II (29/3, Obzorja 1993; publications 26855, 26856): unit 164.
   - Fajdiga, *Bračičeva brigada* 2/1 and 2/2 (17/2, Obzorja 1994; publications 34872,
     [34873](https://www.sistory.si/publication/34873)): on the site.
@@ -126,8 +126,9 @@ probed again. Kamra.si (the public libraries' local heritage portal) gave two ex
 Not a new library, but still the largest Croatian list known online: *Borci 19. severnodalmatinske udarne divizije i
 učesnici NOR-a sa područja SO Obrovac nastanjeni u Stanišiću* (1982, 447 scan pages, document 433a0cb0…/00009191).
 **Read 2026-12-04** (the user was signed in; one request every 2.5 s, no errors): the whole OCR is in
-`E:\Projects\poreklo-crawl\text\00009191-stanisic-19-sdud.json`, its page index in that folder's README. Handed to 03
-to parse.
+`E:\Projects\poreklo-crawl\text\00009191-stanisic-19-sdud.json`, its page index in that folder's README. Parsed by
+03 the same day: 9188, `data-extraction/parse_stanisic_19_sdud.py` ("The Stanišić book" in
+docs/claude/books-across-units.md).
 
 The veterans' association of Stanišić (a Bačka village settled from the Obrovac area after the war) made it in
 1982–1984 for its 19. divizija section. About 132 people, each with a numbered SUBNOR questionnaire and most with a
@@ -300,10 +301,11 @@ tried there.
    units or a roster of the Pohorje units, which the site lacks); *Šentjur skozi borbo v svobodo* (~129 fallen with
    exact birth dates and the unit each fell in: references for the census's 9020 entries); Vidmar's Škofja Loka
    Spomenica 1941 holders (~20, with their first units, many of them in the Škofjeloški odred) and its 1975 sequel.
-   Open, with a text layer, no sign-in: the cheapest next step. Approved by the user 2026-12-04 and handed to 03.
+   Open, with a text layer, no sign-in: the cheapest next step. Approved by the user 2026-12-04 and parsed by 03 the
+   same day with Gabrovica (9189-9192; "The dLib books" in docs/claude/books-across-units.md).
 2. **Poreklo's Obrovac/Stanišić book (board 64):** the only large Croatian list found online, ~132 survivors (the 19.
-   divizija's brigades, the 2. dalmatinska, Spomenica 1941 holders, women). Read whole 2026-12-04 and handed to 03 to
-   parse (§2, HR-1).
+   divizija's brigades, the 2. dalmatinska, Spomenica 1941 holders, women). Read whole 2026-12-04 and parsed by 03 the
+   same day (9188; §2, HR-1).
 3. **Macedonia, in print:** NUB Skopje's paid copies (board 63) and the Gostivar scan the user knows of. Nothing
    Macedonian is online beyond the census and Trajkovski. HathiTrust's search inside the Skopje 1969 book (§5) can find
    the list's pages first, so the letter asks for exactly those. The user approved asking NUB for a price on
