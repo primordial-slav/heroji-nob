@@ -6681,7 +6681,7 @@
     "first_name": "Vaso",
     "fathers_name": "Savo",
     "full_name": "Drobnjak Save Vaso",
-    "additional_info": "komandir cete, rođen 1913, Gornja Mlinoga, Petrinja, žandar, Srbin, u NOB od 1941, član KPJ, poginuo na Sutjesci, kod Tjentišta, 10. juna 1943. godine.",
+    "additional_info": "komandir čete, rođen 1913, Gornja Mlinoga, Petrinja, žandar, Srbin, u NOB od 1941, član KPJ, poginuo na Sutjesci, kod Tjentišta, 10. juna 1943. godine.",
     "birth_year": "1913",
     "pdf_page": 11,
     "pdf_y": 69.3,
@@ -6690,13 +6690,14 @@
     "pdf_file": "borci-sutjeske-7-banijska.pdf",
     "soldier_id": "0044000199",
     "pdf_x_end": 388.0,
+    "party": "KPJ",
     "birth_place": "Gornja Mlinoga, Petrinja",
     "ethnicity": "Srbin",
     "occupation": "žandar",
     "death_type": "poginuo",
     "death_date": "10.06.1943",
     "death_place": "Sutjeska, Tjentište",
-    "party": "KPJ"
+    "rank": "komandir čete"
   },
   {
     "last_name": "Dukić",
@@ -11050,7 +11051,7 @@
     "first_name": "Stjepan",
     "fathers_name": "Josip",
     "full_name": "Klasnić Josipa Stjepan",
-    "additional_info": "kurir 3. čete 3. bataljona, rođen 1932, Zabno, Sisak, đak, Hrvat, u NOB od juna 1942, član SKOJ-a od 1943. godine.",
+    "additional_info": "kurir 3. čete 3. bataljona, rođen 1932, Žabno, Sisak, đak, Hrvat, u NOB od juna 1942, član SKOJ-a od 1943. godine.",
     "birth_year": "1932",
     "pdf_page": 17,
     "pdf_y": 464.9,
@@ -11059,12 +11060,12 @@
     "pdf_file": "borci-sutjeske-7-banijska.pdf",
     "soldier_id": "0044000337",
     "pdf_x_end": 396.3,
-    "birth_place": "Zabno, Sisak",
+    "birth_place": "Žabno, Sisak",
+    "party": "SKOJ 1943",
     "ethnicity": "Hrvat",
     "occupation": "đak",
     "rank": "kurir",
-    "unit_detail": "3. četa, 3. bataljon",
-    "party": "SKOJ 1943"
+    "unit_detail": "3. četa, 3. bataljon"
   },
   {
     "last_name": "Klašnja",
@@ -16320,7 +16321,7 @@
     "first_name": "Stevo",
     "fathers_name": "Pane",
     "full_name": "Milković Pane Stevo",
-    "additional_info": "borac 2. bataljona, rođen 1905, Sakanlije, Dvor, zemljoradnik, Srbin, u NOB od 1942, poginuo 1943. u bici na Sutjesci.",
+    "additional_info": "borac 2. bataljona, rođen 1905, Šakanlije, Dvor, zemljoradnik, Srbin, u NOB od 1942, poginuo 1943. u bici na Sutjesci.",
     "birth_year": "1905",
     "pdf_page": 25,
     "pdf_y": 255.0,
@@ -16329,13 +16330,7 @@
     "pdf_file": "borci-sutjeske-7-banijska.pdf",
     "soldier_id": "0044000498",
     "pdf_x_end": 205.5,
-    "birth_place": "Sakanlije, Dvor",
-    "ethnicity": "Srbin",
-    "occupation": "zemljoradnik",
-    "death_type": "poginuo",
-    "death_date": "1943",
-    "rank": "borac",
-    "unit_detail": "2. bataljon",
+    "birth_place": "Šakanlije, Dvor",
     "other_sources": [
       {
         "soldier_id": "0044010627",
@@ -16357,7 +16352,13 @@
         "ref_book": "zrtve-rata-1964-hrv"
       }
     ],
-    "death_place": "Sutjeska"
+    "ethnicity": "Srbin",
+    "occupation": "zemljoradnik",
+    "death_type": "poginuo",
+    "death_date": "1943",
+    "death_place": "Sutjeska",
+    "rank": "borac",
+    "unit_detail": "2. bataljon"
   },
   {
     "last_name": "Milojević",
@@ -26360,7 +26361,7 @@
     "first_name": "Milka",
     "fathers_name": "Stojan",
     "full_name": "Zavac Stojana Milka",
-    "additional_info": "borac, rođena 1910, Sibine, Glina, domaćica, Srpkinja, u NOB od januara 1943, poginula na Sutjesci juna 1943. godine.",
+    "additional_info": "borac, rođena 1910, Šibine, Glina, domaćica, Srpkinja, u NOB od januara 1943, poginula na Sutjesci juna 1943. godine.",
     "birth_year": "1910",
     "pdf_page": 16,
     "pdf_y": 359.3,
@@ -26369,7 +26370,7 @@
     "pdf_file": "borci-sutjeske-7-banijska.pdf",
     "soldier_id": "0044000786",
     "pdf_x_end": 168.8,
-    "birth_place": "Sibine, Glina",
+    "birth_place": "Šibine, Glina",
     "ethnicity": "Srpkinja",
     "occupation": "domaćica",
     "death_type": "poginuo",
@@ -28157,7 +28158,7 @@
     "first_name": "Marija",
     "fathers_name": "Jovan",
     "full_name": "Đaković-Ranisavuević Jovana Marija",
-    "additional_info": "borac 3. čete 1. bataljona, rođena 1918, Drenovac, Glina, domacica, Jugoslovenka, u NOB od 1942, član KPJ od 1942. godine.",
+    "additional_info": "borac 3. čete 1. bataljona, rođena 1918, Drenovac, Glina, domaćica, Jugoslovenka, u NOB od 1942, član KPJ od 1942. godine.",
     "birth_year": "1918",
     "pdf_page": 11,
     "pdf_y": 547.6,
@@ -28166,11 +28167,11 @@
     "pdf_file": "borci-sutjeske-7-banijska.pdf",
     "soldier_id": "0044000841",
     "pdf_x_end": 387.7,
+    "party": "KPJ 1942",
     "birth_place": "Drenovac, Glina",
-    "rank": "borac",
-    "unit_detail": "3. četa, 1. bataljon",
     "occupation": "domaćica",
-    "party": "KPJ 1942"
+    "rank": "borac",
+    "unit_detail": "3. četa, 1. bataljon"
   },
   {
     "last_name": "Šakić",
@@ -33282,7 +33283,7 @@
       {
         "soldier_id": "0045000157",
         "name": "Dunavić Mihajla Mirko",
-        "additional_info": "borac 2. bataljona, rođen 1910, Sakanlije, Dvor, zemljoradnik, Srbin, u NOB od januara 1943, poginuo u selu Kosna, kod Dvora, decembra 1943. godine.",
+        "additional_info": "borac 2. bataljona, rođen 1910, Šakanlije, Dvor, zemljoradnik, Srbin, u NOB od januara 1943, poginuo u selu Kosna, kod Dvora, decembra 1943. godine.",
         "pdf_file": "borci-sutjeske-8-banijska.pdf",
         "pdf_page": 10,
         "pdf_x": 185.1,
@@ -43628,7 +43629,7 @@
       {
         "soldier_id": "0047010360",
         "name": "Radošević Adama Dušan",
-        "additional_info": "borac, rođen 1913. godine. Sakanlije, Dvor na Uni, zemljoradnik, Srbin, u NOVJ od 1942. godine, poginuo u bici za ranjenike na Neretvi kod Prozora marta 1943. godine.",
+        "additional_info": "borac, rođen 1913. godine. Šakanlije, Dvor na Uni, zemljoradnik, Srbin, u NOVJ od 1942. godine, poginuo u bici za ranjenike na Neretvi kod Prozora marta 1943. godine.",
         "source_url": "https://biblioteka.poreklo.rs/ResCarta/jsp/RcWebImageViewer.jsp?doc_id=b6ed63f4-83a8-458b-80d7-1d3dff4a056f/00000001/00000001/00003006&pg_seq=244",
         "source_page": 232,
         "rank": "borac",
