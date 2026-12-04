@@ -3197,6 +3197,15 @@ export const sources: PdfSource[] = [
     description: 'Pali borci NOR-a iz sela Prijevor (str. 397–403): trinaest fotografija, uz svaku ime, ime oca i godine rođenja i pogibije. Žrtve fašističkog terora i poginuli 1991–1995. iz iste knjige nisu uneti. Knjiga nije vezana za jednu jedinicu. Gde je sigurno da je reč o borcu koji je već na sajtu, ono što knjiga piše o njemu dodali smo njegovom zapisu. Ostali su među Borcima drugih jedinica.'
   },
   {
+    id: 'stanisic-19-sdud',
+    title: 'Borci 19. severnodalmatinske udarne divizije i učesnici NOR-a sa područja SO Obrovac nastanjeni u Stanišiću',
+    author: 'Sekcija 19. divizije Udruženja boraca NOR-a Stanišić',
+    pdfPath: 'poreklo:stanisic-19-sdud',
+    thumbnail: '/images/pdf-thumbs/stanisic-19-sdud.jpg',
+    brigadeName: '',
+    description: 'Upitnici i kratke biografije 132 borca i učesnika NOB-a iz Bukovice i Sinjske krajine naseljenih u Stanišiću, iz 1982: borci 5, 6, 7. i 14. brigade i prištapskih jedinica 19. divizije, borci 2. dalmatinske proleterske brigade, nosioci Spomenice 1941, učesnici NOB-a u pozadini i komandama mesta i žene Sinjske krajine. Iz sadržaja smo uneli ime, ime oca i jedinicu, a za borce divizije sa spomen-ploče i datum rođenja, dan stupanja u NOR i dužnost. Knjiga nije vezana za jednu jedinicu. Gde je sigurno da je reč o borcu koji je već na sajtu, ono što knjiga piše o njemu dodali smo njegovom zapisu. Ostali su među Borcima drugih jedinica.'
+  },
+  {
     id: 'uzicka-gimnazija',
     title: 'Užička gimnazija 1839–1989',
     author: 'Stevan Ignjić, Milutin Pašić, Vojislav Lazović, Dragutin Korać',

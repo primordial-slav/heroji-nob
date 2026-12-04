@@ -126,8 +126,9 @@ probed again. Kamra.si (the public libraries' local heritage portal) gave two ex
 Not a new library, but still the largest Croatian list known online: *Borci 19. severnodalmatinske udarne divizije i
 učesnici NOR-a sa područja SO Obrovac nastanjeni u Stanišiću* (1982, 447 scan pages, document 433a0cb0…/00009191).
 **Read 2026-12-04** (the user was signed in; one request every 2.5 s, no errors): the whole OCR is in
-`E:\Projects\poreklo-crawl\text\00009191-stanisic-19-sdud.json`, its page index in that folder's README. Handed to 03
-to parse.
+`E:\Projects\poreklo-crawl\text\00009191-stanisic-19-sdud.json`, its page index in that folder's README. Parsed by
+03 the same day: 9188, `data-extraction/parse_stanisic_19_sdud.py` ("The Stanišić book" in
+docs/claude/books-across-units.md).
 
 The veterans' association of Stanišić (a Bačka village settled from the Obrovac area after the war) made it in
 1982–1984 for its 19. divizija section. About 132 people, each with a numbered SUBNOR questionnaire and most with a
@@ -302,8 +303,8 @@ tried there.
    Spomenica 1941 holders (~20, with their first units, many of them in the Škofjeloški odred) and its 1975 sequel.
    Open, with a text layer, no sign-in: the cheapest next step. Approved by the user 2026-12-04 and handed to 03.
 2. **Poreklo's Obrovac/Stanišić book (board 64):** the only large Croatian list found online, ~132 survivors (the 19.
-   divizija's brigades, the 2. dalmatinska, Spomenica 1941 holders, women). Read whole 2026-12-04 and handed to 03 to
-   parse (§2, HR-1).
+   divizija's brigades, the 2. dalmatinska, Spomenica 1941 holders, women). Read whole 2026-12-04 and parsed by 03 the
+   same day (9188; §2, HR-1).
 3. **Macedonia, in print:** NUB Skopje's paid copies (board 63) and the Gostivar scan the user knows of. Nothing
    Macedonian is online beyond the census and Trajkovski. HathiTrust's search inside the Skopje 1969 book (§5) can find
    the list's pages first, so the letter asks for exactly those. The user approved asking NUB for a price on

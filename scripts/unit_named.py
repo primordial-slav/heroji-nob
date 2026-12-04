@@ -59,8 +59,11 @@ KNOJ_TEXT = re.compile(r'KNOJ|[Nn]arodne odbrane|\bbrigad\w*\s+NO\b')
 
 
 def fold(t: str) -> str:
-    return ''.join(c for c in unicodedata.normalize('NFD', (t or '').lower())
-                   if not unicodedata.combining(c)).replace('đ', 'd')
+    s = ''.join(c for c in unicodedata.normalize('NFD', (t or '').lower())
+                if not unicodedata.combining(c)).replace('đ', 'd')
+    # the 19. division's other spellings ("19. Severodalmatinske udarne divizije" in the Stanišić book, 9188;
+    # "Sjevernodalmatinske"): the table has "Severnodalmatinska" only (2026-12-04)
+    return re.sub(r'\b(?:sjeverno|severo)(?=dalmatinsk)', 'severno', s)
 
 
 ORD = [('dvadeset', 20), ('trideset', 30), ('cetrdeset', 40), ('pedeset', 50), ('jedanaest', 11), ('dvanaest', 12),
