@@ -38,7 +38,8 @@ Ranked within each country by the usable lists found that the site doesn't have 
 | BA-3 | [spomenicinob.info](https://spomenicinob.info) | private | open | web tables | monuments by municipality | none (no names) |
 | MK-1 | archive.org, the Trajkovski uploads | Internet Archive | open | PDF + OCR text | 127 items | none beyond board 73's book |
 | MK-2 | [marxists.org, Macedonian NOB](https://www.marxists.org/makedonski/istorija/makedonija/nob/index.htm) | marxists.org | open | HTML | INI source volumes, articles | none (`OTHER_SOURCES_CATALOG.md` §5) |
-| — | HathiTrust, Google Books | — | bot check; API rate limit (429) | full-text search | large | not opened |
+| — | [HathiTrust](https://babel.hathitrust.org) | HathiTrust (US libraries) | open in Brave; search-only for these books | full-text search, page numbers only | large | none online; 12 printed books not on the site carry "spisak/popis poginulih boraca", and Skopje 1969 is there (§5) |
+| — | Google Books | Google | API rate limit (429) | full-text search | large | not opened |
 
 ## 1. Slovenia
 
@@ -156,7 +157,8 @@ user's sign-in (board 64). Fighters only; activists as `role: 'activist'`.
 
 ### HR-3. Hrčak (Croatian journals)
 
-A "confirm you're not a robot" page (HTTP 418) on the first request; not passed. A web search shows scattered items:
+A "confirm you're not a robot" page (HTTP 418) on the first request, in the pane and again in Brave: it asks a person to
+move the mouse and press "Continue to Hrčak"; not passed. A web search shows scattered items:
 bibliographies, a 1946 "Pali, umrli i nestali drugovi", a paper on Malo Nabrđe's victims. Local history journals
 (the county *zbornici* and the institutes' *Radovi*) may hold village lists of the fallen. The user can open it in
 the browser pane.
@@ -223,9 +225,37 @@ The 1964 census's Macedonian volume (part 9024, 4,813 fighters) remains the only
 
 ## 5. Cross-cutting
 
-- **HathiTrust:** a Cloudflare check; not passed. Its full-text search shows page hits even for in-copyright books, so
-  a phrase search ("spisak poginulih boraca", "seznam padlih borcev", "список на загинатите борци") would tell which
-  printed books have lists, without reading them. The user can open it once.
+- **HathiTrust** ([full-text search](https://babel.hathitrust.org/cgi/ls)), read 2026-12-04 in Brave (the app's
+  pane stops at Cloudflare). Nearly all Yugoslav books there are "Limited (search-only)": no reading, but a search
+  inside a book gives the pages where a word stands, so it can tell whether a man is in a book and which pages to ask
+  a library for. Three phrase searches:
+  - "spisak poginulih boraca": 99 volumes. "popis poginulih boraca": 15. Most are the *Zbornik dokumenata* volumes,
+    bibliographies and journals; the books, with what the site has:
+
+    | Book | Year | Country | On the site? |
+    |---|---|---|---|
+    | *Ratna hronika Bugojna 1941–1945* | 1969 | BiH | no |
+    | *Laktaši u narodnooslobodilačkoj borbi i revoluciji 1941–1945* | 1981 | BiH | no |
+    | *Ljubinje i Popovo polje 1941–1945* | 1969 | BiH | yes (Poreklo) |
+    | Jovan Kljajić, *Sedma krajiška brigada* | 1990 | BiH | yes (unit 48) |
+    | *Revolucionarni omladinski pokret u Bosni i Hercegovini* | 1984 | BiH | no (a youth-movement history) |
+    | Rade Bulat, *Svjedočanstva iz Petrove gore* | 1980, 1981 | Croatia | no |
+    | *Slavonija se budi* | 1970 | Croatia | no |
+    | *Borbeni put 43. istarske divizije* | 1969 | Croatia | no |
+    | *Trinaesta primorsko-goranska udarna divizija* | 1968 | Croatia | no |
+    | *Hrvatsko Zagorje u narodnooslobodilačkoj borbi* | 1959 | Croatia | no (the 1981 *Hrvatsko zagorje u revoluciji* is) |
+    | *Dubrovnik u narodnooslobodilačkoj borbi i socijalističkoj revoluciji* | 1985 | Croatia | no |
+    | *Povijest i tradicije otoka Zlarina* | 1982 | Croatia | no |
+    | Nikola Božić, *Batinska bitka* | 1978 | Vojvodina/Croatia | yes (unit 111) |
+    | *Ratni dnevnik II proleterske dalmatinske brigade* | 1967 | Croatia | the unit is (2. dalmatinska) |
+    | Damjanović, *Šesta dalmatinska brigada* | 1969 | Croatia | yes (unit 103) |
+
+    A hit means the phrase stands somewhere in the book, not that a list follows it: each needs a look at its pages
+    in print. None of the "no" rows is in the znaci catalogue.
+  - "загинати борци" (Macedonian): bibliographies and INI periodicals, and one book of the fallen: ***Bea, zaginaa,
+    ostanaa. Spomen kniga na zaginatite borci vo NOV i žrtvite na fašizmot — Skopje*** (1969, materials by Boro
+    Kralevski; [catalogue record 000595376](https://catalog.hathitrust.org/Record/000595376)), the Skopje book of board
+    63. Search-only, so names can be checked one at a time and the list's pages found before NUB is asked for copies.
 - **Google Books:** the API answered 429 (rate limit) on the first request; not retried.
 - **spomenikdatabase.org:** a library of monument catalogues and guides, no names.
 
@@ -238,8 +268,8 @@ tried there.
 | Site | What stopped it | What to look at once it's open |
 |---|---|---|
 | sistory.si | Cloudflare | **done** 2026-12-04 in Brave (§1, SI-2): nothing new |
-| hrcak.srce.hr | "not a robot" page, HTTP 418 | local journals' lists of the fallen |
-| babel.hathitrust.org | Cloudflare | phrase searches for lists in printed books |
+| hrcak.srce.hr | "not a robot" page, HTTP 418, in Brave too: a person must move the mouse and press "Continue" | local journals' lists of the fallen |
+| babel.hathitrust.org | Cloudflare | **done** 2026-12-04 in Brave (§5) |
 | biblioteka.poreklo.rs | needs the user's sign-in | board 64's Obrovac/Stanišić book |
 
 ## 7. Recommendation: the next sources
@@ -252,11 +282,13 @@ tried there.
 2. **Poreklo's Obrovac/Stanišić book (board 64):** the only large Croatian list found online; the fighters of the
    19. severnodalmatinska divizija and the NOR participants of the Obrovac municipality. Needs the user's sign-in.
 3. **Macedonia, in print:** NUB Skopje's paid copies (board 63) and the Gostivar scan the user knows of. Nothing
-   Macedonian is online beyond the census and Trajkovski.
-4. **Croatia and BiH: find the printed books first.** HathiTrust's full-text search and Hrčak, both tried in Brave
-   (where Cloudflare lets an ordinary browser through), would show which printed unit and municipal books and which
-   journal articles carry lists; then libraries can be asked for those pages. The digital libraries of Zagreb,
-   Sarajevo and Banja Luka have no digitised NOB books with lists.
+   Macedonian is online beyond the census and Trajkovski. HathiTrust's search inside the Skopje 1969 book (§5) can find
+   the list's pages first, so the letter asks for exactly those.
+4. **Croatia and BiH, in print:** the HathiTrust hits not on the site (§5): Bugojno 1969, Laktaši 1981, Petrova gora,
+   *Slavonija se budi*, the 43. istarska and 13. primorsko-goranska divizija, Hrvatsko Zagorje 1959, Dubrovnik 1985,
+   Zlarin. Each needs its pages looked at in a library (NSK Zagreb, NUB BiH) or a scan bought. Hrčak still waits for
+   the user to pass its check. The digital libraries of Zagreb, Sarajevo and Banja Luka have no digitised NOB books
+   with lists.
 
 SIstory, the second recommendation of the first version of this file, was read in Brave the same day and holds
 nothing that dLib and znaci don't (§1, SI-2).
