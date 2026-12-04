@@ -4813,7 +4813,6 @@
     "fathers_name": "Petar",
     "full_name": "Gnjezda Petra Petar",
     "additional_info": "borac, rođen u Vojsko - Idrija, poginuo 17. decembra 1944. godine kod Korenice",
-    "birth_year": "",
     "death_type": "poginuo",
     "pdf_page": 13,
     "pdf_y": 187.4,
@@ -4825,7 +4824,23 @@
     "death_date": "17.12.1944",
     "death_place": "Korenica",
     "rank": "borac",
-    "pdf_x_end": 386.1
+    "pdf_x_end": 386.1,
+    "other_sources": [
+      {
+        "soldier_id": "9020003261",
+        "name": "Gnezda (Peter) Peter",
+        "additional_info": "rođen 1915, Vojsko (Idrija). Slovenac, poginuo 1944. u NOBu, U istarskoj brigadi",
+        "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/Slo.pdf#page=117",
+        "source_page": 117,
+        "ref_book": "zrtve-rata-1964-slo"
+      }
+    ],
+    "ethnicity": "Slovenac",
+    "borrowed": [
+      "birth_year",
+      "ethnicity"
+    ],
+    "birth_year": "1915"
   },
   {
     "last_name": "Gostan",
@@ -9082,7 +9097,6 @@
     "fathers_name": "Sima",
     "full_name": "Ladovac Sime Branko",
     "additional_info": "borac, rođen u Beranu - Pazin, stradao od četnika sa bolnicom u Krcani kod Udbine, 2. juna 1944. godine",
-    "birth_year": "",
     "death_type": "poginuo",
     "pdf_page": 16,
     "pdf_y": 206.5,
@@ -9092,7 +9106,27 @@
     "birth_place": "Beran, Pazin",
     "soldier_id": "0099000354",
     "rank": "borac",
-    "pdf_x_end": 395.4
+    "pdf_x_end": 395.4,
+    "other_sources": [
+      {
+        "soldier_id": "9021030210",
+        "name": "Ladavac (Šimo) Branko",
+        "additional_info": "rođen 1923, Beram (Pazin). Hrvat, poginuo 1944. u NOBu, Perušić bolnica",
+        "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/Hrv.pdf#page=1543",
+        "source_page": 1543,
+        "ref_book": "zrtve-rata-1964-hrv"
+      }
+    ],
+    "ethnicity": "Hrvat",
+    "borrowed": [
+      "birth_year",
+      "death_date",
+      "death_place",
+      "ethnicity"
+    ],
+    "birth_year": "1923",
+    "death_date": "1944",
+    "death_place": "Perušić bolnica"
   },
   {
     "last_name": "Lakošćunac",
@@ -12318,7 +12352,6 @@
     "fathers_name": "Jakov",
     "full_name": "Orbanić Jakova Miha",
     "additional_info": "borac, rođen u Kanfanaru kod Rovinja, poginuo 27. maja 1944. godine kod Korenice",
-    "birth_year": "",
     "death_type": "poginuo",
     "pdf_page": 19,
     "pdf_y": 210.9,
@@ -12330,7 +12363,23 @@
     "death_date": "27.05.1944",
     "death_place": "Korenica",
     "rank": "borac",
-    "pdf_x_end": 381.4
+    "pdf_x_end": 381.4,
+    "other_sources": [
+      {
+        "soldier_id": "9021035478",
+        "name": "Orbanić (Jakov) Miho",
+        "additional_info": "rođen 1914, Žminj (Rovinj). Hrvat, poginuo 1944. u NOBu, Nepoznato",
+        "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/Hrv.pdf#page=1762",
+        "source_page": 1762,
+        "ref_book": "zrtve-rata-1964-hrv"
+      }
+    ],
+    "ethnicity": "Hrvat",
+    "borrowed": [
+      "birth_year",
+      "ethnicity"
+    ],
+    "birth_year": "1914"
   },
   {
     "last_name": "Orešković",
@@ -14632,7 +14681,6 @@
     "fathers_name": "Marko",
     "full_name": "Rajačić Marka Mile",
     "additional_info": "borac, rođen u Žapanjolu kod Brinja, stradao sa bolnicom od četnika u Krčani kod Udbine 2. juna 1944. godine",
-    "birth_year": "",
     "death_type": "poginuo",
     "pdf_page": 21,
     "pdf_y": 374.1,
@@ -14651,8 +14699,26 @@
         "source_url": "https://biblioteka.poreklo.rs/ResCarta/jsp/RcWebImageViewer.jsp?doc_id=b6ed63f4-83a8-458b-80d7-1d3dff4a056f/00000001/00000001/00010246&pg_seq=500",
         "source_page": 496,
         "ref_book": "otocac-brinje"
+      },
+      {
+        "soldier_id": "9021029038",
+        "name": "Rajačić (Marko) Milan",
+        "additional_info": "rođen 1912, Županjdol (Otočac). Srbin, poginuo 1943. u NOBu, Gospić",
+        "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/Hrv.pdf#page=1459",
+        "source_page": 1459,
+        "ref_book": "zrtve-rata-1964-hrv"
       }
-    ]
+    ],
+    "ethnicity": "Srbin",
+    "borrowed": [
+      "birth_year",
+      "death_date",
+      "death_place",
+      "ethnicity"
+    ],
+    "birth_year": "1912",
+    "death_date": "1943",
+    "death_place": "Gospić"
   },
   {
     "last_name": "Rajačić",
@@ -16375,7 +16441,17 @@
     "death_date": "03.1944",
     "death_place": "Glavace, Otočac",
     "rank": "delegat voda",
-    "pdf_x_end": 214.7
+    "pdf_x_end": 214.7,
+    "other_sources": [
+      {
+        "soldier_id": "9064000123",
+        "name": "Stokuća Mane Milan",
+        "additional_info": "Pali borci, Gornji Kraj: Stokuća Mane Milan, borac, rođen 1921. u Vojvoduši, poginuo 1944. godine kod Škara, Otočac.",
+        "source_url": "https://biblioteka.poreklo.rs/ResCarta/jsp/RcWebImageViewer.jsp?doc_id=b6ed63f4-83a8-458b-80d7-1d3dff4a056f/00000001/00000001/00010246&pg_seq=418",
+        "source_page": 414,
+        "ref_book": "otocac-brinje"
+      }
+    ]
   },
   {
     "last_name": "Stokuća",

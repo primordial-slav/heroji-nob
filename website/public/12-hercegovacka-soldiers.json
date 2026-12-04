@@ -156,7 +156,30 @@
     "pdf_file": "12-hercegovacka.pdf",
     "birth_place": "Šurmanci, Čapljina",
     "soldier_id": "0101000005",
-    "pdf_x_end": 356.2
+    "pdf_x_end": 356.2,
+    "other_sources": [
+      {
+        "soldier_id": "0100000040",
+        "name": "Arar Jure Nikola",
+        "additional_info": "1911, Šurmanci, Mostar, 26. 3. 1945, Lug, 2. bat.",
+        "pdf_file": "13-hercegovacka.pdf",
+        "pdf_page": 1,
+        "pdf_x": 19.0,
+        "pdf_y": 120.9,
+        "pdf_x_end": 351.1,
+        "pdf_y_end": 129.4,
+        "unit_detail": "2. bataljon",
+        "unit_file": "13-hercegovacka-soldiers.json"
+      }
+    ],
+    "variants": {
+      "death": [
+        {
+          "date": "26.03.1945",
+          "place": "Lug"
+        }
+      ]
+    }
   },
   {
     "last_name": "Aćimović",
@@ -413,7 +436,21 @@
     "pdf_file": "12-hercegovacka.pdf",
     "birth_place": "Tasovčići, Čapljina",
     "soldier_id": "0101000013",
-    "pdf_x_end": 356.4
+    "pdf_x_end": 356.4,
+    "other_sources": [
+      {
+        "soldier_id": "9022013040",
+        "name": "Bekan (Dušan) Dragutin",
+        "additional_info": "rođen 1914, Tasovčići (Čapljina). Srbin, poginuo 1944. u NOBu, Široki brijeg",
+        "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/BiH.pdf#page=1157",
+        "source_page": 1157,
+        "ref_book": "zrtve-rata-1964-bih"
+      }
+    ],
+    "ethnicity": "Srbin",
+    "borrowed": [
+      "ethnicity"
+    ]
   },
   {
     "last_name": "Bender",
@@ -458,8 +495,32 @@
         "source_url": "https://biblioteka.poreklo.rs/ResCarta/jsp/RcWebImageViewer.jsp?doc_id=a6066c5f-b991-4ae6-a91a-8680f563062a/00000001/00000001/00001567&pg_seq=361",
         "source_page": 369,
         "ref_book": "ljubinje"
+      },
+      {
+        "soldier_id": "0006000455",
+        "name": "Bendar Nikole Anđelko",
+        "additional_info": "Velja Međa, Trebinje. Poginuo 28. III. 1945. kod Iloka i tu sahranjen.",
+        "pdf_file": "13-proleterska-spisak.pdf",
+        "pdf_page": 9,
+        "pdf_x": 312.1,
+        "pdf_y": 567.8,
+        "pdf_x_end": 484.3,
+        "pdf_y_end": 591.9,
+        "unit_file": "13-proleterska-soldiers.json"
       }
-    ]
+    ],
+    "death_place": "Ilok",
+    "borrowed": [
+      "death_place"
+    ],
+    "variants": {
+      "death": [
+        {
+          "date": "28.03.1945",
+          "place": "Ilok"
+        }
+      ]
+    }
   },
   {
     "last_name": "Bilić",
@@ -5898,7 +5959,27 @@
         "source_url": "https://biblioteka.poreklo.rs/ResCarta/jsp/RcWebImageViewer.jsp?doc_id=a6202620-b210-4465-8bdc-5bcf4cbe8c24/00000001/00000001/00009701&pg_seq=77",
         "source_page": 72,
         "ref_book": "trebinjci-pali"
+      },
+      {
+        "soldier_id": "9022033247",
+        "name": "Radulović (Tripo) Mihajlo",
+        "additional_info": "rođen 1920, Šćenica Bobani (Trebinje). Srbin, poginuo 1945. u NOBu, Čapljina",
+        "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/BiH.pdf#page=2646",
+        "source_page": 2646,
+        "ref_book": "zrtve-rata-1964-bih"
+      },
+      {
+        "soldier_id": "9144000051",
+        "name": "Radulović Mihajlo",
+        "additional_info": "Poginuli borci 1941-1945. godine: Radulović Mihajlo, Šćenica, poginuo 30. I 1945, Čapljina, borac.",
+        "source_url": "https://biblioteka.poreklo.rs/ResCarta/jsp/RcWebImageViewer.jsp?doc_id=a6066c5f-b991-4ae6-a91a-8680f563062a/00000001/00000001/00001567&pg_seq=349",
+        "source_page": 357,
+        "ref_book": "ljubinje"
       }
+    ],
+    "ethnicity": "Srbin",
+    "borrowed": [
+      "ethnicity"
     ]
   },
   {
@@ -8010,7 +8091,21 @@
     "pdf_file": "12-hercegovacka.pdf",
     "birth_place": "Simijova, Bileća",
     "soldier_id": "0101000231",
-    "pdf_x_end": 355.5
+    "pdf_x_end": 355.5,
+    "other_sources": [
+      {
+        "soldier_id": "9022003621",
+        "name": "Šanjević (Gašo) Vlado",
+        "additional_info": "rođen 1914, Simijova (Bileća). Srbin, poginuo 1944. u NOBu, Trusina",
+        "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/BiH.pdf#page=233",
+        "source_page": 233,
+        "ref_book": "zrtve-rata-1964-bih"
+      }
+    ],
+    "ethnicity": "Srbin",
+    "borrowed": [
+      "ethnicity"
+    ]
   },
   {
     "last_name": "Vukićević",
@@ -8280,7 +8375,26 @@
     "pdf_file": "12-hercegovacka.pdf",
     "birth_place": "Teskera, Ljubuški",
     "soldier_id": "0101000241",
-    "pdf_x_end": 363.5
+    "pdf_x_end": 363.5,
+    "other_sources": [
+      {
+        "soldier_id": "9022021879",
+        "name": "Zelić (Anto) Marko",
+        "additional_info": "rođen 1924, Teskera (Ljubuški). Hrvat, poginuo 1944. u NOBu, Kalirovnik",
+        "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/BiH.pdf#page=1788",
+        "source_page": 1788,
+        "ref_book": "zrtve-rata-1964-bih"
+      }
+    ],
+    "ethnicity": "Hrvat",
+    "borrowed": [
+      "ethnicity"
+    ],
+    "variants": {
+      "born": [
+        "1924"
+      ]
+    }
   },
   {
     "last_name": "Zotović",

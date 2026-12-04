@@ -2822,6 +2822,18 @@
         "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/BiH.pdf#page=1182",
         "source_page": 1182,
         "ref_book": "zrtve-rata-1964-bih"
+      },
+      {
+        "soldier_id": "9040001631",
+        "name": "Begić Huso Husejin",
+        "additional_info": "Spisak palih boraca u Cazinskoj krajini, Miostrah, opština Cazin: Begić Huso Husejin, 1920–1943",
+        "pdf_file": "cazinska-krajina-pali-borci.pdf",
+        "pdf_page": 20,
+        "pdf_x": 287.5,
+        "pdf_y": 418.0,
+        "pdf_x_end": 390.7,
+        "pdf_y_end": 426.0,
+        "ref_book": "cazinska-krajina-pali-borci"
       }
     ],
     "ethnicity": "Musliman",
@@ -3977,7 +3989,6 @@
     "fathers_name": "",
     "full_name": "Bojić Mirko",
     "additional_info": "poginuo 6/7 novembra 1943. na Otoci, Bosanska Krupa.",
-    "birth_year": "",
     "pdf_page": 6,
     "pdf_y": 323.8,
     "pdf_x": 102.2,
@@ -3999,8 +4010,24 @@
         "pdf_y": 359.4,
         "pdf_x_end": 783.9,
         "pdf_y_end": 376.5
+      },
+      {
+        "soldier_id": "9022001381",
+        "name": "Bajić (Petar) Mirko",
+        "additional_info": "rođen 1924, Gorjevac (Bihać). Srbin, poginuo 1943. u NOBu, Krupska otoka",
+        "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/BiH.pdf#page=98",
+        "source_page": 98,
+        "ref_book": "zrtve-rata-1964-bih"
       }
-    ]
+    ],
+    "birth_place": "Gorjevac, Bihać",
+    "borrowed": [
+      "birth_place",
+      "birth_year",
+      "ethnicity"
+    ],
+    "ethnicity": "Srbin",
+    "birth_year": "1924"
   },
   {
     "last_name": "Bokan",
@@ -5815,7 +5842,19 @@
         "pdf_y": 450.7,
         "pdf_y_end": 468.2,
         "pdf_x_end": 782.6
+      },
+      {
+        "soldier_id": "9022016219",
+        "name": "Dolić (Petar) Marijan",
+        "additional_info": "rođen 1913, Vinica (Duvno). Hrvat, poginuo 1945. u NOBu, Kakanj",
+        "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/BiH.pdf#page=1320",
+        "source_page": 1320,
+        "ref_book": "zrtve-rata-1964-bih"
       }
+    ],
+    "ethnicity": "Hrvat",
+    "borrowed": [
+      "ethnicity"
     ]
   },
   {
@@ -7143,7 +7182,6 @@
     "fathers_name": "",
     "full_name": "Duraković Mirko",
     "additional_info": "rođen u s. Gorjevac, poginuo 1943, na pl. Šator.",
-    "birth_year": "",
     "pdf_page": 13,
     "pdf_y": 320.5,
     "pdf_x": 68.3,
@@ -7153,7 +7191,25 @@
     "birth_place": "Gorjevac",
     "death_type": "poginuo",
     "death_date": "1943",
-    "pdf_x_end": 341.1
+    "pdf_x_end": 341.1,
+    "birth_year": "1907",
+    "other_sources": [
+      {
+        "soldier_id": "9022001394",
+        "name": "Duraković (Lazo) Marko",
+        "additional_info": "rođen 1907, Gorjevac (Bihać). Srbin, poginuo 1943. u NOBu, Drvar",
+        "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/BiH.pdf#page=99",
+        "source_page": 99,
+        "ref_book": "zrtve-rata-1964-bih"
+      }
+    ],
+    "ethnicity": "Srbin",
+    "borrowed": [
+      "birth_year",
+      "death_place",
+      "ethnicity"
+    ],
+    "death_place": "Drvar"
   },
   {
     "last_name": "Duraković",
@@ -7748,9 +7804,70 @@
         "pdf_y": 182.6,
         "pdf_y_end": 199.9,
         "pdf_x_end": 783.2
+      },
+      {
+        "soldier_id": "0014010178",
+        "name": "Felić O Osman",
+        "additional_info": "zvani Osme; rođen 1916, s. Gata, Bihać, poginuo 28. marta 1945. kod Bihaća, komandant bataljona.",
+        "pdf_file": "8-krajiska-sjecanja-poginuli.pdf",
+        "pdf_page": 6,
+        "pdf_x": 501.1,
+        "pdf_y": 148.0,
+        "pdf_x_end": 782.3,
+        "pdf_y_end": 165.3
+      },
+      {
+        "soldier_id": "9040000441",
+        "name": "Felić Omer Osman",
+        "additional_info": "Spisak palih boraca u Cazinskoj krajini, Velika Gata, opština Bihać: Felić Omer Osman, 1916–1945",
+        "pdf_file": "cazinska-krajina-pali-borci.pdf",
+        "pdf_page": 6,
+        "pdf_x": 279.5,
+        "pdf_y": 590.4,
+        "pdf_x_end": 390.2,
+        "pdf_y_end": 599.4,
+        "ref_book": "cazinska-krajina-pali-borci"
+      },
+      {
+        "soldier_id": "9022001983",
+        "name": "Felić (Omer) Osman",
+        "additional_info": "rođen 1916, Velika Gata (Bihać). Musliman, poginuo 1945. u NOBu, Bihać",
+        "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/BiH.pdf#page=157",
+        "source_page": 157,
+        "ref_book": "zrtve-rata-1964-bih"
+      },
+      {
+        "soldier_id": "0060000515",
+        "name": "Felić Omera Osman",
+        "additional_info": "1916, Velika Gata, Bihać, stupio u NOV 15. 8. 1942, komandir voda Muslimanske brig. 8. div, poginuo 22. 3. 1945. u Zavalji kod Bihaća",
+        "pdf_file": "8-kordunaska-divizija.pdf",
+        "pdf_page": 24,
+        "pdf_x": 274.7,
+        "pdf_y": 518.6,
+        "pdf_x_end": 428.5,
+        "pdf_y_end": 560.4,
+        "unit_detail": "Muslimanska brigada",
+        "rank": "komandir voda",
+        "unit_file": "8-kordunaska-divizija-soldiers.json"
       }
     ],
-    "birth_place": "Gata, Bihać"
+    "birth_place": "Gata, Bihać",
+    "ethnicity": "Musliman",
+    "borrowed": [
+      "ethnicity"
+    ],
+    "variants": {
+      "death": [
+        {
+          "date": "28.03.1945",
+          "place": "Bihać"
+        },
+        {
+          "date": "22.03.1945",
+          "place": "Bihać"
+        }
+      ]
+    }
   },
   {
     "last_name": "Forić",
@@ -18955,6 +19072,18 @@
         "pdf_y": 229.5,
         "pdf_y_end": 246.5,
         "pdf_x_end": 784.6
+      },
+      {
+        "soldier_id": "9042002155",
+        "name": "Krupić Muharem",
+        "additional_info": "Borci poginuli u NOB, Gornji Kamengrad: KRUPIĆ Saliha MUHAREM, rođen 1913, zemljoradnik, nepismen, stupio u NOB 1944, poginuo 1944. godine kod Travnika, borac",
+        "pdf_file": "sanski-most-borci.pdf",
+        "pdf_page": 102,
+        "pdf_x": 141.6,
+        "pdf_y": 178.1,
+        "pdf_x_end": 469.7,
+        "pdf_y_end": 197.7,
+        "ref_book": "sanski-most-borci"
       }
     ]
   },
@@ -22896,7 +23025,31 @@
         "pdf_y": 312.6,
         "pdf_y_end": 329.7,
         "pdf_x_end": 788.5
+      },
+      {
+        "soldier_id": "9022028893",
+        "name": "Mastalica (Jovan) Mirko",
+        "additional_info": "rođen 1923, Lušci Palanka (Sanski Most). Srbin, poginuo 1943. u NOBu, Novska Planina",
+        "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/BiH.pdf#page=2251",
+        "source_page": 2251,
+        "ref_book": "zrtve-rata-1964-bih"
+      },
+      {
+        "soldier_id": "9042005236",
+        "name": "Mastalica Mirko",
+        "additional_info": "Borci poginuli u NOB, Praštali: MASTALICA Jovana MIRKO, rođen 1923, zemljoradnik, 4 raz. osnovne škole, stupio u NOB 1941, poginuo 1943. godine u Grmeču, borac",
+        "pdf_file": "sanski-most-borci.pdf",
+        "pdf_page": 244,
+        "pdf_x": 143.4,
+        "pdf_y": 326.4,
+        "pdf_x_end": 502.7,
+        "pdf_y_end": 346.2,
+        "ref_book": "sanski-most-borci"
       }
+    ],
+    "ethnicity": "Srbin",
+    "borrowed": [
+      "ethnicity"
     ]
   },
   {
@@ -25711,6 +25864,17 @@
     "pdf_x_end": 354.2,
     "other_sources": [
       {
+        "soldier_id": "0014010640",
+        "name": "Mušanovif Salih",
+        "additional_info": "rođen u Bihaću, ranjen juna 1942. na Prijedoru, umro na Kozari u bolnici.",
+        "pdf_file": "8-krajiska-sjecanja-poginuli.pdf",
+        "pdf_page": 16,
+        "pdf_x": 121.9,
+        "pdf_y": 252.1,
+        "pdf_x_end": 403.8,
+        "pdf_y_end": 269.2
+      },
+      {
         "soldier_id": "9040000150",
         "name": "Mušanović Osman Salih",
         "additional_info": "Spisak palih boraca u Cazinskoj krajini, Bihać, opština Bihać: Mušanović Osman Salih, 1913–1942",
@@ -26422,7 +26586,19 @@
         "pdf_y": 174.3,
         "pdf_y_end": 191.5,
         "pdf_x_end": 782.0
+      },
+      {
+        "soldier_id": "9022001437",
+        "name": "Novaković (Perica) Ljubo",
+        "additional_info": "rođen 1924, Gorjevac (Bihać). Srbin, poginuo 1944. u NORu, Prijedor",
+        "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/BiH.pdf#page=102",
+        "source_page": 102,
+        "ref_book": "zrtve-rata-1964-bih"
       }
+    ],
+    "ethnicity": "Srbin",
+    "borrowed": [
+      "ethnicity"
     ]
   },
   {
@@ -27341,7 +27517,38 @@
     "death_type": "poginuo",
     "death_date": "11.1943",
     "death_place": "Omarska, Prijedor",
-    "pdf_x_end": 385.6
+    "pdf_x_end": 385.6,
+    "other_sources": [
+      {
+        "soldier_id": "9022013199",
+        "name": "Pandžić (Ale) Hasan",
+        "additional_info": "rođen 1924, Gornja Lučka (Cazin). Musliman, poginuo 1943. u NOBu, Omarska",
+        "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/BiH.pdf#page=1176",
+        "source_page": 1176,
+        "ref_book": "zrtve-rata-1964-bih"
+      },
+      {
+        "soldier_id": "9040001506",
+        "name": "Pandžić Ale Hasan",
+        "additional_info": "Spisak palih boraca u Cazinskoj krajini, Gornja Lučka, opština Cazin: Pandžić Ale Hasan, 1924–1943",
+        "pdf_file": "cazinska-krajina-pali-borci.pdf",
+        "pdf_page": 18,
+        "pdf_x": 282.3,
+        "pdf_y": 663.6,
+        "pdf_x_end": 382.0,
+        "pdf_y_end": 671.6,
+        "ref_book": "cazinska-krajina-pali-borci"
+      }
+    ],
+    "ethnicity": "Musliman",
+    "borrowed": [
+      "ethnicity"
+    ],
+    "variants": {
+      "born": [
+        "1924"
+      ]
+    }
   },
   {
     "last_name": "Pandžić",
@@ -27698,7 +27905,21 @@
     "death_type": "poginuo",
     "death_date": "02.01.1945",
     "death_place": "Stranjani, Zenica",
-    "pdf_x_end": 386.7
+    "pdf_x_end": 386.7,
+    "other_sources": [
+      {
+        "soldier_id": "9040000452",
+        "name": "Pašić Sakib",
+        "additional_info": "Spisak palih boraca u Cazinskoj krajini, Velika Gata, opština Bihać: Pašić Sakib, 1914–1945",
+        "pdf_file": "cazinska-krajina-pali-borci.pdf",
+        "pdf_page": 6,
+        "pdf_x": 275.2,
+        "pdf_y": 711.4,
+        "pdf_x_end": 365.8,
+        "pdf_y_end": 720.4,
+        "ref_book": "cazinska-krajina-pali-borci"
+      }
+    ]
   },
   {
     "last_name": "Pehlić",
@@ -28642,8 +28863,39 @@
         "pdf_y": 417.8,
         "pdf_y_end": 434.9,
         "pdf_x_end": 399.9
+      },
+      {
+        "soldier_id": "0107000392",
+        "name": "Pavić S Salih",
+        "additional_info": "rođ. 1918. u s. Palinović, Musliman, radnik. Stupio u NOV februara 1945. Poginuo kao borac aprila 1945. na Kaknju.",
+        "pdf_file": "11-krajiska-poginuli.pdf",
+        "pdf_page": 20,
+        "pdf_x": 92.0,
+        "pdf_y": 164.1,
+        "pdf_x_end": 351.2,
+        "pdf_y_end": 190.3,
+        "pdf_x_left": 70.1,
+        "rank": "borac",
+        "unit_file": "11-krajiska-soldiers.json"
       }
-    ]
+    ],
+    "ethnicity": "Musliman",
+    "borrowed": [
+      "ethnicity",
+      "occupation"
+    ],
+    "occupation": "radnik",
+    "variants": {
+      "born": [
+        "1918"
+      ],
+      "death": [
+        {
+          "date": "04.1945",
+          "place": "Kakanj"
+        }
+      ]
+    }
   },
   {
     "last_name": "Pivnjev",
@@ -28953,6 +29205,19 @@
         "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/BiH.pdf#page=130",
         "source_page": 130,
         "ref_book": "zrtve-rata-1964-bih"
+      },
+      {
+        "soldier_id": "0013001166",
+        "name": "Pjevač N Đuro",
+        "additional_info": "borac, rođen 1922. godine u selu Lipa, Bihać. Poginuo jula 1943. godine na Gorijevcu kod Bihaća.",
+        "pdf_file": "6-krajiska.pdf",
+        "pdf_page": 44,
+        "pdf_x": 12.9,
+        "pdf_y": 502.0,
+        "pdf_x_end": 346.7,
+        "pdf_y_end": 519.4,
+        "rank": "borac",
+        "unit_file": "6-krajiska-soldiers.json"
       }
     ],
     "ethnicity": "Srbin",
@@ -30392,7 +30657,19 @@
         "pdf_y": 349.6,
         "pdf_y_end": 366.8,
         "pdf_x_end": 398.9
+      },
+      {
+        "soldier_id": "9022001557",
+        "name": "Puvar (Miloš) Mile",
+        "additional_info": "rođen 1924, Hrgar (Bihać). Srbin, poginuo 1945. u NOBu, Hrvat. karlovac",
+        "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/BiH.pdf#page=114",
+        "source_page": 114,
+        "ref_book": "zrtve-rata-1964-bih"
       }
+    ],
+    "ethnicity": "Srbin",
+    "borrowed": [
+      "ethnicity"
     ]
   },
   {
@@ -31013,7 +31290,20 @@
     "death_type": "poginuo",
     "death_date": "30.09.1944",
     "death_place": "D. Bakinci, Bosanska Gradiška",
-    "pdf_x_end": 345.8
+    "pdf_x_end": 345.8,
+    "other_sources": [
+      {
+        "soldier_id": "0014010757",
+        "name": "Radaković Stevo",
+        "additional_info": "1, rođen kod Bosanskog Petrovca, poginuo 30. septembra 1944, s. D. Bakinci, Bosanska Gradiška.",
+        "pdf_file": "8-krajiska-sjecanja-poginuli.pdf",
+        "pdf_page": 18,
+        "pdf_x": 502.9,
+        "pdf_y": 182.3,
+        "pdf_x_end": 784.5,
+        "pdf_y_end": 200.6
+      }
+    ]
   },
   {
     "last_name": "Radišić",
@@ -32776,6 +33066,18 @@
         "pdf_y": 120.9,
         "pdf_y_end": 137.9,
         "pdf_x_end": 788.5
+      },
+      {
+        "soldier_id": "9040001161",
+        "name": "Rokvić David Milin",
+        "additional_info": "Spisak palih boraca u Cazinskoj krajini, Perna, opština Bosanska Krupa: Rokvić David Milin, 1911–1943",
+        "pdf_file": "cazinska-krajina-pali-borci.pdf",
+        "pdf_page": 14,
+        "pdf_x": 275.1,
+        "pdf_y": 712.7,
+        "pdf_x_end": 404.1,
+        "pdf_y_end": 721.7,
+        "ref_book": "cazinska-krajina-pali-borci"
       }
     ]
   },
@@ -34399,7 +34701,31 @@
         "pdf_y": 321.1,
         "pdf_y_end": 338.1,
         "pdf_x_end": 398.2
+      },
+      {
+        "soldier_id": "9022013187",
+        "name": "Smajlović (Zaim) Zaim",
+        "additional_info": "rođen 1926, Glogovac (Cazin). Musliman, poginuo 1943. u NOBu, Sanski most",
+        "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/BiH.pdf#page=1176",
+        "source_page": 1176,
+        "ref_book": "zrtve-rata-1964-bih"
+      },
+      {
+        "soldier_id": "9040001495",
+        "name": "Smajlović Zaim Zaim",
+        "additional_info": "Spisak palih boraca u Cazinskoj krajini, Glogovac, opština Cazin: Smajlović Zaim Zaim, 1926–1943",
+        "pdf_file": "cazinska-krajina-pali-borci.pdf",
+        "pdf_page": 18,
+        "pdf_x": 283.6,
+        "pdf_y": 449.3,
+        "pdf_x_end": 390.1,
+        "pdf_y_end": 457.3,
+        "ref_book": "cazinska-krajina-pali-borci"
       }
+    ],
+    "ethnicity": "Musliman",
+    "borrowed": [
+      "ethnicity"
     ]
   },
   {
@@ -34855,6 +35181,17 @@
     "pdf_x_end": 342.5,
     "other_sources": [
       {
+        "soldier_id": "0014010855",
+        "name": "Stevkovič M Cvijeta",
+        "additional_info": "rođena 1922, s. Osredak, Cazin, poginula februara 1943, s. Skakavac, Bosanski Petrovac.",
+        "pdf_file": "8-krajiska-sjecanja-poginuli.pdf",
+        "pdf_page": 20,
+        "pdf_x": 499.4,
+        "pdf_y": 171.0,
+        "pdf_x_end": 781.4,
+        "pdf_y_end": 188.1
+      },
+      {
         "soldier_id": "9022013412",
         "name": "Šteković (Mile) Cvijeta",
         "additional_info": "rođena 1922, Osredak (Cazin). Srpkinja, poginula 1943. u NOBu, Bos. Petrovac",
@@ -35010,12 +35347,11 @@
   },
   {
     "last_name": "Stojanović",
-    "middle_name": "",
+    "middle_name": "S",
     "first_name": "Branko",
-    "fathers_name": "",
-    "full_name": "Stojanović Branko",
+    "fathers_name": "S",
+    "full_name": "Stojanović S Branko",
     "additional_info": "vodnik, poginuo 1945. godine kod Zenice.",
-    "birth_year": "",
     "pdf_page": 49,
     "pdf_y": 469.5,
     "pdf_x": 62.6,
@@ -35038,8 +35374,31 @@
         "pdf_y": 285.0,
         "pdf_x_end": 782.0,
         "pdf_y_end": 302.0
+      },
+      {
+        "soldier_id": "0107000505",
+        "name": "Stojaković S Branko",
+        "additional_info": "rođ. 1915. u s. Omarska, Srbin, zemlj. Stupio u NOV 1943. Poginuo 2. II. 1945. kod Zenice.",
+        "pdf_file": "11-krajiska-poginuli.pdf",
+        "pdf_page": 16,
+        "pdf_x": 85.9,
+        "pdf_y": 166.1,
+        "pdf_x_end": 349.5,
+        "pdf_y_end": 183.7,
+        "pdf_x_left": 68.9,
+        "unit_file": "11-krajiska-soldiers.json"
       }
-    ]
+    ],
+    "birth_year": "1915",
+    "borrowed": [
+      "birth_place",
+      "birth_year",
+      "ethnicity",
+      "occupation"
+    ],
+    "birth_place": "Omarska, Prijedor",
+    "ethnicity": "Srbin",
+    "occupation": "zemljoradnik"
   },
   {
     "last_name": "Stojanović",
@@ -37898,7 +38257,20 @@
     "death_type": "poginuo",
     "death_date": "03.1943",
     "death_place": "Šator planina",
-    "pdf_x_end": 352.6
+    "pdf_x_end": 352.6,
+    "other_sources": [
+      {
+        "soldier_id": "0014010929",
+        "name": "Vojinović Đ Mirko",
+        "additional_info": "rođen 1919, s. Gorjevac, Bihać, poginuo marta 1943, Šator planina.",
+        "pdf_file": "8-krajiska-sjecanja-poginuli.pdf",
+        "pdf_page": 23,
+        "pdf_x": 124.8,
+        "pdf_y": 153.2,
+        "pdf_x_end": 406.3,
+        "pdf_y_end": 170.3
+      }
+    ]
   },
   {
     "last_name": "Vujinović",
@@ -38415,12 +38787,30 @@
         "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/BiH.pdf#page=725",
         "source_page": 725,
         "ref_book": "zrtve-rata-1964-bih"
+      },
+      {
+        "soldier_id": "0013001611",
+        "name": "Vulin Save Mile",
+        "additional_info": "borac, rođen 1918. godine u Buševiću, Bosanska Krupa. Poginuo 1. maja 1945. godine na Perjasici kod Karlovca, a sahranjen u selu Podjasica.",
+        "pdf_file": "6-krajiska.pdf",
+        "pdf_page": 62,
+        "pdf_x": 18.5,
+        "pdf_y": 55.1,
+        "pdf_x_end": 352.9,
+        "pdf_y_end": 82.1,
+        "rank": "borac",
+        "unit_file": "6-krajiska-soldiers.json"
       }
     ],
     "ethnicity": "Srbin",
     "borrowed": [
       "ethnicity"
-    ]
+    ],
+    "variants": {
+      "born": [
+        "1918"
+      ]
+    }
   },
   {
     "last_name": "Vurdeua",
@@ -39106,8 +39496,33 @@
         "pdf_y": 315.7,
         "pdf_y_end": 332.8,
         "pdf_x_end": 787.3
+      },
+      {
+        "soldier_id": "0013001638",
+        "name": "Zmijanjac Mile Ilija",
+        "additional_info": "rođen 1909. godine u Velikom Radiću, Bosanska Krupa. Poginuo 27. novembra 1942. godine na Novskoj planini.",
+        "pdf_file": "6-krajiska.pdf",
+        "pdf_page": 68,
+        "pdf_x": 49.2,
+        "pdf_y": 187.1,
+        "pdf_x_end": 364.2,
+        "pdf_y_end": 205.0,
+        "pdf_x_left": 31.5,
+        "unit_file": "6-krajiska-soldiers.json"
       }
-    ]
+    ],
+    "birth_place": "Veliki Radić, Bosanska Krupa",
+    "borrowed": [
+      "birth_place"
+    ],
+    "variants": {
+      "death": [
+        {
+          "date": "27.11.1942",
+          "place": "Novska planina"
+        }
+      ]
+    }
   },
   {
     "last_name": "Zmijanac",
@@ -39489,6 +39904,19 @@
         "pdf_y": 498.1,
         "pdf_y_end": 515.3,
         "pdf_x_end": 787.5
+      },
+      {
+        "soldier_id": "0013000616",
+        "name": "Konćar P Dane",
+        "additional_info": "borac, rođen 1922. godine u Grabežu, Bihać. Poginuo 17. jula 1943. godine u Ključu.",
+        "pdf_file": "6-krajiska.pdf",
+        "pdf_page": 26,
+        "pdf_x": 16.8,
+        "pdf_y": 417.5,
+        "pdf_x_end": 349.8,
+        "pdf_y_end": 435.4,
+        "rank": "borac",
+        "unit_file": "6-krajiska-soldiers.json"
       }
     ],
     "birth_place": "Grabež, Bihać",
@@ -40555,7 +40983,23 @@
         "pdf_y": 229.3,
         "pdf_y_end": 246.4,
         "pdf_x_end": 397.9
+      },
+      {
+        "soldier_id": "9042005549",
+        "name": "Ćehajić Fehko",
+        "additional_info": "Borci poginuli u NOB, Sanski Most: ĆEHAJIĆ Ahmeta FEHKO, rođen 1915, trgovački pomoćnik, 3 raz. zanatske škole, stupio u NOB 1943, poginuo 1944. godine kod Travnika, borac",
+        "pdf_file": "sanski-most-borci.pdf",
+        "pdf_page": 258,
+        "pdf_x": 140.1,
+        "pdf_y": 541.1,
+        "pdf_x_end": 498.4,
+        "pdf_y_end": 560.9,
+        "ref_book": "sanski-most-borci"
       }
+    ],
+    "birth_place": "Sanski Most",
+    "borrowed": [
+      "birth_place"
     ]
   },
   {
@@ -42433,7 +42877,20 @@
     "death_date": "01.1945",
     "death_place": "Travnik",
     "rank": "zamjenik komesara čete",
-    "pdf_x_end": 371.0
+    "pdf_x_end": 371.0,
+    "other_sources": [
+      {
+        "soldier_id": "0014010162",
+        "name": "Dević S Dušan",
+        "additional_info": "rođen 1926, s. Založje, Bihać, poginuo januara 1945, Travnik, zamjenik komesara čete.",
+        "pdf_file": "8-krajiska-sjecanja-poginuli.pdf",
+        "pdf_page": 6,
+        "pdf_x": 118.8,
+        "pdf_y": 169.6,
+        "pdf_x_end": 400.3,
+        "pdf_y_end": 186.8
+      }
+    ]
   },
   {
     "last_name": "Đević",
@@ -42453,7 +42910,20 @@
     "death_type": "poginuo",
     "death_date": "03.1943",
     "death_place": "Šator planina",
-    "pdf_x_end": 369.9
+    "pdf_x_end": 369.9,
+    "other_sources": [
+      {
+        "soldier_id": "0014010163",
+        "name": "Dević Pero",
+        "additional_info": "rođen 1927, s. Založje, Bihać, poginuo marta 1943, na Šator planini.",
+        "pdf_file": "8-krajiska-sjecanja-poginuli.pdf",
+        "pdf_page": 6,
+        "pdf_x": 119.0,
+        "pdf_y": 152.2,
+        "pdf_x_end": 401.1,
+        "pdf_y_end": 169.4
+      }
+    ]
   },
   {
     "last_name": "Đukanović",
@@ -42552,6 +43022,19 @@
         "pdf_y": 230.4,
         "pdf_y_end": 247.5,
         "pdf_x_end": 400.1
+      },
+      {
+        "soldier_id": "0013001732",
+        "name": "Đulić Mile Nikola",
+        "additional_info": "rođen 1920. godine u gornjoj Suvaji, Bosanska Krupa. Poginuo 1. jula 1944. godine u Lipi kod Bihaća.",
+        "pdf_file": "6-krajiska.pdf",
+        "pdf_page": 64,
+        "pdf_x": 30.7,
+        "pdf_y": 557.5,
+        "pdf_x_end": 347.4,
+        "pdf_y_end": 575.1,
+        "pdf_x_left": 13.0,
+        "unit_file": "6-krajiska-soldiers.json"
       }
     ]
   },
@@ -44454,47 +44937,6 @@
     "pdf_x_end": 400.6
   },
   {
-    "last_name": "Dević",
-    "middle_name": "S",
-    "first_name": "Dušan",
-    "fathers_name": "S",
-    "full_name": "Dević S Dušan",
-    "additional_info": "rođen 1926, s. Založje, Bihać, poginuo januara 1945, Travnik, zamjenik komesara čete.",
-    "birth_year": "1926",
-    "pdf_page": 6,
-    "pdf_y": 169.6,
-    "pdf_x": 118.8,
-    "pdf_y_end": 186.8,
-    "pdf_file": "8-krajiska-sjecanja-poginuli.pdf",
-    "soldier_id": "0014010162",
-    "birth_place": "Založje, Bihać",
-    "death_type": "poginuo",
-    "death_date": "01.1945",
-    "death_place": "Travnik",
-    "rank": "zamjenik komesara čete",
-    "pdf_x_end": 400.3
-  },
-  {
-    "last_name": "Dević",
-    "middle_name": "",
-    "first_name": "Pero",
-    "fathers_name": "",
-    "full_name": "Dević Pero",
-    "additional_info": "rođen 1927, s. Založje, Bihać, poginuo marta 1943, na Šator planini.",
-    "birth_year": "1927",
-    "pdf_page": 6,
-    "pdf_y": 152.2,
-    "pdf_x": 119.0,
-    "pdf_y_end": 169.4,
-    "pdf_file": "8-krajiska-sjecanja-poginuli.pdf",
-    "soldier_id": "0014010163",
-    "birth_place": "Založje, Bihać",
-    "death_type": "poginuo",
-    "death_date": "03.1943",
-    "death_place": "Šator planina",
-    "pdf_x_end": 401.1
-  },
-  {
     "last_name": "Felić",
     "middle_name": "O",
     "first_name": "Ale",
@@ -44545,75 +44987,6 @@
       "death": [
         {
           "date": "1942"
-        }
-      ]
-    }
-  },
-  {
-    "last_name": "Felić",
-    "middle_name": "O",
-    "first_name": "Osman",
-    "fathers_name": "O",
-    "full_name": "Felić O Osman",
-    "additional_info": "zvani Osme; rođen 1916, s. Gata, Bihać, poginuo 28. marta 1945. kod Bihaća, komandant bataljona.",
-    "birth_year": "1916",
-    "pdf_page": 6,
-    "pdf_y": 148.0,
-    "pdf_x": 501.1,
-    "pdf_y_end": 165.3,
-    "pdf_file": "8-krajiska-sjecanja-poginuli.pdf",
-    "soldier_id": "0014010178",
-    "pdf_x_end": 782.3,
-    "birth_place": "Gata, Bihać",
-    "death_type": "poginuo",
-    "death_date": "28.03.1945",
-    "death_place": "Bihać",
-    "rank": "komandant bataljona",
-    "other_sources": [
-      {
-        "soldier_id": "9040000441",
-        "name": "Felić Omer Osman",
-        "additional_info": "Spisak palih boraca u Cazinskoj krajini, Velika Gata, opština Bihać: Felić Omer Osman, 1916–1945",
-        "pdf_file": "cazinska-krajina-pali-borci.pdf",
-        "pdf_page": 6,
-        "pdf_x": 279.5,
-        "pdf_y": 590.4,
-        "pdf_x_end": 390.2,
-        "pdf_y_end": 599.4,
-        "ref_book": "cazinska-krajina-pali-borci"
-      },
-      {
-        "soldier_id": "9022001983",
-        "name": "Felić (Omer) Osman",
-        "additional_info": "rođen 1916, Velika Gata (Bihać). Musliman, poginuo 1945. u NOBu, Bihać",
-        "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/BiH.pdf#page=157",
-        "source_page": 157,
-        "ref_book": "zrtve-rata-1964-bih"
-      },
-      {
-        "soldier_id": "0060000515",
-        "name": "Felić Omera Osman",
-        "additional_info": "1916, Velika Gata, Bihać, stupio u NOV 15. 8. 1942, komandir voda Muslimanske brig. 8. div, poginuo 22. 3. 1945. u Zavalji kod Bihaća",
-        "pdf_file": "8-kordunaska-divizija.pdf",
-        "pdf_page": 24,
-        "pdf_x": 274.7,
-        "pdf_y": 518.6,
-        "pdf_x_end": 428.5,
-        "pdf_y_end": 560.4,
-        "unit_detail": "Muslimanska brigada",
-        "rank": "komandir voda",
-        "unit_file": "8-kordunaska-divizija-soldiers.json"
-      }
-    ],
-    "ethnicity": "Musliman",
-    "borrowed": [
-      "ethnicity"
-    ],
-    "variants": {
-      "death": [
-        {
-          "date": "22.03.1945",
-          "place": "Bihać"
         }
       ]
     }
@@ -44825,7 +45198,21 @@
     "death_type": "poginuo",
     "death_date": "04.11.1942",
     "death_place": "Velika Gomila, Bosanska Krupa",
-    "pdf_x_end": 409.0
+    "pdf_x_end": 409.0,
+    "other_sources": [
+      {
+        "soldier_id": "9040001146",
+        "name": "Jelačić Vaso Mile",
+        "additional_info": "Spisak palih boraca u Cazinskoj krajini, Perna, opština Bosanska Krupa: Jelačić Vaso Mile, 1906–1942",
+        "pdf_file": "cazinska-krajina-pali-borci.pdf",
+        "pdf_page": 14,
+        "pdf_x": 276.3,
+        "pdf_y": 556.5,
+        "pdf_x_end": 396.6,
+        "pdf_y_end": 565.5,
+        "ref_book": "cazinska-krajina-pali-borci"
+      }
+    ]
   },
   {
     "last_name": "Jević",
@@ -45136,25 +45523,6 @@
     "pdf_x_end": 390.2
   },
   {
-    "last_name": "Mušanovif",
-    "middle_name": "",
-    "first_name": "Salih",
-    "fathers_name": "",
-    "full_name": "Mušanovif Salih",
-    "additional_info": "rođen u Bihaću, ranjen juna 1942. na Prijedoru, umro na Kozari u bolnici.",
-    "birth_year": "",
-    "pdf_page": 16,
-    "pdf_y": 252.1,
-    "pdf_x": 121.9,
-    "pdf_y_end": 269.2,
-    "pdf_file": "8-krajiska-sjecanja-poginuli.pdf",
-    "soldier_id": "0014010640",
-    "birth_place": "Bihać",
-    "death_type": "umro",
-    "death_place": "Kozara",
-    "pdf_x_end": 403.8
-  },
-  {
     "last_name": "Novaković",
     "middle_name": "",
     "first_name": "Ilija",
@@ -45269,25 +45637,6 @@
     "death_type": "poginuo",
     "death_date": "1943",
     "pdf_x_end": 400.2
-  },
-  {
-    "last_name": "Radaković",
-    "middle_name": "",
-    "first_name": "Stevo",
-    "fathers_name": "",
-    "full_name": "Radaković Stevo",
-    "additional_info": "1, rođen kod Bosanskog Petrovca, poginuo 30. septembra 1944, s. D. Bakinci, Bosanska Gradiška.",
-    "birth_year": "",
-    "pdf_page": 18,
-    "pdf_y": 182.3,
-    "pdf_x": 502.9,
-    "pdf_y_end": 200.6,
-    "pdf_file": "8-krajiska-sjecanja-poginuli.pdf",
-    "soldier_id": "0014010757",
-    "death_type": "poginuo",
-    "death_date": "30.09.1944",
-    "death_place": "D. Bakinci, Bosanska Gradiška",
-    "pdf_x_end": 784.5
   },
   {
     "last_name": "Rodić",
@@ -45454,26 +45803,6 @@
     }
   },
   {
-    "last_name": "Stevkovič",
-    "middle_name": "M",
-    "first_name": "Cvijeta",
-    "fathers_name": "M",
-    "full_name": "Stevkovič M Cvijeta",
-    "additional_info": "rođena 1922, s. Osredak, Cazin, poginula februara 1943, s. Skakavac, Bosanski Petrovac.",
-    "birth_year": "1922",
-    "pdf_page": 20,
-    "pdf_y": 171.0,
-    "pdf_x": 499.4,
-    "pdf_y_end": 188.1,
-    "pdf_file": "8-krajiska-sjecanja-poginuli.pdf",
-    "soldier_id": "0014010855",
-    "birth_place": "Osredak, Cazin",
-    "death_type": "poginuo",
-    "death_date": "02.1943",
-    "death_place": "Skakavac, Bosanski Petrovac",
-    "pdf_x_end": 781.4
-  },
-  {
     "last_name": "Stevuljcič",
     "middle_name": "M",
     "first_name": "Miča",
@@ -45512,7 +45841,26 @@
     "death_date": "1944",
     "death_place": "Drvar",
     "rank": "vodnik",
-    "pdf_x_end": 781.8
+    "pdf_x_end": 781.8,
+    "other_sources": [
+      {
+        "soldier_id": "9022001331",
+        "name": "Stojisavljević (Stevo) Božo",
+        "additional_info": "rođen 1915, Doljani (Bihać). Srbin, poginuo 1944. u NOBu, Poginuo u drvaru",
+        "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/BiH.pdf#page=94",
+        "source_page": 94,
+        "ref_book": "zrtve-rata-1964-bih"
+      }
+    ],
+    "ethnicity": "Srbin",
+    "borrowed": [
+      "ethnicity"
+    ],
+    "variants": {
+      "born": [
+        "1915"
+      ]
+    }
   },
   {
     "last_name": "Stupar",
@@ -45564,12 +45912,22 @@
         "pdf_x_end": 533.7,
         "pdf_y_end": 370.2,
         "ref_book": "cazinska-krajina-pali-borci"
+      },
+      {
+        "soldier_id": "9022007302",
+        "name": "Saljić (Mehmed) Suljo",
+        "additional_info": "rođen 1888, Ljusina (Bosanska Krupa). Musliman, umro od bolesti 1943. u NOBu, Kestenovac",
+        "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/BiH.pdf#page=744",
+        "source_page": 744,
+        "ref_book": "zrtve-rata-1964-bih"
       }
     ],
     "birth_year": "1888",
     "borrowed": [
-      "birth_year"
-    ]
+      "birth_year",
+      "ethnicity"
+    ],
+    "ethnicity": "Musliman"
   },
   {
     "last_name": "Uzelac",
@@ -45610,26 +45968,6 @@
     "death_date": "1943",
     "death_place": "Grmeč, Bosanska Krupa",
     "pdf_x_end": 784.3
-  },
-  {
-    "last_name": "Vojinović",
-    "middle_name": "Đ",
-    "first_name": "Mirko",
-    "fathers_name": "Đ",
-    "full_name": "Vojinović Đ Mirko",
-    "additional_info": "rođen 1919, s. Gorjevac, Bihać, poginuo marta 1943, Šator planina.",
-    "birth_year": "1919",
-    "pdf_page": 23,
-    "pdf_y": 153.2,
-    "pdf_x": 124.8,
-    "pdf_y_end": 170.3,
-    "pdf_file": "8-krajiska-sjecanja-poginuli.pdf",
-    "soldier_id": "0014010929",
-    "birth_place": "Gorjevac, Bihać",
-    "death_type": "poginuo",
-    "death_date": "03.1943",
-    "death_place": "Šator planina",
-    "pdf_x_end": 406.3
   },
   {
     "last_name": "Vrselj",
@@ -46151,6 +46489,38 @@
       "0122051718"
     ],
     "birth_place": "Brezovica, Trstenik"
+  },
+  {
+    "soldier_id": "0014900024",
+    "last_name": "Minić",
+    "middle_name": "Joso",
+    "first_name": "Mato",
+    "fathers_name": "Joso",
+    "full_name": "Minić Joso Mato",
+    "additional_info": "Spisak palih boraca u Cazinskoj krajini, Vedro Polje, opština Bihać: Minić Joso Mato, 1925–1944",
+    "birth_year": "1925",
+    "pdf_file": "cazinska-krajina-pali-borci.pdf",
+    "pdf_page": 6,
+    "pdf_x": 279.7,
+    "pdf_y": 460.3,
+    "pdf_x_end": 382.8,
+    "pdf_y_end": 469.3,
+    "birth_place": "Vedro Polje, Bihać",
+    "ethnicity": "Hrvat",
+    "death_type": "poginuo",
+    "death_date": "1944",
+    "other_sources": [
+      {
+        "soldier_id": "9022001969",
+        "name": "Mihić (Joso) Mato",
+        "additional_info": "rođen 1925, Vedro Polje (Bihać). Hrvat, poginuo 1944. u NOBu, 8 krajiška brigada",
+        "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/BiH.pdf#page=157",
+        "source_page": 157
+      }
+    ],
+    "former_ids": [
+      "0122930708"
+    ]
   },
   {
     "soldier_id": "0014900005",

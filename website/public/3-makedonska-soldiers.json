@@ -1107,7 +1107,26 @@
     "pdf_x_left": 55.5,
     "birth_place": "Kumanovo",
     "death_type": "poginuo",
-    "death_place": "Probištip"
+    "death_place": "Probištip",
+    "other_sources": [
+      {
+        "soldier_id": "9024002636",
+        "name": "Donevski (Simev) Andreja",
+        "additional_info": "rođen 1924, Kumanovo. Makedonac, poginuo 1944. u NOBu, Probištip",
+        "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/Mak.pdf#page=198",
+        "source_page": 198,
+        "ref_book": "zrtve-rata-1964-mak"
+      }
+    ],
+    "ethnicity": "Makedonac",
+    "borrowed": [
+      "ethnicity"
+    ],
+    "variants": {
+      "born": [
+        "1924"
+      ]
+    }
   },
   {
     "last_name": "Denkovski",
@@ -2906,7 +2925,6 @@
     "fathers_name": "",
     "full_name": "Nikolovski Pandil",
     "additional_info": "iz s. Veluška, poginuo na Kajmakčalanu 1944. god.",
-    "birth_year": "",
     "pdf_page": 11,
     "pdf_y": 207.2,
     "pdf_x": 74.4,
@@ -2927,8 +2945,22 @@
         "source_url": "https://archive.org/details/1986_20240821/page/n134/mode/1up",
         "source_page": 136,
         "ref_book": "trajkovski-1986"
+      },
+      {
+        "soldier_id": "9024000329",
+        "name": "Nikolevski (Jote) Pandil",
+        "additional_info": "rođen 1914, Velušina (Bitola). Makedonac, poginuo 1944. u NOBu, Kajmakčalan",
+        "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/Mak.pdf#page=57",
+        "source_page": 57,
+        "ref_book": "zrtve-rata-1964-mak"
       }
-    ]
+    ],
+    "ethnicity": "Makedonac",
+    "borrowed": [
+      "birth_year",
+      "ethnicity"
+    ],
+    "birth_year": "1914"
   },
   {
     "last_name": "Nikolovski",
@@ -4577,7 +4609,19 @@
         "source_url": "https://archive.org/details/1986_20240821/page/n151/mode/1up",
         "source_page": 153,
         "ref_book": "trajkovski-1986"
+      },
+      {
+        "soldier_id": "9024002225",
+        "name": "Tasevski (Stojmirov) Samde",
+        "additional_info": "rođen 1926, Gorno Kratovo (Kratovo). Makedonac, poginuo 1944. u NOBu, Tri",
+        "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/Mak.pdf#page=185",
+        "source_page": 185,
+        "ref_book": "zrtve-rata-1964-mak"
       }
+    ],
+    "ethnicity": "Makedonac",
+    "borrowed": [
+      "ethnicity"
     ]
   },
   {
@@ -5011,12 +5055,6 @@
     "variants": {
       "born": [
         "1921"
-      ],
-      "death": [
-        {
-          "date": "1945",
-          "place": "Vrpolje"
-        }
       ]
     }
   },

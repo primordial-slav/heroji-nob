@@ -603,7 +603,21 @@
     "pdf_file": "zidanskova.pdf",
     "soldier_id": "0065000026",
     "pdf_x_end": 539.5,
-    "birth_place": "Klopce, Dolsko"
+    "birth_place": "Klopce, Dolsko",
+    "other_sources": [
+      {
+        "soldier_id": "0061000102",
+        "name": "Belcijan Franc",
+        "additional_info": "zvani Strah; 1919, Klopce",
+        "pdf_file": "cankarjeva.pdf",
+        "pdf_page": 2,
+        "pdf_x": 177.6,
+        "pdf_y": 472.8,
+        "pdf_x_end": 282.0,
+        "pdf_y_end": 488.8,
+        "unit_file": "cankarjeva-soldiers.json"
+      }
+    ]
   },
   {
     "last_name": "Bele",
@@ -1068,7 +1082,33 @@
     "pdf_file": "zidanskova.pdf",
     "soldier_id": "0065000046",
     "pdf_x_end": 395.2,
-    "birth_place": "Češnjice, Moravče"
+    "birth_place": "Češnjice, Moravče",
+    "other_sources": [
+      {
+        "soldier_id": "0070000080",
+        "name": "Birk Slavka",
+        "additional_info": "zvana Marta; por. Lepin; * 1924 Češnjice pri Moravčah",
+        "pdf_file": "tomsiceva-2.pdf",
+        "pdf_page": 2,
+        "pdf_x": 137.6,
+        "pdf_y": 595.8,
+        "pdf_x_end": 361.1,
+        "pdf_y_end": 603.8,
+        "unit_file": "tomsiceva-soldiers.json"
+      },
+      {
+        "soldier_id": "0070100253",
+        "name": "Birk Slavka",
+        "additional_info": "zvana Marta; por. Lepin; * 1924 Češnjice pri Moravčah",
+        "pdf_file": "tomsiceva-4.pdf",
+        "pdf_page": 4,
+        "pdf_x": 110.7,
+        "pdf_y": 387.8,
+        "pdf_y_end": 397.2,
+        "pdf_x_end": 406.0,
+        "unit_file": "tomsiceva-soldiers.json"
+      }
+    ]
   },
   {
     "last_name": "Bizjak",
@@ -1297,7 +1337,23 @@
     "pdf_file": "zidanskova.pdf",
     "soldier_id": "0065000058",
     "pdf_x_end": 361.5,
-    "birth_place": "Fram"
+    "birth_place": "Fram",
+    "other_sources": [
+      {
+        "soldier_id": "9020008219",
+        "name": "Bogatič (Franc) Karl",
+        "additional_info": "rođen 1911, Fram (Maribor-Tezno). Slovenac, poginuo 1944. u NOBu, Doljnsko",
+        "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/Slo.pdf#page=299",
+        "source_page": 299,
+        "ref_book": "zrtve-rata-1964-slo"
+      }
+    ],
+    "ethnicity": "Slovenac",
+    "borrowed": [
+      "death_place",
+      "ethnicity"
+    ],
+    "death_place": "Doljnsko"
   },
   {
     "last_name": "Bogdov",
@@ -1563,7 +1619,23 @@
     "pdf_file": "zidanskova.pdf",
     "soldier_id": "0065000072",
     "pdf_x_end": 370.5,
-    "birth_place": "Meje, Ptuj"
+    "birth_place": "Meje, Ptuj",
+    "other_sources": [
+      {
+        "soldier_id": "9020011297",
+        "name": "Brec (Mihael) Viliem",
+        "additional_info": "rođen 1913, Meje (Ptuj). Slovenac, poginuo 1944. u NOBu, Trebnje",
+        "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/Slo.pdf#page=403",
+        "source_page": 403,
+        "ref_book": "zrtve-rata-1964-slo"
+      }
+    ],
+    "ethnicity": "Slovenac",
+    "borrowed": [
+      "death_place",
+      "ethnicity"
+    ],
+    "death_place": "Trebnje"
   },
   {
     "last_name": "Breznik",
@@ -2077,7 +2149,21 @@
     "pdf_file": "zidanskova.pdf",
     "soldier_id": "0065000097",
     "pdf_x_end": 534.8,
-    "birth_place": "Nožice"
+    "birth_place": "Nožice",
+    "other_sources": [
+      {
+        "soldier_id": "0069000179",
+        "name": "Burja Miro",
+        "additional_info": "* 1925, Nožice, Domžale",
+        "pdf_file": "braciceva.pdf",
+        "pdf_page": 28,
+        "pdf_x": 411.7,
+        "pdf_y": 535.4,
+        "pdf_x_end": 517.7,
+        "pdf_y_end": 554.2,
+        "unit_file": "braciceva-soldiers.json"
+      }
+    ]
   },
   {
     "last_name": "Burjak",
@@ -3451,7 +3537,23 @@
     "pdf_file": "zidanskova.pdf",
     "soldier_id": "0065000156",
     "pdf_x_end": 368.3,
-    "birth_place": "Zg. Polskava"
+    "birth_place": "Zg. Polskava",
+    "other_sources": [
+      {
+        "soldier_id": "9020014314",
+        "name": "Emih (Jože) Karl",
+        "additional_info": "rođen 1916, Zgornja Polskava (Slovenska Bistrica). Slovenac, poginuo 1945. u NOBu, Loka Pri Polskavi",
+        "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/Slo.pdf#page=502",
+        "source_page": 502,
+        "ref_book": "zrtve-rata-1964-slo"
+      }
+    ],
+    "ethnicity": "Slovenac",
+    "borrowed": [
+      "death_place",
+      "ethnicity"
+    ],
+    "death_place": "Loka pri Polskavi"
   },
   {
     "last_name": "Entrih",
@@ -4173,7 +4275,23 @@
     "pdf_file": "zidanskova.pdf",
     "soldier_id": "0065000188",
     "pdf_x_end": 513.9,
-    "birth_place": "Dovže, Slov"
+    "birth_place": "Dovže, Slov",
+    "other_sources": [
+      {
+        "soldier_id": "9020013994",
+        "name": "Gašper (Karel) Ivan",
+        "additional_info": "rođen 1912, Dovže (Slovenj Gradec). Slovenac, poginuo 1944. u NOBu, Roglja",
+        "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/Slo.pdf#page=492",
+        "source_page": 492,
+        "ref_book": "zrtve-rata-1964-slo"
+      }
+    ],
+    "ethnicity": "Slovenac",
+    "borrowed": [
+      "death_place",
+      "ethnicity"
+    ],
+    "death_place": "Roglja"
   },
   {
     "last_name": "Gašper",
@@ -6674,7 +6792,19 @@
         "source_url": "https://www.dlib.si/details/URN:NBN:SI:DOC-PP6NT9BC",
         "source_page": 444,
         "ref_book": "pohorski-partizani-1943"
+      },
+      {
+        "soldier_id": "9020001565",
+        "name": "Jakša (Jože) Ludvig",
+        "additional_info": "rođen 1924, Semič (Črnomelj). Slovenac, poginuo 1944. u NOBu, Nepoznato",
+        "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/Slo.pdf#page=66",
+        "source_page": 66,
+        "ref_book": "zrtve-rata-1964-slo"
       }
+    ],
+    "ethnicity": "Slovenac",
+    "borrowed": [
+      "ethnicity"
     ]
   },
   {
@@ -7877,7 +8007,21 @@
     "pdf_file": "zidanskova.pdf",
     "soldier_id": "0065000353",
     "pdf_x_end": 536.3,
-    "birth_place": "Crna na Koroškem"
+    "birth_place": "Crna na Koroškem",
+    "other_sources": [
+      {
+        "soldier_id": "0070103629",
+        "name": "Ramnik Peter",
+        "additional_info": "* 1922 Črna na Koroškem",
+        "pdf_file": "tomsiceva-4.pdf",
+        "pdf_page": 90,
+        "pdf_x": 139.1,
+        "pdf_y": 449.1,
+        "pdf_x_end": 296.5,
+        "pdf_y_end": 457.1,
+        "unit_file": "tomsiceva-soldiers.json"
+      }
+    ]
   },
   {
     "last_name": "Kanop",
@@ -8590,7 +8734,27 @@
     "pdf_file": "zidanskova.pdf",
     "soldier_id": "0065000383",
     "pdf_x_end": 376.3,
-    "birth_place": "Podvin"
+    "birth_place": "Podvin",
+    "other_sources": [
+      {
+        "soldier_id": "9020017168",
+        "name": "Kok (Tomaž) Frane",
+        "additional_info": "rođen 1915, Podvin pri Polzeli (Žalec). Slovenac, poginuo 1945. u NOBu, Sv.uršula",
+        "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/Slo.pdf#page=602",
+        "source_page": 602,
+        "ref_book": "zrtve-rata-1964-slo"
+      }
+    ],
+    "ethnicity": "Slovenac",
+    "borrowed": [
+      "death_date",
+      "death_place",
+      "death_type",
+      "ethnicity"
+    ],
+    "death_type": "poginuo",
+    "death_date": "1945",
+    "death_place": "Sv. Uršula"
   },
   {
     "last_name": "Kokalj",
@@ -9341,6 +9505,18 @@
         "source_url": "https://www.dlib.si/details/URN:NBN:SI:DOC-PP6NT9BC",
         "source_page": 445,
         "ref_book": "pohorski-partizani-1943"
+      },
+      {
+        "soldier_id": "0070101863",
+        "name": "Kordeš Mirko",
+        "additional_info": "zvani Branko; * 1925 Zgornji Brnik",
+        "pdf_file": "tomsiceva-4.pdf",
+        "pdf_page": 70,
+        "pdf_x": 143.7,
+        "pdf_y": 272.5,
+        "pdf_x_end": 311.2,
+        "pdf_y_end": 280.4,
+        "unit_file": "tomsiceva-soldiers.json"
       }
     ],
     "death_type": "poginuo",
@@ -11093,7 +11269,27 @@
     "pdf_file": "zidanskova.pdf",
     "soldier_id": "0065000493",
     "pdf_x_end": 377.4,
-    "birth_place": "Škalce, Zreče"
+    "birth_place": "Škalce, Zreče",
+    "occupation": "delavec",
+    "borrowed": [
+      "death_place",
+      "occupation"
+    ],
+    "death_place": "Dobrovlje, Braslovče",
+    "other_sources": [
+      {
+        "soldier_id": "0069000953",
+        "name": "Lajrer Alojz",
+        "additional_info": "* 1903, Škalce, Slovenske Konjice; Rađana vas, Zreče, delavec; † 6. 12. 1944, Dobrovlje, Braslovče",
+        "pdf_file": "braciceva.pdf",
+        "pdf_page": 11,
+        "pdf_x": 279.1,
+        "pdf_y": 612.9,
+        "pdf_x_end": 504.9,
+        "pdf_y_end": 631.7,
+        "unit_file": "braciceva-soldiers.json"
+      }
+    ]
   },
   {
     "last_name": "Lakovšek",
@@ -11194,7 +11390,23 @@
     "pdf_file": "zidanskova.pdf",
     "soldier_id": "0065000498",
     "pdf_x_end": 398.8,
-    "birth_place": "Tomaška vas, Slov"
+    "birth_place": "Tomaška vas, Slov",
+    "other_sources": [
+      {
+        "soldier_id": "9020014153",
+        "name": "Lavre (Ivan) Fran",
+        "additional_info": "rođen 1909, Tomaška Vas (Slovenj Gradec). Slovenac, poginuo 1944. u NOBu, Grajane",
+        "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/Slo.pdf#page=496",
+        "source_page": 496,
+        "ref_book": "zrtve-rata-1964-slo"
+      }
+    ],
+    "ethnicity": "Slovenac",
+    "borrowed": [
+      "death_place",
+      "ethnicity"
+    ],
+    "death_place": "Grajane"
   },
   {
     "last_name": "Lavrin",
@@ -13171,7 +13383,23 @@
     "pdf_file": "zidanskova.pdf",
     "soldier_id": "0065000589",
     "pdf_x_end": 517.3,
-    "birth_place": "Razborca, Slov"
+    "birth_place": "Razborca, Slov",
+    "other_sources": [
+      {
+        "soldier_id": "9020014076",
+        "name": "Merzdovnik (Jernej) Ivan",
+        "additional_info": "rođen 1915, Razborca (Slovenj Gradec). Slovenac, poginuo 1944. u NOBu, Dolenska",
+        "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/Slo.pdf#page=494",
+        "source_page": 494,
+        "ref_book": "zrtve-rata-1964-slo"
+      }
+    ],
+    "ethnicity": "Slovenac",
+    "borrowed": [
+      "death_place",
+      "ethnicity"
+    ],
+    "death_place": "Dolenska"
   },
   {
     "last_name": "Muc",
@@ -13335,7 +13563,21 @@
     "pdf_file": "zidanskova.pdf",
     "soldier_id": "0065000598",
     "pdf_x_end": 535.0,
-    "birth_place": "Zg. Dolič, Mislinja"
+    "birth_place": "Zg. Dolič, Mislinja",
+    "other_sources": [
+      {
+        "soldier_id": "0070102891",
+        "name": "Navršnik Jože",
+        "additional_info": "* 1918 Gor. Dolič",
+        "pdf_file": "tomsiceva-4.pdf",
+        "pdf_page": 81,
+        "pdf_x": 136.3,
+        "pdf_y": 479.9,
+        "pdf_x_end": 261.6,
+        "pdf_y_end": 487.9,
+        "unit_file": "tomsiceva-soldiers.json"
+      }
+    ]
   },
   {
     "last_name": "Nemec",
@@ -18172,6 +18414,56 @@
         "pdf_y": 567.1,
         "pdf_x_end": 354.6,
         "pdf_y_end": 575.6
+      },
+      {
+        "soldier_id": "0061002118",
+        "name": "Sever Franc",
+        "additional_info": "zvani Franta; 1923, Grosuplje",
+        "pdf_file": "cankarjeva.pdf",
+        "pdf_page": 24,
+        "pdf_x": 325.1,
+        "pdf_y": 483.4,
+        "pdf_x_end": 420.1,
+        "pdf_y_end": 499.8,
+        "unit_detail": "štab brigade",
+        "unit_file": "cankarjeva-soldiers.json"
+      },
+      {
+        "soldier_id": "0061010081",
+        "name": "Sever Franc",
+        "additional_info": "zvani Franta; Poveljniški kader Cankarjeve brigade: Politični komisarji brigade, od 26. 1. 1944 do 15. 3. 1944.",
+        "pdf_file": "cankarjeva-kader.pdf",
+        "pdf_page": 1,
+        "pdf_x": 182.8,
+        "pdf_y": 510.1,
+        "pdf_x_end": 258.6,
+        "pdf_y_end": 518.1,
+        "unit_file": "cankarjeva-soldiers.json"
+      },
+      {
+        "soldier_id": "0063001272",
+        "name": "Sever Franc",
+        "additional_info": "zvani Franta; 1923, Ljubljana",
+        "pdf_file": "dvanajsta.pdf",
+        "pdf_page": 32,
+        "pdf_x": 29.5,
+        "pdf_y": 63.3,
+        "pdf_x_end": 160.2,
+        "pdf_y_end": 70.3,
+        "unit_detail": "1. bataljon",
+        "unit_file": "dvanajsta-soldiers.json"
+      },
+      {
+        "soldier_id": "0063010072",
+        "name": "Sever Franc",
+        "additional_info": "zvani Franta; Poveljniški kader Dvanajste brigade: politični komisarji I. bataljona, od 24. 9. 1943 do 15. 12. 1943.",
+        "pdf_file": "dvanajsta-kader.pdf",
+        "pdf_page": 2,
+        "pdf_x": 22.3,
+        "pdf_y": 362.8,
+        "pdf_x_end": 98.3,
+        "pdf_y_end": 371.3,
+        "unit_file": "dvanajsta-soldiers.json"
       }
     ],
     "unit_detail": "štab brigade"
@@ -18243,7 +18535,23 @@
     "pdf_file": "zidanskova.pdf",
     "soldier_id": "0065000843",
     "pdf_x_end": 407.1,
-    "birth_place": "Skale, Velenje"
+    "birth_place": "Skale, Velenje",
+    "other_sources": [
+      {
+        "soldier_id": "9020016202",
+        "name": "Silovšek (Franc) Dominik",
+        "additional_info": "rođen 1917, Škale (Velenje). Slovenac, poginuo 1944. u NOBu, Pohorje",
+        "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/Slo.pdf#page=562",
+        "source_page": 562,
+        "ref_book": "zrtve-rata-1964-slo"
+      }
+    ],
+    "ethnicity": "Slovenac",
+    "borrowed": [
+      "death_place",
+      "ethnicity"
+    ],
+    "death_place": "Pohorje"
   },
   {
     "last_name": "Sirk",
@@ -18457,7 +18765,23 @@
     "pdf_file": "zidanskova.pdf",
     "soldier_id": "0065000854",
     "pdf_x_end": 393.6,
-    "birth_place": "Sv. Anton na Pohorju"
+    "birth_place": "Sv. Anton na Pohorju",
+    "other_sources": [
+      {
+        "soldier_id": "9020011498",
+        "name": "Skralovnik (Ivan) Ivan",
+        "additional_info": "rođen 1918, Sv. Primož na Pohorju (Radlje Ob Dravi). Slovenac, poginuo 1944. u NOBu, Na kozjaku",
+        "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/Slo.pdf#page=412",
+        "source_page": 412,
+        "ref_book": "zrtve-rata-1964-slo"
+      }
+    ],
+    "ethnicity": "Slovenac",
+    "borrowed": [
+      "death_place",
+      "ethnicity"
+    ],
+    "death_place": "Na kozjaku"
   },
   {
     "last_name": "Sladič",
@@ -21049,7 +21373,25 @@
     "pdf_file": "zidanskova.pdf",
     "soldier_id": "0065000977",
     "pdf_x_end": 377.4,
-    "birth_place": "Slivnica, Maribor"
+    "birth_place": "Slivnica, Maribor",
+    "death_type": "umro",
+    "borrowed": [
+      "death_type"
+    ],
+    "other_sources": [
+      {
+        "soldier_id": "0070104426",
+        "name": "Viher Anton",
+        "additional_info": "zvani Tona; * 1913 Slivnica pri Mariboru † po osvoboditvi",
+        "pdf_file": "tomsiceva-4.pdf",
+        "pdf_page": 102,
+        "pdf_x": 146.8,
+        "pdf_y": 285.4,
+        "pdf_x_end": 394.3,
+        "pdf_y_end": 293.4,
+        "unit_file": "tomsiceva-soldiers.json"
+      }
+    ]
   },
   {
     "last_name": "Vinarnik",

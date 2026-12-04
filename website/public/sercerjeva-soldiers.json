@@ -758,7 +758,6 @@
     "fathers_name": "",
     "full_name": "Braniselj Janko",
     "additional_info": "Cerknica",
-    "birth_year": "",
     "birth_place": "Cerknica",
     "pdf_page": 1,
     "pdf_y": 195.3,
@@ -777,12 +776,26 @@
         "pdf_y": 310.1,
         "pdf_y_end": 317.6,
         "pdf_x_end": 135.7
+      },
+      {
+        "soldier_id": "9020000933",
+        "name": "Bramiselj (Franc) Janko",
+        "additional_info": "rođen 1919, Cerknica. Slovenac, poginuo 1943. u NOBu, Ilirska bistric",
+        "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/Slo.pdf#page=44",
+        "source_page": 44,
+        "ref_book": "zrtve-rata-1964-slo"
       }
     ],
     "death_type": "poginuo",
     "death_date": "15.09.1943",
     "death_place": "Ilirska Bistrica",
-    "pdf_x_end": 284.0
+    "pdf_x_end": 284.0,
+    "ethnicity": "Slovenac",
+    "borrowed": [
+      "birth_year",
+      "ethnicity"
+    ],
+    "birth_year": "1919"
   },
   {
     "last_name": "Bratož",
@@ -6326,7 +6339,6 @@
     "fathers_name": "",
     "full_name": "Kraševec Anton",
     "additional_info": "Dane pri Ložu",
-    "birth_year": "",
     "birth_place": "Dane pri Ložu",
     "pdf_page": 4,
     "pdf_y": 109.4,
@@ -6345,12 +6357,26 @@
         "pdf_y": 327.3,
         "pdf_y_end": 334.8,
         "pdf_x_end": 154.3
+      },
+      {
+        "soldier_id": "9020000978",
+        "name": "Krašovec (Anton) Anton",
+        "additional_info": "rođen 1915, Dane (Cerknica). Slovenac, poginuo 1943. u NOBu, Iliska bistrica",
+        "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/Slo.pdf#page=45",
+        "source_page": 45,
+        "ref_book": "zrtve-rata-1964-slo"
       }
     ],
     "death_type": "poginuo",
     "death_date": "15.09.1943",
     "death_place": "Ilirska Bistrica",
-    "pdf_x_end": 301.0
+    "pdf_x_end": 301.0,
+    "ethnicity": "Slovenac",
+    "borrowed": [
+      "birth_year",
+      "ethnicity"
+    ],
+    "birth_year": "1915"
   },
   {
     "last_name": "Kraševec",
@@ -6394,7 +6420,6 @@
     "fathers_name": "",
     "full_name": "Kraševec Jernej",
     "additional_info": "Ulaka na Blokah; padel 15. septembra 1943, Ilirska Bistrica",
-    "birth_year": "",
     "birth_place": "Ulaka na Blokah",
     "death_type": "poginuo",
     "death_date": "15.09.1943",
@@ -6405,7 +6430,23 @@
     "pdf_y_end": 352.1,
     "pdf_file": "sercerjeva.pdf",
     "soldier_id": "0141000293",
-    "pdf_x_end": 135.8
+    "pdf_x_end": 135.8,
+    "other_sources": [
+      {
+        "soldier_id": "9020001180",
+        "name": "Krašavec (Franc) Jernej",
+        "additional_info": "rođen 1910, Ulaka (Cerknica). Slovenac, poginuo 1943. u NOBu, Ilirska bistr.",
+        "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/Slo.pdf#page=55",
+        "source_page": 55,
+        "ref_book": "zrtve-rata-1964-slo"
+      }
+    ],
+    "ethnicity": "Slovenac",
+    "borrowed": [
+      "birth_year",
+      "ethnicity"
+    ],
+    "birth_year": "1910"
   },
   {
     "last_name": "Kraševec",
@@ -12411,7 +12452,6 @@
     "fathers_name": "",
     "full_name": "Sterle Franc",
     "additional_info": "zvani Nino; Viševek pri Ložu",
-    "birth_year": "",
     "birth_place": "Viševek pri Ložu",
     "pdf_page": 7,
     "pdf_y": 165.1,
@@ -12419,7 +12459,29 @@
     "pdf_y_end": 181.2,
     "pdf_file": "sercerjeva.pdf",
     "soldier_id": "0141000570",
-    "pdf_x_end": 329.1
+    "pdf_x_end": 329.1,
+    "birth_year": "1907",
+    "borrowed": [
+      "birth_year",
+      "death_date",
+      "death_type"
+    ],
+    "death_type": "umro",
+    "death_date": "1986",
+    "other_sources": [
+      {
+        "soldier_id": "0004002546",
+        "name": "Strle Franc",
+        "additional_info": "zvani Nino; 1907, Viševek, Stari trg pri Ložu, umrl 1986",
+        "pdf_file": "ljubljanska-brigada.pdf",
+        "pdf_page": 437,
+        "pdf_x": 134.6,
+        "pdf_y": 169.2,
+        "pdf_x_end": 266.9,
+        "pdf_y_end": 185.3,
+        "unit_file": "ljubljanska-soldiers.json"
+      }
+    ]
   },
   {
     "last_name": "Sterle",
@@ -12610,7 +12672,6 @@
     "fathers_name": "",
     "full_name": "Suhadolc Fani",
     "additional_info": "zvana Olga; Podpeč",
-    "birth_year": "",
     "birth_place": "Podpeč",
     "pdf_page": 7,
     "pdf_y": 260.4,
@@ -12618,7 +12679,37 @@
     "pdf_y_end": 267.9,
     "pdf_file": "sercerjeva.pdf",
     "soldier_id": "0141000579",
-    "pdf_x_end": 319.9
+    "pdf_x_end": 319.9,
+    "birth_year": "1923",
+    "borrowed": [
+      "birth_year"
+    ],
+    "other_sources": [
+      {
+        "soldier_id": "0070001138",
+        "name": "Rebolj Fani",
+        "additional_info": "zvana Olga; por. Suhadolc; * 1923 Podpeč pod Krimom",
+        "pdf_file": "tomsiceva-2.pdf",
+        "pdf_page": 22,
+        "pdf_x": 138.8,
+        "pdf_y": 609.1,
+        "pdf_x_end": 359.2,
+        "pdf_y_end": 617.1,
+        "unit_file": "tomsiceva-soldiers.json"
+      },
+      {
+        "soldier_id": "0070103682",
+        "name": "Rebolj Fani",
+        "additional_info": "zvana Olga; por. Suhadolc; * 1923 Podpeč",
+        "pdf_file": "tomsiceva-4.pdf",
+        "pdf_page": 34,
+        "pdf_x": 136.3,
+        "pdf_y": 531.4,
+        "pdf_y_end": 539.4,
+        "pdf_x_end": 320.0,
+        "unit_file": "tomsiceva-soldiers.json"
+      }
+    ]
   },
   {
     "last_name": "Tacer",
@@ -15263,9 +15354,34 @@
         "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/Slo.pdf#page=251",
         "source_page": 251,
         "ref_book": "zrtve-rata-1964-slo"
+      },
+      {
+        "soldier_id": "0061002280",
+        "name": "Stebljaj Franc",
+        "additional_info": "zvani Zarko; Iška 1923—1945",
+        "pdf_file": "cankarjeva.pdf",
+        "pdf_page": 45,
+        "pdf_x": 148.1,
+        "pdf_y": 383.9,
+        "pdf_x_end": 244.1,
+        "pdf_y_end": 400.4,
+        "unit_detail": "2. bataljon",
+        "unit_file": "cankarjeva-soldiers.json"
+      },
+      {
+        "soldier_id": "0061010097",
+        "name": "Šteblaj Franc",
+        "additional_info": "zvani Zarko; Poveljniški kader Cankarjeve brigade: Komandanti II. bataljona, od 6. 11. 1944 do 20. 2. 1945; Komandanti III. bataljona, od 30. 6. 1944 do 9. 10. 1944.",
+        "pdf_file": "cankarjeva-kader.pdf",
+        "pdf_page": 3,
+        "pdf_x": 198.6,
+        "pdf_y": 505.5,
+        "pdf_x_end": 263.8,
+        "pdf_y_end": 513.5,
+        "unit_file": "cankarjeva-soldiers.json"
       }
     ],
-    "ethnicity": "Slovenac",
+    "birth_year": "1923",
     "borrowed": [
       "birth_year",
       "death_date",
@@ -15273,9 +15389,9 @@
       "death_type",
       "ethnicity"
     ],
-    "birth_year": "1923",
-    "death_type": "ubijen",
+    "death_type": "poginuo",
     "death_date": "1945",
+    "ethnicity": "Slovenac",
     "death_place": "Suha krajina"
   },
   {

@@ -3114,7 +3114,6 @@
     "fathers_name": "",
     "full_name": "Belovski Krsto",
     "additional_info": "iz Struge, poginuo kod Batine.",
-    "birth_year": "",
     "death_type": "poginuo",
     "pdf_page": 35,
     "pdf_y": 281.6,
@@ -3124,7 +3123,28 @@
     "pdf_x_end": 372.3,
     "soldier_id": "0075000137",
     "birth_place": "Struga",
-    "death_place": "Batina"
+    "death_place": "Batina",
+    "birth_year": "1924",
+    "borrowed": [
+      "birth_year",
+      "death_date"
+    ],
+    "death_date": "12.11.1944",
+    "other_sources": [
+      {
+        "soldier_id": "0111000034",
+        "name": "Belovski Krsta",
+        "additional_info": "rođ. 1924, Struga, borac, pog. 12. 11. 1944, Batina.",
+        "pdf_file": "51-divizija.pdf",
+        "pdf_page": 2,
+        "pdf_x": 291.0,
+        "pdf_y": 604.2,
+        "pdf_x_end": 564.4,
+        "pdf_y_end": 622.7,
+        "rank": "borac",
+        "unit_file": "51-divizija-soldiers.json"
+      }
+    ]
   },
   {
     "last_name": "Benja",
@@ -3337,7 +3357,26 @@
     "pdf_x_end": 378.7,
     "soldier_id": "0075000146",
     "birth_place": "St. Pazova",
-    "death_place": "Adolfovac"
+    "death_place": "Adolfovac",
+    "death_date": "19.04.1945",
+    "borrowed": [
+      "death_date"
+    ],
+    "other_sources": [
+      {
+        "soldier_id": "0111010087",
+        "name": "Barnak Paja",
+        "additional_info": "1921, St. Pazova, poginuo 19. 4. 1945. u s. Adolfovac.",
+        "pdf_file": "51-divizija-savic.pdf",
+        "pdf_page": 46,
+        "pdf_x": 92.2,
+        "pdf_y": 274.2,
+        "pdf_x_end": 368.6,
+        "pdf_y_end": 291.4,
+        "unit_detail": "12. vojvođanska brigada",
+        "unit_file": "51-divizija-soldiers.json"
+      }
+    ]
   },
   {
     "last_name": "Beslać",
@@ -8062,6 +8101,17 @@
         "pdf_y_end": 280.5
       },
       {
+        "soldier_id": "0075002404",
+        "name": "Ćurić Petar",
+        "additional_info": "iz Sivca, poginuo kod Batine.",
+        "pdf_file": "12-vojvodjanska.pdf",
+        "pdf_page": 37,
+        "pdf_x": 162.6,
+        "pdf_y": 297.7,
+        "pdf_x_end": 342.3,
+        "pdf_y_end": 306.2
+      },
+      {
         "soldier_id": "9027005858",
         "name": "Ćurčić (Toma) Petar",
         "additional_info": "rođen 1923, Miletićevo (Plandište). Srbin, poginuo 1944. u NOBu, Batina",
@@ -8512,15 +8562,27 @@
         "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/Voj.pdf#page=394",
         "source_page": 394,
         "ref_book": "zrtve-rata-1964-voj"
+      },
+      {
+        "soldier_id": "0111000097",
+        "name": "Davidov Ivan",
+        "additional_info": "rođ. 1927, Sombor, pog. u Batini.",
+        "pdf_file": "51-divizija.pdf",
+        "pdf_page": 32,
+        "pdf_x": 298.0,
+        "pdf_y": 432.2,
+        "pdf_x_end": 547.5,
+        "pdf_y_end": 440.2,
+        "unit_file": "51-divizija-soldiers.json"
       }
     ],
-    "ethnicity": "Srbin",
+    "birth_year": "1927",
     "borrowed": [
       "birth_year",
       "death_date",
       "ethnicity"
     ],
-    "birth_year": "1927",
+    "ethnicity": "Srbin",
     "death_date": "1944"
   },
   {
@@ -9825,10 +9887,10 @@
   },
   {
     "last_name": "Doroški",
-    "middle_name": "",
+    "middle_name": "Miloša",
     "first_name": "Petar",
-    "fathers_name": "",
-    "full_name": "Doroški Petar",
+    "fathers_name": "Miloš",
+    "full_name": "Doroški Miloša Petar",
     "additional_info": "iz Stapara, 1926, poginuo kod Batine.",
     "birth_year": "1926",
     "death_type": "poginuo",
@@ -9840,7 +9902,26 @@
     "pdf_x_end": 408.2,
     "soldier_id": "0075000442",
     "birth_place": "Stapar",
-    "death_place": "Batina"
+    "death_place": "Batina",
+    "death_date": "12.11.1944",
+    "borrowed": [
+      "death_date"
+    ],
+    "other_sources": [
+      {
+        "soldier_id": "0111000116",
+        "name": "Doroški Miloša Pera",
+        "additional_info": "rođ. 1926, Stapar, borac, nestao 12. 11. 1944, Batina.",
+        "pdf_file": "51-divizija.pdf",
+        "pdf_page": 24,
+        "pdf_x": 294.3,
+        "pdf_y": 812.2,
+        "pdf_x_end": 570.6,
+        "pdf_y_end": 831.0,
+        "rank": "borac",
+        "unit_file": "51-divizija-soldiers.json"
+      }
+    ]
   },
   {
     "last_name": "Đorđević",
@@ -10642,7 +10723,39 @@
     "pdf_x_end": 409.9,
     "soldier_id": "0075000480",
     "birth_place": "Mramorak",
-    "death_place": "Batina"
+    "death_place": "Batina",
+    "death_date": "13.11.1944",
+    "borrowed": [
+      "death_date"
+    ],
+    "other_sources": [
+      {
+        "soldier_id": "0111000125",
+        "name": "Dupski Mihi",
+        "additional_info": "rođ. 1922, Mramorak (Kovin), borac, pog. 13. 11. 1944, Batina.",
+        "pdf_file": "51-divizija.pdf",
+        "pdf_page": 5,
+        "pdf_x": 253.5,
+        "pdf_y": 657.6,
+        "pdf_x_end": 526.2,
+        "pdf_y_end": 676.4,
+        "unit_detail": "12. vojvođanska brigada",
+        "rank": "borac",
+        "unit_file": "51-divizija-soldiers.json"
+      },
+      {
+        "soldier_id": "0111010313",
+        "name": "Dupski Mihi",
+        "additional_info": "1922, Mramorak Kovin, borac, poginuo 13. 11. 1944. na Batini.",
+        "pdf_file": "51-divizija-savic.pdf",
+        "pdf_page": 48,
+        "pdf_x": 86.3,
+        "pdf_y": 359.9,
+        "pdf_y_end": 377.1,
+        "pdf_x_end": 367.2,
+        "unit_file": "51-divizija-soldiers.json"
+      }
+    ]
   },
   {
     "last_name": "Durapović",
@@ -11103,7 +11216,6 @@
     "fathers_name": "",
     "full_name": "Eustahijo Nandor",
     "additional_info": "Sombor",
-    "birth_year": "",
     "pdf_page": 22,
     "pdf_y": 536.9,
     "pdf_x": 131.3,
@@ -11122,11 +11234,30 @@
         "pdf_y": 485.8,
         "pdf_x_end": 338.2,
         "pdf_y_end": 502.7
+      },
+      {
+        "soldier_id": "0111000133",
+        "name": "Eustahio Nandor",
+        "additional_info": "rođ. 1923, Sombor, borac, nestao 12. 11. 1944, Batina.",
+        "pdf_file": "51-divizija.pdf",
+        "pdf_page": 31,
+        "pdf_x": 245.5,
+        "pdf_y": 582.2,
+        "pdf_x_end": 522.0,
+        "pdf_y_end": 601.0,
+        "rank": "borac",
+        "unit_file": "51-divizija-soldiers.json"
       }
     ],
     "death_type": "poginuo",
     "birth_place": "Sombor",
-    "death_place": "Batina"
+    "death_place": "Batina",
+    "birth_year": "1923",
+    "borrowed": [
+      "birth_year",
+      "death_date"
+    ],
+    "death_date": "12.11.1944"
   },
   {
     "last_name": "Farkaš",
@@ -11619,6 +11750,39 @@
     "death_date": "16.11.1944",
     "other_sources": [
       {
+        "soldier_id": "9023000885",
+        "name": "Franeta (Marko) Krsto",
+        "additional_info": "rođen 1916, Lapčići (Budva). Crnogorac, poginuo 1944. u NOBu, Srem",
+        "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/Crg.pdf#page=32",
+        "source_page": 32,
+        "ref_book": "zrtve-rata-1964-crg"
+      },
+      {
+        "soldier_id": "9035003396",
+        "name": "Franeta Markov Krsto",
+        "additional_info": "Spomenica crnogorskim antifašistima 1941-1945, Budva: godina rođenja 1916; mjesto rođenja Lapčići; godina smrti 1944; mjesto pogibije Baranja",
+        "pdf_file": "spomenica-crnogorskim-antifasistima.pdf",
+        "pdf_page": 86,
+        "pdf_x": 93.9,
+        "pdf_y": 556.7,
+        "pdf_x_end": 484.0,
+        "pdf_y_end": 566.7,
+        "ref_book": "spomenica-crnogorskim-antifasistima"
+      },
+      {
+        "soldier_id": "9084002106",
+        "name": "Franeta Marka Krsto",
+        "additional_info": "Poginuli, strijeljani i umrli borci NOR-a 1941-1945. sa teritorije Lovćenskog NOP odreda, Kotorski srez, Budva: rođen 1916. u Lapčićima, Budva, podoficir jugoslovenske vojske, poginuo 8. novembra. 1944. na Batini (Baranja), u Dvanasstoj vojvođanskoj brigadi.",
+        "pdf_file": "lovcenski-odred-pali-borci.pdf",
+        "pdf_page": 103,
+        "pdf_x": 33.6,
+        "pdf_y": 76.0,
+        "pdf_x_end": 319.5,
+        "pdf_y_end": 105.6,
+        "pdf_x_left": 33.6,
+        "ref_book": "lovcenski-odred-pali-borci"
+      },
+      {
         "soldier_id": "0111000139",
         "name": "Franeta Marka Krsta",
         "additional_info": "rođ. 1925, Ban. Novo Selo, borac, pog. 16. 11. 1944, Batina.",
@@ -11644,6 +11808,10 @@
         "pdf_x_end": 366.1,
         "unit_file": "51-divizija-soldiers.json"
       }
+    ],
+    "ethnicity": "Crnogorac",
+    "borrowed": [
+      "ethnicity"
     ],
     "variants": {
       "born": [
@@ -12894,7 +13062,27 @@
     "pdf_x_end": 449.8,
     "soldier_id": "0075000588",
     "birth_place": "Klobuka (Ljubušiki)",
-    "death_place": "N. Bezdan"
+    "death_place": "N. Bezdan",
+    "death_date": "07.03.1945",
+    "borrowed": [
+      "death_date"
+    ],
+    "other_sources": [
+      {
+        "soldier_id": "0111010385",
+        "name": "Grgić Antun",
+        "additional_info": "1914, Klobuk, Ljubuški, poručnik, zam. kom. 2. bat., poginuo 7. 3. 1945. u mestu N. Bezdan.",
+        "pdf_file": "51-divizija-savic.pdf",
+        "pdf_page": 50,
+        "pdf_x": 85.6,
+        "pdf_y": 237.1,
+        "pdf_x_end": 365.9,
+        "pdf_y_end": 254.2,
+        "unit_detail": "12. vojvođanska brigada",
+        "rank": "poručnik",
+        "unit_file": "51-divizija-soldiers.json"
+      }
+    ]
   },
   {
     "last_name": "Grbić",
@@ -13449,7 +13637,26 @@
     "pdf_x_end": 449.6,
     "soldier_id": "0075000616",
     "birth_place": "Čemernica",
-    "death_place": "kod Majskih Međa"
+    "death_place": "kod Majskih Međa",
+    "death_date": "21.03.1945",
+    "borrowed": [
+      "death_date"
+    ],
+    "other_sources": [
+      {
+        "soldier_id": "0111010400",
+        "name": "Grčić Marko",
+        "additional_info": "1922, Čemernica, poginuo 21. 3. 1945. u mestu Majska Međa.",
+        "pdf_file": "51-divizija-savic.pdf",
+        "pdf_page": 50,
+        "pdf_x": 85.8,
+        "pdf_y": 219.8,
+        "pdf_x_end": 365.9,
+        "pdf_y_end": 236.9,
+        "unit_detail": "12. vojvođanska brigada",
+        "unit_file": "51-divizija-soldiers.json"
+      }
+    ]
   },
   {
     "last_name": "Grčić",
@@ -14822,7 +15029,27 @@
     "pdf_x_end": 365.2,
     "soldier_id": "0075000676",
     "birth_place": "Pavliš",
-    "death_place": "Otrovanec"
+    "death_place": "Otrovanec",
+    "death_date": "02.05.1945",
+    "borrowed": [
+      "death_date"
+    ],
+    "other_sources": [
+      {
+        "soldier_id": "0111010481",
+        "name": "Ivaković Velko",
+        "additional_info": "1922, Pavliš, Vršac, borac, poginuo 2. 5. 1945. u mestu Otrovanac.",
+        "pdf_file": "51-divizija-savic.pdf",
+        "pdf_page": 51,
+        "pdf_x": 72.2,
+        "pdf_y": 187.6,
+        "pdf_x_end": 353.0,
+        "pdf_y_end": 204.5,
+        "unit_detail": "12. vojvođanska brigada",
+        "rank": "borac",
+        "unit_file": "51-divizija-soldiers.json"
+      }
+    ]
   },
   {
     "last_name": "Ivanić",
@@ -18976,7 +19203,27 @@
     "pdf_x_end": 450.0,
     "soldier_id": "0075000866",
     "birth_place": "Štrigova (Čakovec)",
-    "death_place": "N. Bezdan"
+    "death_place": "N. Bezdan",
+    "death_date": "06.03.1945",
+    "borrowed": [
+      "death_date"
+    ],
+    "other_sources": [
+      {
+        "soldier_id": "0111010612",
+        "name": "Klevencić Josif",
+        "additional_info": "1912, Štrigovo, Čakovec, borac, poginuo 6. 3. 1945. u s. Novi Bezdan.",
+        "pdf_file": "51-divizija-savic.pdf",
+        "pdf_page": 52,
+        "pdf_x": 81.3,
+        "pdf_y": 423.7,
+        "pdf_x_end": 362.2,
+        "pdf_y_end": 440.9,
+        "unit_detail": "12. vojvođanska brigada",
+        "rank": "borac",
+        "unit_file": "51-divizija-soldiers.json"
+      }
+    ]
   },
   {
     "last_name": "Kličarić",
@@ -19354,7 +19601,27 @@
     "pdf_x_end": 432.4,
     "soldier_id": "0075000883",
     "birth_place": "Lončarica",
-    "death_place": "Bolman"
+    "death_place": "Bolman",
+    "death_date": "10.03.1945",
+    "borrowed": [
+      "death_date"
+    ],
+    "other_sources": [
+      {
+        "soldier_id": "0111010630",
+        "name": "Kolarac Branko",
+        "additional_info": "1922, Lončarica, borac, poginuo 10. 3. 1945. kod Bolmana.",
+        "pdf_file": "51-divizija-savic.pdf",
+        "pdf_page": 53,
+        "pdf_x": 65.7,
+        "pdf_y": 92.5,
+        "pdf_x_end": 346.8,
+        "pdf_y_end": 109.7,
+        "unit_detail": "12. vojvođanska brigada",
+        "rank": "borac",
+        "unit_file": "51-divizija-soldiers.json"
+      }
+    ]
   },
   {
     "last_name": "Kolarić",
@@ -25779,7 +26046,26 @@
     "pdf_x_end": 406.9,
     "soldier_id": "0075001184",
     "birth_place": "Stapar",
-    "death_place": "G. Miholjac"
+    "death_place": "G. Miholjac",
+    "death_date": "08.02.1945",
+    "borrowed": [
+      "death_date"
+    ],
+    "other_sources": [
+      {
+        "soldier_id": "0111010848",
+        "name": "Matavić Stevan",
+        "additional_info": "1910, Stapar, poginuo 8. 2. 1945. u mestu G Miholjac.",
+        "pdf_file": "51-divizija-savic.pdf",
+        "pdf_page": 55,
+        "pdf_x": 67.2,
+        "pdf_y": 228.8,
+        "pdf_x_end": 346.5,
+        "pdf_y_end": 245.7,
+        "unit_detail": "12. vojvođanska brigada",
+        "unit_file": "51-divizija-soldiers.json"
+      }
+    ]
   },
   {
     "last_name": "Matarić",
@@ -26055,7 +26341,6 @@
     "fathers_name": "",
     "full_name": "Mašić Toša",
     "additional_info": "iz Sombora, poginuo kod Batine.",
-    "birth_year": "",
     "death_type": "poginuo",
     "pdf_page": 43,
     "pdf_y": 371.1,
@@ -26065,7 +26350,28 @@
     "pdf_x_end": 352.8,
     "soldier_id": "0075001198",
     "birth_place": "Sombor",
-    "death_place": "Batina"
+    "death_place": "Batina",
+    "birth_year": "1928",
+    "borrowed": [
+      "birth_year",
+      "death_date"
+    ],
+    "death_date": "16.11.1944",
+    "other_sources": [
+      {
+        "soldier_id": "0111000315",
+        "name": "Mašić Teodor",
+        "additional_info": "zvani Toša; rođ. 1928, Sombor, borac, pog. 16. 11. 1944, Batina.",
+        "pdf_file": "51-divizija.pdf",
+        "pdf_page": 12,
+        "pdf_x": 296.1,
+        "pdf_y": 766.5,
+        "pdf_x_end": 573.9,
+        "pdf_y_end": 785.1,
+        "rank": "borac",
+        "unit_file": "51-divizija-soldiers.json"
+      }
+    ]
   },
   {
     "last_name": "Medančić",
@@ -27754,7 +28060,27 @@
     "pdf_x_end": 440.2,
     "soldier_id": "0075001278",
     "birth_place": "Stapar",
-    "death_place": "Koprivnica"
+    "death_place": "Koprivnica",
+    "death_date": "05.05.1945",
+    "borrowed": [
+      "death_date"
+    ],
+    "other_sources": [
+      {
+        "soldier_id": "0111010909",
+        "name": "Milostrazić Milivoj",
+        "additional_info": "1922, Stapar, Apatin, borac, poginuo 5. 5. 1945. u Koprivnici.",
+        "pdf_file": "51-divizija-savic.pdf",
+        "pdf_page": 55,
+        "pdf_x": 67.2,
+        "pdf_y": 347.3,
+        "pdf_x_end": 347.0,
+        "pdf_y_end": 364.2,
+        "unit_detail": "12. vojvođanska brigada",
+        "rank": "borac",
+        "unit_file": "51-divizija-soldiers.json"
+      }
+    ]
   },
   {
     "last_name": "Milovac",
@@ -27858,7 +28184,26 @@
     "pdf_x_end": 348.1,
     "soldier_id": "0075001283",
     "birth_place": "Pančevo",
-    "death_place": "Batina"
+    "death_place": "Batina",
+    "death_date": "19.11.1944",
+    "borrowed": [
+      "death_date"
+    ],
+    "other_sources": [
+      {
+        "soldier_id": "0111010917",
+        "name": "Milvanov Stevan",
+        "additional_info": "Pančevo, poginuo 19. 11. 1944. na Batini.",
+        "pdf_file": "51-divizija-savic.pdf",
+        "pdf_page": 57,
+        "pdf_x": 69.3,
+        "pdf_y": 74.3,
+        "pdf_x_end": 349.6,
+        "pdf_y_end": 91.2,
+        "unit_detail": "12. vojvođanska brigada",
+        "unit_file": "51-divizija-soldiers.json"
+      }
+    ]
   },
   {
     "last_name": "Milovanov",
@@ -29187,7 +29532,23 @@
     "pdf_x_end": 336.1,
     "soldier_id": "0075001351",
     "birth_place": "Stapar",
-    "death_place": "Gradina"
+    "death_place": "Gradina",
+    "other_sources": [
+      {
+        "soldier_id": "9027007678",
+        "name": "Lucić (Petar) Milan",
+        "additional_info": "rođen 1924, Stapar (Sombor). Srbin, poginuo 1945. u NOBu, Gradiš",
+        "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/Voj.pdf#page=402",
+        "source_page": 402,
+        "ref_book": "zrtve-rata-1964-voj"
+      }
+    ],
+    "ethnicity": "Srbin",
+    "borrowed": [
+      "death_date",
+      "ethnicity"
+    ],
+    "death_date": "1945"
   },
   {
     "last_name": "Mucić",
@@ -30507,7 +30868,23 @@
     "pdf_x_end": 419.6,
     "soldier_id": "0075001413",
     "birth_place": "Ncvog Sada",
-    "death_place": "Batina"
+    "death_place": "Batina",
+    "other_sources": [
+      {
+        "soldier_id": "9027003943",
+        "name": "Mikolić (Bižo) Milica",
+        "additional_info": "rođena 1927, Novi Sad. Srpkinja, poginula 1944. u NOBu, Batina",
+        "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/Voj.pdf#page=213",
+        "source_page": 213,
+        "ref_book": "zrtve-rata-1964-voj"
+      }
+    ],
+    "ethnicity": "Srpkinja",
+    "borrowed": [
+      "death_date",
+      "ethnicity"
+    ],
+    "death_date": "1944"
   },
   {
     "last_name": "Nikolić",
@@ -30814,7 +31191,26 @@
     "pdf_x_end": 399.1,
     "soldier_id": "0075001429",
     "birth_place": "Stapar",
-    "death_place": "Petlovac"
+    "death_place": "Petlovac",
+    "death_date": "12.03.1945",
+    "borrowed": [
+      "death_date"
+    ],
+    "other_sources": [
+      {
+        "soldier_id": "0111010975",
+        "name": "Nikolić Đoka",
+        "additional_info": "1922, Stapar, poginuo 12. 3. 1945. kod mesta Petlovac.",
+        "pdf_file": "51-divizija-savic.pdf",
+        "pdf_page": 57,
+        "pdf_x": 69.0,
+        "pdf_y": 252.9,
+        "pdf_x_end": 348.5,
+        "pdf_y_end": 269.8,
+        "unit_detail": "12. vojvođanska brigada",
+        "unit_file": "51-divizija-soldiers.json"
+      }
+    ]
   },
   {
     "last_name": "Ninković",
@@ -34928,7 +35324,25 @@
     "pdf_file": "12-vojvodjanska.pdf",
     "pdf_x_end": 404.7,
     "soldier_id": "0075001614",
-    "birth_place": "Izbište"
+    "birth_place": "Izbište",
+    "other_sources": [
+      {
+        "soldier_id": "9027010363",
+        "name": "Perić (Joco) Radoica",
+        "additional_info": "rođen 1923, Izbište (Uljma). Srbin, poginuo 1944. u NOBu, Batina",
+        "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/Voj.pdf#page=564",
+        "source_page": 564,
+        "ref_book": "zrtve-rata-1964-voj"
+      }
+    ],
+    "ethnicity": "Srbin",
+    "borrowed": [
+      "death_date",
+      "death_place",
+      "ethnicity"
+    ],
+    "death_date": "1944",
+    "death_place": "Batina"
   },
   {
     "last_name": "Perišić",
@@ -35581,14 +35995,28 @@
         "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/Voj.pdf#page=565",
         "source_page": 565,
         "ref_book": "zrtve-rata-1964-voj"
+      },
+      {
+        "soldier_id": "0111011085",
+        "name": "Petrov Pera",
+        "additional_info": "1926, Uljma, Bela Crkva, borac, poginuo 8. 2. 1945. u mestu Gor. Miholjac.",
+        "pdf_file": "51-divizija-savic.pdf",
+        "pdf_page": 58,
+        "pdf_x": 80.0,
+        "pdf_y": 498.8,
+        "pdf_x_end": 360.4,
+        "pdf_y_end": 515.7,
+        "unit_detail": "12. vojvođanska brigada",
+        "rank": "borac",
+        "unit_file": "51-divizija-soldiers.json"
       }
     ],
-    "ethnicity": "Srbin",
+    "death_date": "08.02.1945",
     "borrowed": [
       "death_date",
       "ethnicity"
     ],
-    "death_date": "1945"
+    "ethnicity": "Srbin"
   },
   {
     "last_name": "Petrov",
@@ -38494,7 +38922,27 @@
     "pdf_x_end": 404.3,
     "soldier_id": "0075001775",
     "birth_place": "Senta",
-    "death_place": "Koprivnica"
+    "death_place": "Koprivnica",
+    "death_date": "05.05.1945",
+    "borrowed": [
+      "death_date"
+    ],
+    "other_sources": [
+      {
+        "soldier_id": "0111011150",
+        "name": "Puškaš Vilmoš",
+        "additional_info": "1924, Senta, borac, poginuo 5. 5. 1945. u Koprivnici.",
+        "pdf_file": "51-divizija-savic.pdf",
+        "pdf_page": 59,
+        "pdf_x": 71.0,
+        "pdf_y": 226.9,
+        "pdf_x_end": 351.4,
+        "pdf_y_end": 243.8,
+        "unit_detail": "12. vojvođanska brigada",
+        "rank": "borac",
+        "unit_file": "51-divizija-soldiers.json"
+      }
+    ]
   },
   {
     "last_name": "Pušković",
@@ -38865,7 +39313,26 @@
     "pdf_x_end": 359.8,
     "soldier_id": "0075001796",
     "birth_place": "Melenci",
-    "death_place": "Gaćište"
+    "death_place": "Gaćište",
+    "death_date": "09.02.1945",
+    "borrowed": [
+      "death_date"
+    ],
+    "other_sources": [
+      {
+        "soldier_id": "0111011158",
+        "name": "Radišić Milosav",
+        "additional_info": "1924, Melenci, poginuo 9. 2. 1945. u mestu Gačište.",
+        "pdf_file": "51-divizija-savic.pdf",
+        "pdf_page": 60,
+        "pdf_x": 80.2,
+        "pdf_y": 379.3,
+        "pdf_x_end": 359.5,
+        "pdf_y_end": 396.2,
+        "unit_detail": "12. vojvođanska brigada",
+        "unit_file": "51-divizija-soldiers.json"
+      }
+    ]
   },
   {
     "last_name": "Radmanović",
@@ -42106,7 +42573,23 @@
     "soldier_id": "0075001961",
     "birth_place": "Novi Sad",
     "death_date": "04.1945",
-    "death_place": "na Dravi"
+    "death_place": "na Dravi",
+    "other_sources": [
+      {
+        "soldier_id": "0111011250",
+        "name": "Sirovica Josip",
+        "additional_info": "1916, Novi Sad, borac, poginuo 12. 4. 1945. preko Drave.",
+        "pdf_file": "51-divizija-savic.pdf",
+        "pdf_page": 61,
+        "pdf_x": 70.3,
+        "pdf_y": 327.9,
+        "pdf_x_end": 350.4,
+        "pdf_y_end": 344.8,
+        "unit_detail": "12. vojvođanska brigada",
+        "rank": "borac",
+        "unit_file": "51-divizija-soldiers.json"
+      }
+    ]
   },
   {
     "last_name": "Sitarić",
@@ -42406,7 +42889,27 @@
     "pdf_x_end": 364.2,
     "soldier_id": "0075001975",
     "birth_place": "Lalić",
-    "death_place": "Voćin"
+    "death_place": "Voćin",
+    "death_date": "19.04.1945",
+    "borrowed": [
+      "death_date"
+    ],
+    "other_sources": [
+      {
+        "soldier_id": "0111011263",
+        "name": "Smiček Stevan",
+        "additional_info": "1926, Lalić, Odžaci, borac, poginuo 19. 4. 1945. u Vočinu.",
+        "pdf_file": "51-divizija-savic.pdf",
+        "pdf_page": 61,
+        "pdf_x": 70.3,
+        "pdf_y": 361.5,
+        "pdf_x_end": 350.6,
+        "pdf_y_end": 378.4,
+        "unit_detail": "12. vojvođanska brigada",
+        "rank": "borac",
+        "unit_file": "51-divizija-soldiers.json"
+      }
+    ]
   },
   {
     "last_name": "Smoljanac",
@@ -44103,7 +44606,26 @@
     "pdf_x_end": 435.4,
     "soldier_id": "0075002060",
     "birth_place": "Velika Popina",
-    "death_place": "Slavonija"
+    "death_place": "Slavonija",
+    "death_date": "04.1945",
+    "borrowed": [
+      "death_date"
+    ],
+    "other_sources": [
+      {
+        "soldier_id": "0111011315",
+        "name": "Stojsavljević Ostoja",
+        "additional_info": "1924, Velika Popina, poginuo aprila 1945. u Slavoniji.",
+        "pdf_file": "51-divizija-savic.pdf",
+        "pdf_page": 62,
+        "pdf_x": 86.7,
+        "pdf_y": 251.8,
+        "pdf_x_end": 366.5,
+        "pdf_y_end": 268.7,
+        "unit_detail": "12. vojvođanska brigada",
+        "unit_file": "51-divizija-soldiers.json"
+      }
+    ]
   },
   {
     "last_name": "Stojisavljević",
@@ -44122,7 +44644,26 @@
     "pdf_x_end": 434.9,
     "soldier_id": "0075002061",
     "birth_place": "Velika Popina",
-    "death_place": "Bolman"
+    "death_place": "Bolman",
+    "death_date": "08.03.1945",
+    "borrowed": [
+      "death_date"
+    ],
+    "other_sources": [
+      {
+        "soldier_id": "0111011316",
+        "name": "Stojsavljević Pera",
+        "additional_info": "1924, Velika Popina, poginuo 8. 3. 1945. na Bolmanu.",
+        "pdf_file": "51-divizija-savic.pdf",
+        "pdf_page": 62,
+        "pdf_x": 86.7,
+        "pdf_y": 235.0,
+        "pdf_x_end": 367.0,
+        "pdf_y_end": 251.9,
+        "unit_detail": "12. vojvođanska brigada",
+        "unit_file": "51-divizija-soldiers.json"
+      }
+    ]
   },
   {
     "last_name": "Stojić",
@@ -47410,7 +47951,27 @@
     "pdf_x_end": 359.6,
     "soldier_id": "0075002220",
     "birth_place": "Slunj",
-    "death_place": "Čađavica"
+    "death_place": "Čađavica",
+    "death_date": "25.01.1945",
+    "borrowed": [
+      "death_date"
+    ],
+    "other_sources": [
+      {
+        "soldier_id": "0111011394",
+        "name": "Tumura Stevan",
+        "additional_info": "1925, Slunj, borac, poginuo 25. 1. 1945. u Čađavici.",
+        "pdf_file": "51-divizija-savic.pdf",
+        "pdf_page": 63,
+        "pdf_x": 74.8,
+        "pdf_y": 429.7,
+        "pdf_x_end": 355.2,
+        "pdf_y_end": 446.8,
+        "unit_detail": "12. vojvođanska brigada",
+        "rank": "borac",
+        "unit_file": "51-divizija-soldiers.json"
+      }
+    ]
   },
   {
     "last_name": "Turai",
@@ -47817,7 +48378,6 @@
     "fathers_name": "",
     "full_name": "Varga Vladislav",
     "additional_info": "iz Sombora, poginuo kod Batine.",
-    "birth_year": "",
     "death_type": "poginuo",
     "pdf_page": 51,
     "pdf_y": 238.7,
@@ -47827,7 +48387,25 @@
     "pdf_x_end": 382.8,
     "soldier_id": "0075002243",
     "birth_place": "Sombor",
-    "death_place": "Batina"
+    "death_place": "Batina",
+    "other_sources": [
+      {
+        "soldier_id": "9027007644",
+        "name": "Varga (Josip) Ladislav",
+        "additional_info": "rođen 1924, Sombor. Hrvat, poginuo 1944. u NOBu, Kod batine",
+        "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/Voj.pdf#page=401",
+        "source_page": 401,
+        "ref_book": "zrtve-rata-1964-voj"
+      }
+    ],
+    "ethnicity": "Hrvat",
+    "borrowed": [
+      "birth_year",
+      "death_date",
+      "ethnicity"
+    ],
+    "birth_year": "1924",
+    "death_date": "1944"
   },
   {
     "last_name": "Vasiljević",
@@ -49588,7 +50166,25 @@
     "pdf_x_end": 379.2,
     "soldier_id": "0075002323",
     "birth_place": "Sombor",
-    "death_place": "Batina"
+    "death_place": "Batina",
+    "death_date": "12.11.1944",
+    "borrowed": [
+      "death_date"
+    ],
+    "other_sources": [
+      {
+        "soldier_id": "0111000585",
+        "name": "Vuković Ivan",
+        "additional_info": "Sombor, pog. 12. 11. 1944, Batina.",
+        "pdf_file": "51-divizija.pdf",
+        "pdf_page": 22,
+        "pdf_x": 292.7,
+        "pdf_y": 740.2,
+        "pdf_x_end": 538.7,
+        "pdf_y_end": 748.2,
+        "unit_file": "51-divizija-soldiers.json"
+      }
+    ]
   },
   {
     "last_name": "Vujković",
@@ -51185,25 +51781,6 @@
     "soldier_id": "0075002403"
   },
   {
-    "last_name": "Ćurić",
-    "middle_name": "",
-    "first_name": "Petar",
-    "fathers_name": "",
-    "full_name": "Ćurić Petar",
-    "additional_info": "iz Sivca, poginuo kod Batine.",
-    "birth_year": "",
-    "death_type": "poginuo",
-    "pdf_page": 37,
-    "pdf_y": 297.7,
-    "pdf_x": 162.6,
-    "pdf_y_end": 306.2,
-    "pdf_file": "12-vojvodjanska.pdf",
-    "pdf_x_end": 342.3,
-    "soldier_id": "0075002404",
-    "birth_place": "Sivac",
-    "death_place": "Batina"
-  },
-  {
     "last_name": "Ćurčić",
     "middle_name": "",
     "first_name": "Nikola",
@@ -51479,7 +52056,27 @@
     "pdf_x_end": 396.8,
     "soldier_id": "0075002418",
     "birth_place": "Silbaš",
-    "death_place": "u Ciganki"
+    "death_place": "u Ciganki",
+    "death_date": "21.04.1945",
+    "borrowed": [
+      "death_date"
+    ],
+    "other_sources": [
+      {
+        "soldier_id": "0111010236",
+        "name": "Ceruina Đura",
+        "additional_info": "1914, Silbaš, B. Palanka, desetar, poginuo 21. 4. 1945. u mestu Ciganka.",
+        "pdf_file": "51-divizija-savic.pdf",
+        "pdf_page": 47,
+        "pdf_x": 79.2,
+        "pdf_y": 486.4,
+        "pdf_x_end": 355.8,
+        "pdf_y_end": 503.8,
+        "unit_detail": "12. vojvođanska brigada",
+        "rank": "desetar",
+        "unit_file": "51-divizija-soldiers.json"
+      }
+    ]
   },
   {
     "last_name": "Češko",
@@ -51565,7 +52162,27 @@
     "pdf_x_end": 407.1,
     "soldier_id": "0075002422",
     "birth_place": "Sombor",
-    "death_place": "Čađavica"
+    "death_place": "Čađavica",
+    "death_date": "21.01.1945",
+    "borrowed": [
+      "death_date"
+    ],
+    "other_sources": [
+      {
+        "soldier_id": "0111011530",
+        "name": "Čanić Živko",
+        "additional_info": "1916, Sombor, borac, poginuo 21. 1. 1945. u mestu Čađavica.",
+        "pdf_file": "51-divizija-savic.pdf",
+        "pdf_page": 47,
+        "pdf_x": 79.2,
+        "pdf_y": 428.8,
+        "pdf_x_end": 355.9,
+        "pdf_y_end": 445.9,
+        "unit_detail": "12. vojvođanska brigada",
+        "rank": "borac",
+        "unit_file": "51-divizija-soldiers.json"
+      }
+    ]
   },
   {
     "last_name": "Čopič",
@@ -53791,7 +54408,27 @@
     "pdf_x_end": 357.7,
     "soldier_id": "0075002519",
     "birth_place": "Šibenik",
-    "death_place": "Globočec"
+    "death_place": "Globočec",
+    "death_date": "06.05.1945",
+    "borrowed": [
+      "death_date"
+    ],
+    "other_sources": [
+      {
+        "soldier_id": "0111011607",
+        "name": "Škugar Franci",
+        "additional_info": "1922, Dubrava, Šibenik, pomoćnik komesara, poginuo 6. 5. 1945. u mestu Globočac.",
+        "pdf_file": "51-divizija-savic.pdf",
+        "pdf_page": 62,
+        "pdf_x": 86.5,
+        "pdf_y": 362.5,
+        "pdf_x_end": 366.2,
+        "pdf_y_end": 379.4,
+        "unit_detail": "12. vojvođanska brigada",
+        "rank": "pomoćnik komesara",
+        "unit_file": "51-divizija-soldiers.json"
+      }
+    ]
   },
   {
     "last_name": "Štefanov",

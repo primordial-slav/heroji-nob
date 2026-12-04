@@ -138,7 +138,15 @@ def places(text: str) -> set[str]:
 
 QUALIFIERS = {'v': 'vel', 'vel': 'vel', 'velik': 'vel', 'veliki': 'vel', 'velika': 'vel', 'veliko': 'vel', 'm': 'mal',
               'mal': 'mal', 'mali': 'mal', 'mala': 'mal', 'malo': 'mal', 'g': 'gor', 'gor': 'gor', 'gornji': 'gor',
-              'gornja': 'gor', 'gornje': 'gor', 'd': 'don', 'donji': 'don', 'donja': 'don', 'donje': 'don'}
+              'gornja': 'gor', 'gornje': 'gor', 'd': 'don', 'donji': 'don', 'donja': 'don', 'donje': 'don',
+              # words many villages' names share, which alone don't make two places one (2026-12-04: "Novi Slankamen"
+              # and "Novi Karlovci" were one village by their "novi"; Novi and Stari Slankamen are two): the Slovene
+              # Zgornja/Spodnja, Gorenja/Dolenja too
+              'novi': 'nov', 'nova': 'nov', 'novo': 'nov', 'stari': 'sta', 'stara': 'sta', 'staro': 'sta',
+              'sveti': 'sv', 'sveta': 'sv', 'sveto': 'sv', 'sv': 'sv', 'dolnji': 'don', 'dolnja': 'don', 'dolnje': 'don',
+              'zgornji': 'gor', 'zgornja': 'gor', 'zgornje': 'gor', 'zg': 'gor', 'spodnji': 'don', 'spodnja': 'don',
+              'spodnje': 'don', 'sp': 'don', 'gorenji': 'gor', 'gorenja': 'gor', 'gorenje': 'gor', 'dolenji': 'don',
+              'dolenja': 'don', 'dolenje': 'don'}
 
 
 def village(text: str) -> tuple[str, set[str]]:
@@ -254,7 +262,9 @@ def evidence(a: dict, b: dict) -> tuple[list[str], list[str]]:
         same = fa & fb or any(x[:4] == y[:4] or (min(len(x), len(y)) >= 4 and one_letter_apart(x, y))
                                for x in fa for y in fb)
         initial = any(initial_of(x, y) for x in fa for y in fb)
-        if same:
+        if same and max(len(x) for x in fa | fb) <= 2:
+            agree.append('father initial')               # "O." and "O.": two initials are no more than one
+        elif same:
             agree.append('father')
         elif initial:
             agree.append('father initial')               # weaker: "M." for Milan or Marko

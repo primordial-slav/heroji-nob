@@ -4428,7 +4428,6 @@
     "fathers_name": "",
     "full_name": "Dolinšek Lojze",
     "additional_info": "Jeperjek, Škocjan, —1945",
-    "birth_year": "",
     "death_type": "poginuo",
     "death_date": "1945",
     "birth_place": "Jeperjek, Škocjan",
@@ -4438,7 +4437,25 @@
     "pdf_y_end": 415.9,
     "pdf_file": "dvanajsta.pdf",
     "soldier_id": "0063000232",
-    "pdf_x_end": 199.4
+    "pdf_x_end": 199.4,
+    "other_sources": [
+      {
+        "soldier_id": "9020012690",
+        "name": "Dolenšek (Janez) Alojz",
+        "additional_info": "rođen 1910, Jeperjek (Sevnica). Slovenac, poginuo 1945. u NOBu, Sent jove-celje",
+        "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/Slo.pdf#page=450",
+        "source_page": 450,
+        "ref_book": "zrtve-rata-1964-slo"
+      }
+    ],
+    "ethnicity": "Slovenac",
+    "borrowed": [
+      "birth_year",
+      "death_place",
+      "ethnicity"
+    ],
+    "birth_year": "1910",
+    "death_place": "Sent jove, Celje"
   },
   {
     "last_name": "Dolinšek",
@@ -6767,6 +6784,18 @@
     "birth_place": "Ljubljana",
     "other_sources": [
       {
+        "soldier_id": "0062000671",
+        "name": "Grebene Ivan",
+        "additional_info": "zvani Djuro; 1921, Opalkovo — VeL Lašče",
+        "pdf_file": "gubceva.pdf",
+        "pdf_page": 9,
+        "pdf_x": 56.4,
+        "pdf_y": 623.3,
+        "pdf_x_end": 194.2,
+        "pdf_y_end": 645.6,
+        "unit_file": "gubceva-soldiers.json"
+      },
+      {
         "soldier_id": "0068000156",
         "name": "Grebenc Ivan",
         "additional_info": "zvani Džuro; 1921, Opalkovo",
@@ -7680,7 +7709,21 @@
     "pdf_file": "dvanajsta.pdf",
     "soldier_id": "0063000399",
     "pdf_x_end": 138.7,
-    "birth_place": "Kranj"
+    "birth_place": "Kranj",
+    "other_sources": [
+      {
+        "soldier_id": "0061000644",
+        "name": "Hafner Ančka",
+        "additional_info": "por. Kremžar; 1921, Stražišče pri Kranju",
+        "pdf_file": "cankarjeva.pdf",
+        "pdf_page": 8,
+        "pdf_x": 176.4,
+        "pdf_y": 620.0,
+        "pdf_x_end": 284.3,
+        "pdf_y_end": 636.4,
+        "unit_file": "cankarjeva-soldiers.json"
+      }
+    ]
   },
   {
     "last_name": "Halek",
@@ -18084,7 +18127,21 @@
     "pdf_file": "dvanajsta.pdf",
     "soldier_id": "0063000926",
     "pdf_x_end": 171.8,
-    "birth_place": "Segova vas, Ribnica"
+    "birth_place": "Segova vas, Ribnica",
+    "other_sources": [
+      {
+        "soldier_id": "0069001191",
+        "name": "Mohar Vinko",
+        "additional_info": "* 1911, Šegova vas, Ribnica",
+        "pdf_file": "braciceva.pdf",
+        "pdf_page": 50,
+        "pdf_x": 425.7,
+        "pdf_y": 632.8,
+        "pdf_x_end": 535.0,
+        "pdf_y_end": 651.6,
+        "unit_file": "braciceva-soldiers.json"
+      }
+    ]
   },
   {
     "last_name": "Mohorčič",
@@ -24844,6 +24901,31 @@
         "pdf_x_end": 258.6,
         "pdf_y_end": 518.1,
         "unit_file": "cankarjeva-soldiers.json"
+      },
+      {
+        "soldier_id": "0065000839",
+        "name": "Sever Frane",
+        "additional_info": "zvani Franta; 1923, Podtabor, Grosuplje",
+        "pdf_file": "zidanskova.pdf",
+        "pdf_page": 15,
+        "pdf_x": 432.7,
+        "pdf_y": 794.5,
+        "pdf_x_end": 533.1,
+        "pdf_y_end": 810.7,
+        "unit_detail": "štab brigade",
+        "unit_file": "zidanskova-soldiers.json"
+      },
+      {
+        "soldier_id": "0065010018",
+        "name": "Sever Franc",
+        "additional_info": "zvani Franta; Poveljniški kader Zidanškove brigade: komandanti, od 22. 2. 1945 do 10. 3. 1945.",
+        "pdf_file": "zidanskova-kader.pdf",
+        "pdf_page": 1,
+        "pdf_x": 277.6,
+        "pdf_y": 567.1,
+        "pdf_x_end": 354.6,
+        "pdf_y_end": 575.6,
+        "unit_file": "zidanskova-soldiers.json"
       }
     ],
     "unit_detail": "1. bataljon"
@@ -25050,7 +25132,21 @@
     "pdf_file": "dvanajsta.pdf",
     "soldier_id": "0063001284",
     "pdf_x_end": 174.8,
-    "birth_place": "Vojna vas, Črnomelj"
+    "birth_place": "Vojna vas, Črnomelj",
+    "other_sources": [
+      {
+        "soldier_id": "0004002436",
+        "name": "Simončič Jože",
+        "additional_info": "1928, Vojna vas, Črnomelj",
+        "pdf_file": "ljubljanska-brigada.pdf",
+        "pdf_page": 435,
+        "pdf_x": 154.6,
+        "pdf_y": 309.5,
+        "pdf_x_end": 279.7,
+        "pdf_y_end": 325.4,
+        "unit_file": "ljubljanska-soldiers.json"
+      }
+    ]
   },
   {
     "last_name": "Simonič",
@@ -28852,7 +28948,21 @@
     "pdf_file": "dvanajsta.pdf",
     "soldier_id": "0063001479",
     "pdf_x_end": 152.9,
-    "birth_place": "Smlednik"
+    "birth_place": "Smlednik",
+    "other_sources": [
+      {
+        "soldier_id": "0004002926",
+        "name": "Verlič Lojze",
+        "additional_info": "1914, Smlednik, Medvode",
+        "pdf_file": "ljubljanska-brigada.pdf",
+        "pdf_page": 443,
+        "pdf_x": 309.8,
+        "pdf_y": 286.8,
+        "pdf_x_end": 423.5,
+        "pdf_y_end": 302.7,
+        "unit_file": "ljubljanska-soldiers.json"
+      }
+    ]
   },
   {
     "last_name": "Vercog",
@@ -31870,6 +31980,18 @@
         "pdf_y": 405.0,
         "pdf_x_end": 83.4,
         "pdf_y_end": 413.5
+      },
+      {
+        "soldier_id": "0062002971",
+        "name": "Šuštaršič Janez",
+        "additional_info": "zvani Zan; 1919, Smolenja vas",
+        "pdf_file": "gubceva.pdf",
+        "pdf_page": 32,
+        "pdf_x": 168.0,
+        "pdf_y": 81.0,
+        "pdf_x_end": 274.0,
+        "pdf_y_end": 98.2,
+        "unit_file": "gubceva-soldiers.json"
       },
       {
         "soldier_id": "0070001608",

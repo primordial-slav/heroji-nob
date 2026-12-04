@@ -452,6 +452,12 @@ ONE_MAN = [
     ('9060000056', '9148000011', 'Vemić Matije Nikola of Pljevlja, b. 1914, airman, fell 5. 4. 1945 at Plitvice: Prilog u '
                                  'krvi and Verni, which unit_named read as the 19. sjevernodalmatinska (0079900191; board 82)'),
 ]
+# pairs a reading found, two records of 122 or the census parts a letter or a name form apart, which no block by name
+# brings together (the deeper search of 2026-12-04, quality/deep_dups.py, written on the user's "fix them yourself"):
+# [[entry, entry, note], ...], one entry of each record (of one book where both hold one)
+ONE_MAN_FILE = ROOT / 'data-extraction' / 'one_man_found.json'
+if ONE_MAN_FILE.exists():
+    ONE_MAN += [tuple(p) for p in json.loads(ONE_MAN_FILE.read_text(encoding='utf-8'))]
 ONE_MAN_PAIRS = {frozenset(p[:2]) for p in ONE_MAN}
 # the IDs two records of 122 had before ONE_MAN joined them: the one that went still opens the man's card (old 122 ID
 # -> the record's, written into moved-ids.json with the men moved to a unit), since links to it may be out

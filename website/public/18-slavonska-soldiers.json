@@ -6503,7 +6503,29 @@
     "death_date": "08.11.1944",
     "death_place": "Našice",
     "pdf_x_end": 391.8,
-    "birth_date": "14.05.1916"
+    "other_sources": [
+      {
+        "soldier_id": "0037000373",
+        "name": "Huskić Avde Murat",
+        "additional_info": "rođen 14. svibnja 1916. u Blagaju, Mostar, poginuo 19. studenog 1944. u Našicama.",
+        "pdf_file": "16-slavonska-omladinska.pdf",
+        "pdf_page": 15,
+        "pdf_x": 125.6,
+        "pdf_y": 226.8,
+        "pdf_x_end": 406.6,
+        "pdf_y_end": 243.7,
+        "unit_file": "16-slavonska-omladinska-soldiers.json"
+      }
+    ],
+    "birth_date": "14.05.1916",
+    "variants": {
+      "death": [
+        {
+          "date": "19.11.1944",
+          "place": "Našice"
+        }
+      ]
+    }
   },
   {
     "last_name": "Huzjak",
@@ -11976,6 +11998,20 @@
     "birth_place": "Virovitica",
     "death_type": "poginuo",
     "death_date": "17.01.1945",
+    "other_sources": [
+      {
+        "soldier_id": "9021050821",
+        "name": "Lukčec (Franjo) Fanjo",
+        "additional_info": "rođen 1918, Bušetina (Virovitica). Hrvat, poginuo 1945. u NOBu, Pitomača otrova",
+        "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/Hrv.pdf#page=2458",
+        "source_page": 2458,
+        "ref_book": "zrtve-rata-1964-hrv"
+      }
+    ],
+    "ethnicity": "Hrvat",
+    "borrowed": [
+      "ethnicity"
+    ],
     "birth_date": "08.07.1918"
   },
   {
@@ -12074,7 +12110,6 @@
     "fathers_name": "",
     "full_name": "Majski Stevan",
     "additional_info": "Novi Sad, poginuo Proljeće 1944, kod Orahovice",
-    "birth_year": "",
     "pdf_file": "18-slavonska.pdf",
     "pdf_page": 11,
     "pdf_y": 537.6,
@@ -12085,7 +12120,26 @@
     "death_type": "poginuo",
     "death_date": "proljeće 1944",
     "death_place": "Orahovica",
-    "pdf_x_end": 393.2
+    "pdf_x_end": 393.2,
+    "birth_year": "1926",
+    "borrowed": [
+      "birth_year"
+    ],
+    "other_sources": [
+      {
+        "soldier_id": "0037000601",
+        "name": "Majski Stevo",
+        "additional_info": "rođen 1926. u Novom Sadu, poginuo kao komesar čete (nakon odlaska iz brigade) 3. svibnja 1944. kod Slavonske Orahovice, sahranjen u Riječini.",
+        "pdf_file": "16-slavonska-omladinska.pdf",
+        "pdf_page": 22,
+        "pdf_x": 158.6,
+        "pdf_y": 549.9,
+        "pdf_x_end": 439.7,
+        "pdf_y_end": 575.7,
+        "rank": "komesar čete",
+        "unit_file": "16-slavonska-omladinska-soldiers.json"
+      }
+    ]
   },
   {
     "last_name": "Majstorović",
@@ -13726,7 +13780,6 @@
     "fathers_name": "",
     "full_name": "Milaković Ljuboja",
     "additional_info": "Mikleuš, Pod. Slatina, poginuo 29. 5. 1944, ... ; St. Perkovci",
-    "birth_year": "",
     "pdf_file": "18-slavonska.pdf",
     "pdf_page": 13,
     "pdf_y": 282.3,
@@ -13737,7 +13790,45 @@
     "death_type": "poginuo",
     "death_date": "29.05.1944",
     "death_place": "St. Perkovci",
-    "pdf_x_end": 398.8
+    "pdf_x_end": 398.8,
+    "birth_year": "1924",
+    "borrowed": [
+      "birth_year"
+    ],
+    "other_sources": [
+      {
+        "soldier_id": "0037000643",
+        "name": "Milakovič Ljuboje",
+        "additional_info": "rođen 1924. u Mikleušu, Podravska Slatina, poginuo rujna 1944. kao komesar čete.",
+        "pdf_file": "16-slavonska-omladinska.pdf",
+        "pdf_page": 24,
+        "pdf_x": 153.4,
+        "pdf_y": 393.6,
+        "pdf_x_end": 434.9,
+        "pdf_y_end": 411.0,
+        "rank": "komesar čete",
+        "unit_file": "16-slavonska-omladinska-soldiers.json"
+      },
+      {
+        "soldier_id": "0037010088",
+        "name": "Milaković Ljuboje",
+        "additional_info": "Politički komesar čete.",
+        "pdf_file": "16-slavonska-omladinska.pdf",
+        "pdf_page": 40,
+        "pdf_x": 312.0,
+        "pdf_y": 289.9,
+        "pdf_y_end": 298.4,
+        "pdf_x_end": 404.3,
+        "unit_file": "16-slavonska-omladinska-soldiers.json"
+      }
+    ],
+    "variants": {
+      "death": [
+        {
+          "date": "09.1944"
+        }
+      ]
+    }
   },
   {
     "last_name": "Milaković",
@@ -19762,7 +19853,29 @@
     "death_date": "18.11.1944",
     "death_place": "Našice",
     "pdf_x_end": 388.5,
-    "birth_date": "28.08.1917"
+    "other_sources": [
+      {
+        "soldier_id": "0037000771",
+        "name": "Rakić Dimi Blagoje",
+        "additional_info": "rođen u Aljmašu, Osijek, poginuo 10. studenog 1944. u Našicama, sahranjen u Čaglinu.",
+        "pdf_file": "16-slavonska-omladinska.pdf",
+        "pdf_page": 28,
+        "pdf_x": 164.6,
+        "pdf_y": 285.1,
+        "pdf_x_end": 445.9,
+        "pdf_y_end": 302.1,
+        "unit_file": "16-slavonska-omladinska-soldiers.json"
+      }
+    ],
+    "birth_date": "28.08.1917",
+    "variants": {
+      "death": [
+        {
+          "date": "10.11.1944",
+          "place": "Našice"
+        }
+      ]
+    }
   },
   {
     "last_name": "Ramljak",
@@ -23050,7 +23163,21 @@
     "death_type": "poginuo",
     "death_date": "19.11.1944",
     "death_place": "Našice",
-    "pdf_x_end": 426.9
+    "pdf_x_end": 426.9,
+    "other_sources": [
+      {
+        "soldier_id": "0037000863",
+        "name": "Tokić Nikole Nikola",
+        "additional_info": "rođen u Derventi, poginuo 19. studenog 1944. u Našicama.",
+        "pdf_file": "16-slavonska-omladinska.pdf",
+        "pdf_page": 32,
+        "pdf_x": 158.6,
+        "pdf_y": 228.5,
+        "pdf_x_end": 439.4,
+        "pdf_y_end": 245.7,
+        "unit_file": "16-slavonska-omladinska-soldiers.json"
+      }
+    ]
   },
   {
     "last_name": "Tomašević",

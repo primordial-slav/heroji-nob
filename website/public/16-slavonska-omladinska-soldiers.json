@@ -2709,7 +2709,6 @@
     "fathers_name": "",
     "full_name": "Bulat Franjo",
     "additional_info": "rođen u Dolcima, Našice, komesar čete, poginuo nakon odlaska iz brigade 1944. u Dobroviću, sahranjen u Novoj Bukovici.",
-    "birth_year": "",
     "pdf_page": 5,
     "pdf_y": 544.2,
     "pdf_x": 133.3,
@@ -2732,8 +2731,24 @@
         "pdf_y": 419.1,
         "pdf_y_end": 428.1,
         "pdf_x_end": 370.3
+      },
+      {
+        "soldier_id": "9021027395",
+        "name": "Bulant (Franjo) Franjo",
+        "additional_info": "rođen 1919, Dolci (Orahovica). Hrvat, poginuo 1944. u NOBu, Dobrović",
+        "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/Hrv.pdf#page=1347",
+        "source_page": 1347,
+        "ref_book": "zrtve-rata-1964-hrv"
       }
-    ]
+    ],
+    "ethnicity": "Hrvat",
+    "borrowed": [
+      "birth_year",
+      "death_place",
+      "ethnicity"
+    ],
+    "birth_year": "1919",
+    "death_place": "Dobrović"
   },
   {
     "last_name": "Buljan",
@@ -4418,7 +4433,21 @@
     "birth_place": "Škenderovci, Slavonska Požega",
     "death_type": "poginuo",
     "death_date": "13.03.1945",
-    "death_place": "Pivnice"
+    "death_place": "Pivnice",
+    "other_sources": [
+      {
+        "soldier_id": "9021041856",
+        "name": "Domjan (Franjo) Franjo",
+        "additional_info": "rođen 1915, Škenderovci (Slavonska Požega). Hrvat, poginuo 1945. u NOBu, Pivnice",
+        "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/Hrv.pdf#page=2009",
+        "source_page": 2009,
+        "ref_book": "zrtve-rata-1964-hrv"
+      }
+    ],
+    "ethnicity": "Hrvat",
+    "borrowed": [
+      "ethnicity"
+    ]
   },
   {
     "last_name": "Dorojak",
@@ -5260,7 +5289,6 @@
     "fathers_name": "",
     "full_name": "Filipović Miloš",
     "additional_info": "borac, poginuo 12. veljače 1943. u Virovitici.",
-    "birth_year": "",
     "pdf_page": 10,
     "pdf_y": 419.1,
     "pdf_x": 160.1,
@@ -5271,7 +5299,25 @@
     "death_type": "poginuo",
     "death_date": "12.02.1943",
     "death_place": "Virovitica",
-    "rank": "borac"
+    "rank": "borac",
+    "other_sources": [
+      {
+        "soldier_id": "9021011156",
+        "name": "Pilipović (Jovan) Miloš",
+        "additional_info": "rođen 1911, Mali Prokop (Garešnica). Srbin, poginuo 1943. u NOBu, Virovitica",
+        "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/Hrv.pdf#page=468",
+        "source_page": 468,
+        "ref_book": "zrtve-rata-1964-hrv"
+      }
+    ],
+    "birth_place": "Mali Prokop, Garešnica",
+    "borrowed": [
+      "birth_place",
+      "birth_year",
+      "ethnicity"
+    ],
+    "ethnicity": "Srbin",
+    "birth_year": "1911"
   },
   {
     "last_name": "Filipcević",
@@ -8285,7 +8331,21 @@
     "birth_place": "Daruvar",
     "death_type": "poginuo",
     "death_date": "19.11.1944",
-    "death_place": "Našice"
+    "death_place": "Našice",
+    "other_sources": [
+      {
+        "soldier_id": "9021004960",
+        "name": "Huber (Franjo) Dragutin",
+        "additional_info": "rođen 1916, Vukovje Batinjsko (Daruvar). Hrvat, poginuo 1944. u NOBu, Našice",
+        "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/Hrv.pdf#page=219",
+        "source_page": 219,
+        "ref_book": "zrtve-rata-1964-hrv"
+      }
+    ],
+    "ethnicity": "Hrvat",
+    "borrowed": [
+      "ethnicity"
+    ]
   },
   {
     "last_name": "Humplik",
@@ -8309,10 +8369,10 @@
   },
   {
     "last_name": "Huskić",
-    "middle_name": "",
+    "middle_name": "Avde",
     "first_name": "Murat",
-    "fathers_name": "",
-    "full_name": "Huskić Murat",
+    "fathers_name": "Avdo",
+    "full_name": "Huskić Avde Murat",
     "additional_info": "rođen 14. svibnja 1916. u Blagaju, Mostar, poginuo 19. studenog 1944. u Našicama.",
     "birth_year": "1916",
     "pdf_page": 15,
@@ -8326,7 +8386,29 @@
     "death_type": "poginuo",
     "death_date": "19.11.1944",
     "death_place": "Našice",
-    "birth_date": "14.05.1916"
+    "other_sources": [
+      {
+        "soldier_id": "0017000345",
+        "name": "Husnić Avde Murat",
+        "additional_info": "14. 5. 1916, - Svinjarina, Blagaj, Mostar, poginuo 8. 11. 1944, Našice",
+        "pdf_file": "18-slavonska.pdf",
+        "pdf_page": 7,
+        "pdf_x": 166.0,
+        "pdf_y": 264.2,
+        "pdf_x_end": 391.8,
+        "pdf_y_end": 290.5,
+        "unit_file": "18-slavonska-soldiers.json"
+      }
+    ],
+    "birth_date": "14.05.1916",
+    "variants": {
+      "death": [
+        {
+          "date": "08.11.1944",
+          "place": "Našice"
+        }
+      ]
+    }
   },
   {
     "last_name": "Iban",
@@ -8869,7 +8951,6 @@
     "fathers_name": "",
     "full_name": "Jakopović Ivo",
     "additional_info": "rođen u Levanjskoj Varoši, Đakovo, poginuo 17. siječnja 1944. u šumi Bukvik.",
-    "birth_year": "",
     "pdf_page": 15,
     "pdf_y": 562.8,
     "pdf_x": 126.1,
@@ -8879,7 +8960,25 @@
     "pdf_x_end": 407.1,
     "birth_place": "Levanjska Varoš, Đakovo",
     "death_type": "poginuo",
-    "death_date": "17.01.1944"
+    "death_date": "17.01.1944",
+    "other_sources": [
+      {
+        "soldier_id": "9021005617",
+        "name": "Jakobović (Franjo) Ivo",
+        "additional_info": "rođen 1913, Levanjska Varoš (Djakovo). Hrvat, poginuo 1944. u NOBu, Vranovci",
+        "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/Hrv.pdf#page=247",
+        "source_page": 247,
+        "ref_book": "zrtve-rata-1964-hrv"
+      }
+    ],
+    "ethnicity": "Hrvat",
+    "borrowed": [
+      "birth_year",
+      "death_place",
+      "ethnicity"
+    ],
+    "birth_year": "1913",
+    "death_place": "Vranovci"
   },
   {
     "last_name": "Jakopović",
@@ -9378,7 +9477,6 @@
     "fathers_name": "",
     "full_name": "Jerković Milorad",
     "additional_info": "rođen u Sidskim Banovcima, Šid, komesar čete, poginuo kod Slavonske Orahovice, gdje je i sahranjen.",
-    "birth_year": "",
     "pdf_page": 16,
     "pdf_y": 416.4,
     "pdf_x": 165.7,
@@ -9402,8 +9500,24 @@
         "pdf_y_end": 229.8,
         "pdf_x_end": 394.5,
         "pdf_x_left": 158.0
+      },
+      {
+        "soldier_id": "9021050600",
+        "name": "Jarković (Đoko) Milorad",
+        "additional_info": "rođen 1924, Šidski Banovci (Vinkovci). Srbin, poginuo 1944. u NOBu, Orahovica",
+        "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/Hrv.pdf#page=2432",
+        "source_page": 2432,
+        "ref_book": "zrtve-rata-1964-hrv"
       }
-    ]
+    ],
+    "ethnicity": "Srbin",
+    "borrowed": [
+      "birth_year",
+      "death_date",
+      "ethnicity"
+    ],
+    "birth_year": "1924",
+    "death_date": "1944"
   },
   {
     "last_name": "Jocković",
@@ -12858,7 +12972,21 @@
     "pdf_x_end": 410.7,
     "birth_place": "Turanjevac, Virovitica",
     "death_type": "poginuo",
-    "death_date": "01.07.1944"
+    "death_date": "01.07.1944",
+    "other_sources": [
+      {
+        "soldier_id": "9021051343",
+        "name": "Kućan (Ivo) Šimo",
+        "additional_info": "rođen 1928, Turanovac (Virovitica). Hrvat, poginuo 1944. u NOBu, Nepoznato",
+        "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/Hrv.pdf#page=2476",
+        "source_page": 2476,
+        "ref_book": "zrtve-rata-1964-hrv"
+      }
+    ],
+    "ethnicity": "Hrvat",
+    "borrowed": [
+      "ethnicity"
+    ]
   },
   {
     "last_name": "Kučić",
@@ -13922,7 +14050,21 @@
     "death_type": "poginuo",
     "death_date": "03.05.1944",
     "rank": "komesar čete",
-    "death_place": "Slavonska Orahovica"
+    "death_place": "Slavonska Orahovica",
+    "other_sources": [
+      {
+        "soldier_id": "0017000632",
+        "name": "Majski Stevan",
+        "additional_info": "Novi Sad, poginuo Proljeće 1944, kod Orahovice",
+        "pdf_file": "18-slavonska.pdf",
+        "pdf_page": 11,
+        "pdf_x": 152.2,
+        "pdf_y": 537.6,
+        "pdf_x_end": 393.2,
+        "pdf_y_end": 555.5,
+        "unit_file": "18-slavonska-soldiers.json"
+      }
+    ]
   },
   {
     "last_name": "Malbašić",
@@ -14648,7 +14790,23 @@
     "birth_place": "Feričanci, Našice",
     "death_type": "umro",
     "death_place": "u Đakovačkoj Breznici",
-    "rank": "delegat voda"
+    "rank": "delegat voda",
+    "other_sources": [
+      {
+        "soldier_id": "9021024596",
+        "name": "Mešter (Antun) Ilonka",
+        "additional_info": "rođena 1927, Vučjak feričanački (Našice). Hrvatica, poginula 1944. u NOBu, 18 udarna brigada",
+        "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/Hrv.pdf#page=1135",
+        "source_page": 1135,
+        "ref_book": "zrtve-rata-1964-hrv"
+      }
+    ],
+    "ethnicity": "Hrvatica",
+    "borrowed": [
+      "death_date",
+      "ethnicity"
+    ],
+    "death_date": "1944"
   },
   {
     "last_name": "Mećava",
@@ -14990,8 +15148,32 @@
         "pdf_y": 289.9,
         "pdf_y_end": 298.4,
         "pdf_x_end": 404.3
+      },
+      {
+        "soldier_id": "0017000714",
+        "name": "Milaković Ljuboja",
+        "additional_info": "Mikleuš, Pod. Slatina, poginuo 29. 5. 1944, ... ; St. Perkovci",
+        "pdf_file": "18-slavonska.pdf",
+        "pdf_page": 13,
+        "pdf_x": 166.3,
+        "pdf_y": 282.3,
+        "pdf_x_end": 398.8,
+        "pdf_y_end": 300.2,
+        "unit_file": "18-slavonska-soldiers.json"
       }
-    ]
+    ],
+    "death_place": "St. Perkovci",
+    "borrowed": [
+      "death_place"
+    ],
+    "variants": {
+      "death": [
+        {
+          "date": "29.05.1944",
+          "place": "St. Perkovci"
+        }
+      ]
+    }
   },
   {
     "last_name": "Miletić",
@@ -16335,7 +16517,21 @@
     "birth_place": "Kućanci, Đakovo",
     "death_type": "poginuo",
     "death_date": "17.01.1945",
-    "death_place": "u Šašnatom Polju"
+    "death_place": "u Šašnatom Polju",
+    "other_sources": [
+      {
+        "soldier_id": "9021005602",
+        "name": "Petrović (Petar) Milivoj",
+        "additional_info": "rođen 1914, Kućanci đakovački (Djakovo). Srbin, poginuo 1945. u NOBu, Šašnato Polje",
+        "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/Hrv.pdf#page=246",
+        "source_page": 246,
+        "ref_book": "zrtve-rata-1964-hrv"
+      }
+    ],
+    "ethnicity": "Srbin",
+    "borrowed": [
+      "ethnicity"
+    ]
   },
   {
     "last_name": "Peuraca",
@@ -16652,7 +16848,6 @@
     "fathers_name": "",
     "full_name": "Polojac Branko",
     "additional_info": "borac, poginuo 12. veljače 1943. u Virovitici.",
-    "birth_year": "",
     "pdf_page": 26,
     "pdf_y": 449.3,
     "pdf_x": 157.2,
@@ -16663,7 +16858,25 @@
     "death_type": "poginuo",
     "death_date": "12.02.1943",
     "death_place": "Virovitica",
-    "rank": "borac"
+    "rank": "borac",
+    "other_sources": [
+      {
+        "soldier_id": "9021022092",
+        "name": "Polajac (Mile) Branko",
+        "additional_info": "rođen 1921, Kutinica Selišna (Kutina). Srbin, poginuo 1943. u NOBu, Virovitica",
+        "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/Hrv.pdf#page=1045",
+        "source_page": 1045,
+        "ref_book": "zrtve-rata-1964-hrv"
+      }
+    ],
+    "birth_place": "Kutinica Selišna, Kutina",
+    "borrowed": [
+      "birth_place",
+      "birth_year",
+      "ethnicity"
+    ],
+    "ethnicity": "Srbin",
+    "birth_year": "1921"
   },
   {
     "last_name": "Ponedeljak",
@@ -16857,12 +17070,11 @@
   },
   {
     "last_name": "Pravica",
-    "middle_name": "",
+    "middle_name": "J",
     "first_name": "Rade",
-    "fathers_name": "",
-    "full_name": "Pravica Rade",
+    "fathers_name": "J",
+    "full_name": "Pravica J Rade",
     "additional_info": "borac, poginuo 12. veljače 1943. u Virovitici.",
-    "birth_year": "",
     "pdf_page": 27,
     "pdf_y": 224.5,
     "pdf_x": 130.6,
@@ -16873,7 +17085,27 @@
     "death_type": "poginuo",
     "death_date": "12.02.1943",
     "death_place": "Virovitica",
-    "rank": "borac"
+    "rank": "borac",
+    "birth_year": "1919",
+    "borrowed": [
+      "birth_place",
+      "birth_year"
+    ],
+    "birth_place": "Mirkovac",
+    "other_sources": [
+      {
+        "soldier_id": "0016002438",
+        "name": "Pralica J Rade",
+        "additional_info": "rođen 1919, Mirkovac — poginuo februara 1943, Virovitica (općina Bosanska Dubica)",
+        "pdf_file": "17-slavonska-poginuli.pdf",
+        "pdf_page": 3,
+        "pdf_x": 68.4,
+        "pdf_y": 318.7,
+        "pdf_x_end": 202.8,
+        "pdf_y_end": 344.2,
+        "unit_file": "17-slavonska-soldiers.json"
+      }
+    ]
   },
   {
     "last_name": "Prekodravac",
@@ -17845,10 +18077,10 @@
   },
   {
     "last_name": "Rakić",
-    "middle_name": "",
+    "middle_name": "Dimi",
     "first_name": "Blagoje",
-    "fathers_name": "",
-    "full_name": "Rakić Blagoje",
+    "fathers_name": "Dimi",
+    "full_name": "Rakić Dimi Blagoje",
     "additional_info": "rođen u Aljmašu, Osijek, poginuo 10. studenog 1944. u Našicama, sahranjen u Čaglinu.",
     "pdf_page": 28,
     "pdf_y": 285.1,
@@ -17869,14 +18101,35 @@
         "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/Hrv.pdf#page=1362",
         "source_page": 1362,
         "ref_book": "zrtve-rata-1964-hrv"
+      },
+      {
+        "soldier_id": "0017001043",
+        "name": "Rakić Dimi Blagoj",
+        "additional_info": "28. 8. 1917, : Aljmaš, Osijek, poginuo 18. 11. 1944, Našice",
+        "pdf_file": "18-slavonska.pdf",
+        "pdf_page": 17,
+        "pdf_x": 156.5,
+        "pdf_y": 384.0,
+        "pdf_x_end": 388.5,
+        "pdf_y_end": 410.8,
+        "unit_file": "18-slavonska-soldiers.json"
       }
     ],
-    "ethnicity": "Srbin",
+    "birth_year": "1917",
     "borrowed": [
       "birth_year",
       "ethnicity"
     ],
-    "birth_year": "1917"
+    "ethnicity": "Srbin",
+    "birth_date": "28.08.1917",
+    "variants": {
+      "death": [
+        {
+          "date": "18.11.1944",
+          "place": "Našice"
+        }
+      ]
+    }
   },
   {
     "last_name": "Rakič",
@@ -18103,10 +18356,10 @@
   },
   {
     "last_name": "Relić",
-    "middle_name": "",
+    "middle_name": "Rade",
     "first_name": "Stevo",
-    "fathers_name": "",
-    "full_name": "Relić Stevo",
+    "fathers_name": "Rade",
+    "full_name": "Relić Rade Stevo",
     "additional_info": "rođen 1925. u Trpinji, Vukovar, poginuo u jesen 1944. u Čačincima.",
     "birth_year": "1925",
     "pdf_page": 28,
@@ -18118,7 +18371,26 @@
     "pdf_x_end": 446.7,
     "birth_place": "Trpinje, Vukovar",
     "death_type": "poginuo",
-    "death_date": "jesen 1944"
+    "death_date": "jesen 1944",
+    "other_sources": [
+      {
+        "soldier_id": "0104001346",
+        "name": "Relić Rade Stevan",
+        "additional_info": "rođen 1926. u s. Trpinja, poginuo 1944.",
+        "pdf_file": "osjecka.pdf",
+        "pdf_page": 8,
+        "pdf_x": 169.0,
+        "pdf_y": 307.9,
+        "pdf_x_end": 429.0,
+        "pdf_y_end": 316.4,
+        "unit_file": "osjecka-soldiers.json"
+      }
+    ],
+    "variants": {
+      "born": [
+        "1926"
+      ]
+    }
   },
   {
     "last_name": "Resanović",
@@ -18478,7 +18750,26 @@
     "birth_place": "Stupovački, Garešnica",
     "death_type": "poginuo",
     "death_date": "01.1943",
-    "death_place": "Voćin"
+    "death_place": "Voćin",
+    "other_sources": [
+      {
+        "soldier_id": "9021022271",
+        "name": "Savić (Milan) Bogdan",
+        "additional_info": "rođen 1925, Stupovača (Kutina). Srbin, poginuo 1943. u NOBu, Voćin",
+        "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/Hrv.pdf#page=1050",
+        "source_page": 1050,
+        "ref_book": "zrtve-rata-1964-hrv"
+      }
+    ],
+    "ethnicity": "Srbin",
+    "borrowed": [
+      "ethnicity"
+    ],
+    "variants": {
+      "born": [
+        "1925"
+      ]
+    }
   },
   {
     "last_name": "Savić",
@@ -18573,7 +18864,21 @@
     "birth_place": "Dišnik, Garešnica",
     "death_type": "poginuo",
     "death_date": "12.02.1943",
-    "death_place": "Virovitica"
+    "death_place": "Virovitica",
+    "other_sources": [
+      {
+        "soldier_id": "9021011047",
+        "name": "Sedramac (Petar) Branko",
+        "additional_info": "rođen 1914, Dišnik (Garešnica). Srbin, poginuo 1943. u NOBu, Virovitica",
+        "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/Hrv.pdf#page=464",
+        "source_page": 464,
+        "ref_book": "zrtve-rata-1964-hrv"
+      }
+    ],
+    "ethnicity": "Srbin",
+    "borrowed": [
+      "ethnicity"
+    ]
   },
   {
     "last_name": "Sekulić",
@@ -19689,7 +19994,6 @@
     "fathers_name": "",
     "full_name": "Subotić Ljuba",
     "additional_info": "rođena u Bračevcima, Đakovo, poginula 24. veljače 1944. u Podgoraču. sahranjena u Ostrošincima.",
-    "birth_year": "",
     "pdf_page": 30,
     "pdf_y": 417.2,
     "pdf_x": 165.9,
@@ -19700,7 +20004,36 @@
     "birth_place": "Bračevci, Đakovo",
     "death_type": "poginuo",
     "death_date": "24.02.1944",
-    "death_place": "Podgorač"
+    "death_place": "Podgorač",
+    "other_sources": [
+      {
+        "soldier_id": "9021005424",
+        "name": "Subotić (Ilija) Ljubica",
+        "additional_info": "rođena 1925, Bračevci (Djakovo). Srpkinja, poginula 1944. u NOBu, Podgorač",
+        "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/Hrv.pdf#page=235",
+        "source_page": 235,
+        "ref_book": "zrtve-rata-1964-hrv"
+      },
+      {
+        "soldier_id": "9054000095",
+        "name": "Subotić Ljubica",
+        "additional_info": "Popis poginulih drugarica-boraca i rukovodioca u jedinicama VI. korpusa NOVJ (23. XII 1944): Polit. del. XVIII. Brigade Subotić Ljubica, 1925, Bračevci Đakovo, 24. II. 1944 u borbi u Podgoraču",
+        "pdf_file": "zene-vi-korpus-poginule.pdf",
+        "pdf_page": 6,
+        "pdf_x": 261.5,
+        "pdf_y": 667.8,
+        "pdf_x_end": 585.8,
+        "pdf_y_end": 692.1,
+        "pdf_x_left": 285.7,
+        "ref_book": "zene-vi-korpus-poginule"
+      }
+    ],
+    "ethnicity": "Srpkinja",
+    "borrowed": [
+      "birth_year",
+      "ethnicity"
+    ],
+    "birth_year": "1925"
   },
   {
     "last_name": "Subotić",
@@ -19894,7 +20227,6 @@
     "fathers_name": "",
     "full_name": "Tatomirović Mile",
     "additional_info": "rođen u Velikoj Barni, Grubišno Polje, poginuo 29. svibnja 1943. u Čremušini.",
-    "birth_year": "",
     "pdf_page": 31,
     "pdf_y": 568.4,
     "pdf_x": 131.3,
@@ -19905,7 +20237,23 @@
     "birth_place": "Velika Barna, Grubišno Polje",
     "death_type": "poginuo",
     "death_date": "29.05.1943",
-    "death_place": "u Čremušini"
+    "death_place": "u Čremušini",
+    "other_sources": [
+      {
+        "soldier_id": "9021015334",
+        "name": "Tatomirović (Dušan) Milan",
+        "additional_info": "rođen 1920, Velika Barna (Grubišno Polje). Srbin, poginuo 1943. u NOBu, Cremušina",
+        "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/Hrv.pdf#page=748",
+        "source_page": 748,
+        "ref_book": "zrtve-rata-1964-hrv"
+      }
+    ],
+    "ethnicity": "Srbin",
+    "borrowed": [
+      "birth_year",
+      "ethnicity"
+    ],
+    "birth_year": "1920"
   },
   {
     "last_name": "Tausan",
@@ -20013,12 +20361,11 @@
   },
   {
     "last_name": "Tokić",
-    "middle_name": "",
+    "middle_name": "Nikole",
     "first_name": "Nikola",
-    "fathers_name": "",
-    "full_name": "Tokić Nikola",
+    "fathers_name": "Nikola",
+    "full_name": "Tokić Nikole Nikola",
     "additional_info": "rođen u Derventi, poginuo 19. studenog 1944. u Našicama.",
-    "birth_year": "",
     "pdf_page": 32,
     "pdf_y": 228.5,
     "pdf_x": 158.6,
@@ -20029,7 +20376,25 @@
     "birth_place": "Derventa",
     "death_type": "poginuo",
     "death_date": "19.11.1944",
-    "death_place": "Našice"
+    "death_place": "Našice",
+    "birth_year": "1920",
+    "borrowed": [
+      "birth_year"
+    ],
+    "other_sources": [
+      {
+        "soldier_id": "0017001210",
+        "name": "Tokić Nikole Nikola V",
+        "additional_info": "1920, ' Derventa, poginuo 19. 11. 1944, Našice",
+        "pdf_file": "18-slavonska.pdf",
+        "pdf_page": 20,
+        "pdf_x": 195.1,
+        "pdf_y": 510.6,
+        "pdf_x_end": 426.9,
+        "pdf_y_end": 537.1,
+        "unit_file": "18-slavonska-soldiers.json"
+      }
+    ]
   },
   {
     "last_name": "Tomičić",
@@ -20414,7 +20779,21 @@
     "birth_place": "Rogoža, Garešnica",
     "death_type": "poginuo",
     "death_date": "1943",
-    "death_place": "Pakrac"
+    "death_place": "Pakrac",
+    "other_sources": [
+      {
+        "soldier_id": "9021011214",
+        "name": "Velemirović (Đuro) Stevo",
+        "additional_info": "rođen 1924, Rogoža (Garešnica). Srbin, poginuo 1943. u NOBu, Pakrac",
+        "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/Hrv.pdf#page=469",
+        "source_page": 469,
+        "ref_book": "zrtve-rata-1964-hrv"
+      }
+    ],
+    "ethnicity": "Srbin",
+    "borrowed": [
+      "ethnicity"
+    ]
   },
   {
     "last_name": "Verčević",
@@ -20522,7 +20901,6 @@
     "fathers_name": "",
     "full_name": "Vladisavljevič Ljubo",
     "additional_info": "poginuo 12. veljače 1943. u Virovitici.",
-    "birth_year": "",
     "pdf_page": 32,
     "pdf_y": 505.0,
     "pdf_x": 158.4,
@@ -20532,7 +20910,25 @@
     "pdf_x_end": 439.6,
     "death_type": "poginuo",
     "death_date": "12.02.1943",
-    "death_place": "Virovitica"
+    "death_place": "Virovitica",
+    "other_sources": [
+      {
+        "soldier_id": "9021041733",
+        "name": "Vladisavljević (Jovo) Ljubomir",
+        "additional_info": "rođen 1911, Perenci (Slavonska Požega). Srbin, poginuo 1943. u NOBu, Virovitica",
+        "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/Hrv.pdf#page=2000",
+        "source_page": 2000,
+        "ref_book": "zrtve-rata-1964-hrv"
+      }
+    ],
+    "birth_place": "Perenci, Slavonska Požega",
+    "borrowed": [
+      "birth_place",
+      "birth_year",
+      "ethnicity"
+    ],
+    "ethnicity": "Srbin",
+    "birth_year": "1911"
   },
   {
     "last_name": "Vlaisavljević",
@@ -20784,7 +21180,6 @@
     "fathers_name": "",
     "full_name": "Vujasinović Mitar",
     "additional_info": "poginuo 12. veljače 1943. u Virovitici.",
-    "birth_year": "",
     "pdf_page": 32,
     "pdf_y": 644.9,
     "pdf_x": 158.9,
@@ -20794,7 +21189,25 @@
     "pdf_x_end": 418.7,
     "death_type": "poginuo",
     "death_date": "12.02.1943",
-    "death_place": "Virovitica"
+    "death_place": "Virovitica",
+    "other_sources": [
+      {
+        "soldier_id": "9021041262",
+        "name": "Vujasinović (Đuro) Dmitar",
+        "additional_info": "rođen 1910, Bogdašić (Slavonska Požega). Srbin, poginuo 1943. u NOBu, Virovitica",
+        "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/Hrv.pdf#page=1970",
+        "source_page": 1970,
+        "ref_book": "zrtve-rata-1964-hrv"
+      }
+    ],
+    "birth_place": "Bogdašić, Slavonska Požega",
+    "borrowed": [
+      "birth_place",
+      "birth_year",
+      "ethnicity"
+    ],
+    "ethnicity": "Srbin",
+    "birth_year": "1910"
   },
   {
     "last_name": "Vujnović",
@@ -21082,7 +21495,6 @@
     "fathers_name": "",
     "full_name": "Vuković Stevo",
     "additional_info": "poginuo 12. veljače 1943. u Virovitici.",
-    "birth_year": "",
     "pdf_page": 33,
     "pdf_y": 377.5,
     "pdf_x": 130.9,
@@ -21092,7 +21504,25 @@
     "pdf_x_end": 365.3,
     "death_type": "poginuo",
     "death_date": "12.02.1943",
-    "death_place": "Virovitica"
+    "death_place": "Virovitica",
+    "other_sources": [
+      {
+        "soldier_id": "9021011120",
+        "name": "Duković (Pavle) Stevo",
+        "additional_info": "rođen 1922, Kapelica (Garešnica). Hrvat, poginuo 1943. u NOBu, Virovitica",
+        "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/Hrv.pdf#page=467",
+        "source_page": 467,
+        "ref_book": "zrtve-rata-1964-hrv"
+      }
+    ],
+    "birth_place": "Kapelica, Garešnica",
+    "borrowed": [
+      "birth_place",
+      "birth_year",
+      "ethnicity"
+    ],
+    "ethnicity": "Hrvat",
+    "birth_year": "1922"
   },
   {
     "last_name": "Vuksanović",
@@ -21537,7 +21967,6 @@
     "fathers_name": "",
     "full_name": "Čabrajac Milutin",
     "additional_info": "borac, poginuo 12. veljače 1943. kod Virovitice.",
-    "birth_year": "",
     "pdf_page": 6,
     "pdf_y": 626.2,
     "pdf_x": 156.3,
@@ -21548,7 +21977,25 @@
     "death_type": "poginuo",
     "death_date": "12.02.1943",
     "death_place": "Virovitica",
-    "rank": "borac"
+    "rank": "borac",
+    "other_sources": [
+      {
+        "soldier_id": "9021022122",
+        "name": "Čabrejac (Lazo) Milutin",
+        "additional_info": "rođen 1923, Mikleuška (Kutina). Srbin, poginuo 1943. u NOBu, Virovitica",
+        "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/Hrv.pdf#page=1046",
+        "source_page": 1046,
+        "ref_book": "zrtve-rata-1964-hrv"
+      }
+    ],
+    "birth_place": "Mikleuška, Kutina",
+    "borrowed": [
+      "birth_place",
+      "birth_year",
+      "ethnicity"
+    ],
+    "ethnicity": "Srbin",
+    "birth_year": "1923"
   },
   {
     "last_name": "Čap",
@@ -21860,7 +22307,21 @@
     "birth_place": "Kovačevcu",
     "death_type": "poginuo",
     "death_date": "08.01.1945",
-    "death_place": "Pitomača"
+    "death_place": "Pitomača",
+    "other_sources": [
+      {
+        "soldier_id": "9021029794",
+        "name": "Ćutić (Marko) Mile",
+        "additional_info": "rođen 1913, Kovačevac Čaglički (Pakrac). Srbin, poginuo 1945. u NOBu, Pitomača",
+        "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/Hrv.pdf#page=1505",
+        "source_page": 1505,
+        "ref_book": "zrtve-rata-1964-hrv"
+      }
+    ],
+    "ethnicity": "Srbin",
+    "borrowed": [
+      "ethnicity"
+    ]
   },
   {
     "last_name": "Đakometi",

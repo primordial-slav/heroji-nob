@@ -936,7 +936,38 @@
     "pdf_y_end": 409.5,
     "pdf_file": "1-zagorska.pdf",
     "soldier_id": "0105000022",
-    "pdf_x_end": 273.8
+    "pdf_x_end": 273.8,
+    "ethnicity": "Rus",
+    "borrowed": [
+      "ethnicity"
+    ],
+    "other_sources": [
+      {
+        "soldier_id": "0035101027",
+        "name": "Boriščenko Nikolaj",
+        "additional_info": "r. 1908, SSSR, Rus, NOV 1944, poginuo 1944.",
+        "pdf_file": "32-divizija-borci.pdf",
+        "pdf_page": 174,
+        "pdf_x": 109.7,
+        "pdf_y": 581.9,
+        "pdf_x_end": 260.7,
+        "pdf_y_end": 598.5,
+        "unit_detail": "I udarna zagorska brigada",
+        "unit_file": "32-divizija-soldiers.json"
+      },
+      {
+        "soldier_id": "0035000840",
+        "name": "Boriščenko Nikolaj",
+        "additional_info": "poginuo u NOB",
+        "pdf_file": "32-divizija.pdf",
+        "pdf_page": 4,
+        "pdf_x": 478.8,
+        "pdf_y": 70.1,
+        "pdf_x_end": 579.1,
+        "pdf_y_end": 79.6,
+        "unit_file": "32-divizija-soldiers.json"
+      }
+    ]
   },
   {
     "last_name": "Borova",
@@ -1055,7 +1086,22 @@
     "pdf_y_end": 390.8,
     "pdf_file": "1-zagorska.pdf",
     "soldier_id": "0105000025",
-    "pdf_x_end": 302.7
+    "pdf_x_end": 302.7,
+    "other_sources": [
+      {
+        "soldier_id": "0035100418",
+        "name": "Baršić Antun",
+        "additional_info": "r. 1921, Pregrada, poginuo 1945.",
+        "pdf_file": "32-divizija-borci.pdf",
+        "pdf_page": 171,
+        "pdf_x": 299.3,
+        "pdf_y": 307.2,
+        "pdf_x_end": 450.8,
+        "pdf_y_end": 324.0,
+        "unit_detail": "I udarna zagorska brigada",
+        "unit_file": "32-divizija-soldiers.json"
+      }
+    ]
   },
   {
     "last_name": "Bočina",
@@ -6767,12 +6813,11 @@
   },
   {
     "last_name": "Mokač",
-    "middle_name": "",
+    "middle_name": "Franje",
     "first_name": "Antun",
-    "fathers_name": "",
-    "full_name": "Mokač Antun",
+    "fathers_name": "Franjo",
+    "full_name": "Mokač Franje Antun",
     "additional_info": "Bedekovščina, Zlatar, poginuo 29. 10. 1944, kod N. Marofa",
-    "birth_year": "",
     "birth_place": "Bedekovščina, Zlatar",
     "death_date": "29.10.1944",
     "death_place": "kod N. Marofa",
@@ -6783,7 +6828,30 @@
     "pdf_y_end": 136.9,
     "pdf_file": "1-zagorska.pdf",
     "soldier_id": "0105000168",
-    "pdf_x_end": 279.8
+    "pdf_x_end": 279.8,
+    "birth_year": "1925",
+    "borrowed": [
+      "birth_year",
+      "ethnicity",
+      "occupation"
+    ],
+    "ethnicity": "Hrvat",
+    "occupation": "radnik",
+    "other_sources": [
+      {
+        "soldier_id": "0035107586",
+        "name": "Mohać Franje Antun",
+        "additional_info": "r. 1925, s. Bedekovčina, Zabok, Hrvat, radnik, NOV 1943., poginuo 1944.",
+        "pdf_file": "32-divizija-borci.pdf",
+        "pdf_page": 201,
+        "pdf_x": 295.9,
+        "pdf_y": 671.6,
+        "pdf_x_end": 447.4,
+        "pdf_y_end": 697.4,
+        "unit_detail": "I udarna zagorska brigada",
+        "unit_file": "32-divizija-soldiers.json"
+      }
+    ]
   },
   {
     "last_name": "Mustač",
@@ -8106,7 +8174,38 @@
     "pdf_y_end": 159.4,
     "pdf_file": "1-zagorska.pdf",
     "soldier_id": "0105000199",
-    "pdf_x_end": 265.1
+    "pdf_x_end": 265.1,
+    "ethnicity": "Slovenac",
+    "borrowed": [
+      "ethnicity"
+    ],
+    "other_sources": [
+      {
+        "soldier_id": "0035110273",
+        "name": "Smotra Mijo",
+        "additional_info": "r. 1913, s. Turski Vrh, Ptuj, Slovenac, NOV 1943, poginuo 1944.",
+        "pdf_file": "32-divizija-borci.pdf",
+        "pdf_page": 211,
+        "pdf_x": 302.0,
+        "pdf_y": 483.0,
+        "pdf_x_end": 453.5,
+        "pdf_y_end": 500.1,
+        "unit_detail": "I udarna zagorska brigada",
+        "unit_file": "32-divizija-soldiers.json"
+      },
+      {
+        "soldier_id": "0035009330",
+        "name": "Šmotra Mijo",
+        "additional_info": "poginuo u NOB",
+        "pdf_file": "32-divizija.pdf",
+        "pdf_page": 33,
+        "pdf_x": 471.6,
+        "pdf_y": 114.1,
+        "pdf_x_end": 538.7,
+        "pdf_y_end": 123.6,
+        "unit_file": "32-divizija-soldiers.json"
+      }
+    ]
   },
   {
     "last_name": "Solgat",
@@ -9408,10 +9507,10 @@
   },
   {
     "last_name": "Šafrenko",
-    "middle_name": "",
+    "middle_name": "Izidora",
     "first_name": "Mirko",
-    "fathers_name": "",
-    "full_name": "Šafrenko Mirko",
+    "fathers_name": "Izidor",
+    "full_name": "Šafrenko Izidora Mirko",
     "additional_info": "1920, Macelj, Đurmanec, poginuo 8. 11. 1944, Lobor",
     "birth_year": "1920",
     "birth_place": "Macelj, Đurmanec",
@@ -9424,7 +9523,33 @@
     "pdf_y_end": 342.8,
     "pdf_file": "1-zagorska.pdf",
     "soldier_id": "0105000231",
-    "pdf_x_end": 261.7
+    "pdf_x_end": 261.7,
+    "ethnicity": "Hrvat",
+    "borrowed": [
+      "ethnicity",
+      "occupation"
+    ],
+    "occupation": "radnik",
+    "other_sources": [
+      {
+        "soldier_id": "0035112561",
+        "name": "Šafranko Izidora Mirko",
+        "additional_info": "r. 1921, s. Macelj Donji, Krapina, Hrvat, radnik, NOV 1944, ranjen",
+        "pdf_file": "32-divizija-borci.pdf",
+        "pdf_page": 213,
+        "pdf_x": 306.3,
+        "pdf_y": 341.2,
+        "pdf_x_end": 457.9,
+        "pdf_y_end": 366.9,
+        "unit_detail": "I udarna zagorska brigada",
+        "unit_file": "32-divizija-soldiers.json"
+      }
+    ],
+    "variants": {
+      "born": [
+        "1921"
+      ]
+    }
   },
   {
     "last_name": "Šantelić",
@@ -9583,7 +9708,26 @@
     "pdf_y_end": 322.4,
     "pdf_file": "1-zagorska.pdf",
     "soldier_id": "0105000236",
-    "pdf_x_end": 265.5
+    "pdf_x_end": 265.5,
+    "ethnicity": "Rus",
+    "borrowed": [
+      "ethnicity"
+    ],
+    "other_sources": [
+      {
+        "soldier_id": "0035112858",
+        "name": "Škanba Nikolaj",
+        "additional_info": "ili Škomba; r. 1924, s. Galicija, SSSR, Rus, NOV 1944, poginuo 1944.",
+        "pdf_file": "32-divizija-borci.pdf",
+        "pdf_page": 215,
+        "pdf_x": 121.5,
+        "pdf_y": 292.0,
+        "pdf_x_end": 273.2,
+        "pdf_y_end": 308.3,
+        "unit_detail": "I udarna zagorska brigada",
+        "unit_file": "32-divizija-soldiers.json"
+      }
+    ]
   },
   {
     "last_name": "Škrnjug",

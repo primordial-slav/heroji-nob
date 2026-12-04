@@ -534,7 +534,20 @@
     "death_place": "u Javorovoj, Bihor",
     "unit_detail": "3. četa, 4. bataljon",
     "pdf_x_end": 348.6,
-    "pdf_x_left": 73.7
+    "pdf_x_left": 73.7,
+    "other_sources": [
+      {
+        "soldier_id": "0028010016",
+        "name": "Babić Antov Jovan",
+        "additional_info": "rođ. 1925. u Baru, 3. četa 4. bataljona, poginuo 7. juna 1944. u Javorovoj, Bihor.",
+        "pdf_file": "7-crnogorska-zbornik-poginuli.pdf",
+        "pdf_page": 2,
+        "pdf_x": 222.4,
+        "pdf_y": 353.7,
+        "pdf_x_end": 579.1,
+        "pdf_y_end": 375.4
+      }
+    ]
   },
   {
     "last_name": "Babović",
@@ -705,7 +718,23 @@
         "pdf_y": 450.9,
         "pdf_x_end": 578.5,
         "pdf_y_end": 515.8
+      },
+      {
+        "soldier_id": "9035001404",
+        "name": "Barjaktarović M. Petar",
+        "additional_info": "Spomenica crnogorskim antifašistima 1941-1945, Berane: godina rođenja 1926; mjesto rođenja Petnjik; godina smrti 1944; mjesto pogibije Sinjajevina",
+        "pdf_file": "spomenica-crnogorskim-antifasistima.pdf",
+        "pdf_page": 37,
+        "pdf_x": 96.2,
+        "pdf_y": 473.8,
+        "pdf_x_end": 507.4,
+        "pdf_y_end": 483.0,
+        "ref_book": "spomenica-crnogorskim-antifasistima"
       }
+    ],
+    "death_place": "Sinjajevina",
+    "borrowed": [
+      "death_place"
     ]
   },
   {
@@ -763,7 +792,26 @@
     "death_place": "Skupica, Karlovac",
     "unit_detail": "1. četa, 2. bataljon",
     "pdf_x_end": 346.1,
-    "pdf_x_left": 74.3
+    "pdf_x_left": 74.3,
+    "other_sources": [
+      {
+        "soldier_id": "9025027519",
+        "name": "Barlov (Dragić) Tiomir",
+        "additional_info": "rođen 1926, Biniće (Raška). Srbin, poginuo 1945. u NOBu, Skupitla",
+        "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/Srb.pdf#page=1077",
+        "source_page": 1077,
+        "ref_book": "zrtve-rata-1964-srb"
+      }
+    ],
+    "ethnicity": "Srbin",
+    "borrowed": [
+      "ethnicity"
+    ],
+    "variants": {
+      "born": [
+        "1926"
+      ]
+    }
   },
   {
     "last_name": "Barlov",
@@ -3076,6 +3124,17 @@
     "pdf_x_left": 75.5,
     "other_sources": [
       {
+        "soldier_id": "0028010081",
+        "name": "Elezovib Martinov Luka",
+        "additional_info": "rođ. 1922. u Štoju, Ulcinj, 2. četa 2. bataljona, poginuo januara 1945. kod Goražda.",
+        "pdf_file": "7-crnogorska-zbornik-poginuli.pdf",
+        "pdf_page": 7,
+        "pdf_x": 251.2,
+        "pdf_y": 632.2,
+        "pdf_x_end": 607.3,
+        "pdf_y_end": 653.5
+      },
+      {
         "soldier_id": "9084001721",
         "name": "Elezović Martina Luka",
         "additional_info": "Poginuli, strijeljani i umrli borci NOR-a 1941-1945. sa teritorije Lovćenskog NOP odreda, Barski srez, Ulcinj: rođen 3. septembra 1922. u Štoju, Ulcinj. zemljoradnik, poginuo januara 1945. kod Ustiprače u Bosni, u 2. bataljonu Sedme crnogorske omladinske brigade.",
@@ -3633,8 +3692,28 @@
         "pdf_y": 588.5,
         "pdf_y_end": 609.8,
         "pdf_x_end": 610.3
+      },
+      {
+        "soldier_id": "9035003660",
+        "name": "Gardašević Milošev Novak",
+        "additional_info": "Spomenica crnogorskim antifašistima 1941-1945, Danilovgrad: godina rođenja 1923; mjesto rođenja Daljm; godina smrti 1944; mjesto pogibije Bijelo Polje",
+        "pdf_file": "spomenica-crnogorskim-antifasistima.pdf",
+        "pdf_page": 94,
+        "pdf_x": 93.2,
+        "pdf_y": 443.0,
+        "pdf_x_end": 509.0,
+        "pdf_y_end": 452.9,
+        "ref_book": "spomenica-crnogorskim-antifasistima"
       }
-    ]
+    ],
+    "death_type": "poginuo",
+    "borrowed": [
+      "death_date",
+      "death_place",
+      "death_type"
+    ],
+    "death_date": "1944",
+    "death_place": "Bijelo Polje"
   },
   {
     "last_name": "Grdinić",
@@ -3855,10 +3934,10 @@
   },
   {
     "last_name": "Hot",
-    "middle_name": "",
+    "middle_name": "Dešov",
     "first_name": "Deša",
-    "fathers_name": "",
-    "full_name": "Hot Deša",
+    "fathers_name": "Dešov",
+    "full_name": "Hot Dešov Deša",
     "additional_info": "zvani Ibrahim; 1918, Bu*ozica, Rožaj, poginuo 4. III 1945, kod Prače",
     "birth_year": "1918",
     "pdf_page": 34,
@@ -3872,7 +3951,50 @@
     "birth_place": "Buozica, Rožaj",
     "death_type": "poginuo",
     "death_date": "04.03.1945",
-    "death_place": "Prača"
+    "death_place": "Prača",
+    "other_sources": [
+      {
+        "soldier_id": "0028010100",
+        "name": "Hot Dešov Ibrahim",
+        "additional_info": "rođ. 1918. u Bukovici, Rožaje, 2. četa 3. bataljona, poginuo 4. marta 1945. kod Prače.",
+        "pdf_file": "7-crnogorska-zbornik-poginuli.pdf",
+        "pdf_page": 22,
+        "pdf_x": 224.2,
+        "pdf_y": 391.2,
+        "pdf_x_end": 580.8,
+        "pdf_y_end": 412.5
+      },
+      {
+        "soldier_id": "9035015315",
+        "name": "Hot Dešov Ibrahim",
+        "additional_info": "Spomenica crnogorskim antifašistima 1941-1945, Rožaje: godina rođenja 1918; mjesto rođenja Bukovica; godina smrti 1945; mjesto pogibije Praće",
+        "pdf_file": "spomenica-crnogorskim-antifasistima.pdf",
+        "pdf_page": 374,
+        "pdf_x": 62.0,
+        "pdf_y": 443.2,
+        "pdf_x_end": 446.8,
+        "pdf_y_end": 453.2,
+        "ref_book": "spomenica-crnogorskim-antifasistima"
+      },
+      {
+        "soldier_id": "9023005768",
+        "name": "Hot (Deša) Ibrahim",
+        "additional_info": "rođen 1919, Bukovica (Rožaj). Crnogorac, poginuo 1945. u NOBu, Kod sarajeva",
+        "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/Crg.pdf#page=203",
+        "source_page": 203,
+        "ref_book": "zrtve-rata-1964-crg"
+      }
+    ],
+    "unit_detail": "2. četa, 3. bataljon",
+    "ethnicity": "Crnogorac",
+    "borrowed": [
+      "ethnicity"
+    ],
+    "variants": {
+      "born": [
+        "1919"
+      ]
+    }
   },
   {
     "last_name": "Husović",
@@ -4266,6 +4388,18 @@
         "source_url": "https://biblioteka.poreklo.rs/ResCarta/jsp/RcWebImageViewer.jsp?doc_id=1a30d6f1-5c88-4f72-b96a-2e0ec4b61bd9/00000001/00000001/00001484&pg_seq=346",
         "source_page": 701,
         "ref_book": "kolasin"
+      },
+      {
+        "soldier_id": "9035005493",
+        "name": "Jankegić Miraševa Stanka",
+        "additional_info": "Spomenica crnogorskim antifašistima 1941-1945, Kolašin: godina rođenja 1927; mjesto rođenja Polja; godina smrti 1945; mjesto pogibije Karlovac",
+        "pdf_file": "spomenica-crnogorskim-antifasistima.pdf",
+        "pdf_page": 139,
+        "pdf_x": 66.5,
+        "pdf_y": 193.9,
+        "pdf_x_end": 465.1,
+        "pdf_y_end": 204.4,
+        "ref_book": "spomenica-crnogorskim-antifasistima"
       }
     ],
     "death_place": "u Bezjakovom Brdu, Karlovac",
@@ -4897,8 +5031,22 @@
         "pdf_y_end": 561.0,
         "pdf_x_left": 54.9,
         "ref_book": "cacanski-kraj-pali"
+      },
+      {
+        "soldier_id": "9025012029",
+        "name": "Jovovoć (Dobrosav) Borisav",
+        "additional_info": "rođen 1926, Lisa (Ivanjica). Srbin, poginuo 1945. u NOBu, Duga resa",
+        "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/Srb.pdf#page=450",
+        "source_page": 450,
+        "ref_book": "zrtve-rata-1964-srb"
       }
-    ]
+    ],
+    "ethnicity": "Srbin",
+    "borrowed": [
+      "death_place",
+      "ethnicity"
+    ],
+    "death_place": "Duga Resa"
   },
   {
     "last_name": "Jovović",
@@ -5175,12 +5323,22 @@
         "source_url": "https://biblioteka.poreklo.rs/ResCarta/jsp/RcWebImageViewer.jsp?doc_id=0fa57049-5775-4da5-a8e6-fb3d1a4ecdad/00000001/00000001/00003336&pg_seq=319",
         "source_page": 318,
         "ref_book": "bozice"
+      },
+      {
+        "soldier_id": "9023002175",
+        "name": "Jukić (Luka) Božo",
+        "additional_info": "rođen (godina nepoznata), Andrijevica (Ivangrad). Crnogorac, poginuo 1944. u NOBu, Spuž",
+        "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/Crg.pdf#page=69",
+        "source_page": 69,
+        "ref_book": "zrtve-rata-1964-crg"
       }
     ],
     "birth_year": "1920",
     "borrowed": [
-      "birth_year"
-    ]
+      "birth_year",
+      "ethnicity"
+    ],
+    "ethnicity": "Crnogorac"
   },
   {
     "last_name": "Jukić",
@@ -7073,6 +7231,18 @@
         "pdf_y_end": 308.9,
         "pdf_x_left": 167.0,
         "ref_book": "lovcenski-odred-pali-borci"
+      },
+      {
+        "soldier_id": "9035016777",
+        "name": "Krivokanić Lukin Petar",
+        "additional_info": "Spomenica crnogorskim antifašistima 1941-1945, Šavnik: godina rođenja 1917; mjesto rođenja SAD; godina smrti 1944; mjesto pogibije Mojkovac",
+        "pdf_file": "spomenica-crnogorskim-antifasistima.pdf",
+        "pdf_page": 414,
+        "pdf_x": 63.4,
+        "pdf_y": 696.0,
+        "pdf_x_end": 465.1,
+        "pdf_y_end": 705.0,
+        "ref_book": "spomenica-crnogorskim-antifasistima"
       }
     ],
     "ethnicity": "Crnogorac",
@@ -7458,7 +7628,38 @@
     "death_place": "Jagodnjaku, Sarajevo",
     "unit_detail": "1. četa, 3. bataljon",
     "pdf_x_end": 352.7,
-    "pdf_x_left": 70.0
+    "pdf_x_left": 70.0,
+    "other_sources": [
+      {
+        "soldier_id": "9023005760",
+        "name": "Kujević (Meto) Feka",
+        "additional_info": "rođen 1927, Balotići (Rožaj). Crnogorac, poginuo 1945. u NOBu, Sarajevo",
+        "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/Crg.pdf#page=202",
+        "source_page": 202,
+        "ref_book": "zrtve-rata-1964-crg"
+      },
+      {
+        "soldier_id": "9035015281",
+        "name": "Kujević Metin Feka",
+        "additional_info": "Spomenica crnogorskim antifašistima 1941-1945, Rožaje: godina rođenja 1926; mjesto rođenja Balotići; godina smrti 1945; mjesto pogibije Sarajevo",
+        "pdf_file": "spomenica-crnogorskim-antifasistima.pdf",
+        "pdf_page": 373,
+        "pdf_x": 105.4,
+        "pdf_y": 508.8,
+        "pdf_x_end": 504.2,
+        "pdf_y_end": 519.9,
+        "ref_book": "spomenica-crnogorskim-antifasistima"
+      }
+    ],
+    "ethnicity": "Crnogorac",
+    "borrowed": [
+      "ethnicity"
+    ],
+    "variants": {
+      "born": [
+        "1927"
+      ]
+    }
   },
   {
     "last_name": "Kukalj",
@@ -9708,6 +9909,17 @@
     "pdf_x_left": 64.5,
     "other_sources": [
       {
+        "soldier_id": "0028010238",
+        "name": "Mitrić Petkov Ljubomir",
+        "additional_info": "rođ. 1926. u Crkvičkom Polju, Plužine, 1. četa 4. bataljona, poginuo avgusta 1944. na Javorju, Kolašin.",
+        "pdf_file": "7-crnogorska-zbornik-poginuli.pdf",
+        "pdf_page": 14,
+        "pdf_x": 220.1,
+        "pdf_y": 663.6,
+        "pdf_x_end": 576.3,
+        "pdf_y_end": 695.2
+      },
+      {
         "soldier_id": "9023005681",
         "name": "Mitrić (Petko) Ljubo",
         "additional_info": "rođen 1926, Polje Crkvičko (Plužine). Crnogorac, poginuo 1944. u NOBu, Kolašin",
@@ -9728,6 +9940,7 @@
         "ref_book": "spomenica-crnogorskim-antifasistima"
       }
     ],
+    "unit_detail": "1. četa, 4. bataljon",
     "ethnicity": "Crnogorac",
     "borrowed": [
       "ethnicity"
@@ -9931,6 +10144,18 @@
         "pdf_y_end": 143.8,
         "pdf_x_left": 175.0,
         "ref_book": "lovcenski-odred-pali-borci"
+      },
+      {
+        "soldier_id": "9035015559",
+        "name": "Mirović Jovanov Mitar",
+        "additional_info": "Spomenica crnogorskim antifašistima 1941-1945, Herceg Novi: godina rođenja 1909; mjesto rođenja Cetinje; godina smrti 1944; mjesto pogibije Ravna Rijeka",
+        "pdf_file": "spomenica-crnogorskim-antifasistima.pdf",
+        "pdf_page": 383,
+        "pdf_x": 65.3,
+        "pdf_y": 531.0,
+        "pdf_x_end": 479.3,
+        "pdf_y_end": 541.0,
+        "ref_book": "spomenica-crnogorskim-antifasistima"
       }
     ]
   },
@@ -12183,7 +12408,20 @@
     "death_place": "Slavlje, Karlovac",
     "unit_detail": "3. četa, 2. bataljon",
     "pdf_x_end": 337.6,
-    "pdf_x_left": 61.5
+    "pdf_x_left": 61.5,
+    "other_sources": [
+      {
+        "soldier_id": "0028010290",
+        "name": "Perišić Branislav",
+        "additional_info": "3. četa 2. bataljona, poginuo 5. maja 1945. u Slavlju, Karlovac.",
+        "pdf_file": "7-crnogorska-zbornik-poginuli.pdf",
+        "pdf_page": 16,
+        "pdf_x": 225.4,
+        "pdf_y": 852.5,
+        "pdf_x_end": 582.6,
+        "pdf_y_end": 874.6
+      }
+    ]
   },
   {
     "last_name": "Petronijević",
@@ -13004,8 +13242,25 @@
         "pdf_x_end": 451.2,
         "pdf_y_end": 422.0,
         "ref_book": "spomenica-crnogorskim-antifasistima"
+      },
+      {
+        "soldier_id": "9023006590",
+        "name": "Redević (Nikola) Mirko",
+        "additional_info": "rođen 1914, Ožezi (Titograd). Crnogorac, poginuo 1944. u NOBu, Spuž",
+        "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/Crg.pdf#page=225",
+        "source_page": 225,
+        "ref_book": "zrtve-rata-1964-crg"
       }
-    ]
+    ],
+    "ethnicity": "Crnogorac",
+    "borrowed": [
+      "ethnicity"
+    ],
+    "variants": {
+      "born": [
+        "1914"
+      ]
+    }
   },
   {
     "last_name": "Radević",
@@ -13275,6 +13530,17 @@
     "pdf_x_end": 336.6,
     "pdf_x_left": 60.4,
     "other_sources": [
+      {
+        "soldier_id": "0028010317",
+        "name": "Radević Vidojev Radovan",
+        "additional_info": "rođ. 1924. u Mratinju, Plužine, 1. četa 2. bataljona, poginuo 4. maja 1944. u Beranama.",
+        "pdf_file": "7-crnogorska-zbornik-poginuli.pdf",
+        "pdf_page": 18,
+        "pdf_x": 220.0,
+        "pdf_y": 496.6,
+        "pdf_x_end": 576.6,
+        "pdf_y_end": 517.7
+      },
       {
         "soldier_id": "9035010890",
         "name": "Radović V. Radovan",
@@ -13878,7 +14144,20 @@
     "death_place": "u Gurdijelju",
     "unit_detail": "3. četa, 1. bataljon",
     "pdf_x_end": 356.0,
-    "pdf_x_left": 74.6
+    "pdf_x_left": 74.6,
+    "other_sources": [
+      {
+        "soldier_id": "0028010343",
+        "name": "Rudović Jovan",
+        "additional_info": "rođ. 1923. u Očinićima, Cetinje, 3. četa 1. bataljona, poginuo 30. oktobra 1944. u Gurdijelju, Pešter.",
+        "pdf_file": "7-crnogorska-zbornik-poginuli.pdf",
+        "pdf_page": 19,
+        "pdf_x": 260.2,
+        "pdf_y": 627.2,
+        "pdf_x_end": 616.7,
+        "pdf_y_end": 649.2
+      }
+    ]
   },
   {
     "last_name": "Ružić",
@@ -13910,9 +14189,21 @@
         "pdf_y": 650.2,
         "pdf_y_end": 672.2,
         "pdf_x_end": 616.5
+      },
+      {
+        "soldier_id": "9023005611",
+        "name": "Ružić (Risto) Voislav",
+        "additional_info": "rođen 1925, Miloševići (Plužine). Crnogorac, poginuo 1944. u NOBu, Bijelo Polje",
+        "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/Crg.pdf#page=191",
+        "source_page": 191,
+        "ref_book": "zrtve-rata-1964-crg"
       }
     ],
-    "death_place": "Gornje Polje, Nikšić"
+    "death_place": "Gornje Polje, Nikšić",
+    "ethnicity": "Crnogorac",
+    "borrowed": [
+      "ethnicity"
+    ]
   },
   {
     "last_name": "Sakić",
@@ -14244,7 +14535,20 @@
     "death_place": "Luke, Karlovac",
     "unit_detail": "1. bataljon, mitraljeska četa",
     "pdf_x_end": 340.8,
-    "pdf_x_left": 64.0
+    "pdf_x_left": 64.0,
+    "other_sources": [
+      {
+        "soldier_id": "0028010355",
+        "name": "Simonović Mihaila Mirko",
+        "additional_info": "rođ. 1921. u studeničkom srezu, Srbija, mitraljeska četa 1. bataljona, poginuo 6. maja 1945. u Lukama, Karlovac.",
+        "pdf_file": "7-crnogorska-zbornik-poginuli.pdf",
+        "pdf_page": 20,
+        "pdf_x": 223.3,
+        "pdf_y": 387.9,
+        "pdf_x_end": 578.8,
+        "pdf_y_end": 419.6
+      }
+    ]
   },
   {
     "last_name": "Simić",
@@ -15499,7 +15803,35 @@
     "death_type": "nestao",
     "death_date": "08.1944",
     "pdf_x_end": 348.6,
-    "pdf_x_left": 66.6
+    "pdf_x_left": 66.6,
+    "other_sources": [
+      {
+        "soldier_id": "9023005643",
+        "name": "Tripković (Radul) Momčilo",
+        "additional_info": "rođen 1926, Pišče (Plužine). Crnogorac, poginuo 1944. u NOBu, Krnovo-šavik",
+        "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/Crg.pdf#page=192",
+        "source_page": 192,
+        "ref_book": "zrtve-rata-1964-crg"
+      },
+      {
+        "soldier_id": "9035011032",
+        "name": "Tripković R. Momčilo",
+        "additional_info": "Spomenica crnogorskim antifašistima 1941-1945, Plužine: godina rođenja 1926; mjesto rođenja Pišče; godina smrti 1944; mjesto pogibije Krnovo",
+        "pdf_file": "spomenica-crnogorskim-antifasistima.pdf",
+        "pdf_page": 273,
+        "pdf_x": 57.0,
+        "pdf_y": 187.2,
+        "pdf_x_end": 446.1,
+        "pdf_y_end": 197.2,
+        "ref_book": "spomenica-crnogorskim-antifasistima"
+      }
+    ],
+    "ethnicity": "Crnogorac",
+    "borrowed": [
+      "death_place",
+      "ethnicity"
+    ],
+    "death_place": "Krnovo, Šavik"
   },
   {
     "last_name": "Udovičić",
@@ -15673,7 +16005,20 @@
     "death_date": "06.03.1945",
     "death_place": "u Lunjama, Renovica",
     "unit_detail": "2. četa, 4. bataljon",
-    "pdf_x_end": 353.4
+    "pdf_x_end": 353.4,
+    "other_sources": [
+      {
+        "soldier_id": "0028010393",
+        "name": "Vojinović Mihailov Spaso",
+        "additional_info": "rođ. 1911. u Razvršju, Žabljak, 2. četa 4. bataljona, poginuo 6. marta 1945. u Lunjama Renovica.",
+        "pdf_file": "7-crnogorska-zbornik-poginuli.pdf",
+        "pdf_page": 4,
+        "pdf_x": 228.6,
+        "pdf_y": 362.9,
+        "pdf_x_end": 585.0,
+        "pdf_y_end": 384.9
+      }
+    ]
   },
   {
     "last_name": "Vrbica",
@@ -15817,9 +16162,24 @@
         "pdf_y": 427.7,
         "pdf_y_end": 449.2,
         "pdf_x_end": 584.7
+      },
+      {
+        "soldier_id": "9025027602",
+        "name": "Vujanac (Mihailo) Negoslav",
+        "additional_info": "rođen 1926, Raška. Srbin, poginuo 1945. u NOBu, Bosanski novi",
+        "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/Srb.pdf#page=1080",
+        "source_page": 1080,
+        "ref_book": "zrtve-rata-1964-srb"
       }
     ],
+    "ethnicity": "Srbin",
+    "borrowed": [
+      "ethnicity"
+    ],
     "variants": {
+      "born": [
+        "1926"
+      ],
       "death": [
         {
           "date": "22.04.1945",
@@ -16977,7 +17337,20 @@
     "death_place": "na Pržištima, Mojkovac",
     "unit_detail": "2. četa, 2. bataljon",
     "pdf_x_end": 345.1,
-    "pdf_x_left": 68.5
+    "pdf_x_left": 68.5,
+    "other_sources": [
+      {
+        "soldier_id": "0028010422",
+        "name": "Ćirković Ilija",
+        "additional_info": "rođ. 1921. u opštini Vučedolskoj, Nikšić, 2. četa 2. bataljona, poginuo 1. januara 1945. na Pržištima, Mojkovac.",
+        "pdf_file": "7-crnogorska-zbornik-poginuli.pdf",
+        "pdf_page": 21,
+        "pdf_x": 252.0,
+        "pdf_y": 625.3,
+        "pdf_x_end": 608.8,
+        "pdf_y_end": 656.9
+      }
+    ]
   },
   {
     "last_name": "Ćirović",
@@ -19295,26 +19668,6 @@
     "death_place": "Razvršje, Mojkovac"
   },
   {
-    "last_name": "Babić",
-    "middle_name": "Antov",
-    "first_name": "Jovan",
-    "fathers_name": "Ante",
-    "full_name": "Babić Antov Jovan",
-    "additional_info": "rođ. 1925. u Baru, 3. četa 4. bataljona, poginuo 7. juna 1944. u Javorovoj, Bihor.",
-    "birth_year": "1925",
-    "pdf_page": 2,
-    "pdf_y": 353.7,
-    "pdf_x": 222.4,
-    "pdf_y_end": 375.4,
-    "pdf_file": "7-crnogorska-zbornik-poginuli.pdf",
-    "soldier_id": "0028010016",
-    "death_type": "poginuo",
-    "death_date": "07.06.1944",
-    "death_place": "u Javorovoj, Bihor",
-    "unit_detail": "3. četa, 4. bataljon",
-    "pdf_x_end": 579.1
-  },
-  {
     "last_name": "Babović",
     "middle_name": "",
     "first_name": "Mij",
@@ -19781,7 +20134,25 @@
     "death_date": "22.06.1944",
     "death_place": "Obrov, Bijelo Polje",
     "unit_detail": "3. četa, 4. bataljon",
-    "pdf_x_end": 573.8
+    "pdf_x_end": 573.8,
+    "other_sources": [
+      {
+        "soldier_id": "9035007440",
+        "name": "Dragnić Dragov Savo",
+        "additional_info": "Spomenica crnogorskim antifašistima 1941-1945, Nikšić: godina rođenja 1922; mjesto rođenja Župa; godina smrti 1944; mjesto pogibije Bijelo Polje",
+        "pdf_file": "spomenica-crnogorskim-antifasistima.pdf",
+        "pdf_page": 188,
+        "pdf_x": 59.0,
+        "pdf_y": 384.2,
+        "pdf_x_end": 473.8,
+        "pdf_y_end": 393.7,
+        "ref_book": "spomenica-crnogorskim-antifasistima"
+      }
+    ],
+    "birth_place": "Župa, Nikšić",
+    "borrowed": [
+      "birth_place"
+    ]
   },
   {
     "last_name": "Dujović",
@@ -19908,26 +20279,6 @@
         "1909"
       ]
     }
-  },
-  {
-    "last_name": "Elezovib",
-    "middle_name": "Martinov",
-    "first_name": "Luka",
-    "fathers_name": "Martin",
-    "full_name": "Elezovib Martinov Luka",
-    "additional_info": "rođ. 1922. u Štoju, Ulcinj, 2. četa 2. bataljona, poginuo januara 1945. kod Goražda.",
-    "birth_year": "1922",
-    "pdf_page": 7,
-    "pdf_y": 632.2,
-    "pdf_x": 251.2,
-    "pdf_y_end": 653.5,
-    "pdf_file": "7-crnogorska-zbornik-poginuli.pdf",
-    "soldier_id": "0028010081",
-    "death_type": "poginuo",
-    "death_date": "01.1945",
-    "death_place": "Goražde",
-    "unit_detail": "2. četa, 2. bataljon",
-    "pdf_x_end": 607.3
   },
   {
     "last_name": "Gagović",
@@ -20066,59 +20417,6 @@
     "borrowed": [
       "birth_place"
     ]
-  },
-  {
-    "last_name": "Hot",
-    "middle_name": "Dešov",
-    "first_name": "Ibrahim",
-    "fathers_name": "Dešov",
-    "full_name": "Hot Dešov Ibrahim",
-    "additional_info": "rođ. 1918. u Bukovici, Rožaje, 2. četa 3. bataljona, poginuo 4. marta 1945. kod Prače.",
-    "birth_year": "1918",
-    "pdf_page": 22,
-    "pdf_y": 391.2,
-    "pdf_x": 224.2,
-    "pdf_y_end": 412.5,
-    "pdf_file": "7-crnogorska-zbornik-poginuli.pdf",
-    "soldier_id": "0028010100",
-    "death_type": "poginuo",
-    "death_date": "04.03.1945",
-    "death_place": "Prača",
-    "unit_detail": "2. četa, 3. bataljon",
-    "pdf_x_end": 580.8,
-    "other_sources": [
-      {
-        "soldier_id": "9035015315",
-        "name": "Hot Dešov Ibrahim",
-        "additional_info": "Spomenica crnogorskim antifašistima 1941-1945, Rožaje: godina rođenja 1918; mjesto rođenja Bukovica; godina smrti 1945; mjesto pogibije Praće",
-        "pdf_file": "spomenica-crnogorskim-antifasistima.pdf",
-        "pdf_page": 374,
-        "pdf_x": 62.0,
-        "pdf_y": 443.2,
-        "pdf_x_end": 446.8,
-        "pdf_y_end": 453.2,
-        "ref_book": "spomenica-crnogorskim-antifasistima"
-      },
-      {
-        "soldier_id": "9023005768",
-        "name": "Hot (Deša) Ibrahim",
-        "additional_info": "rođen 1919, Bukovica (Rožaj). Crnogorac, poginuo 1945. u NOBu, Kod sarajeva",
-        "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/Crg.pdf#page=203",
-        "source_page": 203,
-        "ref_book": "zrtve-rata-1964-crg"
-      }
-    ],
-    "birth_place": "Bukovica, Rožaje",
-    "borrowed": [
-      "birth_place",
-      "ethnicity"
-    ],
-    "ethnicity": "Crnogorac",
-    "variants": {
-      "born": [
-        "1919"
-      ]
-    }
   },
   {
     "last_name": "Husović",
@@ -20932,26 +21230,6 @@
     }
   },
   {
-    "last_name": "Mitrić",
-    "middle_name": "Petkov",
-    "first_name": "Ljubomir",
-    "fathers_name": "Petko",
-    "full_name": "Mitrić Petkov Ljubomir",
-    "additional_info": "rođ. 1926. u Crkvičkom Polju, Plužine, 1. četa 4. bataljona, poginuo avgusta 1944. na Javorju, Kolašin.",
-    "birth_year": "1926",
-    "pdf_page": 14,
-    "pdf_y": 663.6,
-    "pdf_x": 220.1,
-    "pdf_y_end": 695.2,
-    "pdf_file": "7-crnogorska-zbornik-poginuli.pdf",
-    "soldier_id": "0028010238",
-    "death_type": "poginuo",
-    "death_date": "08.1944",
-    "death_place": "Javorje, Kolašin",
-    "unit_detail": "1. četa, 4. bataljon",
-    "pdf_x_end": 576.3
-  },
-  {
     "last_name": "Mićunović",
     "middle_name": "",
     "first_name": "Radovan",
@@ -21313,26 +21591,6 @@
     "pdf_x_end": 582.0
   },
   {
-    "last_name": "Perišić",
-    "middle_name": "",
-    "first_name": "Branislav",
-    "fathers_name": "",
-    "full_name": "Perišić Branislav",
-    "additional_info": "3. četa 2. bataljona, poginuo 5. maja 1945. u Slavlju, Karlovac.",
-    "birth_year": "",
-    "pdf_page": 16,
-    "pdf_y": 852.5,
-    "pdf_x": 225.4,
-    "pdf_y_end": 874.6,
-    "pdf_file": "7-crnogorska-zbornik-poginuli.pdf",
-    "soldier_id": "0028010290",
-    "death_type": "poginuo",
-    "death_date": "05.05.1945",
-    "death_place": "Slavlje, Karlovac",
-    "unit_detail": "3. četa, 2. bataljon",
-    "pdf_x_end": 582.6
-  },
-  {
     "last_name": "Perović",
     "middle_name": "Radev",
     "first_name": "Mij",
@@ -21553,26 +21811,6 @@
     "death_place": "Sokolac, Pešter",
     "unit_detail": "2. četa, 2. bataljon",
     "pdf_x_end": 610.6
-  },
-  {
-    "last_name": "Radević",
-    "middle_name": "Vidojev",
-    "first_name": "Radovan",
-    "fathers_name": "Vidoje",
-    "full_name": "Radević Vidojev Radovan",
-    "additional_info": "rođ. 1924. u Mratinju, Plužine, 1. četa 2. bataljona, poginuo 4. maja 1944. u Beranama.",
-    "birth_year": "1924",
-    "pdf_page": 18,
-    "pdf_y": 496.6,
-    "pdf_x": 220.0,
-    "pdf_y_end": 517.7,
-    "pdf_file": "7-crnogorska-zbornik-poginuli.pdf",
-    "soldier_id": "0028010317",
-    "death_type": "poginuo",
-    "death_date": "04.05.1944",
-    "death_place": "Berane",
-    "unit_detail": "1. četa, 2. bataljon",
-    "pdf_x_end": 576.6
   },
   {
     "last_name": "Radonjić",
@@ -21893,26 +22131,6 @@
     }
   },
   {
-    "last_name": "Rudović",
-    "middle_name": "",
-    "first_name": "Jovan",
-    "fathers_name": "",
-    "full_name": "Rudović Jovan",
-    "additional_info": "rođ. 1923. u Očinićima, Cetinje, 3. četa 1. bataljona, poginuo 30. oktobra 1944. u Gurdijelju, Pešter.",
-    "birth_year": "1923",
-    "pdf_page": 19,
-    "pdf_y": 627.2,
-    "pdf_x": 260.2,
-    "pdf_y_end": 649.2,
-    "pdf_file": "7-crnogorska-zbornik-poginuli.pdf",
-    "soldier_id": "0028010343",
-    "death_type": "poginuo",
-    "death_date": "30.10.1944",
-    "death_place": "u Gurdijelju, Pešter",
-    "unit_detail": "3. četa, 1. bataljon",
-    "pdf_x_end": 616.7
-  },
-  {
     "last_name": "Sakić",
     "middle_name": "Vuksana",
     "first_name": "Radosav",
@@ -22009,26 +22227,6 @@
     "death_place": "Bijelo Polje",
     "rank": "bolničarka",
     "unit_detail": "1. bataljon"
-  },
-  {
-    "last_name": "Simonović",
-    "middle_name": "Mihaila",
-    "first_name": "Mirko",
-    "fathers_name": "Mihailo",
-    "full_name": "Simonović Mihaila Mirko",
-    "additional_info": "rođ. 1921. u studeničkom srezu, Srbija, mitraljeska četa 1. bataljona, poginuo 6. maja 1945. u Lukama, Karlovac.",
-    "birth_year": "1921",
-    "pdf_page": 20,
-    "pdf_y": 387.9,
-    "pdf_x": 223.3,
-    "pdf_y_end": 419.6,
-    "pdf_file": "7-crnogorska-zbornik-poginuli.pdf",
-    "soldier_id": "0028010355",
-    "death_type": "poginuo",
-    "death_date": "06.05.1945",
-    "death_place": "Luke, Karlovac",
-    "unit_detail": "1. bataljon, mitraljeska četa",
-    "pdf_x_end": 578.8
   },
   {
     "last_name": "Spasenić",
@@ -22260,26 +22458,6 @@
   },
   {
     "last_name": "Vojinović",
-    "middle_name": "Mihailov",
-    "first_name": "Spaso",
-    "fathers_name": "Mihailo",
-    "full_name": "Vojinović Mihailov Spaso",
-    "additional_info": "rođ. 1911. u Razvršju, Žabljak, 2. četa 4. bataljona, poginuo 6. marta 1945. u Lunjama Renovica.",
-    "birth_year": "1911",
-    "pdf_page": 4,
-    "pdf_y": 362.9,
-    "pdf_x": 228.6,
-    "pdf_y_end": 384.9,
-    "pdf_file": "7-crnogorska-zbornik-poginuli.pdf",
-    "soldier_id": "0028010393",
-    "death_type": "poginuo",
-    "death_date": "06.03.1945",
-    "death_place": "u Lunjama Renovica",
-    "unit_detail": "2. četa, 4. bataljon",
-    "pdf_x_end": 585.0
-  },
-  {
-    "last_name": "Vojinović",
     "middle_name": "Kostov",
     "first_name": "Vojisj",
     "fathers_name": "Kosto",
@@ -22490,26 +22668,6 @@
     "borrowed": [
       "birth_place"
     ]
-  },
-  {
-    "last_name": "Ćirković",
-    "middle_name": "",
-    "first_name": "Ilija",
-    "fathers_name": "",
-    "full_name": "Ćirković Ilija",
-    "additional_info": "rođ. 1921. u opštini Vučedolskoj, Nikšić, 2. četa 2. bataljona, poginuo 1. januara 1945. na Pržištima, Mojkovac.",
-    "birth_year": "1921",
-    "pdf_page": 21,
-    "pdf_y": 625.3,
-    "pdf_x": 252.0,
-    "pdf_y_end": 656.9,
-    "pdf_file": "7-crnogorska-zbornik-poginuli.pdf",
-    "soldier_id": "0028010422",
-    "death_type": "poginuo",
-    "death_date": "01.01.1945",
-    "death_place": "na Pržištima, Mojkovac",
-    "unit_detail": "2. četa, 2. bataljon",
-    "pdf_x_end": 608.8
   },
   {
     "last_name": "Ćorović",

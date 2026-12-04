@@ -99,6 +99,14 @@
         "source_url": "https://biblioteka.poreklo.rs/ResCarta/jsp/RcWebImageViewer.jsp?doc_id=a6202620-b210-4465-8bdc-5bcf4cbe8c24/00000001/00000001/00009701&pg_seq=18",
         "source_page": 13,
         "ref_book": "trebinjci-pali"
+      },
+      {
+        "soldier_id": "9022033147",
+        "name": "Agbabi (Muhaum) Ismet",
+        "additional_info": "rođen 1925, Lastva (Trebinje). Musliman, poginuo 1944. u NOBu, Nevesinje",
+        "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/BiH.pdf#page=2641",
+        "source_page": 2641,
+        "ref_book": "zrtve-rata-1964-bih"
       }
     ],
     "death_type": "poginuo",
@@ -106,7 +114,11 @@
     "rank": "borac",
     "unit_detail": "4. bataljon",
     "pdf_x_end": 278.6,
-    "death_place": "Lakat, Nevesinje"
+    "death_place": "Lakat, Nevesinje",
+    "ethnicity": "Musliman",
+    "borrowed": [
+      "ethnicity"
+    ]
   },
   {
     "last_name": "Ajanović",
@@ -4575,6 +4587,14 @@
         "pdf_y": 281.9,
         "pdf_y_end": 303.0,
         "pdf_x_end": 361.6
+      },
+      {
+        "soldier_id": "9022023100",
+        "name": "Demirović (Mustafa) Dževad",
+        "additional_info": "rođen 1927, Mostar. Musliman, poginuo 1945. u NORu, Slovenija",
+        "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/BiH.pdf#page=1855",
+        "source_page": 1855,
+        "ref_book": "zrtve-rata-1964-bih"
       }
     ],
     "death_type": "poginuo",
@@ -4582,7 +4602,11 @@
     "death_place": "za Logatec u Sloveniji",
     "rank": "borac",
     "unit_detail": "1. bataljon",
-    "pdf_x_end": 224.3
+    "pdf_x_end": 224.3,
+    "ethnicity": "Musliman",
+    "borrowed": [
+      "ethnicity"
+    ]
   },
   {
     "last_name": "Demić",
@@ -7021,6 +7045,14 @@
         "pdf_y": 198.9,
         "pdf_y_end": 219.9,
         "pdf_x_end": 361.9
+      },
+      {
+        "soldier_id": "9022016507",
+        "name": "Grebović (Avdo) Bećko",
+        "additional_info": "rođen 1914, Bahori (Gacko). Musliman, poginuo 1944. u NOBu, Stolac",
+        "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/BiH.pdf#page=1408",
+        "source_page": 1408,
+        "ref_book": "zrtve-rata-1964-bih"
       }
     ],
     "death_type": "poginuo",
@@ -7028,7 +7060,11 @@
     "death_place": "Stolac",
     "rank": "borac",
     "unit_detail": "2. bataljon",
-    "pdf_x_end": 273.2
+    "pdf_x_end": 273.2,
+    "ethnicity": "Musliman",
+    "borrowed": [
+      "ethnicity"
+    ]
   },
   {
     "last_name": "Grebović",
@@ -12623,7 +12659,6 @@
     "fathers_name": "",
     "full_name": "Lozo Lazar",
     "additional_info": "rođen u selu Kupilovu (Mostar)",
-    "birth_year": "",
     "pdf_page": 15,
     "pdf_y": 301.3,
     "pdf_x": 27.1,
@@ -12642,6 +12677,14 @@
         "pdf_y": 170.4,
         "pdf_y_end": 191.4,
         "pdf_x_end": 369.4
+      },
+      {
+        "soldier_id": "9022023019",
+        "name": "Lozo (Obren) Lazo",
+        "additional_info": "rođen 1921, Kutilivač (Mostar). Srbin, poginuo 1945. u NOBu, Bihać",
+        "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/BiH.pdf#page=1849",
+        "source_page": 1849,
+        "ref_book": "zrtve-rata-1964-bih"
       }
     ],
     "death_type": "poginuo",
@@ -12649,7 +12692,13 @@
     "rank": "borac",
     "unit_detail": "3. bataljon",
     "pdf_x_end": 244.6,
-    "death_place": "Bihać"
+    "death_place": "Bihać",
+    "ethnicity": "Srbin",
+    "borrowed": [
+      "birth_year",
+      "ethnicity"
+    ],
+    "birth_year": "1921"
   },
   {
     "last_name": "Lozo",
@@ -26961,7 +27010,27 @@
     "pdf_file": "14-hercegovacka.pdf",
     "birth_place": "Stolac",
     "soldier_id": "0081001279",
-    "pdf_x_end": 197.2
+    "pdf_x_end": 197.2,
+    "other_sources": [
+      {
+        "soldier_id": "9022032352",
+        "name": "Zilić (Bećir) Safet",
+        "additional_info": "rođen 1914, Stolac. Musliman, ubijen 1945. u NOBu, Postojna",
+        "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/BiH.pdf#page=2595",
+        "source_page": 2595,
+        "ref_book": "zrtve-rata-1964-bih"
+      }
+    ],
+    "ethnicity": "Musliman",
+    "borrowed": [
+      "death_date",
+      "death_place",
+      "death_type",
+      "ethnicity"
+    ],
+    "death_type": "ubijen",
+    "death_date": "1945",
+    "death_place": "Postojna"
   },
   {
     "last_name": "Zurovac",
@@ -27669,7 +27738,6 @@
     "fathers_name": "V",
     "full_name": "Ćupina V Ljubo",
     "additional_info": "rođen u selu Berković (Stolac)",
-    "birth_year": "",
     "pdf_page": 28,
     "pdf_y": 36.9,
     "pdf_x": 16.9,
@@ -27688,13 +27756,29 @@
         "pdf_y": 531.0,
         "pdf_y_end": 551.6,
         "pdf_x_end": 366.3
+      },
+      {
+        "soldier_id": "9022032143",
+        "name": "Ćupina (Vojin) Ljuba",
+        "additional_info": "rođen 1928, Berkovići (Stolac). Srbin, poginuo 1945. u NOBu, Kapela turija k",
+        "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/BiH.pdf#page=2578",
+        "source_page": 2578,
+        "ref_book": "zrtve-rata-1964-bih"
       }
     ],
     "death_type": "poginuo",
     "death_date": "krajem februara 1945",
     "rank": "borac",
     "unit_detail": "2. bataljon",
-    "pdf_x_end": 255.8
+    "pdf_x_end": 255.8,
+    "ethnicity": "Srbin",
+    "borrowed": [
+      "birth_year",
+      "death_place",
+      "ethnicity"
+    ],
+    "birth_year": "1928",
+    "death_place": "Kapela turija k"
   },
   {
     "last_name": "Ćurić",
@@ -28042,13 +28126,27 @@
         "pdf_y": 108.1,
         "pdf_y_end": 129.4,
         "pdf_x_end": 355.2
+      },
+      {
+        "soldier_id": "9022012850",
+        "name": "Čevra (Selim) Salko",
+        "additional_info": "rođen 1915, Bivolje Brdo (Čapljina). Musliman, poginuo 1945. u NOBu, Ivan sadlo",
+        "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/BiH.pdf#page=1129",
+        "source_page": 1129,
+        "ref_book": "zrtve-rata-1964-bih"
       }
     ],
     "death_type": "poginuo",
     "death_date": "03.1945",
     "rank": "borac",
     "unit_detail": "2. bataljon",
-    "pdf_x_end": 278.2
+    "pdf_x_end": 278.2,
+    "ethnicity": "Musliman",
+    "borrowed": [
+      "death_place",
+      "ethnicity"
+    ],
+    "death_place": "Ivan sadlo"
   },
   {
     "last_name": "Čihorić",

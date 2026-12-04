@@ -2792,26 +2792,45 @@
   },
   {
     "last_name": "Boljkovac",
-    "middle_name": "Mate",
-    "first_name": "Matija",
-    "fathers_name": "Mato",
-    "full_name": "Boljkovac Mate Matija",
-    "additional_info": "1912, Vukova Gorica, Netretić. Stupio u NOV 21. 12. 1943, borac 2. bat. Poginuo na Debeloj glavi kod Primišlja 14. 4. 1945.",
+    "middle_name": "M",
+    "first_name": "Mato",
+    "fathers_name": "M",
+    "full_name": "Boljkovac M Mato",
+    "additional_info": "1912, Vukova Gorica, Netretić. Stupio u NOV 21. 12. 1943, borac 2. bat. Poginuo kod Debele Glave 14. 4. 1945.",
     "birth_year": "1912",
+    "pdf_page": 2,
+    "pdf_y": 644.3,
+    "pdf_x": 280.8,
+    "pdf_y_end": 685.9,
+    "pdf_file": "karlovacka.pdf",
+    "soldier_id": "0094000082",
+    "pdf_x_end": 434.5,
     "birth_place": "Vukova Gorica, Netretić",
     "death_type": "poginuo",
-    "pdf_page": 24,
-    "pdf_y": 678.7,
-    "pdf_x": 90.3,
-    "pdf_y_end": 695.6,
-    "pdf_file": "karlovacka.pdf",
-    "soldier_id": "0094000081",
     "death_date": "14.04.1945",
-    "death_place": "na Debeloj glavi kod Primišlja",
+    "death_place": "kod Debele Glave",
     "rank": "borac",
     "unit_detail": "2. bataljon",
-    "pdf_x_end": 249.2,
     "other_sources": [
+      {
+        "soldier_id": "0094000081",
+        "name": "Boljkovac Mate Matija",
+        "additional_info": "1912, Vukova Gorica, Netretić. Stupio u NOV 21. 12. 1943, borac 2. bat. Poginuo na Debeloj glavi kod Primišlja 14. 4. 1945.",
+        "pdf_file": "karlovacka.pdf",
+        "pdf_page": 24,
+        "pdf_x": 90.3,
+        "pdf_y": 678.7,
+        "pdf_x_end": 249.2,
+        "pdf_y_end": 695.6
+      },
+      {
+        "soldier_id": "9021009461",
+        "name": "Boljkovac (Mato) Mato",
+        "additional_info": "rođen 1912, Vukova Gorica (Duga Resa). Hrvat, poginuo 1945. u NOBu, Slunj tobalić",
+        "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/Hrv.pdf#page=408",
+        "source_page": 408,
+        "ref_book": "zrtve-rata-1964-hrv"
+      },
       {
         "soldier_id": "9028000327",
         "name": "Boljkovac Mate Matija",
@@ -2837,38 +2856,6 @@
         "unit_detail": "Karlovačka udarna brigada",
         "rank": "borac",
         "unit_file": "34-divizija-soldiers.json"
-      }
-    ]
-  },
-  {
-    "last_name": "Boljkovac",
-    "middle_name": "M",
-    "first_name": "Mato",
-    "fathers_name": "M",
-    "full_name": "Boljkovac M Mato",
-    "additional_info": "1912, Vukova Gorica, Netretić. Stupio u NOV 21. 12. 1943, borac 2. bat. Poginuo kod Debele Glave 14. 4. 1945.",
-    "birth_year": "1912",
-    "pdf_page": 2,
-    "pdf_y": 644.3,
-    "pdf_x": 280.8,
-    "pdf_y_end": 685.9,
-    "pdf_file": "karlovacka.pdf",
-    "soldier_id": "0094000082",
-    "pdf_x_end": 434.5,
-    "birth_place": "Vukova Gorica, Netretić",
-    "death_type": "poginuo",
-    "death_date": "14.04.1945",
-    "death_place": "kod Debele Glave",
-    "rank": "borac",
-    "unit_detail": "2. bataljon",
-    "other_sources": [
-      {
-        "soldier_id": "9021009461",
-        "name": "Boljkovac (Mato) Mato",
-        "additional_info": "rođen 1912, Vukova Gorica (Duga Resa). Hrvat, poginuo 1945. u NOBu, Slunj tobalić",
-        "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/Hrv.pdf#page=408",
-        "source_page": 408,
-        "ref_book": "zrtve-rata-1964-hrv"
       }
     ],
     "ethnicity": "Hrvat",
@@ -4609,7 +4596,23 @@
     "death_place": "Donja Kupčina",
     "rank": "borac",
     "unit_detail": "3. bataljon",
-    "pdf_x_end": 278.9
+    "pdf_x_end": 278.9,
+    "other_sources": [
+      {
+        "soldier_id": "0097001297",
+        "name": "Čobrić J Stjepan",
+        "additional_info": "borac, KB, 1913. Imotski, u NOB 1944, poginuo D. Kupčina, 07.03.45",
+        "pdf_file": "34-divizija.pdf",
+        "pdf_page": 5,
+        "pdf_x": 37.2,
+        "pdf_y": 149.18799999999993,
+        "pdf_x_end": 364.4,
+        "pdf_y_end": 157.5,
+        "unit_detail": "Karlovačka brigada",
+        "rank": "borac",
+        "unit_file": "34-divizija-soldiers.json"
+      }
+    ]
   },
   {
     "last_name": "Coholić",
@@ -5952,7 +5955,23 @@
     "death_type": "poginuo",
     "death_date": "07.03.1945",
     "death_place": "Donja Kupčina",
-    "rank": "borac"
+    "rank": "borac",
+    "other_sources": [
+      {
+        "soldier_id": "0097000248",
+        "name": "Fabijanec I Josip",
+        "additional_info": "borac, KB, 1913. Jamn. Kiselica, Pisarovina, u NOB 1944, poginuo D. Kupčina, 07.03.45",
+        "pdf_file": "34-divizija.pdf",
+        "pdf_page": 7,
+        "pdf_x": 52.8,
+        "pdf_y": 47.48799999999994,
+        "pdf_x_end": 380.8,
+        "pdf_y_end": 55.5,
+        "unit_detail": "Karlovačka brigada",
+        "rank": "borac",
+        "unit_file": "34-divizija-soldiers.json"
+      }
+    ]
   },
   {
     "last_name": "Fabina",
@@ -8966,6 +8985,20 @@
         "pdf_y": 263.4,
         "pdf_x_end": 421.2,
         "pdf_y_end": 271.9
+      },
+      {
+        "soldier_id": "0097000379",
+        "name": "Homajer Herbet",
+        "additional_info": "borac, KB, 1920. Pribić, Jastrebarsko, u NOB 1943, poginuo Tončić Selo, 01.05.45",
+        "pdf_file": "34-divizija.pdf",
+        "pdf_page": 9,
+        "pdf_x": 38.7,
+        "pdf_y": 212.0879999999999,
+        "pdf_x_end": 366.6,
+        "pdf_y_end": 220.6,
+        "unit_detail": "Karlovačka brigada",
+        "rank": "borac",
+        "unit_file": "34-divizija-soldiers.json"
       }
     ],
     "unit_detail": "3. bataljon"
@@ -11604,7 +11637,23 @@
     "death_place": "Donja Kupčina",
     "rank": "borac",
     "unit_detail": "2. bataljon",
-    "pdf_x_end": 263.8
+    "pdf_x_end": 263.8,
+    "other_sources": [
+      {
+        "soldier_id": "0097000575",
+        "name": "Košić I Ivan",
+        "additional_info": "borac, KB, 1902. Vrh.Krk, u NOB 1944, poginuo D. Kupčina, 07.03.45",
+        "pdf_file": "34-divizija.pdf",
+        "pdf_page": 12,
+        "pdf_x": 14.9,
+        "pdf_y": 334.40399999999994,
+        "pdf_x_end": 343.3,
+        "pdf_y_end": 343.9,
+        "unit_detail": "Karlovačka brigada",
+        "rank": "borac",
+        "unit_file": "34-divizija-soldiers.json"
+      }
+    ]
   },
   {
     "last_name": "Kirin",
@@ -15707,6 +15756,20 @@
         "pdf_x_end": 201.6,
         "pdf_y_end": 287.6,
         "ref_book": "hak-15-duga-resa"
+      },
+      {
+        "soldier_id": "0097000779",
+        "name": "Milović M Ivan",
+        "additional_info": "vezist, FOS, 1927. Mihalić Selo, Barilović, u NOB 1943, poginuo Banija, 27.03.45",
+        "pdf_file": "34-divizija.pdf",
+        "pdf_page": 16,
+        "pdf_x": 199.7,
+        "pdf_y": 553.104,
+        "pdf_x_end": 529.3,
+        "pdf_y_end": 562.1,
+        "unit_detail": "brigada „Franjo Ogulinac Seljo“",
+        "rank": "vezist",
+        "unit_file": "34-divizija-soldiers.json"
       }
     ],
     "death_date": "27.03.1945",
@@ -16934,6 +16997,20 @@
         "pdf_x_end": 395.8,
         "pdf_y_end": 459.5,
         "ref_book": "hak-15-duga-resa"
+      },
+      {
+        "soldier_id": "0097000731",
+        "name": "Matola P Ivan",
+        "additional_info": "k-dirv., KB, 1923. Bogovci, Netretić, u NOB 1943, poginuo D. Kupčina, 27.12.44",
+        "pdf_file": "34-divizija.pdf",
+        "pdf_page": 16,
+        "pdf_x": 199.9,
+        "pdf_y": 676.904,
+        "pdf_x_end": 529.5,
+        "pdf_y_end": 685.9,
+        "unit_detail": "Karlovačka brigada",
+        "rank": "komandir voda",
+        "unit_file": "34-divizija-soldiers.json"
       }
     ],
     "birth_place": "Bogovci, Netretić",
@@ -19449,7 +19526,21 @@
     "death_place": "Donja Kupčina",
     "rank": "borac",
     "unit_detail": "2. bataljon",
-    "pdf_x_end": 307.4
+    "pdf_x_end": 307.4,
+    "other_sources": [
+      {
+        "soldier_id": "9021040094",
+        "name": "Palčić (Tomo) Slavko",
+        "additional_info": "rođen 1927, Brkiševina (Sisak). Hrvat, poginuo 1945. u NOBu, Kupčina",
+        "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/Hrv.pdf#page=1901",
+        "source_page": 1901,
+        "ref_book": "zrtve-rata-1964-hrv"
+      }
+    ],
+    "ethnicity": "Hrvat",
+    "borrowed": [
+      "ethnicity"
+    ]
   },
   {
     "last_name": "Panjada",
@@ -22742,7 +22833,23 @@
     "death_place": "Donja Kupčina",
     "rank": "borac",
     "unit_detail": "4. bataljon",
-    "pdf_x_end": 447.5
+    "pdf_x_end": 447.5,
+    "other_sources": [
+      {
+        "soldier_id": "0097001001",
+        "name": "Rehorić J Ivan",
+        "additional_info": "borac, KB, 1917. Brihovo, Ribnik, u NOB 1944, poginuo D. Kupčina, 07.03.45",
+        "pdf_file": "34-divizija.pdf",
+        "pdf_page": 22,
+        "pdf_x": 23.5,
+        "pdf_y": 260.80399999999963,
+        "pdf_x_end": 351.6,
+        "pdf_y_end": 269.8,
+        "unit_detail": "Karlovačka brigada",
+        "rank": "borac",
+        "unit_file": "34-divizija-soldiers.json"
+      }
+    ]
   },
   {
     "last_name": "Rehorić",
@@ -23041,6 +23148,17 @@
     "pdf_x_end": 263.7,
     "other_sources": [
       {
+        "soldier_id": "0094000698",
+        "name": "Rozgraj Martina Mirko",
+        "additional_info": "1924, Sopči Vrh, Ribnik. Stupio u NOV 5. 2. 1944, borac brig. Poginuo kod Plješivice (Zumberak) 7. 6. 1944.",
+        "pdf_file": "karlovacka.pdf",
+        "pdf_page": 32,
+        "pdf_x": 278.5,
+        "pdf_y": 472.9,
+        "pdf_x_end": 436.6,
+        "pdf_y_end": 507.4
+      },
+      {
         "soldier_id": "0097001025",
         "name": "Rozgaj M Mirko",
         "additional_info": "borac, KB, 1924. Sopći Vrh. Ribnik, u NOB 1944, poginuo Plešivica, 07.06.44",
@@ -23055,27 +23173,6 @@
         "unit_file": "34-divizija-soldiers.json"
       }
     ]
-  },
-  {
-    "last_name": "Rozgraj",
-    "middle_name": "Martina",
-    "first_name": "Mirko",
-    "fathers_name": "Martin",
-    "full_name": "Rozgraj Martina Mirko",
-    "additional_info": "1924, Sopči Vrh, Ribnik. Stupio u NOV 5. 2. 1944, borac brig. Poginuo kod Plješivice (Zumberak) 7. 6. 1944.",
-    "birth_year": "1924",
-    "birth_place": "Sopči Vrh, Ribnik",
-    "death_type": "poginuo",
-    "pdf_page": 32,
-    "pdf_y": 472.9,
-    "pdf_x": 278.5,
-    "pdf_y_end": 507.4,
-    "pdf_file": "karlovacka.pdf",
-    "soldier_id": "0094000698",
-    "death_date": "07.06.1944",
-    "death_place": "kod Plješivice (Zumberak)",
-    "rank": "borac",
-    "pdf_x_end": 436.6
   },
   {
     "last_name": "Rožič",
@@ -25273,6 +25370,19 @@
             466.1
           ]
         ]
+      },
+      {
+        "soldier_id": "0097001121",
+        "name": "Starešinič J Slavko",
+        "additional_info": "k-dir 5., FOS, 1914. Protulipa, Barilović, u NOB 1943, poginuo D. Kupčina, 07.03.45",
+        "pdf_file": "34-divizija.pdf",
+        "pdf_page": 23,
+        "pdf_x": 53.0,
+        "pdf_y": 556.704,
+        "pdf_x_end": 380.8,
+        "pdf_y_end": 565.9,
+        "unit_detail": "brigada „Franjo Ogulinac Seljo“",
+        "unit_file": "34-divizija-soldiers.json"
       }
     ],
     "unit_detail": "1. bataljon"
@@ -25648,6 +25758,20 @@
         "pdf_y": 278.6,
         "pdf_y_end": 304.6,
         "pdf_x_end": 490.9
+      },
+      {
+        "soldier_id": "0097001140",
+        "name": "Strusa M Ivab",
+        "additional_info": "borac, KB, 1924. Bratovanjci, Ozalj, u NOB 1944, poginuo Rečica, 04.03.45",
+        "pdf_file": "34-divizija.pdf",
+        "pdf_page": 24,
+        "pdf_x": 19.2,
+        "pdf_y": 48.803999999999974,
+        "pdf_x_end": 346.2,
+        "pdf_y_end": 57.8,
+        "unit_detail": "Karlovačka brigada",
+        "rank": "borac",
+        "unit_file": "34-divizija-soldiers.json"
       }
     ],
     "death_date": "04.03.1945",
@@ -25655,7 +25779,8 @@
     "rank": "borac",
     "unit_detail": "3. bataljon",
     "pdf_x_end": 482.5,
-    "mothers_name": "Mara"
+    "mothers_name": "Mara",
+    "fathers_name": "M"
   },
   {
     "last_name": "Stupljanec",
@@ -26574,6 +26699,20 @@
         "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/Hrv.pdf#page=2900",
         "source_page": 2900,
         "ref_book": "zrtve-rata-1964-hrv"
+      },
+      {
+        "soldier_id": "0097001178",
+        "name": "Topolovac T Stjepan",
+        "additional_info": "borac, KB, 1926. Markuševac, Zagreb, u NOB 1944, poginuo Draganići, 20.12.44",
+        "pdf_file": "34-divizija.pdf",
+        "pdf_page": 27,
+        "pdf_x": 42.7,
+        "pdf_y": 322.90399999999966,
+        "pdf_x_end": 370.5,
+        "pdf_y_end": 331.9,
+        "unit_detail": "Karlovačka brigada",
+        "rank": "borac",
+        "unit_file": "34-divizija-soldiers.json"
       }
     ],
     "ethnicity": "Hrvat",
@@ -28484,7 +28623,23 @@
     "death_date": "28.12.1944",
     "death_place": "Donja Kupčina",
     "rank": "borac",
-    "pdf_x_end": 491.0
+    "pdf_x_end": 491.0,
+    "other_sources": [
+      {
+        "soldier_id": "0097001390",
+        "name": "Žapčić L Ivan",
+        "additional_info": "borac, KB, 1908. Hrašće, Jaškovo, u NOB 1944, poginuo D. Kupčina, 28.12.44",
+        "pdf_file": "34-divizija.pdf",
+        "pdf_page": 29,
+        "pdf_x": 31.5,
+        "pdf_y": 496.64400000000006,
+        "pdf_x_end": 359.4,
+        "pdf_y_end": 505.6,
+        "unit_detail": "Karlovačka brigada",
+        "rank": "borac",
+        "unit_file": "34-divizija-soldiers.json"
+      }
+    ]
   },
   {
     "last_name": "Zatezalo",
@@ -28733,7 +28888,23 @@
     "death_date": "07.03.1945",
     "death_place": "Donja Kupčina",
     "rank": "borac",
-    "pdf_x_end": 257.4
+    "pdf_x_end": 257.4,
+    "other_sources": [
+      {
+        "soldier_id": "0097001391",
+        "name": "Žapčić J Ivan",
+        "additional_info": "borac, KB, 1908. Prekrižje, Jastrebarsko, u NOB 1944, poginuo D. Kupčina, 07.03.45",
+        "pdf_file": "34-divizija.pdf",
+        "pdf_page": 30,
+        "pdf_x": 17.8,
+        "pdf_y": 73.86400000000003,
+        "pdf_x_end": 345.2,
+        "pdf_y_end": 82.9,
+        "unit_detail": "Karlovačka brigada",
+        "rank": "borac",
+        "unit_file": "34-divizija-soldiers.json"
+      }
+    ]
   },
   {
     "last_name": "Zupčić",
@@ -29621,7 +29792,23 @@
     "death_date": "26.02.1945",
     "death_place": "kod Grede (Sisak)",
     "rank": "borac",
-    "pdf_x_end": 259.1
+    "pdf_x_end": 259.1,
+    "other_sources": [
+      {
+        "soldier_id": "0097001339",
+        "name": "Šiljevinec M Ivan",
+        "additional_info": "borac, KB, 1929. Duga Resa, u NOB 1944, poginuo Greda, 26.02.45",
+        "pdf_file": "34-divizija.pdf",
+        "pdf_page": 26,
+        "pdf_x": 18.9,
+        "pdf_y": 71.904,
+        "pdf_x_end": 346.2,
+        "pdf_y_end": 81.4,
+        "unit_detail": "Karlovačka brigada",
+        "rank": "borac",
+        "unit_file": "34-divizija-soldiers.json"
+      }
+    ]
   },
   {
     "last_name": "Šimunič",
@@ -30408,6 +30595,20 @@
         "pdf_x_end": 182.4,
         "pdf_y_end": 327.7,
         "ref_book": "hak-15-duga-resa"
+      },
+      {
+        "soldier_id": "0097001371",
+        "name": "Špolić F Janko",
+        "additional_info": "borac, KB, 1909. Zubrinci, Bosiljevo, u NOB 1943, poginuo Miokovići, 06.03.45",
+        "pdf_file": "34-divizija.pdf",
+        "pdf_page": 26,
+        "pdf_x": 18.5,
+        "pdf_y": 184.20400000000012,
+        "pdf_x_end": 345.8,
+        "pdf_y_end": 193.9,
+        "unit_detail": "Karlovačka brigada",
+        "rank": "borac",
+        "unit_file": "34-divizija-soldiers.json"
       }
     ],
     "death_date": "06.03.1945",
@@ -31308,6 +31509,20 @@
             686.4
           ]
         ]
+      },
+      {
+        "soldier_id": "0097001397",
+        "name": "Žigić M Ivan",
+        "additional_info": "k-sar č., KB, 1925. Lukovdol, Severin na Kupi, u NOB 1943, poginuo Rečica, 04.03.45",
+        "pdf_file": "34-divizija.pdf",
+        "pdf_page": 29,
+        "pdf_x": 31.4,
+        "pdf_y": 557.644,
+        "pdf_x_end": 359.4,
+        "pdf_y_end": 566.8,
+        "unit_detail": "Karlovačka brigada",
+        "rank": "komesar čete",
+        "unit_file": "34-divizija-soldiers.json"
       }
     ],
     "death_date": "04.03.1945",

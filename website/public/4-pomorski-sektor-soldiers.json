@@ -2053,7 +2053,6 @@
     "fathers_name": "Danijel",
     "full_name": "Bacić Danijela Ivan",
     "additional_info": "Vela Luka, o. Korčula",
-    "birth_year": "",
     "birth_place": "Vela Luka, Korčula",
     "pdf_page": 3,
     "pdf_y": 50.5,
@@ -2061,7 +2060,29 @@
     "pdf_y_end": 70.0,
     "pdf_file": "4-pomorski-sektor.pdf",
     "pdf_x_end": 370.5,
-    "soldier_id": "0168000109"
+    "soldier_id": "0168000109",
+    "birth_year": "1919",
+    "borrowed": [
+      "birth_year",
+      "occupation"
+    ],
+    "occupation": "zemljoradnik",
+    "other_sources": [
+      {
+        "soldier_id": "0053000078",
+        "name": "Bacić-Olić Danijela Ivan",
+        "additional_info": "borac, r. 7. 5. 1919. Vela Luka, Korčula, zemljoradnik, u NOB od 9. 9. 1943.",
+        "pdf_file": "11-dalmatinska.pdf",
+        "pdf_page": 30,
+        "pdf_x": 134.8,
+        "pdf_y": 501.6,
+        "pdf_x_end": 308.2,
+        "pdf_y_end": 526.9,
+        "rank": "borac",
+        "unit_file": "11-dalmatinska-soldiers.json"
+      }
+    ],
+    "birth_date": "07.05.1919"
   },
   {
     "last_name": "Badrić",
@@ -2863,7 +2884,6 @@
     "fathers_name": "Marin",
     "full_name": "Baranović Marina Elvira",
     "additional_info": "Split",
-    "birth_year": "",
     "birth_place": "Split",
     "pdf_page": 4,
     "pdf_y": 119.6,
@@ -2871,7 +2891,32 @@
     "pdf_y_end": 129.1,
     "pdf_file": "4-pomorski-sektor.pdf",
     "pdf_x_end": 193.1,
-    "soldier_id": "0168000155"
+    "soldier_id": "0168000155",
+    "birth_year": "1911",
+    "borrowed": [
+      "birth_year",
+      "ethnicity",
+      "occupation",
+      "party"
+    ],
+    "ethnicity": "Hrvatica",
+    "occupation": "službenica",
+    "party": "KPJ 1944",
+    "other_sources": [
+      {
+        "soldier_id": "0046000485",
+        "name": "Katunarić-Baranović Marina Elvira",
+        "additional_info": "borac, rođena 1911, Split, službenica, Hrvatica, u NOB od februara 1943, član KPJ od aprila 1944.",
+        "pdf_file": "borci-sutjeske-3-dalmatinska.pdf",
+        "pdf_page": 28,
+        "pdf_x": 177.4,
+        "pdf_y": 323.8,
+        "pdf_x_end": 347.8,
+        "pdf_y_end": 364.7,
+        "rank": "borac",
+        "unit_file": "3-dalmatinska-soldiers.json"
+      }
+    ]
   },
   {
     "last_name": "Baranović",
@@ -7486,6 +7531,20 @@
     "pdf_file": "4-pomorski-sektor.pdf",
     "pdf_x_end": 367.5,
     "soldier_id": "0168000414",
+    "other_sources": [
+      {
+        "soldier_id": "9021001938",
+        "name": "Bonačić (Mato) Ivo",
+        "additional_info": "rođen 1920, Milna (Brač). Hrvat, poginuo 1944. u NOBu, Supetar",
+        "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/Hrv.pdf#page=74",
+        "source_page": 74,
+        "ref_book": "zrtve-rata-1964-hrv"
+      }
+    ],
+    "ethnicity": "Hrvat",
+    "borrowed": [
+      "ethnicity"
+    ],
     "birth_date": "01.11.1920"
   },
   {
@@ -11762,7 +11821,6 @@
     "fathers_name": "Nikola",
     "full_name": "Cecić Nikole Josip",
     "additional_info": "Grohote, o. Šolta",
-    "birth_year": "",
     "birth_place": "Grohote, Šolta",
     "pdf_page": 9,
     "pdf_y": 178.6,
@@ -11770,7 +11828,36 @@
     "pdf_y_end": 188.1,
     "pdf_file": "4-pomorski-sektor.pdf",
     "pdf_x_end": 361.4,
-    "soldier_id": "0168000662"
+    "soldier_id": "0168000662",
+    "birth_year": "1923",
+    "borrowed": [
+      "birth_year",
+      "death_place",
+      "death_type",
+      "ethnicity",
+      "occupation",
+      "party"
+    ],
+    "ethnicity": "Hrvat",
+    "occupation": "zemljoradnik",
+    "death_type": "poginuo",
+    "death_place": "Sutjeska",
+    "party": "SKOJ",
+    "other_sources": [
+      {
+        "soldier_id": "0046000201",
+        "name": "Cecić-Karuzić Nikole Josip",
+        "additional_info": "borac, rođen 1923, Grohote, Šolta, Split, zemljoradnik, Hrvat, u NOB od oktobra 1942, član SKOJ-a, poginuo na Sutjesci.",
+        "pdf_file": "borci-sutjeske-3-dalmatinska.pdf",
+        "pdf_page": 11,
+        "pdf_x": 44.1,
+        "pdf_y": 32.5,
+        "pdf_x_end": 214.4,
+        "pdf_y_end": 74.1,
+        "rank": "borac",
+        "unit_file": "3-dalmatinska-soldiers.json"
+      }
+    ]
   },
   {
     "last_name": "Cecić",
@@ -15913,7 +16000,6 @@
     "fathers_name": "Ante",
     "full_name": "Drviš Ante Rastislav",
     "additional_info": "Makarska",
-    "birth_year": "",
     "birth_place": "Makarska",
     "pdf_page": 12,
     "pdf_y": 363.2,
@@ -15921,7 +16007,30 @@
     "pdf_y_end": 372.7,
     "pdf_file": "4-pomorski-sektor.pdf",
     "pdf_x_end": 386.6,
-    "soldier_id": "0168000891"
+    "soldier_id": "0168000891",
+    "birth_year": "1918",
+    "borrowed": [
+      "birth_year",
+      "occupation"
+    ],
+    "occupation": "električar",
+    "other_sources": [
+      {
+        "soldier_id": "0053000694",
+        "name": "Drvis Ante Ratislav",
+        "additional_info": "vodnik voda prateće čete 4. bat., r. 18.4. 1918, Makarska, električar, u NOB od 1. 8. 1943.",
+        "pdf_file": "11-dalmatinska.pdf",
+        "pdf_page": 48,
+        "pdf_x": 311.8,
+        "pdf_y": 466.8,
+        "pdf_x_end": 483.6,
+        "pdf_y_end": 493.1,
+        "unit_detail": "4. bataljon, prateća četa",
+        "rank": "vodnik",
+        "unit_file": "11-dalmatinska-soldiers.json"
+      }
+    ],
+    "birth_date": "18.04.1918"
   },
   {
     "last_name": "Duboković",
@@ -22747,7 +22856,6 @@
     "fathers_name": "Mijo",
     "full_name": "Grgin Mije Ivan",
     "additional_info": "Kaštel Novi",
-    "birth_year": "",
     "birth_place": "Kaštel Novi",
     "pdf_page": 17,
     "pdf_y": 255.9,
@@ -22755,7 +22863,34 @@
     "pdf_y_end": 265.4,
     "pdf_file": "4-pomorski-sektor.pdf",
     "pdf_x_end": 141.2,
-    "soldier_id": "0168001272"
+    "soldier_id": "0168001272",
+    "birth_year": "1923",
+    "borrowed": [
+      "birth_year",
+      "ethnicity",
+      "occupation",
+      "party"
+    ],
+    "ethnicity": "Hrvat",
+    "occupation": "zemljoradnik",
+    "party": "KPJ",
+    "other_sources": [
+      {
+        "soldier_id": "0148000829",
+        "name": "Grgin Mije Ivo",
+        "additional_info": "borac I udarnog mosorskog bataljona. Rođen 19. 10. 1923, Kaštel Novi, Split, zemljoradnik, Hrvat, član KPJ. Stupio rujna 1942. u Leteći mosorski vod, a zatim i u Mosorski bataljon, sa kojim je 12. studenog ušao u sastav 3. dalmatinske brigade.",
+        "pdf_file": "mosorski-odred.pdf",
+        "pdf_page": 58,
+        "pdf_x": 240.7,
+        "pdf_y": 673.2,
+        "pdf_x_end": 580.7,
+        "pdf_y_end": 707.3,
+        "pdf_x_left": 223.1,
+        "rank": "borac",
+        "unit_file": "mosorski-odred-soldiers.json"
+      }
+    ],
+    "birth_date": "19.10.1923"
   },
   {
     "last_name": "Grgin",
@@ -23538,7 +23673,6 @@
     "fathers_name": "Ivan",
     "full_name": "Gugić Ivana Ivan",
     "additional_info": "Vela Luka, o. Korčula",
-    "birth_year": "",
     "birth_place": "Vela Luka, Korčula",
     "pdf_page": 17,
     "pdf_y": 105.5,
@@ -23546,7 +23680,30 @@
     "pdf_y_end": 125.0,
     "pdf_file": "4-pomorski-sektor.pdf",
     "pdf_x_end": 367.0,
-    "soldier_id": "0168001316"
+    "soldier_id": "0168001316",
+    "birth_year": "1925",
+    "borrowed": [
+      "birth_year",
+      "occupation"
+    ],
+    "occupation": "električarski radnik",
+    "other_sources": [
+      {
+        "soldier_id": "0053001007",
+        "name": "Gugić-Kotarac Ivan Ivan",
+        "additional_info": "zvani Ijak; borac 3. č. 2. bat., r. 18. 8. 1925, Vela Luka, Korčula, električarski radnik, u NOB od augusta 1943, NOP-u pristupio krajem 1942.",
+        "pdf_file": "11-dalmatinska.pdf",
+        "pdf_page": 57,
+        "pdf_x": 281.7,
+        "pdf_y": 423.3,
+        "pdf_x_end": 453.9,
+        "pdf_y_end": 467.5,
+        "unit_detail": "3. četa, 2. bataljon",
+        "rank": "borac",
+        "unit_file": "11-dalmatinska-soldiers.json"
+      }
+    ],
+    "birth_date": "18.08.1925"
   },
   {
     "last_name": "Gugić",
@@ -25651,7 +25808,6 @@
     "fathers_name": "Grgo",
     "full_name": "Jajić Grge Petar",
     "additional_info": "Bristvica, Trogir",
-    "birth_year": "",
     "birth_place": "Bristvica, Trogir",
     "pdf_page": 18,
     "pdf_y": 546.3,
@@ -25659,7 +25815,29 @@
     "pdf_y_end": 555.8,
     "pdf_file": "4-pomorski-sektor.pdf",
     "pdf_x_end": 388.7,
-    "soldier_id": "0168001436"
+    "soldier_id": "0168001436",
+    "birth_year": "1912",
+    "other_sources": [
+      {
+        "soldier_id": "9021048902",
+        "name": "Jojić (Grgo) Petar",
+        "additional_info": "rođen 1912, Bristivica (Trogir). Hrvat, poginuo 1944. u NOBu, Ogorje gornje",
+        "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/Hrv.pdf#page=2336",
+        "source_page": 2336,
+        "ref_book": "zrtve-rata-1964-hrv"
+      }
+    ],
+    "ethnicity": "Hrvat",
+    "borrowed": [
+      "birth_year",
+      "death_date",
+      "death_place",
+      "death_type",
+      "ethnicity"
+    ],
+    "death_type": "poginuo",
+    "death_date": "1944",
+    "death_place": "Ogorje Gornje"
   },
   {
     "last_name": "Jajoš",
@@ -28017,7 +28195,6 @@
     "fathers_name": "Stipe",
     "full_name": "Jurin Stipe Jure",
     "additional_info": "Krilo Jesenice",
-    "birth_year": "",
     "birth_place": "Krilo Jesenice",
     "pdf_page": 20,
     "pdf_y": 273.8,
@@ -28025,7 +28202,37 @@
     "pdf_y_end": 283.3,
     "pdf_file": "4-pomorski-sektor.pdf",
     "pdf_x_end": 378.5,
-    "soldier_id": "0168001571"
+    "soldier_id": "0168001571",
+    "birth_year": "1908",
+    "borrowed": [
+      "birth_year",
+      "death_date",
+      "death_type",
+      "ethnicity",
+      "occupation",
+      "party"
+    ],
+    "ethnicity": "Hrvat",
+    "occupation": "mornar",
+    "death_type": "umro",
+    "death_date": "1976",
+    "party": "KPJ",
+    "other_sources": [
+      {
+        "soldier_id": "0148001045",
+        "name": "Jurin Stipe Jere",
+        "additional_info": "borac Mosorskog bataljona. Rođen 1908, Krilo-Jesenice, Omiš, mornar, Hrvat, član KPJ i predratni rukovodilac URS-ovih sindikata obalnih radnika u Dugom Ratu. U Mosorski bataljon stupio 17. siječnja 1943, a zatim upućen u Stab 4. operativne zone iz koje je 1. veljače 1943. upućen u 4. NOU brigadu. Umro 1976.",
+        "pdf_file": "mosorski-odred.pdf",
+        "pdf_page": 72,
+        "pdf_x": 239.7,
+        "pdf_y": 544.6,
+        "pdf_x_end": 580.0,
+        "pdf_y_end": 587.0,
+        "pdf_x_left": 222.2,
+        "rank": "borac",
+        "unit_file": "mosorski-odred-soldiers.json"
+      }
+    ]
   },
   {
     "last_name": "Jurin",
@@ -29259,7 +29466,6 @@
     "fathers_name": "Pavle",
     "full_name": "Kaliterna Pavla Vlado",
     "additional_info": "Split",
-    "birth_year": "",
     "birth_place": "Split",
     "pdf_page": 21,
     "pdf_y": 426.3,
@@ -29267,7 +29473,34 @@
     "pdf_y_end": 435.8,
     "pdf_file": "4-pomorski-sektor.pdf",
     "pdf_x_end": 153.2,
-    "soldier_id": "0168001642"
+    "soldier_id": "0168001642",
+    "birth_year": "1918",
+    "borrowed": [
+      "birth_year",
+      "ethnicity",
+      "occupation",
+      "party"
+    ],
+    "ethnicity": "Hrvat",
+    "occupation": "vodoinstalater",
+    "party": "SKOJ 1939, KPJ 1943",
+    "other_sources": [
+      {
+        "soldier_id": "0148001117",
+        "name": "Kaliterna Pave Vlade",
+        "additional_info": "borac Omiške grupe udarnih bataljona. Rođen 15. 12. 1918. u Splitu, vodoinstalater, Hrvat, član SKOJ-a 1939, KPJ od 1943. Od početka ustanka do stupanja u NOVJ aktivno uključen u NOP u splitskom brodogradilištu. U Omišku grupu stupio rujna 1943. i nakon kratkog zadržavanja upućen u sastav 4. pomorskog obalnog sektora.",
+        "pdf_file": "mosorski-odred.pdf",
+        "pdf_page": 76,
+        "pdf_x": 237.5,
+        "pdf_y": 480.1,
+        "pdf_x_end": 576.3,
+        "pdf_y_end": 522.4,
+        "pdf_x_left": 220.7,
+        "rank": "borac",
+        "unit_file": "mosorski-odred-soldiers.json"
+      }
+    ],
+    "birth_date": "15.12.1918"
   },
   {
     "last_name": "Kalocira",
@@ -31827,7 +32060,6 @@
     "fathers_name": "Pavlimira",
     "full_name": "Koludrović Pavlimira Ljubomir",
     "additional_info": "Stomorska, o. Šolta",
-    "birth_year": "",
     "birth_place": "Stomorska, Šolta",
     "pdf_page": 23,
     "pdf_y": 131.3,
@@ -31835,7 +32067,29 @@
     "pdf_y_end": 151.1,
     "pdf_file": "4-pomorski-sektor.pdf",
     "pdf_x_end": 179.2,
-    "soldier_id": "0168001784"
+    "soldier_id": "0168001784",
+    "other_sources": [
+      {
+        "soldier_id": "9021047175",
+        "name": "Koludrović (Pavlimir) Ljubo",
+        "additional_info": "rođen 1920, Stomorska (Split). Hrvat, poginuo 1943. u NOBu, Milna na braču",
+        "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/Hrv.pdf#page=2241",
+        "source_page": 2241,
+        "ref_book": "zrtve-rata-1964-hrv"
+      }
+    ],
+    "ethnicity": "Hrvat",
+    "borrowed": [
+      "birth_year",
+      "death_date",
+      "death_place",
+      "death_type",
+      "ethnicity"
+    ],
+    "birth_year": "1920",
+    "death_type": "poginuo",
+    "death_date": "1943",
+    "death_place": "Milna na braču"
   },
   {
     "last_name": "Koludrović",
@@ -38848,7 +39102,6 @@
     "fathers_name": "Mate",
     "full_name": "Lučić Mate Ćiril",
     "additional_info": "Igrane, Makarska",
-    "birth_year": "",
     "birth_place": "Igrane, Makarska",
     "pdf_page": 27,
     "pdf_y": 353.1,
@@ -38856,7 +39109,29 @@
     "pdf_y_end": 362.6,
     "pdf_file": "4-pomorski-sektor.pdf",
     "pdf_x_end": 168.2,
-    "soldier_id": "0168002196"
+    "soldier_id": "0168002196",
+    "birth_year": "1904",
+    "borrowed": [
+      "birth_year",
+      "party"
+    ],
+    "party": "KPJ 1944",
+    "other_sources": [
+      {
+        "soldier_id": "0053001630",
+        "name": "Lulič Mate Ćiril",
+        "additional_info": "borac, r. 10. 3. 1904, Igrane, Makarska, lučki pilot, u NOB od maja 1943, član KPJ od kraja 1944, NOPu pristupio augusta 1942.",
+        "pdf_file": "11-dalmatinska.pdf",
+        "pdf_page": 74,
+        "pdf_x": 133.2,
+        "pdf_y": 454.7,
+        "pdf_x_end": 305.9,
+        "pdf_y_end": 489.9,
+        "rank": "borac",
+        "unit_file": "11-dalmatinska-soldiers.json"
+      }
+    ],
+    "birth_date": "10.03.1904"
   },
   {
     "last_name": "Luša",
@@ -39253,7 +39528,6 @@
     "fathers_name": "Božo",
     "full_name": "Majković Bože Marin",
     "additional_info": "Trogir",
-    "birth_year": "",
     "birth_place": "Trogir",
     "pdf_page": 28,
     "pdf_y": 94.4,
@@ -39261,7 +39535,47 @@
     "pdf_y_end": 103.9,
     "pdf_file": "4-pomorski-sektor.pdf",
     "pdf_x_end": 186.1,
-    "soldier_id": "0168002219"
+    "soldier_id": "0168002219",
+    "birth_year": "1914",
+    "borrowed": [
+      "birth_year",
+      "ethnicity",
+      "occupation",
+      "party"
+    ],
+    "ethnicity": "Hrvat",
+    "occupation": "zemljoradnik",
+    "party": "KPJ 1938",
+    "other_sources": [
+      {
+        "soldier_id": "0007003042",
+        "name": "Maljkovič Bože Marin",
+        "additional_info": "3. 10. 1914. Trogir. Hrvat, zemljoradnik. Član KPJ od 10. 10. 1938. U NOV od 8. 4. 1942. u Dinarskom PO, zatim u 5. dalm. brigadi. U 2. dalm. od travnja 1943. 1. 1. 1945. upućen u KNOJ. Nosilac »Partizanske spomenice 1941«.",
+        "pdf_file": "2-dalmatinska-proleterska.pdf",
+        "pdf_page": 103,
+        "pdf_x": 134.2,
+        "pdf_y": 154.9,
+        "pdf_x_end": 459.7,
+        "pdf_y_end": 178.7,
+        "unit_detail": "1. četa, 4. bataljon",
+        "rank": "borac",
+        "since": "1943-04",
+        "unit_file": "2-dalmatinska-soldiers.json"
+      },
+      {
+        "soldier_id": "0007100752",
+        "name": "Maljković Bože Marin",
+        "additional_info": "borac 1. čete 4. bataljona, rođen 1914, Trogir, zemljoradnik, Hrvat, u NOB od 1941' član KPJ od 1938. godine.",
+        "pdf_file": "borci-sutjeske-2-dalmatinska.pdf",
+        "pdf_page": 44,
+        "pdf_x": 6.6,
+        "pdf_y": 31.8,
+        "pdf_x_end": 170.1,
+        "pdf_y_end": 72.6,
+        "unit_file": "2-dalmatinska-soldiers.json"
+      }
+    ],
+    "birth_date": "03.10.1914"
   },
   {
     "last_name": "Majković",
@@ -48555,7 +48869,6 @@
     "fathers_name": "Joze",
     "full_name": "Nasanović Joze Ante",
     "additional_info": "Trpanj, Pelješac",
-    "birth_year": "",
     "birth_place": "Trpanj, Pelješac",
     "pdf_page": 34,
     "pdf_y": 206.4,
@@ -48563,7 +48876,29 @@
     "pdf_y_end": 226.5,
     "pdf_file": "4-pomorski-sektor.pdf",
     "pdf_x_end": 210.0,
-    "soldier_id": "0168002750"
+    "soldier_id": "0168002750",
+    "other_sources": [
+      {
+        "soldier_id": "9021008863",
+        "name": "Nesanović (Jozo) Ante",
+        "additional_info": "rođen 1903, Trpanj (Dubrovnik). Hrvat, umro 1945. u NOBu, Trpanj",
+        "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/Hrv.pdf#page=379",
+        "source_page": 379,
+        "ref_book": "zrtve-rata-1964-hrv"
+      }
+    ],
+    "ethnicity": "Hrvat",
+    "borrowed": [
+      "birth_year",
+      "death_date",
+      "death_place",
+      "death_type",
+      "ethnicity"
+    ],
+    "birth_year": "1903",
+    "death_type": "umro",
+    "death_date": "1945",
+    "death_place": "Trpanj"
   },
   {
     "last_name": "Nasanovič",
@@ -52968,7 +53303,29 @@
     "pdf_file": "4-pomorski-sektor.pdf",
     "pdf_x_end": 368.0,
     "soldier_id": "0168003003",
-    "birth_date": "24.04.1925"
+    "other_sources": [
+      {
+        "soldier_id": "9021033360",
+        "name": "Percan (Jakov) Marijo",
+        "additional_info": "rođen 1925, Rakalj (Pula). Hrvat, poginuo 1944. u NOBu, Vis",
+        "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/Hrv.pdf#page=1698",
+        "source_page": 1698,
+        "ref_book": "zrtve-rata-1964-hrv"
+      }
+    ],
+    "ethnicity": "Hrvat",
+    "borrowed": [
+      "ethnicity"
+    ],
+    "birth_date": "24.04.1925",
+    "variants": {
+      "death": [
+        {
+          "date": "1944",
+          "place": "Vis"
+        }
+      ]
+    }
   },
   {
     "last_name": "Perdec",
@@ -55138,7 +55495,6 @@
     "fathers_name": "A",
     "full_name": "Pjerov A Ivan",
     "additional_info": "Drvenik, Makarska",
-    "birth_year": "",
     "birth_place": "Drvenik, Makarska",
     "pdf_page": 38,
     "pdf_y": 261.6,
@@ -55146,7 +55502,28 @@
     "pdf_y_end": 271.1,
     "pdf_file": "4-pomorski-sektor.pdf",
     "pdf_x_end": 389.7,
-    "soldier_id": "0168003129"
+    "soldier_id": "0168003129",
+    "birth_year": "1914",
+    "borrowed": [
+      "birth_year",
+      "occupation"
+    ],
+    "occupation": "zemljoradnik",
+    "other_sources": [
+      {
+        "soldier_id": "0053002286",
+        "name": "Pijerov Ante Ivan",
+        "additional_info": "borac, r. 1914, Veli Drvenik, Trogir, zemljoradnik, u NOB od 1. 10. 1943, NOP-u pristupio 1942.",
+        "pdf_file": "11-dalmatinska.pdf",
+        "pdf_page": 92,
+        "pdf_x": 132.7,
+        "pdf_y": 473.8,
+        "pdf_x_end": 305.1,
+        "pdf_y_end": 500.1,
+        "rank": "borac",
+        "unit_file": "11-dalmatinska-soldiers.json"
+      }
+    ]
   },
   {
     "last_name": "Pjevašević",
@@ -64961,6 +65338,22 @@
     "pdf_file": "4-pomorski-sektor.pdf",
     "pdf_x_end": 407.6,
     "soldier_id": "0168003693",
+    "other_sources": [
+      {
+        "soldier_id": "9021027190",
+        "name": "Srdoč (Anton) Jovakim",
+        "additional_info": "rođen 1920, Matulji (Opatija). Hrvat, poginuo 1945. u NOBu, Jadransko more",
+        "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/Hrv.pdf#page=1340",
+        "source_page": 1340,
+        "ref_book": "zrtve-rata-1964-hrv"
+      }
+    ],
+    "ethnicity": "Hrvat",
+    "borrowed": [
+      "death_place",
+      "ethnicity"
+    ],
+    "death_place": "Jadransko more",
     "birth_date": "15.09.1920"
   },
   {
@@ -71682,7 +72075,21 @@
     "pdf_y_end": 536.8,
     "pdf_file": "4-pomorski-sektor.pdf",
     "pdf_x_end": 402.5,
-    "soldier_id": "0168004075"
+    "soldier_id": "0168004075",
+    "other_sources": [
+      {
+        "soldier_id": "9051000223",
+        "name": "Verginella Cvetko",
+        "additional_info": "Križani v narodnoosvobodilni vojski Jugoslavije: Verginella Cvetko (Spoden), oče Martin, roj. 1921, v NOV 1943, nov. vodnik, 1 .prekomorska brig.",
+        "pdf_file": "krizani-v-boju-za-svobodo.pdf",
+        "pdf_page": 30,
+        "pdf_x": 178.5,
+        "pdf_y": 441.9,
+        "pdf_x_end": 660.3,
+        "pdf_y_end": 448.7,
+        "ref_book": "krizani-v-boju-za-svobodo"
+      }
+    ]
   },
   {
     "last_name": "Verša",
@@ -76506,7 +76913,6 @@
     "fathers_name": "Andrija",
     "full_name": "Zadić Andrije Mate",
     "additional_info": "Komiža, o. Vis",
-    "birth_year": "",
     "birth_place": "Komiža, Vis",
     "pdf_page": 54,
     "pdf_y": 340.7,
@@ -76514,7 +76920,37 @@
     "pdf_y_end": 350.2,
     "pdf_file": "4-pomorski-sektor.pdf",
     "pdf_x_end": 206.9,
-    "soldier_id": "0168004351"
+    "soldier_id": "0168004351",
+    "birth_year": "1919",
+    "borrowed": [
+      "birth_year",
+      "death_date",
+      "death_type",
+      "ethnicity",
+      "occupation",
+      "party"
+    ],
+    "ethnicity": "Hrvat",
+    "occupation": "ribar",
+    "death_type": "umro",
+    "death_date": "1980",
+    "party": "SKOJ 1941, KPJ 1942",
+    "other_sources": [
+      {
+        "soldier_id": "0007001548",
+        "name": "Fadić Andrije Mate",
+        "additional_info": "7. 11. 1919. Komiža, Vis. Hrvat, ribar. Član SKOJ-a od srpnja 1941. KPJ rujna 1942. U NOV od 4. 5. 1942. u Rogozničkoj četi. U 2. dalm. od 3. 10. 1942. Studenog 1942. upućen u bolnicu u Liku, a zatim u sanitetski odsjek GŠH. Umro 1980.",
+        "pdf_file": "2-dalmatinska-proleterska.pdf",
+        "pdf_page": 53,
+        "pdf_x": 144.1,
+        "pdf_y": 374.0,
+        "pdf_x_end": 468.7,
+        "pdf_y_end": 405.5,
+        "since": "1942-10-03",
+        "unit_file": "2-dalmatinska-soldiers.json"
+      }
+    ],
+    "birth_date": "07.11.1919"
   },
   {
     "last_name": "Zaferović",
@@ -82054,7 +82490,6 @@
     "fathers_name": "Toma",
     "full_name": "Živković Tome Drago",
     "additional_info": "Zaton, Šibenik",
-    "birth_year": "",
     "birth_place": "Zaton, Šibenik",
     "pdf_page": 55,
     "pdf_y": 347.3,
@@ -82071,7 +82506,19 @@
         "source_url": "https://biblioteka.poreklo.rs/ResCarta/jsp/RcWebImageViewer.jsp?doc_id=55e279d0-448d-4fab-84e8-84b9d0c27681/00000001/00000001/00009299&pg_seq=368",
         "source_page": 359,
         "ref_book": "krbavica"
+      },
+      {
+        "soldier_id": "0120000486",
+        "name": "Živković Tome Dragutin",
+        "additional_info": "1919, Zaton, Šibenik.",
+        "source_url": "https://biblioteka.poreklo.rs/ResCarta/jsp/RcWebImageViewer.jsp?doc_id=b6ed63f4-83a8-458b-80d7-1d3dff4a056f/00000001/00000001/00009291&pg_seq=301",
+        "source_page": 277,
+        "unit_file": "1-proleterski-bataljon-soldiers.json"
       }
+    ],
+    "birth_year": "1919",
+    "borrowed": [
+      "birth_year"
     ]
   },
   {

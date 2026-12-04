@@ -2622,7 +2622,22 @@
     "rank": "borac",
     "pdf_x_end": 394.3,
     "pdf_x_left": 37.2,
-    "death_place": "Otok"
+    "death_place": "Otok",
+    "other_sources": [
+      {
+        "soldier_id": "9025020698",
+        "name": "Bogdanović (Stojan) Aranđeo",
+        "additional_info": "rođen 1916, Velika Ivanča (Mladenovac). Srbin, poginuo 1944. u NOBu, Otok-komletinci",
+        "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/Srb.pdf#page=821",
+        "source_page": 821,
+        "ref_book": "zrtve-rata-1964-srb"
+      }
+    ],
+    "variants": {
+      "born": [
+        "1916"
+      ]
+    }
   },
   {
     "last_name": "Bogdanović",
@@ -3427,7 +3442,23 @@
     "ethnicity": "Srbin",
     "occupation": "zemljoradnik",
     "death_type": "umro",
-    "rank": "komandir voda"
+    "rank": "komandir voda",
+    "other_sources": [
+      {
+        "soldier_id": "9025020830",
+        "name": "Cvetković (Milosav) Radivoj",
+        "additional_info": "rođen 1926, Vlaška (Mladenovac). Srbin, poginuo 1945. u NOBu, Otoka",
+        "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/Srb.pdf#page=823",
+        "source_page": 823,
+        "ref_book": "zrtve-rata-1964-srb"
+      }
+    ],
+    "death_date": "1945",
+    "borrowed": [
+      "death_date",
+      "death_place"
+    ],
+    "death_place": "Otoka"
   },
   {
     "last_name": "Cvetković",
@@ -3580,10 +3611,10 @@
   },
   {
     "last_name": "Daniti",
-    "middle_name": "",
+    "middle_name": "Leona",
     "first_name": "Zora",
-    "fathers_name": "",
-    "full_name": "Daniti Zora",
+    "fathers_name": "Leon",
+    "full_name": "Daniti Leona Zora",
     "additional_info": "udata Pavlović; zvana Luna; rukovodilac SKOJ-a u brigadi, rođena 1924. u Sarajevu, đak, Jevrejka, član SKOJ-a od 1942, KPJ od 1943, u Romanijski NOP odred stupila 1941, potom u 6. (beogradski) bataljon 1. proleterske brigade, a od 3. 10. 1944. u brigadi, potom u 21. diviziji. Umrla 6. 7. 1979. u Beogradu.",
     "birth_year": "1924",
     "pdf_page": 39,
@@ -3601,7 +3632,36 @@
     "death_date": "06.07.1979",
     "death_place": "Beograd",
     "unit_detail": "6. bataljon",
-    "party": "SKOJ 1942, KPJ 1943"
+    "party": "SKOJ 1942, KPJ 1943",
+    "other_sources": [
+      {
+        "soldier_id": "0001001958",
+        "name": "Daniti-Pavlović Leona Zora",
+        "additional_info": "zvana Luna; 1924, Sarajevo, BiH, Jevrejka, učenica, član SKOJ-a od 1940, član KPJ od 1942, u NOB od 1941, u brigadi od februara 1942, V bataljon, bolničarka",
+        "pdf_file": "prva-proleterska-1.pdf",
+        "pdf_page": 157,
+        "pdf_x": 43.7,
+        "pdf_y": 482.3,
+        "pdf_x_end": 350.2,
+        "pdf_y_end": 513.4,
+        "unit_detail": "5. bataljon",
+        "rank": "bolničarka",
+        "since": "1942-02",
+        "unit_file": "prva-proleterska-soldiers.json"
+      },
+      {
+        "soldier_id": "0001100217",
+        "name": "Daniti-Pavlović Leona Zora",
+        "additional_info": "bolničarka 3. čete 6. bataljona, rođena 1924, Sarajevo, učenica, Jevrejka, u NOB od 1941, član SKOJ-a' od 1941, član KPJ od jula 1942. Umrla 1979. godine.",
+        "pdf_file": "borci-sutjeske-prva-proleterska.pdf",
+        "pdf_page": 18,
+        "pdf_x": 18.4,
+        "pdf_y": 241.0,
+        "pdf_x_end": 188.6,
+        "pdf_y_end": 305.4,
+        "unit_file": "prva-proleterska-soldiers.json"
+      }
+    ]
   },
   {
     "last_name": "Danilović",
@@ -5661,7 +5721,17 @@
     "rank": "borac",
     "pdf_x_end": 372.2,
     "pdf_x_left": 14.9,
-    "death_place": "Otok"
+    "death_place": "Otok",
+    "other_sources": [
+      {
+        "soldier_id": "9025001134",
+        "name": "Gavrilović (Ljubomir) Miljko",
+        "additional_info": "rođen 1920, Bosuta (Arandjelovac). Srbin, poginuo 1944. u NOBu, Otok vinkovci",
+        "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/Srb.pdf#page=27",
+        "source_page": 27,
+        "ref_book": "zrtve-rata-1964-srb"
+      }
+    ]
   },
   {
     "last_name": "Gavrilović",
@@ -8417,6 +8487,16 @@
     "death_place": "Aranđelovac",
     "rank": "borac",
     "party": "KPJ 1942",
+    "other_sources": [
+      {
+        "soldier_id": "9022026439",
+        "name": "Jeleča (Agaton) Vuka",
+        "additional_info": "rođena 1920, Prijedor. Srpkinja, poginula 1944. u NOBu, Aranđelovac",
+        "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/BiH.pdf#page=2081",
+        "source_page": 2081,
+        "ref_book": "zrtve-rata-1964-bih"
+      }
+    ],
     "birth_date": "09.06.1920"
   },
   {
@@ -9244,6 +9324,20 @@
     "rank": "borac",
     "pdf_x_end": 393.1,
     "pdf_x_left": 35.6,
+    "other_sources": [
+      {
+        "soldier_id": "9025001287",
+        "name": "Joksimović (Gradomir) Milivoj",
+        "additional_info": "rođen 1923, Orašac (Arandjelovac). Srbin, poginuo 1945. u NOBu, Kod zagreba",
+        "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/Srb.pdf#page=32",
+        "source_page": 32,
+        "ref_book": "zrtve-rata-1964-srb"
+      }
+    ],
+    "death_place": "Kod zagreba",
+    "borrowed": [
+      "death_place"
+    ],
     "birth_date": "04.12.1923"
   },
   {
@@ -9574,7 +9668,25 @@
     "ethnicity": "Srpkinja",
     "occupation": "đak",
     "rank": "zamenik političkog komesara čete",
-    "party": "SKOJ 1940, KPJ 1944"
+    "party": "SKOJ 1940, KPJ 1944",
+    "other_sources": [
+      {
+        "soldier_id": "0015000322",
+        "name": "Jovanović-Zrnić Đorđa Mirjana",
+        "additional_info": "majka Smilja; zvana Mileva; borac. Rođena 14. XII 1923. godine u Zemunu. Učenica. Srpkinja. Član SKOJ-a od 1940. godine, a KPJ od juna 1944. godine. Ilegalni borac u Beogradu od 1941. godine. U 1. šumadijski NOP odred stupila 14. IV 1943. godine, pa prešla u 1. bataljon 1. šumadijske brigade. Ostavljena u Šumadiji da leči ranjenika, a potom se priključila 2. šumadijskoj brigadi. Losle oslobođenja radila do penzionisanja u Istorijskom arhivu grada Beograda. Penzioner. Živi u Beogradu",
+        "pdf_file": "1-sumadijska.pdf",
+        "pdf_page": 36,
+        "pdf_x": 122.1,
+        "pdf_y": 98.3,
+        "pdf_x_end": 383.4,
+        "pdf_y_end": 174.1,
+        "pdf_x_left": 100.8,
+        "unit_detail": "1. bataljon",
+        "rank": "borac",
+        "unit_file": "1-sumadijska-soldiers.json"
+      }
+    ],
+    "birth_date": "14.12.1923"
   },
   {
     "last_name": "Jovanović",
@@ -14648,6 +14760,23 @@
     "pdf_x_left": 10.7,
     "occupation": "šegrt",
     "party": "SKOJ 1941, KPJ 1944",
+    "other_sources": [
+      {
+        "soldier_id": "0001006550",
+        "name": "Marinković Svetislava Milisav",
+        "additional_info": "1919, Grabovac, Knić, Srbija, Srbin, radnik, u NOB od novembra 1944, u brigadi od novembra 1944, III bataljon, borac",
+        "pdf_file": "prva-proleterska-2.pdf",
+        "pdf_page": 194,
+        "pdf_x": 62.8,
+        "pdf_y": 378.3,
+        "pdf_x_end": 370.1,
+        "pdf_y_end": 409.9,
+        "unit_detail": "3. bataljon",
+        "rank": "borac",
+        "since": "1944-11",
+        "unit_file": "prva-proleterska-soldiers.json"
+      }
+    ],
     "birth_date": "29.10.1919"
   },
   {
@@ -15579,7 +15708,23 @@
     "occupation": "zemljoradnik",
     "rank": "vodnik",
     "pdf_x_end": 367.0,
-    "pdf_x_left": 9.9
+    "pdf_x_left": 9.9,
+    "other_sources": [
+      {
+        "soldier_id": "9025017923",
+        "name": "Mirčetić (Ilija) Radojko",
+        "additional_info": "rođen 1919, Kalanjevci (Ljig). Srbin, poginuo 1944. u NOBu, Vinkovci",
+        "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/Srb.pdf#page=720",
+        "source_page": 720,
+        "ref_book": "zrtve-rata-1964-srb"
+      }
+    ],
+    "death_date": "1944",
+    "borrowed": [
+      "death_date",
+      "death_place"
+    ],
+    "death_place": "Vinkovci"
   },
   {
     "last_name": "Matejić",
@@ -16708,6 +16853,22 @@
     "rank": "borac",
     "pdf_x_end": 391.9,
     "pdf_x_left": 36.0,
+    "other_sources": [
+      {
+        "soldier_id": "0021002486",
+        "name": "Mihailović Branislava Dragoslav",
+        "additional_info": "rođen 1923. Velika Ivanča. Mladenovac, zemljoradnik. U Brigadi od 13. januara 1945. (iz 2. šumadijske brigade). U 3. četi 3. bataljona. Ranjen 23. decembra 1944. kod Otoka.",
+        "pdf_file": "4-srpska.pdf",
+        "pdf_page": 239,
+        "pdf_x": 54.2,
+        "pdf_y": 207.0,
+        "pdf_x_end": 357.0,
+        "pdf_y_end": 239.6,
+        "unit_detail": "3. četa, 3. bataljon",
+        "since": "1945-01-13",
+        "unit_file": "4-srpska-soldiers.json"
+      }
+    ],
     "birth_date": "25.09.1923"
   },
   {
@@ -22213,7 +22374,21 @@
     "death_date": "12.02.1945",
     "rank": "borac",
     "pdf_x_end": 372.3,
-    "pdf_x_left": 15.1
+    "pdf_x_left": 15.1,
+    "other_sources": [
+      {
+        "soldier_id": "9025020729",
+        "name": "Nikolić (Dušan) Toma",
+        "additional_info": "rođen 1921, Velika Ivanča (Mladenovac). Srbin, poginuo 1945. u NOBu, Kod iloka",
+        "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/Srb.pdf#page=821",
+        "source_page": 821,
+        "ref_book": "zrtve-rata-1964-srb"
+      }
+    ],
+    "death_place": "Kod iloka",
+    "borrowed": [
+      "death_place"
+    ]
   },
   {
     "last_name": "Nikolić",
@@ -22698,7 +22873,17 @@
     "death_place": "Mali Požarevac",
     "rank": "desetar",
     "pdf_x_end": 392.8,
-    "pdf_x_left": 36.0
+    "pdf_x_left": 36.0,
+    "other_sources": [
+      {
+        "soldier_id": "9025020520",
+        "name": "Nović (Đurica) Toma",
+        "additional_info": "rođen 1922, Kovačevac (Mladenovac). Srbin, poginuo 1944. u NOBu, 17 srpska brigada",
+        "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/Srb.pdf#page=816",
+        "source_page": 816,
+        "ref_book": "zrtve-rata-1964-srb"
+      }
+    ]
   },
   {
     "last_name": "Obradović",
@@ -22797,8 +22982,8 @@
     "soldier_id": "0080000804",
     "pdf_x_end": 389.4,
     "pdf_x_left": 32.2,
-    "birth_place": "Beograd",
     "party": "SKOJ 1944, KPJ 1945",
+    "birth_place": "Beograd",
     "ethnicity": "Srpkinja",
     "occupation": "đak",
     "rank": "sanitetski referent bataljona",
@@ -23194,6 +23379,22 @@
     "death_type": "umro",
     "death_place": "Selevac",
     "rank": "komandir čete",
+    "other_sources": [
+      {
+        "soldier_id": "9025001797",
+        "name": "Pašić (Stevan) Dušan",
+        "additional_info": "rođen 1914, Selevac (Azanja). Srbin, poginuo 1944. u NOBu, Selevac",
+        "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/Srb.pdf#page=48",
+        "source_page": 48,
+        "ref_book": "zrtve-rata-1964-srb"
+      }
+    ],
+    "ethnicity": "Srbin",
+    "borrowed": [
+      "death_date",
+      "ethnicity"
+    ],
+    "death_date": "1944",
     "birth_date": "06.03.1913"
   },
   {
@@ -26327,6 +26528,22 @@
     "pdf_x_end": 396.0,
     "pdf_x_left": 38.9,
     "occupation": "domaćica",
+    "other_sources": [
+      {
+        "soldier_id": "9025017077",
+        "name": "Polamčić (Milisav) Desanka",
+        "additional_info": "rođena 1922, Rudovci (Lazarevac). Srpkinja, poginula od Nemaca 1944. u NOBu, Selo nijemci",
+        "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/Srb.pdf#page=684",
+        "source_page": 684,
+        "ref_book": "zrtve-rata-1964-srb"
+      }
+    ],
+    "death_date": "1944",
+    "borrowed": [
+      "death_date",
+      "death_place"
+    ],
+    "death_place": "Selo nijemci",
     "birth_date": "15.11.1922"
   },
   {
@@ -29076,6 +29293,21 @@
     "pdf_x_left": 19.2,
     "occupation": "krojač",
     "party": "KPJ 1944",
+    "other_sources": [
+      {
+        "soldier_id": "0003011107",
+        "name": "Janković Živana Ćedomir",
+        "additional_info": "rođen 1925. U NOB-1944. Borac brigade.",
+        "pdf_file": "druga-licka-sjecanja-prezivjeli.pdf",
+        "pdf_page": 55,
+        "pdf_x": 203.8,
+        "pdf_y": 306.1,
+        "pdf_x_end": 364.6,
+        "pdf_y_end": 324.7,
+        "rank": "borac",
+        "unit_file": "druga-licka-soldiers.json"
+      }
+    ],
     "birth_date": "01.10.1925"
   },
   {
@@ -31071,6 +31303,22 @@
     "rank": "borac",
     "pdf_x_end": 401.3,
     "pdf_x_left": 44.7,
+    "other_sources": [
+      {
+        "soldier_id": "0021004679",
+        "name": "Spasojević Radojice Sava",
+        "additional_info": "rođen 1922. Stojnik, Aranđelovac. stolar. U Brigadi od septembra 1944.2. četa 1. bataljon. Ranjen 22. decembra 1944. kod Otoka.",
+        "pdf_file": "4-srpska.pdf",
+        "pdf_page": 344,
+        "pdf_x": 60.4,
+        "pdf_y": 229.4,
+        "pdf_x_end": 365.4,
+        "pdf_y_end": 261.9,
+        "unit_detail": "1. bataljon",
+        "since": "1944-09",
+        "unit_file": "4-srpska-soldiers.json"
+      }
+    ],
     "birth_date": "26.07.1922"
   },
   {
@@ -35339,6 +35587,20 @@
     "rank": "borac",
     "pdf_x_end": 384.6,
     "pdf_x_left": 28.8,
+    "other_sources": [
+      {
+        "soldier_id": "0006007221",
+        "name": "Vasić Milana Vukman",
+        "additional_info": "1920. Ranilović, Aranđelovac.",
+        "pdf_file": "13-proleterska-spisak.pdf",
+        "pdf_page": 100,
+        "pdf_x": 111.9,
+        "pdf_y": 266.9,
+        "pdf_x_end": 281.8,
+        "pdf_y_end": 283.2,
+        "unit_file": "13-proleterska-soldiers.json"
+      }
+    ],
     "birth_date": "19.12.1920"
   },
   {
@@ -36429,6 +36691,16 @@
     "occupation": "učitelj",
     "rank": "komandant bataljona",
     "party": "KPJ 1943",
+    "other_sources": [
+      {
+        "soldier_id": "9064010898",
+        "name": "Vraneš Dure Dušan",
+        "additional_info": "Preživjeli borci i aktivni učesnici NOP, Gornji Kraj: Vraneš Dure Dušan, rođen 1917. godine u Tuževiću, stupio u NOB 1941. godine, intendant, pukovnik u NOV.",
+        "source_url": "https://biblioteka.poreklo.rs/ResCarta/jsp/RcWebImageViewer.jsp?doc_id=b6ed63f4-83a8-458b-80d7-1d3dff4a056f/00000001/00000001/00010246&pg_seq=489",
+        "source_page": 485,
+        "ref_book": "otocac-brinje"
+      }
+    ],
     "birth_date": "18.05.1917"
   },
   {
@@ -37912,7 +38184,30 @@
     "rank": "borac",
     "pdf_x_end": 372.0,
     "pdf_x_left": 14.4,
-    "death_place": "Đakovo"
+    "death_place": "Đakovo",
+    "other_sources": [
+      {
+        "soldier_id": "0021006060",
+        "name": "Đorđević Milana Miomir",
+        "additional_info": "rođen 1924, Brajkovac. Lazarevac. zemljoradnik. U Brigadi od 13. januara 1945, u 2. četi 3. bataljona. Došao iz 2. šumadijske brigade. Poginuo 10. aprila 1945. godine.",
+        "pdf_file": "4-srpska.pdf",
+        "pdf_page": 92,
+        "pdf_x": 55.0,
+        "pdf_y": 153.6,
+        "pdf_x_end": 360.4,
+        "pdf_y_end": 186.6,
+        "unit_detail": "2. četa, 3. bataljon",
+        "since": "1945-01-13",
+        "unit_file": "4-srpska-soldiers.json"
+      }
+    ],
+    "variants": {
+      "death": [
+        {
+          "date": "10.04.1945"
+        }
+      ]
+    }
   },
   {
     "last_name": "Đorđević",
