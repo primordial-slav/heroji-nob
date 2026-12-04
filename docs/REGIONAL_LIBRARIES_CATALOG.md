@@ -1,0 +1,241 @@
+# Regional digital libraries: Slovenia, Croatia, Bosnia and Herzegovina, Macedonia
+
+A survey of 2026-12-04, done for the team lead (00): which digital libraries and online collections, like the
+Poreklo library, hold WWII books with lists of partisan fighters for these four republics. It continues
+`OTHER_SOURCES_CATALOG.md` (2026-10-13 and later), `ZNACI_ORG_SOLDIER_LIST_CATALOG.md` and board tasks 63
+(Macedonian sources) and 64 (Poreklo's Obrovac/Stanišić book). Anything those already describe is only named here, with
+a pointer.
+
+**Method.** Every site was opened by hand or through its own search. Requests went one at a time, with 2.5–3 s between
+them; nothing was crawled. No site was signed in to, and no bot check was passed: three sites stopped at one and are
+left for the user (see §6). Only OCR text files were downloaded, each into a folder of its own, to see whether a book
+holds a list. Nothing was parsed and the site's data are unchanged. WWII only: the 1990s, WWI and the civilian victims
+are out of scope.
+
+**Short answer.** Only Slovenia has an open digital library with WWII lists in any number (dLib.si). Croatia and BiH
+have no digitised local NOB books with lists online beyond znaci, Poreklo and a few archive.org uploads, and Macedonia
+has none (board 63's finding stands). The best unread sources are behind a bot check (SIstory's Knjižnica NOV in POS),
+behind a sign-in (Poreklo's Obrovac/Stanišić book) or in print (NUB Skopje).
+
+## Overview
+
+Ranked within each country by the usable lists found that the site doesn't have yet.
+
+| # | Library | Owner | Access | Text | WWII holdings | New usable lists |
+|---|---|---|---|---|---|---|
+| SI-1 | [dLib.si](https://www.dlib.si) | NUK (Narodna in univerzitetna knjižnica), Ljubljana | open, no account | PDF + OCR text for most items | hundreds of NOB books, local zborniki and periodicals; part of the Knjižnica NOV in POS series since 2024 | 4 found (Pohorje 1943, Šentjur, Škofja Loka, Gabrovica), more likely |
+| SI-2 | [SIstory.si](https://www.sistory.si) | INZ (Inštitut za novejšo zgodovino) | Cloudflare bot check | PDF | the whole Knjižnica NOV in POS series; the INZ war-dead database | not opened: blocked |
+| SI-3 | [partizanstvo.si](https://partizanstvo.si) | volunteers (CTK) | open, JSON API | inscriptions as text | 10,650 memorials | names on memorials: `OTHER_SOURCES_CATALOG.md` §2 |
+| SI-4 | [Kamra.si](https://www.kamra.si) | Slovene public libraries | open | web pages | local heritage pages | none (2 exhibitions) |
+| HR-1 | [Poreklo library](https://biblioteka.poreklo.rs) | Poreklo | free account (the user's) | OCR text | — | 1 large book (board 64), not yet read |
+| HR-2 | archive.org, the "Vojna biblioteka" uploads | Internet Archive (an uploader's scans) | open | PDF + OCR text | 334 items of Yugoslav war history (Croatian and Bosnian titles alike) | none new among the 8 checked |
+| HR-3 | [Hrčak](https://hrcak.srce.hr) | Srce (journals) | bot check | PDF | local history journals | not opened: blocked |
+| HR-4 | [DiZbi.HAZU](https://dizbi.hazu.hr) | HAZU | open | catalogue; scans only of the Academy's own editions | 27 records for "narodnooslobodilačka borba", catalogue only | none |
+| HR-5 | [Digitalna zbirka NSK](https://digitalna.nsk.hr) | NSK, Zagreb | open | scans | 0 for "partizan"; 68 for "1941-1945", mostly maps | none |
+| BA-1 | archive.org, the Bosnian uploads | Internet Archive (an uploader's scans) | open | PDF + OCR text | 915 items | none new |
+| BA-2 | [kolekcije.nub.ba](https://kolekcije.nub.ba) | NUB BiH, Sarajevo | open | scans | ~1,400 items, mostly prewar periodicals | none |
+| BA-3 | [spomenicinob.info](https://spomenicinob.info) | private | open | web tables | monuments by municipality | none (no names) |
+| MK-1 | archive.org, the Trajkovski uploads | Internet Archive | open | PDF + OCR text | 127 items | none beyond board 73's book |
+| MK-2 | [marxists.org, Macedonian NOB](https://www.marxists.org/makedonski/istorija/makedonija/nob/index.htm) | marxists.org | open | HTML | INI source volumes, articles | none (`OTHER_SOURCES_CATALOG.md` §5) |
+| — | HathiTrust, Google Books | — | bot check; API rate limit (429) | full-text search | large | not opened |
+
+## 1. Slovenia
+
+### SI-1. dLib.si (Digitalna knjižnica Slovenije)
+
+- **Owner:** NUK, with the regional libraries, museums and the INZ as contributors ("Izvor" on each record).
+- **Access:** open, no account. Each record has a PDF and, for most items, a plain OCR text file
+  (`/stream/URN:NBN:SI:DOC-…/<guid>/TEXT`). Rights vary by record: the INZ's uploads of the Knjižnica NOV in POS are
+  CC BY-NC-ND 4.0; the local zborniki mostly name no licence.
+- **Size:** 5,066 books (theses included) and 206,139 periodical issues in all. The INZ's own book uploads under the
+  keyword "NOB" are 10.
+- **Search:** the metadata search (`query='keywords=X'`) misses most local books; the full-text search
+  (`query='fts="phrase"'`, one phrase, no AND) finds them. Filters: `&ftype=knjige`, `&flocation=<source>`,
+  `&flanguage=slv`. Searching municipality by municipality is what works.
+
+**Books with lists** (✚ = not on the site and not in an earlier catalogue):
+
+| Book | Author / editor, year, place | List | Size | Record |
+|---|---|---|---|---|
+| ✚ *Šentjur skozi borbo v svobodo* | ed. Marjan Žagar, 1956, Šentjur (from the Osrednja knjižnica Celje) | "Za svobodo so dali svoja življenja": the fallen of the Šentjur area, numbered, with birth date and place, occupation, and where and in which unit each fell | 84 pp.; ~129 entries, nearly all partisans ("padel" 66×, "partizan" 88×), some civilians | [DOC-DGPTPYGN](https://www.dlib.si/details/URN:NBN:SI:DOC-DGPTPYGN) |
+| ✚ Franc Vidmar, "Nosilci »Partizanskega znaka 1941« v škofjeloški občini" | *Loški razgledi* 21, 1974, Škofja Loka | the living Spomenica 1941 holders born in or living in the municipality: a short biography each (birth date and village, when and where they joined: Cankarjev bataljon, Loška četa…, wartime duties) | ~20 people; text 19 kB | [DOC-KUBC4DEE](https://www.dlib.si/details/URN:NBN:SI:DOC-KUBC4DEE) |
+| ✚ *Ko so v Gabrovici zorele češnje* | 2023 | "Seznam žrtev iz Gabrovice" (p. 108), with "Padli borci in aktivisti v NOB" | 122 pp.; a short list | [DOC-SFFO3BY5](https://www.dlib.si/details/URN:NBN:SI:DOC-SFFO3BY5) |
+| Mirko Fajdiga, *Pohorski partizani 1943* | Knjižnica NOV in POS 29/1, Obzorja / Partizanska knjiga 1985 | "Seznam borcev pohorskih enot od 5. aprila 1943 do 8. januarja 1944" (book p. 442), survivors included | 499 pp.; 336 names | [DOC-PP6NT9BC](https://www.dlib.si/details/URN:NBN:SI:DOC-PP6NT9BC); in `OTHER_SOURCES_CATALOG.md` §2, not on the site |
+| *Zbornik žrtev 2. svetovne vojne v občini Kamnik* | ed. Milan Šuštar, Občina Kamnik, 2nd ed. 2004 | every victim by parish and village, both sides; fighters marked | 174 pp.; "partizan" 921× | [DOC-QOV8O1ZW](https://www.dlib.si/details/URN:NBN:SI:DOC-QOV8O1ZW); in `OTHER_SOURCES_CATALOG.md` §2 |
+| Tone Teropšič, *Kozjanski odred II* | 1993 | "Seznam borcev in bork" | 3,495 people | [DOC-0SQ5PCQ4](https://www.dlib.si/details/URN:NBN:SI:DOC-0SQ5PCQ4); already unit 164 |
+| Mirko Fajdiga, *Bračičeva brigada* | 1994, two volumes | the fallen and the survivors | 2,223 | [DOC-HHBEM106](https://www.dlib.si/details/URN:NBN:SI:DOC-HHBEM106); already on the site |
+| *Spominska obeležja pripovedujejo* | the Pomurje veterans' associations, 2022–2025 | memorials with their inscriptions (names of the fallen on some) | 7 volumes | DOC-97XW6GD2, DOC-WUKSIKCH, DOC-1YPUP8VD, DOC-67WXIWBX, DOC-9H3N981D, DOC-ONA9FWJX, DOC-QO24W8Z6 |
+| "Kratka kronika VII. SNOUB Franceta Prešerna" | *Loški razgledi* 1958 | not checked: a unit chronicle, maybe with the fallen | article | [DOC-X2I0L9E2](https://www.dlib.si/details/URN:NBN:SI:DOC-X2I0L9E2) |
+| Kikelj, Polič, *Pomniki NOB v občini Grosuplje* | 1987 | memorials and their names | 304 pp.; **no OCR** (the text file is 875 characters) | [DOC-85GKF834](https://www.dlib.si/details/URN:NBN:SI:DOC-85GKF834) |
+| "Seznam žrtev fašističnega nasilja v Loški občini" | *Loški razgledi* 1969 | civilian categories (expellees, internees) for the 1964 reparations claim | out of scope | [DOC-KW12ZRRN](https://www.dlib.si/details/URN:NBN:SI:DOC-KW12ZRRN) |
+
+**Opened, no list:** *Litijski zbornik NOB* (1969, DOC-PH3JFEAH), *Gorenjska v borbi za svobodo* (1960), *Tih spomin
+vsem žrtvam boja* (2016), *Uporni svet pod Snežnikom* (1966), *Za svobodo padli umetniki* (1945), *Ormož skozi
+stoletja*, the Vransko and Ljutomer books.
+
+**Leads not yet followed:**
+- Vidmar's article promises a sequel in the next volume of *Loški razgledi* (1975) with the Spomenica 1941 holders
+  who were no longer living. Worth a full-text search of the 1975 and 1976 volumes.
+- The local papers on dLib (*Glas*, *Gorenjski glas*, *Naša komuna*, *Naša skupnost*, *Loški razgledi*, *Svobodna
+  beseda*): 3,270 full-text hits for "nosilci partizanske spomenice". Anniversary lists and obituaries of Spomenica
+  holders: a scattered vein, useful one man at a time, not as a book.
+
+**What it would add:** the Šentjur list gives exact birth dates and the unit in which each man fell, which the 1964
+census lacks (most of them should be in part 9020 already); the Škofja Loka list marks ~20 survivors as Spomenica 1941
+holders and names their first units (the Škofjeloški odred is on the site); *Pohorski partizani 1943* is a roster with
+survivors for units the site doesn't have.
+
+### SI-2. SIstory.si
+
+- **Owner:** INZ. **Access:** a Cloudflare bot check on every page; scripts get 403. Not opened in this survey.
+- **Holdings:** the full PDFs of the Knjižnica NOV in POS series (unit monographs with "Seznam borcev" and "Padli";
+  e.g. publication 26856, *Kozjanski odred II*, CC BY-NC-ND, and
+  [publication 34873](https://sistory.si/eng/publication/34873)), and the INZ database of 101,568 war dead with unit
+  and duty (`OTHER_SOURCES_CATALOG.md` §2: a bulk copy needs the INZ's consent).
+- **What it would add:** dLib holds only part of the series, and znaci's Slovene chapters (§4 of the znaci catalogue)
+  another part. A list of the series' volumes on SIstory, compared with both, would show which unit rosters are online
+  nowhere else. That needs the user to open the site once in the browser pane.
+
+### SI-3. partizanstvo.si and SI-4. Kamra.si
+
+partizanstvo.si is described in `OTHER_SOURCES_CATALOG.md` §2 (inscriptions as text through a public API) and was not
+probed again. Kamra.si (the public libraries' local heritage portal) gave two exhibitions and no lists.
+
+## 2. Croatia
+
+### HR-1. Poreklo library: the Obrovac/Stanišić book (board 64)
+
+Not a new library, but still the largest Croatian list known online: "Borci 19. severnodalmatinske udarne divizije i
+učesnici NOR-a sa područja SO Obrovac nastanjeni u Stanišiću" (447 pp., document 433a0cb0…/00009191). It waits on the
+user's sign-in (board 64). Fighters only; activists as `role: 'activist'`.
+
+### HR-2. archive.org: the "Vojna biblioteka" uploads
+
+- An uploader with 334 items of Yugoslav war history (the series "Vojna biblioteka – Iz ratne prošlosti naših naroda"
+  and others), PDF with OCR text, uploaded 2023–2025.
+- **Checked, no list of names:**
+  - Ignjatije Perić, *Petnaesta kordunaška NOU brigada* (Beograd 1969;
+    [petnaesta-kordunaska-nou-brigada](https://archive.org/details/petnaesta-kordunaska-nou-brigada)): Prilog 1 is a
+    table of the commanders and a "pregled partijaca", no roster.
+  - *Lika u NOB 1941*, zbornik radova (1963;
+    [lika-u-nob-1941-zbornik-radova](https://archive.org/details/lika-u-nob-1941-zbornik-radova)).
+  - *Partizanski odredi naroda Dalmacije 1941–1942* (1960;
+    [partizanski-odredi-naroda-dalmacije-1941-1942](https://archive.org/details/partizanski-odredi-naroda-dalmacije-1941-1942)).
+  - *Jeka planina – U Bosanskoj krajini 1942–1943* (1969;
+    [jeka-planina-u-bosanskoj-krajini-1942-1943](https://archive.org/details/jeka-planina-u-bosanskoj-krajini-1942-1943)).
+  - *Drvar u ustanku četrdeset prve* (1963;
+    [drvar-u-ustanku-cetrdeset-prve](https://archive.org/details/drvar-u-ustanku-cetrdeset-prve)).
+  - *Ustanak i borbe na Kozari 1941–1942* (1957;
+    [ustanak-i-borbe-na-kozari-1941-1942](https://archive.org/details/ustanak-i-borbe-na-kozari-1941-1942)).
+  - *Srem u NOB* (1963; [srem-u-nob](https://archive.org/details/srem-u-nob)): a table of the numbers of fighters,
+    fallen and victims by place, no names.
+- **Already on the site:** Danilo Damjanović, *Šesta dalmatinska brigada* (1969), unit 103's source
+  (`OTHER_SOURCES_CATALOG.md` §4); Đuro Ćurin, *Mosorski partizanski odred*
+  ([794_20250609](https://archive.org/details/794_20250609)).
+- **Not checked:** *Neka iskustva iz borbi u Hrvatskom primorju i Gorskom kotaru* (1955; no OCR text), *Sutjeska* 1–6
+  ([sutjeska-knjiga-1](https://archive.org/details/sutjeska-knjiga-1) …), and the Serbian titles (*Prvi šumadijski
+  odred*, *Partizanski odredi istočne Srbije*), which are outside this survey.
+- The zborniki of memoirs, it turns out, carry no lists; only the unit monographs do, and those found here are on
+  the site or on znaci already.
+
+### HR-3. Hrčak (Croatian journals)
+
+A "confirm you're not a robot" page (HTTP 418) on the first request; not passed. A web search shows scattered items:
+bibliographies, a 1946 "Pali, umrli i nestali drugovi", a paper on Malo Nabrđe's victims. Local history journals
+(the county *zbornici* and the institutes' *Radovi*) may hold village lists of the fallen. The user can open it in
+the browser pane.
+
+### HR-4. DiZbi.HAZU
+
+HAZU's catalogue and digital collection. A search for "narodnooslobodilačka borba" gives 27 records, all catalogue
+entries of books in HAZU's libraries (Gizdić's *Dalmacija 1941* and *1943*, the 1976 ZAVNOH symposium, Banja Luka's
+1981 zbornik sjećanja, Strčić's bibliography of Istria and the Kvarner). Scans exist only for the Academy's own
+editions. Useful as a catalogue, not as a source.
+
+### HR-5. Digitalna zbirka NSK
+
+"partizan" gives 0 results; "1941-1945" gives 68 records, mostly maps. Nothing for the site.
+
+### Not online
+
+- **SUBNOR fonds** in the state archives (e.g. Državni arhiv u Bjelovaru, the Daruvar fond HR-DABJ-277, inventory
+  44–45, on the [EHRI portal](https://portal.ehri-project.eu)): lists of the fallen and of members, not digitised.
+- **Herzegovina municipal "popis žrtava"** (Ljubuški, Tomislavgrad, Široki Brijeg, Čitluk): the other side's dead,
+  out of scope.
+
+## 3. Bosnia and Herzegovina
+
+### BA-1. archive.org: the Bosnian uploads
+
+- An uploader with 915 items (local history, periodicals, WWII memoirs).
+- **Checked:**
+  - Todor Vujasinović, *Ozrenski partizanski odred* (Sarajevo 1979;
+    [vujasinovic-todor-ozrenski-partizanski-odred-sarajevo-1979](https://archive.org/details/vujasinovic-todor-ozrenski-partizanski-odred-sarajevo-1979)):
+    no list in its text.
+  - "Doboj – Spiskovi poginulih boraca, civila, narodnih heroja i spomenika revolucije u dobojskom kraju": an extract
+    of *Od ustanka do pobjede* III, already on the site.
+  - Duško Tomić, *Putevima smrti kozarske djece* (1990;
+    [tomic-dusko-putevima-srmti-kozarske-djece-1990](https://archive.org/details/tomic-dusko-putevima-srmti-kozarske-djece-1990)):
+    civilians, out of scope.
+  - *Pred vratima Sarajeva* (memoirs of the Visoko-Fojnica NOP; Google's scan, mislabelled
+    [aguerraeodireit00pachgoog](https://archive.org/details/aguerraeodireit00pachgoog), 104 pp.): no list.
+
+### BA-2. kolekcije.nub.ba
+
+NUB BiH's collections (~1,400 items): mostly prewar periodicals; *Narodni heroji* III (biographies only); collection
+190's few partisan documents (`OTHER_SOURCES_CATALOG.md` §7). No lists.
+
+### BA-3. spomenicinob.info, and the rest
+
+spomenicinob.info lists monuments by municipality (kind, year, burials), with no names. No digital book library of NUB
+RS (Banja Luka) could be found, and the Historijski arhiv Sarajevo and the Arhiv BiH show no digitised NOB lists
+online; their SUBNOR-type fonds would be in the reading rooms.
+
+## 4. Macedonia
+
+Board 63 (`research/macedonian-sources.md` in the ops repo) stands: the town books and brigade histories with lists are
+in print, NUB "Sv. Kliment Ohridski" sells copies, and dlib.mk and makedonskadrzava.com hold nothing. This survey added:
+
+- **archive.org, the Trajkovski uploads** (127 items): besides the 1986 book already parsed (board 73), no other list;
+  Ivanoski's *Makedonija vo borbata protiv fašizmot* (1995) is a general history. archive.org's Macedonian items with
+  the subject НОБ are all Trajkovski's.
+- **marxists.org:** INI source volumes and articles, no lists (`OTHER_SOURCES_CATALOG.md` §5).
+- **Gostivar** (*Загинаа во името на слободата*, 1980): not online; the user knows of a scan
+  (`OTHER_SOURCES_CATALOG.md` §8).
+
+The 1964 census's Macedonian volume (part 9024, 4,813 fighters) remains the only list of Macedonian fighters online.
+
+## 5. Cross-cutting
+
+- **HathiTrust:** a Cloudflare check; not passed. Its full-text search shows page hits even for in-copyright books, so
+  a phrase search ("spisak poginulih boraca", "seznam padlih borcev", "список на загинатите борци") would tell which
+  printed books have lists, without reading them. The user can open it once.
+- **Google Books:** the API answered 429 (rate limit) on the first request; not retried.
+- **spomenikdatabase.org:** a library of monument catalogues and guides, no names.
+
+## 6. Blocked: for the user to open
+
+| Site | What stopped it | What to look at once it's open |
+|---|---|---|
+| sistory.si | Cloudflare | the list of the Knjižnica NOV in POS volumes (compare with dLib and znaci) |
+| hrcak.srce.hr | "not a robot" page, HTTP 418 | local journals' lists of the fallen |
+| babel.hathitrust.org | Cloudflare | phrase searches for lists in printed books |
+| biblioteka.poreklo.rs | needs the user's sign-in | board 64's Obrovac/Stanišić book |
+
+## 7. Recommendation: the next sources
+
+1. **dLib.si's Slovene local lists.** *Pohorski partizani 1943* (336 fighters, survivors included: a book across
+   units or a roster of the Pohorje units, which the site lacks); *Šentjur skozi borbo v svobodo* (~129 fallen with
+   exact birth dates and the unit each fell in: references for the census's 9020 entries); Vidmar's Škofja Loka
+   Spomenica 1941 holders (~20, with their first units, many of them in the Škofjeloški odred) and its 1975 sequel.
+   Open, with a text layer, no sign-in: the cheapest next step.
+2. **SIstory's Knjižnica NOV in POS**, opened once by the user in the browser pane: a list of the series' volumes,
+   compared with dLib's and znaci's, would show the Slovene unit rosters that are online nowhere else. Likely the
+   largest unread vein in the four republics.
+3. **Poreklo's Obrovac/Stanišić book (board 64):** the only large Croatian list found online; the fighters of the
+   19. severnodalmatinska divizija and the NOR participants of the Obrovac municipality. Needs the user's sign-in.
+4. **Macedonia, in print:** NUB Skopje's paid copies (board 63) and the Gostivar scan the user knows of. Nothing
+   Macedonian is online beyond the census and Trajkovski.
+5. **Croatia and BiH: find the printed books first.** HathiTrust's full-text search (the user opens it) would show
+   which printed unit and municipal books carry lists; then libraries can be asked for those pages. The digital
+   libraries of Zagreb, Sarajevo and Banja Luka have no digitised NOB books with lists.
