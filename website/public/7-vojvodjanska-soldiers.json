@@ -31168,11 +31168,11 @@
     ]
   },
   {
-    "last_name": "Krajiiović",
+    "last_name": "Krajnović",
     "middle_name": "",
     "first_name": "Rada",
     "fathers_name": "",
-    "full_name": "Krajiiović Rada",
+    "full_name": "Krajnović Rada",
     "additional_info": "1907, Adaševci, borac.",
     "birth_year": "1907",
     "pdf_page": 67,
@@ -54718,7 +54718,7 @@
     "first_name": "Đuro",
     "fathers_name": "",
     "full_name": "Rajić Đuro",
-    "additional_info": "1925, Stari Sivac, borac, poginuo 20.01.1945. kod D. Ba|ve.",
+    "additional_info": "1925, Stari Sivac, borac, poginuo 20.01.1945. kod D. Bazije.",
     "birth_year": "1925",
     "pdf_page": 111,
     "pdf_y": 128.0,
@@ -54726,13 +54726,17 @@
     "pdf_y_end": 148.0,
     "pdf_file": "7-vojvodjanska.pdf",
     "soldier_id": "0022002559",
-    "birth_place": "Stari Sivac",
-    "death_type": "poginuo",
-    "death_date": "20.01.1945",
-    "death_place": "kod D. Ba|ve",
-    "rank": "borac",
+    "death_place": "kod D. Bazije",
     "pdf_x_end": 353.0,
     "other_sources": [
+      {
+        "soldier_id": "9027003029",
+        "name": "Rajić (Mito) Đura",
+        "additional_info": "rođen 1925, Sivac (Kula). Srbin, poginuo 1945. u NOBu, Donja bazija",
+        "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/Voj.pdf#page=143",
+        "source_page": 143,
+        "ref_book": "zrtve-rata-1964-voj"
+      },
       {
         "soldier_id": "0111011169",
         "name": "Rajić Đuro",
@@ -54747,6 +54751,14 @@
         "rank": "borac",
         "unit_file": "51-divizija-soldiers.json"
       }
+    ],
+    "birth_place": "Stari Sivac",
+    "death_type": "poginuo",
+    "death_date": "20.01.1945",
+    "rank": "borac",
+    "ethnicity": "Srbin",
+    "borrowed": [
+      "ethnicity"
     ]
   },
   {
