@@ -15,8 +15,9 @@ are out of scope.
 **Short answer.** Only Slovenia has an open digital library with WWII lists in any number (dLib.si). Croatia and BiH
 have no digitised local NOB books with lists online beyond znaci, Poreklo and a few archive.org uploads, and Macedonia
 has none (board 63's finding stands). SIstory, once opened (§1, SI-2), holds only the same few volumes of the Knjižnica
-NOV in POS as dLib, not the whole series. The best unread sources are behind a sign-in (Poreklo's Obrovac/Stanišić
-book) or in print (NUB Skopje).
+NOV in POS as dLib, not the whole series. Poreklo's Obrovac/Stanišić book, the largest Croatian list online, was read
+whole the same day (§2, HR-1). The best unread sources are in print: NUB Skopje's town books, and the Croatian and
+Bosnian books HathiTrust found (§5).
 
 ## Overview
 
@@ -28,9 +29,9 @@ Ranked within each country by the usable lists found that the site doesn't have 
 | SI-2 | [SIstory.si](https://www.sistory.si) | INZ (Inštitut za novejšo zgodovino) | open in an ordinary browser (Brave); a Cloudflare loop in the app's pane | PDF | 27 NOB books: 6 volumes of the Knjižnica NOV in POS (the same as dLib's, plus Zidanškova), the rest general histories; the INZ war-dead database | none new (1 small lead: Šmartno ob Paki's memorials) |
 | SI-3 | [partizanstvo.si](https://partizanstvo.si) | volunteers (CTK) | open, JSON API | inscriptions as text | 10,650 memorials | names on memorials: `OTHER_SOURCES_CATALOG.md` §2 |
 | SI-4 | [Kamra.si](https://www.kamra.si) | Slovene public libraries | open | web pages | local heritage pages | none (2 exhibitions) |
-| HR-1 | [Poreklo library](https://biblioteka.poreklo.rs) | Poreklo | free account (the user's) | OCR text | — | 1 large book (board 64), not yet read |
+| HR-1 | [Poreklo library](https://biblioteka.poreklo.rs) | Poreklo | free account (the user's) | OCR text | — | 1 large book (board 64): read 2026-12-04, ~132 survivors of the 19. divizija and others, for 03 |
 | HR-2 | archive.org, the "Vojna biblioteka" uploads | Internet Archive (an uploader's scans) | open | PDF + OCR text | 334 items of Yugoslav war history (Croatian and Bosnian titles alike) | none new among the 8 checked |
-| HR-3 | [Hrčak](https://hrcak.srce.hr) | Srce (journals) | bot check | PDF | local history journals | not opened: blocked |
+| HR-3 | [Hrčak](https://hrcak.srce.hr) | Srce (journals) | a "not a robot" check a person must pass (done in Brave) | PDF; the search reads titles and abstracts only | local history journals | none |
 | HR-4 | [DiZbi.HAZU](https://dizbi.hazu.hr) | HAZU | open | catalogue; scans only of the Academy's own editions | 27 records for "narodnooslobodilačka borba", catalogue only | none |
 | HR-5 | [Digitalna zbirka NSK](https://digitalna.nsk.hr) | NSK, Zagreb | open | scans | 0 for "partizan"; 68 for "1941-1945", mostly maps | none |
 | BA-1 | archive.org, the Bosnian uploads | Internet Archive (an uploader's scans) | open | PDF + OCR text | 915 items | none new |
@@ -122,9 +123,24 @@ probed again. Kamra.si (the public libraries' local heritage portal) gave two ex
 
 ### HR-1. Poreklo library: the Obrovac/Stanišić book (board 64)
 
-Not a new library, but still the largest Croatian list known online: "Borci 19. severnodalmatinske udarne divizije i
-učesnici NOR-a sa područja SO Obrovac nastanjeni u Stanišiću" (447 pp., document 433a0cb0…/00009191). It waits on the
-user's sign-in (board 64). Fighters only; activists as `role: 'activist'`.
+Not a new library, but still the largest Croatian list known online: *Borci 19. severnodalmatinske udarne divizije i
+učesnici NOR-a sa područja SO Obrovac nastanjeni u Stanišiću* (1982, 447 scan pages, document 433a0cb0…/00009191).
+**Read 2026-12-04** (the user was signed in; one request every 2.5 s, no errors): the whole OCR is in
+`E:\Projects\poreklo-crawl\text\00009191-stanisic-19-sdud.json`, its page index in that folder's README. Handed to 03
+to parse.
+
+The veterans' association of Stanišić (a Bačka village settled from the Obrovac area after the war) made it in
+1982–1984 for its 19. divizija section. About 132 people, each with a numbered SUBNOR questionnaire and most with a
+typed first-person biography; survivors, alive in 1982:
+- nos. 1–69: the 19. divizija's 5., 6., 7. and 14. brigada and its staff units, with the memorial board's captions
+  (birth date, date joined, battalion, brigade, duty) and tables with fathers' names;
+- nos. 70–91: people of the Obrovac municipality in the rear and the komande mesta;
+- nos. 93–96: Spomenica 1941 holders of the Sinjska krajina; nos. 97–120: the 2. dalmatinska proleterska's fighters;
+  nos. 121–132: the women of the Sinjska krajina in the NOB.
+
+What it adds: survivors for unit 79 (19. Sjevernodalmatinska divizija, which has only its fallen and commanders) and
+for unit 7 (2. dalmatinska), with birth dates, the date each joined and the duties. Fighters only; the rear's
+activists as `role: 'activist'`.
 
 ### HR-2. archive.org: the "Vojna biblioteka" uploads
 
@@ -157,11 +173,17 @@ user's sign-in (board 64). Fighters only; activists as `role: 'activist'`.
 
 ### HR-3. Hrčak (Croatian journals)
 
-A "confirm you're not a robot" page (HTTP 418) on the first request, in the pane and again in Brave: it asks a person to
-move the mouse and press "Continue to Hrčak"; not passed. A web search shows scattered items:
-bibliographies, a 1946 "Pali, umrli i nestali drugovi", a paper on Malo Nabrđe's victims. Local history journals
-(the county *zbornici* and the institutes' *Radovi*) may hold village lists of the fallen. The user can open it in
-the browser pane.
+A "confirm you're not a robot" page (HTTP 418) asks a person to move the mouse and press "Continue to Hrčak"; the user
+passed it in Brave on 2026-12-04 and the search was read there. Hrčak searches titles, abstracts and keywords, not the
+articles' text, so lists inside articles stay hidden:
+- "poginulih boraca": 2 articles: Samobor's rituals for the fallen (1992, the 1990s war) and the SUBNOR municipal
+  committee of Labin (*Časopis za suvremenu povijest* 53/1, 2021; a history of the veterans' organisation).
+- "palih boraca": none. "popis poginulih": 4, all out of scope (a 1990s brigade, Stari Grad's WWI dead, Catholic
+  victims' testimonies).
+- "žrtve rata" 1941: 3 articles about the 1964 census (Sobolevski 1993 and the replies), which the site already uses.
+
+No WWII fighter lists. A web search earlier showed scattered items (a 1946 "Pali, umrli i nestali drugovi", a paper on
+Malo Nabrđe's victims), found only through outside search engines.
 
 ### HR-4. DiZbi.HAZU
 
@@ -268,9 +290,9 @@ tried there.
 | Site | What stopped it | What to look at once it's open |
 |---|---|---|
 | sistory.si | Cloudflare | **done** 2026-12-04 in Brave (§1, SI-2): nothing new |
-| hrcak.srce.hr | "not a robot" page, HTTP 418, in Brave too: a person must move the mouse and press "Continue" | local journals' lists of the fallen |
+| hrcak.srce.hr | "not a robot" page, HTTP 418: a person must move the mouse and press "Continue" | **done** 2026-12-04, the user passed it in Brave (§2, HR-3): nothing |
 | babel.hathitrust.org | Cloudflare | **done** 2026-12-04 in Brave (§5) |
-| biblioteka.poreklo.rs | needs the user's sign-in | board 64's Obrovac/Stanišić book |
+| biblioteka.poreklo.rs | needs the user's sign-in | **done** 2026-12-04: the Stanišić book read whole (§2, HR-1) |
 
 ## 7. Recommendation: the next sources
 
@@ -278,16 +300,18 @@ tried there.
    units or a roster of the Pohorje units, which the site lacks); *Šentjur skozi borbo v svobodo* (~129 fallen with
    exact birth dates and the unit each fell in: references for the census's 9020 entries); Vidmar's Škofja Loka
    Spomenica 1941 holders (~20, with their first units, many of them in the Škofjeloški odred) and its 1975 sequel.
-   Open, with a text layer, no sign-in: the cheapest next step.
-2. **Poreklo's Obrovac/Stanišić book (board 64):** the only large Croatian list found online; the fighters of the
-   19. severnodalmatinska divizija and the NOR participants of the Obrovac municipality. Needs the user's sign-in.
+   Open, with a text layer, no sign-in: the cheapest next step. Approved by the user 2026-12-04 and handed to 03.
+2. **Poreklo's Obrovac/Stanišić book (board 64):** the only large Croatian list found online, ~132 survivors (the 19.
+   divizija's brigades, the 2. dalmatinska, Spomenica 1941 holders, women). Read whole 2026-12-04 and handed to 03 to
+   parse (§2, HR-1).
 3. **Macedonia, in print:** NUB Skopje's paid copies (board 63) and the Gostivar scan the user knows of. Nothing
    Macedonian is online beyond the census and Trajkovski. HathiTrust's search inside the Skopje 1969 book (§5) can find
-   the list's pages first, so the letter asks for exactly those.
+   the list's pages first, so the letter asks for exactly those. The user approved asking NUB for a price on
+   2026-12-04 (board 63; the lead routes the draft to 13).
 4. **Croatia and BiH, in print:** the HathiTrust hits not on the site (§5): Bugojno 1969, Laktaši 1981, Petrova gora,
    *Slavonija se budi*, the 43. istarska and 13. primorsko-goranska divizija, Hrvatsko Zagorje 1959, Dubrovnik 1985,
-   Zlarin. Each needs its pages looked at in a library (NSK Zagreb, NUB BiH) or a scan bought. Hrčak still waits for
-   the user to pass its check. The digital libraries of Zagreb, Sarajevo and Banja Luka have no digitised NOB books
+   Zlarin. Each needs its pages looked at in a library (NSK Zagreb, NUB BiH) or a scan bought. Hrčak (searched) has no
+   lists. The digital libraries of Zagreb, Sarajevo and Banja Luka have no digitised NOB books
    with lists.
 
 SIstory, the second recommendation of the first version of this file, was read in Brave the same day and holds
