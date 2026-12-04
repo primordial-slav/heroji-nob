@@ -115,6 +115,7 @@ Checks:
 - **dLib.si, a roster with survivors:** Mirko Fajdiga, *Pohorski partizani 1943* (Knjižnica NOV in POS 29/1, 1985):
   the fighters of the Pohorje units in 1943, 336 names, about 380 by the author's estimate
   ([PDF](https://www.dlib.si/stream/URN:NBN:SI:DOC-PP6NT9BC/1daab6d9-12b2-4dc3-85fc-8070dd724bca/PDF)). Not on znaci.
+  Parsed 2026-12-04 as a book across units (9192, `data-extraction/parse_pohorski_partizani.py`).
 - **Survivors in general:** outside znaci and Poreklo, the lists that name the war's survivors are the units'
   complete rosters. Online these are the Slovene "Knjižnica NOV in POS" volumes on sistory.si (see §7) and dLib.si,
   and *Banijski partizanski odredi 1941–45* (kupdf). The registers of the living (SUBNOR membership, the veterans'

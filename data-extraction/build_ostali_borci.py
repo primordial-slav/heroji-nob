@@ -136,7 +136,11 @@ COLUMN_BOOKS = {'spomenica-crnogorskim-antifasistima', 'cazinska-krajina-pali-bo
                 # Crna Trava's fallen by village: "Apostolović M. Denča 1944. Predejane", who killed him, where, his
                 # unit, and no verb, so the field reader read no death (2026-11-22, the user: "fill in Crna Trava's
                 # deaths"); only that list (COLUMN_LISTS)
-                'crna-trava'}
+                'crna-trava',
+                'pohorski-partizani-1943'}     # the Pohorje roster of 1943: "Arhar Tone-Notranjc, 1912-1944, Cerknica"
+# a column book that lists the living with the dead and leaves many with no fate at all (the Pohorje roster's "Arh
+# Matevž, 1926, Prevalje"): no death where the entry gives none, rather than the lists of the fallen's "poginuo"
+FATE_UNSTATED = {'pohorski-partizani-1943'}
 # a book of which one list only is a table: its other lists' entries are read as text (Crna Trava's heroes, whose
 # paragraphs give the birth and the death in words: "rođen 1924. u selu Mačkatici")
 COLUMN_LISTS = {'crna-trava': 'Oni koji su u naše danas i sutra ugradili svoje živote'}
@@ -713,7 +717,7 @@ def type_stated(e: dict) -> bool:
 
 def column_fields(e: dict) -> dict:
     # a list of officers names who fell and who lived (the XXXI. divizija's staffs): no death for one who lived
-    if e.get('survived') and not e.get('death_date'):
+    if not e.get('death_date') and (e.get('survived') or e.get('_book') in FATE_UNSTATED and not e.get('death_type')):
         return {'birth_place': e['born_in']} if e.get('born_in') else {}
     day = re.fullmatch(r'(\d{4})-(\d\d)-(\d\d)', e.get('death_date') or '')     # the Ludbreg lists give the battle's day
     out = {'birth_place': e.get('born_in') or '', 'death_type': e.get('death_type') or 'poginuo',

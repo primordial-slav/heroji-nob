@@ -3206,6 +3206,42 @@ export const sources: PdfSource[] = [
     description: 'Upitnici i kratke biografije 132 borca i učesnika NOB-a iz Bukovice i Sinjske krajine naseljenih u Stanišiću, iz 1982: borci 5, 6, 7. i 14. brigade i prištapskih jedinica 19. divizije, borci 2. dalmatinske proleterske brigade, nosioci Spomenice 1941, učesnici NOB-a u pozadini i komandama mesta i žene Sinjske krajine. Iz sadržaja smo uneli ime, ime oca i jedinicu, a za borce divizije sa spomen-ploče i datum rođenja, dan stupanja u NOR i dužnost. Knjiga nije vezana za jednu jedinicu. Gde je sigurno da je reč o borcu koji je već na sajtu, ono što knjiga piše o njemu dodali smo njegovom zapisu. Ostali su među Borcima drugih jedinica.'
   },
   {
+    id: 'sentjur',
+    title: 'Šentjur skozi borbo v svobodo',
+    author: 'Občinski odbor Zveze borcev Šentjur pri Celju',
+    pdfPath: 'https://www.dlib.si/details/URN:NBN:SI:DOC-DGPTPYGN',
+    thumbnail: '/images/pdf-thumbs/sentjur.jpg',
+    brigadeName: '',
+    description: 'Spisak „Za svobodo so dali svoja življenja” (str. 19–26): 130 poginulih sa područja Šentjura kod Celja, uz svakog rođenje, zanimanje, učešće u ratu i smrt. Uneti su borci i, označeni kao aktivisti, saradnici NOP-a, kuriri i članovi SKOJ-a; taoci, internirani i streljani za koje spisak ne kaže da su učestvovali u pokretu nisu uneti. Knjiga nije vezana za jednu jedinicu. Gde je sigurno da je reč o borcu koji je već na sajtu, ono što knjiga piše o njemu dodali smo njegovom zapisu. Ostali su među Borcima drugih jedinica. Knjiga je u Digitalnoj biblioteci Slovenije.'
+  },
+  {
+    id: 'skofja-loka-spomenica-1941',
+    title: 'Nosilci »Partizanskega znaka 1941« v škofjeloški občini',
+    author: 'Franc Vidmar',
+    pdfPath: 'https://www.dlib.si/details/URN:NBN:SI:DOC-KUBC4DEE',
+    thumbnail: '/images/pdf-thumbs/skofja-loka-spomenica-1941.jpg',
+    brigadeName: '',
+    description: 'Članak iz zbornika Loški razgledi 21 (1974, str. 165–172): kratke biografije 29 nosilaca Partizanske spomenice 1941 rođenih u opštini Škofja Loka ili nastanjenih u njoj. Članak nije vezan za jednu jedinicu. Gde je sigurno da je reč o borcu koji je već na sajtu, ono što članak piše o njemu dodali smo njegovom zapisu. Ostali su među Borcima drugih jedinica. Članak je u Digitalnoj biblioteci Slovenije.'
+  },
+  {
+    id: 'gabrovica',
+    title: 'Ko so v Gabrovici zorele češnje',
+    author: 'Miloš Ivančič',
+    pdfPath: 'https://www.dlib.si/details/URN:NBN:SI:DOC-SFFO3BY5',
+    thumbnail: '/images/pdf-thumbs/gabrovica.jpg',
+    brigadeName: '',
+    description: 'Spisak žrtava iz sela Gabrovica kod Črnog Kala (str. 108–113): ime, ime oca, rođenje, zanimanje, učešće u pokretu i smrt. Uneti su poginuli borci i, označeni kao aktivisti, aktivisti Osvobodilne fronte i slovenačke omladine, pripadnici VOS-a i Narodne zaštite i kuriri; meštani spaljeni i streljani kod kuće 28. maja 1944. i zatočenici za koje spisak ne kaže da su učestvovali u pokretu nisu uneti. Knjiga nije vezana za jednu jedinicu. Gde je sigurno da je reč o borcu koji je već na sajtu, ono što knjiga piše o njemu dodali smo njegovom zapisu. Ostali su među Borcima drugih jedinica. Knjiga je u Digitalnoj biblioteci Slovenije.'
+  },
+  {
+    id: 'pohorski-partizani-1943',
+    title: 'Pohorski partizani 1943',
+    author: 'Mirko Fajdiga',
+    pdfPath: 'https://www.dlib.si/details/URN:NBN:SI:DOC-PP6NT9BC',
+    thumbnail: '/images/pdf-thumbs/pohorski-partizani-1943.jpg',
+    brigadeName: '',
+    description: 'Spisak boraca pohorskih jedinica od 5. aprila 1943. do 8. januara 1944, od propasti Pohorskog bataljona do formiranja Zidanškove brigade (str. 442–453): 336 imena, uz svako godina rođenja, mesto i šta je s borcem bilo. Dezerteri i izdajnici sa spiska nisu uneti. Knjiga nije vezana za jednu jedinicu. Gde je sigurno da je reč o borcu koji je već na sajtu, ono što knjiga piše o njemu dodali smo njegovom zapisu. Ostali su među Borcima drugih jedinica. Knjiga je u Digitalnoj biblioteci Slovenije.'
+  },
+  {
     id: 'uzicka-gimnazija',
     title: 'Užička gimnazija 1839–1989',
     author: 'Stevan Ignjić, Milutin Pašić, Vojislav Lazović, Dragutin Korać',
