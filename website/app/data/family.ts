@@ -1963,6 +1963,37 @@ export const familyContributions: FamilyContribution[] = [
     from: 'V. Roca Šestanović, nećakinja',
     date: '2026-12',
   },
+  {
+    soldierId: '0035006838', // Priča Milan, 32. zagorska divizija (the book prints his name alone): J. Eror's form of 2026-12-05 20:58 with
+    // five photos (text, photos and name allowed). He knew him and recorded his memories: Milan Prica of Delić Poljana, who joined the
+    // partisans in Podravina, where the division fought; father, birth, death by correction 344071. His words, the slips mended
+    photo: '0035006838-1.jpg',
+    photoCaption: 'U kasnijim godinama',
+    pieces: [
+      { kind: 'photo', file: '0035006838-2.jpg', caption: 'Na lečenju na Malti, sa Milanom Šarićem iz Dalmacije i Milanom Tutnjem iz Hrvatskog primorja' },
+      { kind: 'photo', file: '0035006838-3.jpg', caption: 'Sa drugovima na Malti' },
+      { kind: 'photo', file: '0035006838-4.jpg', caption: 'Sa drugovima na Malti' },
+      {
+        kind: 'document',
+        file: '0035006838-5.jpg',
+        caption: 'Poleđina fotografije sa Malte, 1944, sa imenima drugova',
+        transcripts: ['Za dugo sećanje drugova sa Malte 1944. godina. Bjanić [?] Pajo, Slavonija; Božić Lazo, Kordun; Antić Nikola, Hr. Primorje; Dušan Dubajić, Lika; Malić Mihajlo, G. Kotar; Babić Dmitar, Lika; Prica Milan, Kordun.'],
+      },
+    ],
+    text: 'Trebalo bi da je to Milan Prica (1928–2020) iz sela Delić Poljana kod Cetingrada, od oca Cvijana i majke Mile. Kao dečak nekoliko puta se našao ustašama u rukama, ali je uvek imao sreće da ga nisu ubili. Majka mu je stradala od tifusa 1943. u Klokoču. Jedna rođena sestra sa troje dece ubijena je u obruču na Petrovoj gori maja 1942, a tri rođene sestre ubijene su u pokolju u Cetingradu septembra 1942. Iz obruča na Petrovoj gori Milan se sa grupom civila predao ustašama u Vojniću, na poziv sa letka bačenog iz aviona. Kad mu je popisivač ponudio da se spase ako upiše ustašku pitomačku školu, odgovorio je: „Ja u ustaše ne idem.” Vozom je s ostalim civilima odveden u logor Stara Gradiška, odakle ga je izbavila Diana Budisavljević. U Zagrebu je izdvojen za rad u Nemačkoj, ali je posle selekcije u Mariboru vraćen u Zavod za gluhonijeme u Zagrebu, a odatle poslat u jednu hrvatsku porodicu u Novigrad Podravski, da radi na seoskom imanju. Tamo se, kad su partizani prošli kroz mesto, priključio partizanima. U napadu na aerodrom kod Velike Gorice ranila ga je eksplozija i teško mu povredila nogu. Iz partizanske bolnice u Glini premešten je u bolnicu u Otočcu, odatle na Vis, pa brodom na Maltu, gde ga je operisao američki lekar. Posle rata bio je u komisijama za dodelu boračkih penzija. Kad mu je 9. 9. 1991. zapaljena kuća, izbegao je u Ilok, a kasnije u Padej. Umro je u Futogu 2020, sahranjen je u Padeju.',
+    from: 'J. Eror',
+    origin: 'visitor',
+    date: '2026-12',
+  },
+  {
+    soldierId: '0060002220', // Višnjić Đure Branko of Delić Poljana, 8. kordunaška divizija: J. Eror's form of 2026-12-05 19:28 (text and
+    // name allowed), from Milan Prica's recorded memories (0035006838); told in short: the comrade who turned back and the Ustaše by name
+    // left out (others, unflattering or a guess)
+    text: 'Prema sećanju Milana Price (1928–2020) iz Delić Poljane: partizani nisu imali dovoljno oružja, pa su se Branko i jedan njegov drug prijavili u ustaše u Slunju, da bi došli do oružja. Jedne noći pokušali su da s oružjem pobegnu iz ustaške kasarne; drug se u bekstvu predomislio i vratio, a Branko je pobegao i priključio se partizanima. Posle toga su ga, s još dvojicom Srba iz Delić Poljane, uhvatile ustaše iz Batnoge. Kad mu je ustaša rekao da legne da ga zakolje, Branko ga je udario u glavu, preskočio ogradu i pobegao, lakše ranjen od metka ispaljenog za njim. Milan ga je poslednji put video u obruču na Petrovoj gori maja 1942. Branko je poginuo 1943, kad je oslobađan Cetingrad, kao partizan koji je već imao čin: išao je odozdo, od Brkovića, i kod lipe kraj crkve pogodili su ga i ubili sa tornja.',
+    from: 'J. Eror',
+    origin: 'visitor',
+    date: '2026-12',
+  },
 ]
 
 export function contributionsFor(soldierId: string, otherIds: (string | undefined)[] = []): FamilyContribution[] {
