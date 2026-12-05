@@ -1129,8 +1129,9 @@ export const familyContributions: FamilyContribution[] = [
   },
   {
     soldierId: '0122961397', // Miljenović Božo of Trupinjak (Krnjak): his granddaughter's missing-fighter form of 2026-11-24 12:07 (text yes,
-    // name no; Porodična arhiva 9990000063); her brothers unnamed, as she wrote (the user, 2026-11-24)
-    text: 'Bio je prvoborac, u odredu Trupinjska kosa. Iz rata je izašao kao kapetan, a kasnije postao major. Tri njegova brata poginula su u partizanima.',
+    // name no; Porodična arhiva 9990000063); the brothers named in her mail of 2026-12-04 09:43: Milan (0060001336), Miloš (census
+    // 0132017841), Petar (fell in 1946, after the war: no record)
+    text: 'Bio je prvoborac, u odredu Trupinjska kosa. Iz rata je izašao kao kapetan, a kasnije postao major. Tri njegova brata su poginula: Milan 1943, Miloš, koji se 1945. sa svega 16 godina pridružio partizanima, kod Trsta, i Petar 1946, prilikom hvatanja ostataka ustaša.',
     from: 'iz porodične arhive',
     date: '2026-11',
   },
@@ -1634,7 +1635,10 @@ export const familyContributions: FamilyContribution[] = [
   },
   {
     soldierId: '0122961423', // Roca Ive Mile of Vodice: his daughter's missing-fighter form of 2026-11-25 19:05 (text and name allowed;
-    // Porodična arhiva 9990000098)
+    // Porodična arhiva 9990000098); her photo of him in uniform, form of 2026-12-05 13:24 (cut to the chest; the whole in the album)
+    photo: '0122961423-1.jpg',
+    photoCaption: 'U partizanskoj uniformi',
+    pieces: [{ kind: 'photo', file: '0122961423-2.jpg', caption: 'Cela fotografija' }],
     text: 'Preživio je rat i radio na obnovi zemlje. Poslije je završio vojnu školu u Divuljama i postao oficir JNA.',
     from: 'V. Roca Šestanović, kći',
     date: '2026-11',
@@ -1936,6 +1940,27 @@ export const familyContributions: FamilyContribution[] = [
     // the grandson of his brother Franjo (text and name allowed, no photos sent), his words with the slips mended
     text: 'Posle rata porodici Ceh oduzeli imovinu zbog nemačke nacionalnosti i neučestvovanja u ratu, iako je on bio partizanski oficir, a njegov otac Jakob partizanski jatak. Martinova slika bila je izložena u Muzeju revolucije u Novom Sadu.',
     from: 'S. Ceh, unuk njegovog brata',
+    date: '2026-12',
+  },
+  {
+    soldierId: '0122938142', // Rajić Dušanka of Kusonje, bolničarka in the book: the form of 2026-12-04 09:58 by Stoja's daughter (text yes,
+    // name no); father, rank and place of death patched (family over the book); the birth year "1917.?" left out
+    text: 'Bila je puškomitraljezac i poginula u obrani Garešnice. Na groblju u selu Podgarić podignut joj je spomenik.',
+    from: 'iz porodične arhive',
+    date: '2026-12',
+  },
+  {
+    soldierId: '0132017841', // Miljenović Petar Miloš of Trupinjak, census part Hrvatska: his brother Božo's granddaughter's mail of
+    // 2026-12-04 09:43 (a mail, no permission lines: no name); place of death patched to Trst
+    text: 'Partizanima se pridružio 1945, sa svega 16 godina, i poginuo kod Trsta.',
+    from: 'iz porodične arhive',
+    date: '2026-12',
+  },
+  {
+    soldierId: '0132038303', // Alfirev Paško Šime of Vodice, census part Hrvatska: his niece's form and photo of 2026-12-05 13:30 (text,
+    // photos and name allowed); place of death patched to Kašić (family over the census's Benkovac)
+    photo: '0132038303-1.jpg',
+    from: 'V. Roca Šestanović, nećakinja',
     date: '2026-12',
   },
 ]
