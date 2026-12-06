@@ -765,7 +765,10 @@ export const familyContributions: FamilyContribution[] = [
   },
   {
     soldierId: '0122961376', // Jasenovčanin Vase Petar of Jasenovčani (Sisak), 7. banijska divizija: his granddaughter's missing-fighter
-    // form of 2026-11-23 15:18 (Porodična arhiva 9990000029)
+    // form of 2026-11-23 15:18 (Porodična arhiva 9990000029); his photo by her mail of 2026-12-06 09:27: taken 1945-1947, sent to his
+    // father in Canada (who died in 1948), in what she thinks is a militia uniform
+    photo: '0122961376-1.jpg',
+    photoCaption: 'Ubrzo posle rata (1945–1947); fotografija poslata ocu u Kanadu',
     text: 'U rat je stupio sa 18 godina i cijeli rat bio borac 7. banijske udarne divizije. Ranjen je kod Prozora. Poslije rata bio je komandir milicijske stanice.',
     from: 'T. Kovačević, unuka',
     date: '2026-11',
@@ -1966,7 +1969,7 @@ export const familyContributions: FamilyContribution[] = [
   {
     soldierId: '0035006838', // Priča Milan, 32. zagorska divizija (the book prints his name alone): J. Eror's form of 2026-12-05 20:58 with
     // five photos (text, photos and name allowed). He knew him and recorded his memories: Milan Prica of Delić Poljana, who joined the
-    // partisans in Podravina, where the division fought; father, birth, death by correction 344071. His words, the slips mended
+    // partisans in Podravina, where the division fought; surname Prica, father, birth, death by correction 344071 (Prica by the user's word, 2026-12-06). His words, the slips mended
     photo: '0035006838-1.jpg',
     photoCaption: 'U kasnijim godinama',
     pieces: [
