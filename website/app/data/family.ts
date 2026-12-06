@@ -1997,6 +1997,26 @@ export const familyContributions: FamilyContribution[] = [
     origin: 'visitor',
     date: '2026-12',
   },
+  {
+    soldierId: '0005100809', // Raosavljević Stevana Ljubo of Štitarica, 3. proleterska sandžačka: his grandson's forms of 2026-12-06
+    // 17:50 (no permissions) and 17:54 (text, photos and name allowed), the second with three files: his portrait (a halftone
+    // print, blurred), the article on his rehabilitation (sent first on 2026-11-30, then without permission; entry 9990000134,
+    // 318779) and again the unrelated court ruling of another person's pension case (left out). The note is the article's facts
+    // in its ijekavica; rank potpukovnik by 344072
+    photo: '0005100809-1.jpg',
+    photoCaption: 'U oficirskoj uniformi',
+    pieces: [{ kind: 'document', file: '0005100809-2.jpg', caption: 'Novinski članak o njegovoj rehabilitaciji' }],
+    text: 'Na Sutjesci je ostao bez prve žene i djeteta. Po činu je bio potpukovnik. Poslije rata bio je u Štabu Šeste armije, zatim predsjednik Vojnog suda u Sarajevu i načelnik Odjeljenja za penzije Ministarstva odbrane. Kao navodni informbirovac uhapšen je 27. 4. 1949. i do 16. 10. 1952. bio je na Golom otoku; 1958. ponovo je uhapšen i tamo proveo još dvije godine. Apelacioni sud u Beogradu ga je rehabilitovao.',
+    from: 'Lj. Raosavljević, unuk',
+    date: '2026-12',
+  },
+  {
+    soldierId: '0122958708', // Stiković Vidoja Milorad of Toci, Peta sandžačka brigada (fell April 1945): his great-grandson's form of
+    // 2026-12-06 17:44 (text and name allowed)
+    text: 'Imao je dva sina, dobio ih je u toku rata: Diko i Vidoje.',
+    from: 'V. Vuksa, praunuk',
+    date: '2026-12',
+  },
 ]
 
 export function contributionsFor(soldierId: string, otherIds: (string | undefined)[] = []): FamilyContribution[] {
