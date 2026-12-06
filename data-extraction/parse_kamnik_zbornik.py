@@ -14,9 +14,9 @@ partiz. bolničar or prekomorec; Cerar Franc of Breg pri Komendi, whose row prin
 one), and, marked activists, the courier, the OF activist and the "ilegalka". Out: the four "partizan, ubežnik"
 (deserters: two killed by the partisans, one by the UDBA, one dead in a postwar prison), a volunteer of the JLA who
 died in September 1945, and the rows whose activity is any other (civilist, nemški mobiliziranec, domobranec,
-gestapovec, a soldier of the Yugoslav army of April 1941, ...). Held (HELD_IN): the 25 partisans and the OF
-activist whom the book says the partisans killed ("likvidacija | partizani"), giving no cause; by the rule for a
-shooting by one's own side with no stated cause they wait for the user's word.
+gestapovec, a soldier of the Yugoslav army of April 1941, ...). The 25 partisans and the OF activist whom the book
+says the partisans killed ("likvidacija | partizani", no cause given; three of them after the war) go in by the user's
+word of 2026-12-06, as Kožuh Stanko of the Pohorje roster did.
 
 The book's fixes pages ("Popravki in dodatki po župnijah in krajih", pp. 144-149) are applied: they make four men of
 the list partisans whom it calls civilians (Rak Milan, Rebernik Zorko, Zavasnik Janez of 1927, Poljanšek Janez) and add
@@ -53,9 +53,6 @@ URL = 'https://www.dlib.si/details/URN:NBN:SI:DOC-QOV8O1ZW'
 TITLE = 'Zbornik žrtev 2. svetovne vojne v občini Kamnik'
 LIST = 'Žrtve po župnijah in krajih'
 FIXES = 'Popravki in dodatki po župnijah in krajih'
-# the partisans the book says the partisans killed, with no cause: in only on the user's word
-HELD_IN = False
-
 ACTIVISTS = ('kurir', 'aktivist', 'ilegal')
 # the places of death the book abbreviates or gives in a case
 PLACE = {'K. Dobrava': 'Komendska Dobrava', 'Vel. planina': 'Velika planina', 'Vel. Hrib': 'Veliki Hrib',
@@ -106,9 +103,8 @@ def main():
         if 'ubežnik' in act:
             out.append(name)
             continue
-        if by == 'partizani' and not HELD_IN:
-            held.append(f'{rid} {name}')
-            continue
+        if by == 'partizani':
+            held.append(rid)            # in, by the user's word (counted for the summary only)
         last, first, *house = [x.strip() for x in name.split(', ', 2)]
         last = '-'.join(w.capitalize() for w in last.split('-'))
         cells = [f'h. št. {hst}' if hst else '', born, died, place, how, by, act, status]
@@ -144,7 +140,7 @@ def main():
         entries.append(e)
     write_text(OUT, json.dumps(entries, ensure_ascii=False, indent=1) + '\n')
     print(len(entries), 'entries ->', OUT.name, f'({sum(not e.get("role") for e in entries)} fighters);',
-          len(out), 'deserters out;', len(held), 'killed by the partisans held')
+          len(out), 'deserters out;', len(held), 'killed by the partisans (in)')
 
 
 if __name__ == '__main__':
