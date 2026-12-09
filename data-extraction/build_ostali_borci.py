@@ -111,7 +111,9 @@ NOMINATIVE_FATHERS = {'tuzla-spomen-knjiga', 'ostrvica',      # (Ostrvica's cens
                       'porodicna-arhiva',                   # (a family's papers: the father as they name him)
                       'poruke-posetilaca', 'vikipedija',    # (a visitor's message, a Wikipedia article: likewise)
                       'hrvatski-biografski-leksikon',       # (a lexicon's article: likewise)
-                      'hum'}                                # (Hum's fallen: "син Миланов", the parser's nominative)
+                      'hum',                                # (Hum's fallen: "син Миланов", the parser's nominative)
+                      'laktasi',                            # (Laktaška župa's "Раде (Цвијо) Јањић")
+                      'pantici'}                            # (Pantići's "Игњо, син Митров", the parser's nominative)
 # books that print him as a possessive ("Mitrov", "Jovanova"): fathers_name is the nominative the site's names know
 POSSESSIVE_FATHERS = {'trebinjci-pali', 'spomenica-crnogorskim-antifasistima',
                       'revolucionarno-grahovo', 'bozice',       # (Grahovo's "Mićunov", Božiće's "Desa Veljova")
