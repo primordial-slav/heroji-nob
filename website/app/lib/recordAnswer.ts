@@ -117,14 +117,17 @@ function plainRecord(soldier: Soldier, unit: Unit, lang: Lang): { html: string; 
   const notes = contributionsFor(soldier.soldier_id, (soldier.other_sources ?? []).map((o) => o.soldier_id)).filter((c) => c.text)
   const noteHeading = notes.every((c) => c.origin === 'facebook') ? t.family.titleFacebook
     : notes.every((c) => c.origin) ? t.family.titleVisitor : notes.some((c) => c.origin) ? t.family.titleMixed : t.family.title
-  const shownUnit = soldier.unit_name || name
+  // a record's own unit_name only where it says more than its file's unit (a family-archive record moved into its unit
+  // keeps the unit its report named, the same unit: 13's note of 2026-12-09 on Gaćinović Branko)
+  const ownUnit = soldier.unit_name && soldier.unit_name !== unit.name && soldier.unit_name !== name ? soldier.unit_name : ''
+  const shownUnit = ownUnit || name
   const description = [shownUnit, ...honours, ...told, ...notes.map((c) => c.text!)].join(' · ').slice(0, LONGEST_DESCRIPTION)
   const entries = entriesOf(soldier).filter((e) => e.additional_info)
   const html = [
     `<div id="record-plain" class="record-plain container">`,
     `<h1>${esc(soldier.full_name)}</h1>`,
-    soldier.unit_name
-      ? `<p>${esc(soldier.unit_name)} · <a href="${localePath(lang, `/units/${unit.id}`)}">${esc(name)}</a></p>`
+    ownUnit
+      ? `<p>${esc(ownUnit)} · <a href="${localePath(lang, `/units/${unit.id}`)}">${esc(name)}</a></p>`
       : `<p><a href="${localePath(lang, `/units/${unit.id}`)}">${esc(name)}</a></p>`,
     honours.length ? `<p>${esc(honours.join(' · '))}</p>` : '',
     notes.length ? `<h2>${esc(noteHeading)}</h2>` : '',
