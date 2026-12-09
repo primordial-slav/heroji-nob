@@ -108,10 +108,11 @@ Checks:
   with dates and split into BORCI and TALCI; 6 link to a sistory record; about 2,500 entries are single graves.
   Example: the Orehek memorial (4884) names "LENASSI JOŽEF 16.I.1912-28.IX.1943", our Gradnikova 0064001639.
 - **dLib.si:** municipal books with lists of the fallen, for example Alojz Kos's book on Radovljica's monuments, with
-  an alphabetical list of the NOV fallen and the victims of fascist violence
-  ([PDF](https://www.dlib.si/stream/URN:NBN:SI:DOC-QOV8O1ZW/6b2fe42f-9b1c-452d-87db-6a0d790113ec/PDF)), and
-  *Zbornik žrtev 2. svetovne vojne v občini Kamnik* (2nd ed. 2004; every victim, both sides). dLib's search by URL
-  found nothing for "seznam padlih borcev"; it needs a search by hand, municipality by municipality.
+  an alphabetical list of the NOV fallen and the victims of fascist violence (its record not found yet: the PDF link
+  first given here for it was the Kamnik book's), and *Zbornik žrtev 2. svetovne vojne v občini Kamnik* (2nd ed.
+  2004; every victim, both sides; [DOC-QOV8O1ZW](https://www.dlib.si/details/URN:NBN:SI:DOC-QOV8O1ZW), parsed
+  2026-12-06: 9193). dLib's search by URL found nothing for "seznam padlih borcev"; it needs a search by hand,
+  municipality by municipality.
 - **dLib.si, a roster with survivors:** Mirko Fajdiga, *Pohorski partizani 1943* (Knjižnica NOV in POS 29/1, 1985):
   the fighters of the Pohorje units in 1943, 336 names, about 380 by the author's estimate
   ([PDF](https://www.dlib.si/stream/URN:NBN:SI:DOC-PP6NT9BC/1daab6d9-12b2-4dc3-85fc-8070dd724bca/PDF)). Not on znaci.

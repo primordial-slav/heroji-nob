@@ -3242,6 +3242,15 @@ export const sources: PdfSource[] = [
     description: 'Spisak boraca pohorskih jedinica od 5. aprila 1943. do 8. januara 1944, od propasti Pohorskog bataljona do formiranja Zidanškove brigade (str. 442–453): 336 imena, uz svako godina rođenja, mesto i šta je s borcem bilo. Dezerteri i izdajnici sa spiska nisu uneti. Knjiga nije vezana za jednu jedinicu. Gde je sigurno da je reč o borcu koji je već na sajtu, ono što knjiga piše o njemu dodali smo njegovom zapisu. Ostali su među Borcima drugih jedinica. Knjiga je u Digitalnoj biblioteci Slovenije.'
   },
   {
+    id: 'kamnik-zbornik',
+    title: 'Zbornik žrtev 2. svetovne vojne v občini Kamnik',
+    author: 'Milan Šuštar (ur.)',
+    pdfPath: 'https://www.dlib.si/details/URN:NBN:SI:DOC-QOV8O1ZW',
+    thumbnail: '/images/pdf-thumbs/kamnik-zbornik.jpg',
+    brigadeName: '',
+    description: 'Spisak „Žrtve po župnijah in krajih” (str. 10–57) sa popravkama i dopunama sa kraja knjige (str. 144–149): poginuli u ratu iz opštine Kamnik, po župama i selima, uz svakog rođenje, smrt, kako je i od koga poginuo, učešće u ratu i zanimanje. Spisak broji i civile, mobilisane u nemačku vojsku i domobrane; uneti su partizani, partizanke i prekomorci i, označeni kao aktivisti, jedan kurir, jedan aktivista Osvobodilne fronte i jedna ilegalka. Dezerteri nisu uneti. Knjiga nije vezana za jednu jedinicu. Gde je sigurno da je reč o borcu koji je već na sajtu, ono što knjiga piše o njemu dodali smo njegovom zapisu. Ostali su među Borcima drugih jedinica. Knjiga je u Digitalnoj biblioteci Slovenije.'
+  },
+  {
     id: 'uzicka-gimnazija',
     title: 'Užička gimnazija 1839–1989',
     author: 'Stevan Ignjić, Milutin Pašić, Vojislav Lazović, Dragutin Korać',

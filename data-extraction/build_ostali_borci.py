@@ -137,7 +137,8 @@ COLUMN_BOOKS = {'spomenica-crnogorskim-antifasistima', 'cazinska-krajina-pali-bo
                 # unit, and no verb, so the field reader read no death (2026-11-22, the user: "fill in Crna Trava's
                 # deaths"); only that list (COLUMN_LISTS)
                 'crna-trava',
-                'pohorski-partizani-1943'}     # the Pohorje roster of 1943: "Arhar Tone-Notranjc, 1912-1944, Cerknica"
+                'pohorski-partizani-1943',     # the Pohorje roster of 1943: "Arhar Tone-Notranjc, 1912-1944, Cerknica"
+                'kamnik-zbornik'}              # Kamnik's dead by village: birth, death, where, how, by whom, activity
 # a column book that lists the living with the dead and leaves many with no fate at all (the Pohorje roster's "Arh
 # Matevž, 1926, Prevalje"): no death where the entry gives none, rather than the lists of the fallen's "poginuo"
 FATE_UNSTATED = {'pohorski-partizani-1943'}
