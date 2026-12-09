@@ -3881,6 +3881,24 @@ export const sources: PdfSource[] = [
     description: 'Hronika sela Brusnica kod Gornjeg Milanovca. Iz nje: poginuli, umrli i nestali građani Brusnice u Drugom svetskom ratu. Uneti su borci NOVJ; civili, ratni zarobljenici, četnici i vojnici Aprilskog rata nisu uneti. Knjiga nije vezana za jednu jedinicu. Gde je sigurno da je reč o borcu koji je već na sajtu, ono što knjiga piše o njemu dodali smo njegovom zapisu. Ostali su među Borcima drugih jedinica.'
   },
   {
+    id: 'hum',
+    title: 'Selo Hum',
+    author: 'Miodrag Stevanović',
+    pdfPath: 'poreklo:hum',
+    thumbnail: '/images/pdf-thumbs/hum.jpg',
+    brigadeName: '',
+    description: 'Hronika sela Hum kod Niša. Iz nje: spisak Humljana partizana od 1944. godine (97 imena; uz ime stoji porodica kako je selo zove, ne prezime), spisak 17 Humljana mobilisanih u novembru 1944. za Sremski front i poginuli u ratu po porodicama sela (str. 60–62, 102–115, 143–144). Uneti su borci i, označeni kao aktivisti, članovi seoskog aktiva NOP-a, naoružane desetine i SKOJ-a koje knjiga imenuje. Ubijeni kao saradnici četnika, vojnici poginuli u Aprilskom ratu 1941. i civilne žrtve nisu uneti. Knjiga nije vezana za jednu jedinicu. Gde je sigurno da je reč o borcu koji je već na sajtu, ono što knjiga piše o njemu dodali smo njegovom zapisu. Ostali su među Borcima drugih jedinica.'
+  },
+  {
+    id: 'lipar',
+    title: 'Lipar: srpska dobrovoljačka kolonija u Bačkoj',
+    author: 'Đorđe Stanić i saradnici',
+    pdfPath: 'poreklo:lipar',
+    thumbnail: '/images/pdf-thumbs/lipar.jpg',
+    brigadeName: '',
+    description: 'Monografija sela Lipar kod Kule, do 1941. dobrovoljačke kolonije Sokolac. Iz nje: 42 Liparčana poginula u Oslobodilačkom ratu 1941–1945, većina s godinom i mestom pogibije, nosioci Partizanske spomenice 1941. iz Lipara, s kratkim biografijama, i aktivni učesnici NOP-a od 1941. (str. 371–379). Učesnici NOP-a za koje knjiga ne kaže da su bili borci označeni su kao učesnici. Žrtve fašističkog terora iz iste knjige nisu unete. Knjiga nije vezana za jednu jedinicu. Gde je sigurno da je reč o borcu koji je već na sajtu, ono što knjiga piše o njemu dodali smo njegovom zapisu. Ostali su među Borcima drugih jedinica.'
+  },
+  {
     // Trajkovski's survey of Macedonia's memorials (archive.org, CC BY-NC-ND 4.0): its second part's names, read from
     // archive.org's scan, which stays there (nothing derived from it on the site but the entries)
     id: 'trajkovski-1986',
