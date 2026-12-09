@@ -18,7 +18,7 @@ In, as fighters who fell:
         стрељани 29. јуна 1944. године" (14; the memorial where they were shot, scan 28, stands in Batalage).
     Brdarica (scan 29, 22; the same 22 on Draginje's monument, scan 41, are one entry each), Bresnica (scan 30, 8),
     Goločelo (scan 32, 23), Donje Crniljevo (scan 35, 26, the plaque of "народ Доњег Црниљева и Галовића", so no
-    village), Draginje (scan 41, 26), Zukve (scan 51, 18), Njutice (scan 55, 20), Mali Bošnjak (scan 56, 12),
+    village), Draginje (scan 41, 26), Zukve (scan 51, 18), Ljutice (scan 55, 20), Mali Bošnjak (scan 56, 12),
     Svileuva (scan 61, 49), Subotica (scan 62, 15), Bukovine (scan 66, 12).
 
 In as references only (`reference_only`, the user's decision of 2026-11-27 for Trajkovski's memorials: no record of
@@ -28,7 +28,7 @@ Gradojević's "Палим борцима у Другом светском рат
 Crniljevo's plaque of the First World War (scan 35, all died in 1941), which do not say on which side.
 
 Out: the dead of the Balkan wars and the First World War, the victims of fascist terror (Batalage, Bresnica), those
-Batalage's monument lists as shot in camps, the three of Njutice who fell in the April war of 1941, and Šabačka
+Batalage's monument lists as shot in camps, the three of Ljutice who fell in the April war of 1941, and Šabačka
 Kamenica's monument, whose transcription does not say which of its three plates holds the Second World War.
 
 The lists are typed here from the OCR, its slips mended: Б for Ђ ("Бурић", "Борђе", "Бокић": Ђурић, Ђорђе, Ђокић),
@@ -36,7 +36,8 @@ The lists are typed here from the OCR, its slips mended: Б for Ђ ("Бурић"
 Koceljeva's monument was read on its page image (2026-12-09, before the user's rule "OCR text only" for the Poreklo
 library stopped further looks): Ђурић Чедомир, Ћирић Здравко (the OCR's "'Eth", "EHF.-nh"), Панић Михајло,
 Малезановић, and Никола Ђукић above, whom Subotica's OCR gives as Вукић and Букић: he is Ђукић there too, and Mali
-Bošnjak's "Бирић Здравко" is Ћирић.
+Bošnjak's "Бирић Здравко" is Ћирић. The OCR's "Њутице" is the village of Ljutice (Њ for Љ; the units' books have
+"Ljutice, Koceljevo").
 
 Output: data-extraction/poreklo/koceljeva-entries.json (IDs 9196LLNNNN: the list's number LL and the name's NNNN in
 it as printed; a name merged into another list's entry has no ID of its own).
@@ -139,7 +140,7 @@ LISTS = [
 Аврамовић Михаило; Аврамовић Новак; Антонић Иван; Антонић Михаило; Антонић Милосав; Антонић Душан; Драгићевић Милан;
 Ђорђевић Јордан; Јелић Драгољуб; Јелић Борисав; Јелић Живан; Јелић Душан; Марјановић Богдан; Марјановић Јордан;
 Миловановић Живојин; Павловић Илија; Павловић Чедомир; Сокић Боривој"""),
-    (15, 55, 'Njutice', 'Njutice: Oni padoše za slobodu svoga naroda 1941–1945. (1980)', 'fallen', None, """
+    (15, 55, 'Ljutice', 'Ljutice: Oni padoše za slobodu svoga naroda 1941–1945. (1980)', 'fallen', None, """
 Драгићевић Љ. Милорад; Вукић Д. Милинко; Живковић Ж. Живота; Ивановић Здравко; Илић М. Живојин; Игњатовић Д. Милорад;
 Матић П. Пантелија; Марковић А. Ненад; Михајловић Ј. Боривоје; Михајловић Ж. Остоја; Миловановић С. Маринко;
 Мићић В. Ненад; Николић М. Тихомир; Павловић Д. Милорад; Пантелић Д. Војислав; Перић С. Живадин;
