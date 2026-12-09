@@ -3357,26 +3357,6 @@
     "pdf_x_end": 347.3
   },
   {
-    "last_name": "Crvelić",
-    "middle_name": "",
-    "first_name": "Nikola",
-    "fathers_name": "",
-    "full_name": "Crvelić Nikola",
-    "additional_info": "ratar, rođen 1912, Ogar — Srem, poginuo 16. II 1944. u s. Morović",
-    "birth_year": "1912",
-    "death_type": "poginuo",
-    "pdf_page": 34,
-    "pdf_y": 249.9,
-    "pdf_x": 67.8,
-    "pdf_y_end": 264.9,
-    "pdf_file": "4-vojvodjanska.pdf",
-    "soldier_id": "0076000137",
-    "birth_place": "Ogar, Srem",
-    "death_date": "16.02.1944",
-    "death_place": "Morović",
-    "pdf_x_end": 347.5
-  },
-  {
     "last_name": "Crvenić",
     "middle_name": "",
     "first_name": "Nikola",
@@ -3393,7 +3373,23 @@
     "soldier_id": "0076000138",
     "occupation": "zemljoradnik",
     "rank": "desetar",
-    "pdf_x_end": 347.3
+    "pdf_x_end": 347.3,
+    "other_sources": [
+      {
+        "soldier_id": "0076000137",
+        "name": "Crvelić Nikola",
+        "additional_info": "ratar, rođen 1912, Ogar — Srem, poginuo 16. II 1944. u s. Morović",
+        "pdf_file": "4-vojvodjanska.pdf",
+        "pdf_page": 34,
+        "pdf_x": 67.8,
+        "pdf_y": 249.9,
+        "pdf_x_end": 347.5,
+        "pdf_y_end": 264.9
+      }
+    ],
+    "death_type": "poginuo",
+    "death_date": "16.02.1944",
+    "death_place": "Morović"
   },
   {
     "last_name": "Cvejić",
@@ -3504,7 +3500,26 @@
     "birth_place": "Brestač, Srem",
     "death_date": "19.08.1944",
     "death_place": "Jabuka",
-    "pdf_x_end": 347.7
+    "pdf_x_end": 347.7,
+    "occupation": "zemljoradnik",
+    "borrowed": [
+      "occupation"
+    ],
+    "other_sources": [
+      {
+        "soldier_id": "0009000163",
+        "name": "Cvetković Đorđe",
+        "additional_info": "1925, Brestač (Ruma), zemljoradnik, borac, poginuo na Jabuci",
+        "pdf_file": "prva-vojvodjanska.pdf",
+        "pdf_page": 5,
+        "pdf_x": 206.3,
+        "pdf_y": 393.9,
+        "pdf_x_end": 347.6,
+        "pdf_y_end": 421.4,
+        "rank": "borac",
+        "unit_file": "prva-vojvodjanska-soldiers.json"
+      }
+    ]
   },
   {
     "last_name": "Damjanović",
@@ -3589,7 +3604,21 @@
     "birth_place": "Crniljevo, Srbija",
     "death_date": "08.02.1945",
     "death_place": "u s. Voćin — Hum",
-    "pdf_x_end": 361.0
+    "pdf_x_end": 361.0,
+    "other_sources": [
+      {
+        "soldier_id": "9025013283",
+        "name": "Damnjanović (Dobrosav) Svetozar",
+        "additional_info": "rođen (godina nepoznata), Donje Crniljevo (Koceljevo). Srbin, poginuo 1945. u NOBu, Voćin-slavonija",
+        "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/Srb.pdf#page=488",
+        "source_page": 488,
+        "ref_book": "zrtve-rata-1964-srb"
+      }
+    ],
+    "ethnicity": "Srbin",
+    "borrowed": [
+      "ethnicity"
+    ]
   },
   {
     "last_name": "Danilov",
@@ -4706,7 +4735,40 @@
     "soldier_id": "0076000198",
     "rank": "bolničarka",
     "pdf_x_end": 362.9,
-    "party": "SKOJ"
+    "party": "SKOJ",
+    "other_sources": [
+      {
+        "soldier_id": "9027008447",
+        "name": "Dukić (Živan) Mara",
+        "additional_info": "rođena 1922, Ležimir (Sremska Mitrovica). Srpkinja, poginula 1944. u NOBu, Crna gora",
+        "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/Voj.pdf#page=441",
+        "source_page": 441,
+        "ref_book": "zrtve-rata-1964-voj"
+      },
+      {
+        "soldier_id": "9096000167",
+        "name": "Dukić Živan Mara",
+        "additional_info": "Stevo Dapčević, Žrtve sela Ležimira 1941-1945.: 167. Dukić (Živan) Mara, rođena 1922, poginula 1944. u NOB-u, u Crnoj Gori",
+        "source_url": "https://biblioteka.poreklo.rs/ResCarta/jsp/RcWebImageViewer.jsp?doc_id=a6202620-b210-4465-8bdc-5bcf4cbe8c24/00000001/00000001/00005912&pg_seq=106",
+        "source_page": 105,
+        "ref_book": "lezimir"
+      }
+    ],
+    "ethnicity": "Srpkinja",
+    "borrowed": [
+      "death_date",
+      "death_place",
+      "death_type",
+      "ethnicity"
+    ],
+    "death_type": "poginuo",
+    "death_date": "1944",
+    "death_place": "Crna Gora",
+    "variants": {
+      "born": [
+        "1922"
+      ]
+    }
   },
   {
     "last_name": "Dukić",
@@ -4967,7 +5029,21 @@
     "birth_place": "Karlovci, Srem",
     "death_date": "20.10.1944",
     "death_place": "Stepojevac",
-    "pdf_x_end": 348.5
+    "pdf_x_end": 348.5,
+    "other_sources": [
+      {
+        "soldier_id": "9027004159",
+        "name": "Gajnović (Nikola) Nikola",
+        "additional_info": "rođen 1925, Sremski Karlovci (Novi Sad). Srbin, poginuo 1944. u NOBu, Stepojevac",
+        "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/Voj.pdf#page=242",
+        "source_page": 242,
+        "ref_book": "zrtve-rata-1964-voj"
+      }
+    ],
+    "ethnicity": "Srbin",
+    "borrowed": [
+      "ethnicity"
+    ]
   },
   {
     "last_name": "Gajić",
@@ -7749,7 +7825,22 @@
     "occupation": "domaćica",
     "rank": "bolničarka",
     "pdf_x_end": 350.1,
-    "party": "SKOJ"
+    "party": "SKOJ",
+    "other_sources": [
+      {
+        "soldier_id": "0009000420",
+        "name": "Jeremić Mara",
+        "additional_info": "1923, Čerević, đak, borac",
+        "pdf_file": "prva-vojvodjanska.pdf",
+        "pdf_page": 12,
+        "pdf_x": 207.1,
+        "pdf_y": 471.7,
+        "pdf_x_end": 348.6,
+        "pdf_y_end": 490.6,
+        "rank": "borac",
+        "unit_file": "prva-vojvodjanska-soldiers.json"
+      }
+    ]
   },
   {
     "last_name": "Jeremić",
@@ -8310,7 +8401,21 @@
     "birth_place": "Zagajica, Banat",
     "death_date": "08.02.1945",
     "death_place": "Lisičine",
-    "pdf_x_end": 328.6
+    "pdf_x_end": 328.6,
+    "other_sources": [
+      {
+        "soldier_id": "9027010441",
+        "name": "Jovanovi (Cejo) Milenko",
+        "additional_info": "rođen 1922, Zagajica (Uljma). Srbin, poginuo 1945. u NOBu, Nepoznato",
+        "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/Voj.pdf#page=566",
+        "source_page": 566,
+        "ref_book": "zrtve-rata-1964-voj"
+      }
+    ],
+    "ethnicity": "Srbin",
+    "borrowed": [
+      "ethnicity"
+    ]
   },
   {
     "last_name": "Jovanović",
@@ -9951,7 +10056,6 @@
     "fathers_name": "",
     "full_name": "Klavinka Bora",
     "additional_info": "ratar, rođr\" 1927, Sot — Srem, poginuo 21. X 1944. u s. Grabovci",
-    "birth_year": "",
     "death_type": "poginuo",
     "pdf_page": 40,
     "pdf_y": 117.9,
@@ -9961,7 +10065,25 @@
     "soldier_id": "0076000420",
     "death_date": "21.10.1944",
     "death_place": "Grabovci",
-    "pdf_x_end": 332.1
+    "pdf_x_end": 332.1,
+    "other_sources": [
+      {
+        "soldier_id": "9027007333",
+        "name": "Hlavinka (Antun) Bora",
+        "additional_info": "rođen 1927, Sot (Šid). Srbin, poginuo 1944. u NOBu, Grabovac,obren.",
+        "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/Voj.pdf#page=380",
+        "source_page": 380,
+        "ref_book": "zrtve-rata-1964-voj"
+      }
+    ],
+    "birth_place": "Sot, Šid",
+    "borrowed": [
+      "birth_place",
+      "birth_year",
+      "ethnicity"
+    ],
+    "ethnicity": "Srbin",
+    "birth_year": "1927"
   },
   {
     "last_name": "Klasić",
@@ -10168,10 +10290,10 @@
   },
   {
     "last_name": "Klinčarić",
-    "middle_name": "",
+    "middle_name": "T",
     "first_name": "Milorad",
-    "fathers_name": "",
-    "full_name": "Klinčarić Milorad",
+    "fathers_name": "T",
+    "full_name": "Klinčarić T Milorad",
     "additional_info": "zemljoradnik, rođen 1920. u V. Ležimiru (Srem), u NOB od 1943, borac",
     "birth_year": "1920",
     "pdf_page": 14,
@@ -10183,7 +10305,32 @@
     "soldier_id": "0076000429",
     "occupation": "zemljoradnik",
     "rank": "borac",
-    "pdf_x_end": 346.3
+    "pdf_x_end": 346.3,
+    "ethnicity": "Srbin",
+    "borrowed": [
+      "ethnicity"
+    ],
+    "other_sources": [
+      {
+        "soldier_id": "0018000618",
+        "name": "Kličarić T Milorad",
+        "additional_info": "rođen 1921, Ležimir, Srbin, zemljoradnik, stupio u NOVJ 1943, borac.",
+        "pdf_file": "2-vojvodjanska.pdf",
+        "pdf_page": 53,
+        "pdf_x": 128.1,
+        "pdf_y": 419.9,
+        "pdf_x_end": 388.4,
+        "pdf_y_end": 436.3,
+        "pdf_x_left": 107.5,
+        "rank": "borac",
+        "unit_file": "2-vojvodjanska-soldiers.json"
+      }
+    ],
+    "variants": {
+      "born": [
+        "1921"
+      ]
+    }
   },
   {
     "last_name": "Knežev",
@@ -12319,7 +12466,21 @@
     "death_place": "Sutjeska",
     "rank": "vodni delegat",
     "pdf_x_end": 363.7,
-    "party": "KPJ 1943"
+    "party": "KPJ 1943",
+    "other_sources": [
+      {
+        "soldier_id": "9027007071",
+        "name": "Kuzmanović (Uroš) Vaso",
+        "additional_info": "rođen 1920, Jamena (Šid). Srbin, poginuo 1944. u NOBu, Sutjeska",
+        "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/Voj.pdf#page=362",
+        "source_page": 362,
+        "ref_book": "zrtve-rata-1964-voj"
+      }
+    ],
+    "ethnicity": "Srbin",
+    "borrowed": [
+      "ethnicity"
+    ]
   },
   {
     "last_name": "Kuzmanović",
@@ -12687,7 +12848,21 @@
     "birth_place": "Martinci, Srem",
     "death_date": "21.10.1944",
     "death_place": "Grabovci",
-    "pdf_x_end": 349.1
+    "pdf_x_end": 349.1,
+    "other_sources": [
+      {
+        "soldier_id": "9027008610",
+        "name": "Lemajić (Stevan) Krsta",
+        "additional_info": "rođen 1924, Martinci (Sremska Mitrovica). Srbin, poginuo 1944. u NOBu, Grabovci-obren.",
+        "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/Voj.pdf#page=451",
+        "source_page": 451,
+        "ref_book": "zrtve-rata-1964-voj"
+      }
+    ],
+    "ethnicity": "Srbin",
+    "borrowed": [
+      "ethnicity"
+    ]
   },
   {
     "last_name": "Lenđer",
@@ -12988,7 +13163,26 @@
     "occupation": "radnik",
     "death_date": "16.01.1945",
     "death_place": "Čađavica",
-    "pdf_x_end": 326.9
+    "pdf_x_end": 326.9,
+    "other_sources": [
+      {
+        "soldier_id": "9027000936",
+        "name": "Lekić (Sretko) Predrag",
+        "additional_info": "rođen 1926, Kruščica (Bela Crkva). Srbin, poginuo 1945. u NOBu, Čadjavica",
+        "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/Voj.pdf#page=56",
+        "source_page": 56,
+        "ref_book": "zrtve-rata-1964-voj"
+      }
+    ],
+    "ethnicity": "Srbin",
+    "borrowed": [
+      "ethnicity"
+    ],
+    "variants": {
+      "born": [
+        "1926"
+      ]
+    }
   },
   {
     "last_name": "Lukić",
@@ -13724,7 +13918,27 @@
     "occupation": "zemljoradnik",
     "rank": "borac",
     "pdf_x_end": 347.4,
-    "party": "SKOJ"
+    "party": "SKOJ",
+    "ethnicity": "Srbin",
+    "borrowed": [
+      "ethnicity"
+    ],
+    "other_sources": [
+      {
+        "soldier_id": "0018000853",
+        "name": "Marić Ljuboja",
+        "additional_info": "rođen 1924, Ležimir, Srbin, zemljoradnik, stupio u NOVJ 1943, vodnik.",
+        "pdf_file": "2-vojvodjanska.pdf",
+        "pdf_page": 68,
+        "pdf_x": 104.4,
+        "pdf_y": 175.3,
+        "pdf_x_end": 364.0,
+        "pdf_y_end": 191.6,
+        "pdf_x_left": 83.8,
+        "rank": "vodnik",
+        "unit_file": "2-vojvodjanska-soldiers.json"
+      }
+    ]
   },
   {
     "last_name": "Marić",
@@ -14440,10 +14654,10 @@
   },
   {
     "last_name": "Mihajlović",
-    "middle_name": "",
+    "middle_name": "V",
     "first_name": "Vojislav",
-    "fathers_name": "",
-    "full_name": "Mihajlović Vojislav",
+    "fathers_name": "V",
+    "full_name": "Mihajlović V Vojislav",
     "additional_info": "zemljoradnik, rođen 1924. u Belegišu (Srem), u NOB od marta 1943, član KPJ od avgusta 1943, komesar čete",
     "birth_year": "1924",
     "pdf_page": 17,
@@ -14465,18 +14679,35 @@
         "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/Voj.pdf#page=486",
         "source_page": 486,
         "ref_book": "zrtve-rata-1964-voj"
+      },
+      {
+        "soldier_id": "0057001946",
+        "name": "Mihajlović V Voja",
+        "additional_info": "rođen 1923. Belegiš, Stara Pazova, poginuo u borbama brigade.",
+        "pdf_file": "3-vojvodjanska.pdf",
+        "pdf_page": 22,
+        "pdf_x": 68.6,
+        "pdf_y": 251.1,
+        "pdf_x_end": 350.4,
+        "pdf_y_end": 269.1,
+        "unit_file": "3-vojvodjanska-soldiers.json"
       }
     ],
-    "ethnicity": "Srbin",
+    "death_type": "poginuo",
     "borrowed": [
       "death_date",
       "death_place",
       "death_type",
       "ethnicity"
     ],
-    "death_type": "poginuo",
+    "ethnicity": "Srbin",
     "death_date": "1944",
-    "death_place": "Račinovac"
+    "death_place": "Račinovac",
+    "variants": {
+      "born": [
+        "1923"
+      ]
+    }
   },
   {
     "last_name": "Mihaljica",
@@ -15013,7 +15244,6 @@
     "fathers_name": "",
     "full_name": "Milić Aleksa",
     "additional_info": "zemljoradnik, rođen u Ugrinovcima (Srem), u NOB od 1943, borac, poginuo 28. 2. 1944 — Ravnje",
-    "birth_year": "",
     "pdf_page": 18,
     "pdf_y": 87.6,
     "pdf_x": 66.4,
@@ -15026,7 +15256,23 @@
     "death_date": "28.02.1944",
     "death_place": "Ravnje",
     "rank": "borac",
-    "pdf_x_end": 333.2
+    "pdf_x_end": 333.2,
+    "other_sources": [
+      {
+        "soldier_id": "9025039261",
+        "name": "Milić (Ivan) Aleksandar",
+        "additional_info": "rođen 1923, Ugrinovci (Zemun). Srbin, poginuo 1944. u NOBu, Ravno",
+        "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/Srb.pdf#page=1417",
+        "source_page": 1417,
+        "ref_book": "zrtve-rata-1964-srb"
+      }
+    ],
+    "ethnicity": "Srbin",
+    "borrowed": [
+      "birth_year",
+      "ethnicity"
+    ],
+    "birth_year": "1923"
   },
   {
     "last_name": "Milićević",
@@ -15763,7 +16009,27 @@
     "occupation": "radnik",
     "rank": "komesar brigade",
     "pdf_x_end": 331.1,
-    "party": "KPJ 1939"
+    "party": "KPJ 1939",
+    "ethnicity": "Srbin",
+    "borrowed": [
+      "ethnicity"
+    ],
+    "other_sources": [
+      {
+        "soldier_id": "0018001038",
+        "name": "Mitrović Milorada Rade",
+        "additional_info": "rođen 1912, Kragujevac, Srbin, radnik, stupio u NOVJ 1941, komesar bataljona.",
+        "pdf_file": "2-vojvodjanska.pdf",
+        "pdf_page": 79,
+        "pdf_x": 118.6,
+        "pdf_y": 93.2,
+        "pdf_x_end": 378.4,
+        "pdf_y_end": 109.6,
+        "pdf_x_left": 96.4,
+        "rank": "komesar bataljona",
+        "unit_file": "2-vojvodjanska-soldiers.json"
+      }
+    ]
   },
   {
     "last_name": "Mitrović",
@@ -16157,7 +16423,6 @@
     "fathers_name": "",
     "full_name": "Mršić Milenko",
     "additional_info": "ratar, rođen u s. Ležimir — Srem, poginuo 21. II 1943. u s. Babina Luka",
-    "birth_year": "",
     "death_type": "poginuo",
     "pdf_page": 42,
     "pdf_y": 456.6,
@@ -16168,7 +16433,23 @@
     "birth_place": "Ležimir, Srem",
     "death_date": "21.02.1943",
     "death_place": "Babina Luka",
-    "pdf_x_end": 349.1
+    "pdf_x_end": 349.1,
+    "other_sources": [
+      {
+        "soldier_id": "9027008450",
+        "name": "Gršić (Radovije) Milenko",
+        "additional_info": "rođen 1921, Ležimir (Sremska Mitrovica). Srbin, poginuo 1943. u NOBu, 1.vojvođanska brigad",
+        "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/Voj.pdf#page=441",
+        "source_page": 441,
+        "ref_book": "zrtve-rata-1964-voj"
+      }
+    ],
+    "ethnicity": "Srbin",
+    "borrowed": [
+      "birth_year",
+      "ethnicity"
+    ],
+    "birth_year": "1921"
   },
   {
     "last_name": "Munćan",
@@ -18262,7 +18543,26 @@
     "birth_place": "S. Moravica, Bačka",
     "death_date": "15.04.1945",
     "death_place": "u s. Klokovci",
-    "pdf_x_end": 328.7
+    "pdf_x_end": 328.7,
+    "other_sources": [
+      {
+        "soldier_id": "9027009114",
+        "name": "Paža (Lajoš) Balint",
+        "additional_info": "rođen 1926, Stara Moravica. ostalo, poginuo 1945. u NOBu, Klokočevci",
+        "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/Voj.pdf#page=484",
+        "source_page": 484,
+        "ref_book": "zrtve-rata-1964-voj"
+      }
+    ],
+    "ethnicity": "ostalo",
+    "borrowed": [
+      "ethnicity"
+    ],
+    "variants": {
+      "born": [
+        "1926"
+      ]
+    }
   },
   {
     "last_name": "Pejaković",
@@ -19219,7 +19519,21 @@
     "birth_place": "Kula, Bačka",
     "death_date": "08.05.1945",
     "death_place": "u s. Viničko",
-    "pdf_x_end": 351.5
+    "pdf_x_end": 351.5,
+    "other_sources": [
+      {
+        "soldier_id": "9027002917",
+        "name": "Popić (Dušan) Pero",
+        "additional_info": "rođen 1926, Kula. Srbin, poginuo 1945. u NOBu, Vinišovo",
+        "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/Voj.pdf#page=139",
+        "source_page": 139,
+        "ref_book": "zrtve-rata-1964-voj"
+      }
+    ],
+    "ethnicity": "Srbin",
+    "borrowed": [
+      "ethnicity"
+    ]
   },
   {
     "last_name": "Popov",
@@ -21631,7 +21945,21 @@
     "birth_place": "Stari Vrbas, Bačka",
     "death_date": "18.04.1945",
     "death_place": "Čačinci",
-    "pdf_x_end": 337.3
+    "pdf_x_end": 337.3,
+    "other_sources": [
+      {
+        "soldier_id": "9027010505",
+        "name": "Sebenji (Martonj) Janoš",
+        "additional_info": "rođen 1925, Vrbas. Mađar, poginuo 1945. u NOBu, Čačinci",
+        "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/Voj.pdf#page=569",
+        "source_page": 569,
+        "ref_book": "zrtve-rata-1964-voj"
+      }
+    ],
+    "ethnicity": "Mađar",
+    "borrowed": [
+      "ethnicity"
+    ]
   },
   {
     "last_name": "Sedlak",
@@ -22872,7 +23200,6 @@
     "fathers_name": "",
     "full_name": "Starčević Laza",
     "additional_info": "zemljoradnik, roćen u Vojki (Srem), u NOB od 1943. borac. poginuo 16 2. 1944 — Morović",
-    "birth_year": "",
     "pdf_page": 25,
     "pdf_y": 325.3,
     "pdf_x": 85.3,
@@ -22884,7 +23211,25 @@
     "death_date": "1944",
     "rank": "borac",
     "pdf_x_end": 364.1,
-    "birth_place": "Vojka (Srem)"
+    "birth_place": "Vojka (Srem)",
+    "other_sources": [
+      {
+        "soldier_id": "9027009686",
+        "name": "Starčević (Nn) Lazar",
+        "additional_info": "rođen 1915, Vojka (Stara Pazova). Srbin, poginuo 1944. u NOBu, Moravice",
+        "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/Voj.pdf#page=500",
+        "source_page": 500,
+        "ref_book": "zrtve-rata-1964-voj"
+      }
+    ],
+    "ethnicity": "Srbin",
+    "borrowed": [
+      "birth_year",
+      "death_place",
+      "ethnicity"
+    ],
+    "birth_year": "1915",
+    "death_place": "Moravice"
   },
   {
     "last_name": "Stefanov",
@@ -22996,7 +23341,21 @@
     "birth_place": "Martinci, Srem",
     "death_date": "04.05.1945",
     "death_place": "Bjelovar",
-    "pdf_x_end": 359.5
+    "pdf_x_end": 359.5,
+    "other_sources": [
+      {
+        "soldier_id": "9027008656",
+        "name": "Stevanović (Svetislav) Milenko",
+        "additional_info": "rođen 1926, Martinci (Sremska Mitrovica). Srbin, poginuo 1945. u NOBu, Bjelovar",
+        "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/Voj.pdf#page=452",
+        "source_page": 452,
+        "ref_book": "zrtve-rata-1964-voj"
+      }
+    ],
+    "ethnicity": "Srbin",
+    "borrowed": [
+      "ethnicity"
+    ]
   },
   {
     "last_name": "Stepanov",
@@ -24820,7 +25179,27 @@
     "soldier_id": "0076001058",
     "occupation": "zemljoradnik",
     "rank": "borac",
-    "pdf_x_end": 333.0
+    "pdf_x_end": 333.0,
+    "other_sources": [
+      {
+        "soldier_id": "9027001090",
+        "name": "Vasić (Lazar) Božidar",
+        "additional_info": "rođen 1925, Čerević (Beočin). Srbin, poginuo 1944. u NOBu, U bosni oko",
+        "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/Voj.pdf#page=63",
+        "source_page": 63,
+        "ref_book": "zrtve-rata-1964-voj"
+      }
+    ],
+    "ethnicity": "Srbin",
+    "borrowed": [
+      "death_date",
+      "death_place",
+      "death_type",
+      "ethnicity"
+    ],
+    "death_type": "poginuo",
+    "death_date": "1944",
+    "death_place": "U bosni oko"
   },
   {
     "last_name": "Vasić",
@@ -25666,7 +26045,27 @@
     "occupation": "zemljoradnik",
     "rank": "borac",
     "pdf_x_end": 369.0,
-    "party": "SKOJ"
+    "party": "SKOJ",
+    "other_sources": [
+      {
+        "soldier_id": "9027008288",
+        "name": "Vukadinović (Dragoljub) Žarko",
+        "additional_info": "rođen 1924, Kuzmin (Sremska Mitrovica). Srbin, poginuo 1943. u NOBu, Vlasenica",
+        "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/Voj.pdf#page=436",
+        "source_page": 436,
+        "ref_book": "zrtve-rata-1964-voj"
+      }
+    ],
+    "ethnicity": "Srbin",
+    "borrowed": [
+      "death_date",
+      "death_place",
+      "death_type",
+      "ethnicity"
+    ],
+    "death_type": "poginuo",
+    "death_date": "1943",
+    "death_place": "Vlasenica"
   },
   {
     "last_name": "Vukadinović",
@@ -25787,7 +26186,21 @@
     "occupation": "student",
     "death_date": "16.01.1945",
     "death_place": "Čađavica",
-    "pdf_x_end": 344.9
+    "pdf_x_end": 344.9,
+    "other_sources": [
+      {
+        "soldier_id": "9027006096",
+        "name": "Vukmanović (Mitar) Ljubomir",
+        "additional_info": "rođen 1926, Dobrinci (Ruma). Srbin, poginuo 1945. u NOBu, Čađavica",
+        "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/Voj.pdf#page=301",
+        "source_page": 301,
+        "ref_book": "zrtve-rata-1964-voj"
+      }
+    ],
+    "ethnicity": "Srbin",
+    "borrowed": [
+      "ethnicity"
+    ]
   },
   {
     "last_name": "Vukobradović",

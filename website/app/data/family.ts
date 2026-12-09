@@ -1555,7 +1555,7 @@ export const familyContributions: FamilyContribution[] = [
     date: '2026-11',
   },
   {
-    soldierId: '0132024064', // Banović Ivan Ljubo of Zaostrog, census part Hrvatska: his niece's two forms of 2026-11-25 13:08, 13:10
+    soldierId: '0036000088', // Banović Ivan Ljubo of Zaostrog, 1. dalmatinska (until 2026-12-04 census part Hrvatska, 0132024064): his niece's two forms of 2026-11-25 13:08, 13:10
     // (text yes, name no; death_type patched to "ubijen")
     text: 'Ubile su ga ustaše.',
     from: 'iz porodične arhive',

@@ -452,6 +452,12 @@ ONE_MAN = [
     ('9060000056', '9148000011', 'Vemić Matije Nikola of Pljevlja, b. 1914, airman, fell 5. 4. 1945 at Plitvice: Prilog u '
                                  'krvi and Verni, which unit_named read as the 19. sjevernodalmatinska (0079900191; board 82)'),
 ]
+# pairs a reading found, two records of 122 or the census parts a letter or a name form apart, which no block by name
+# brings together (the deeper search of 2026-12-04, quality/deep_dups.py, written on the user's "fix them yourself"):
+# [[entry, entry, note], ...], one entry of each record (of one book where both hold one)
+ONE_MAN_FILE = ROOT / 'data-extraction' / 'one_man_found.json'
+if ONE_MAN_FILE.exists():
+    ONE_MAN += [tuple(p) for p in json.loads(ONE_MAN_FILE.read_text(encoding='utf-8'))]
 ONE_MAN_PAIRS = {frozenset(p[:2]) for p in ONE_MAN}
 # the IDs two records of 122 had before ONE_MAN joined them: the one that went still opens the man's card (old 122 ID
 # -> the record's, written into moved-ids.json with the men moved to a unit), since links to it may be out
@@ -484,7 +490,7 @@ MERGED_IDS = {
     # scripts/attach_left_out.py gives them to that record): his record there, each read against it (2026-11-22)
     '0122924812': '0102000010',   # Bijelić Lukin Petar (1. bokeljska)
     '0122941037': '0117000096', '0122030100': '0117000096', '0122917026': '0117000096',   # dr Bulajić Novice Jovan
-    '0122941034': '0040020093',   # Bulajić Božov Vlado (4. proleterska)
+    '0122941034': '0040011798',   # Bulajić Božov Vlado (4. proleterska; 0040020093 until its merge 333885 into 0040011798, 2026-12-04)
     '0122924952': '0102000059',   # Kosić Markov Vojislav (1. bokeljska)
     '0122917636': '0041010159',   # Kovačević Andrijina Bosa (5. proleterska)
     '0122941172': '0041000581',   # Kovačević Spasoja Đorđo (5. proleterska; the 7. crnogorska's 0028000154 too)

@@ -50,7 +50,31 @@
     "pdf_file": "tuzlanski-odred.pdf",
     "soldier_id": "0025000003",
     "pdf_x_end": 394.6,
-    "rank": "borac"
+    "rank": "borac",
+    "birth_place": "Donji Srebrenik",
+    "borrowed": [
+      "birth_place",
+      "ethnicity",
+      "occupation"
+    ],
+    "ethnicity": "Musliman",
+    "occupation": "zemljoradnik",
+    "other_sources": [
+      {
+        "soldier_id": "0059000066",
+        "name": "Avdulahović Mehmeda Rešid",
+        "additional_info": "1921, Donji Srebrenik, Musliman, zemljoradnik, u NOR od 15. 3. 1943, u odredu od septembra 1944, borac.",
+        "pdf_file": "posavsko-trebavski-odred.pdf",
+        "pdf_page": 80,
+        "pdf_x": 96.0,
+        "pdf_y": 433.7,
+        "pdf_x_end": 376.4,
+        "pdf_y_end": 449.8,
+        "rank": "borac",
+        "since": "1944-09",
+        "unit_file": "posavsko-trebavski-odred-soldiers.json"
+      }
+    ]
   },
   {
     "last_name": "Ahmetašević",
@@ -1381,12 +1405,30 @@
         "pdf_x_end": 268.0,
         "pdf_y_end": 445.0,
         "ref_book": "jevreji-jugoslavije-ucesnici-nor"
+      },
+      {
+        "soldier_id": "0001100883",
+        "name": "Mileta-Bararon Davida Luna",
+        "additional_info": "borac 2. čete 1. bataljona, rođena 1923, Zvornik, domaćica, Jugoslovenka, u NOB od 1941, član KPJ od marta 1943, krajem rata referent saniteta brigade KNOJ-a.",
+        "pdf_file": "borci-sutjeske-prva-proleterska.pdf",
+        "pdf_page": 58,
+        "pdf_x": 202.3,
+        "pdf_y": 326.3,
+        "pdf_x_end": 373.0,
+        "pdf_y_end": 389.5,
+        "unit_detail": "2. četa, 1. bataljon",
+        "rank": "borac",
+        "unit_file": "prva-proleterska-soldiers.json"
       }
     ],
     "birth_place": "Zvornik",
     "borrowed": [
-      "birth_place"
-    ]
+      "birth_place",
+      "occupation",
+      "party"
+    ],
+    "occupation": "domaćica",
+    "party": "KPJ 1943"
   },
   {
     "last_name": "Bareša",
@@ -7337,7 +7379,23 @@
     "birth_place": "Gnojnica, Lukavac",
     "death_type": "poginuo",
     "death_date": "28.11.1943",
-    "pdf_x_end": 407.4
+    "pdf_x_end": 407.4,
+    "other_sources": [
+      {
+        "soldier_id": "9022022320",
+        "name": "Huskić (Mehmed) Mehmedalij",
+        "additional_info": "rođen 1913, Gnojnica (Lukavac). Musliman, poginuo 1943. u NOBu, Međaš-tuzla",
+        "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/BiH.pdf#page=1818",
+        "source_page": 1818,
+        "ref_book": "zrtve-rata-1964-bih"
+      }
+    ],
+    "ethnicity": "Musliman",
+    "borrowed": [
+      "death_place",
+      "ethnicity"
+    ],
+    "death_place": "Međaš, Tuzla"
   },
   {
     "last_name": "Ibeljić",
@@ -10478,7 +10536,29 @@
     "soldier_id": "0025000524",
     "pdf_x_end": 587.9,
     "birth_place": "Tuzla",
-    "rank": "borac"
+    "rank": "borac",
+    "ethnicity": "Musliman",
+    "borrowed": [
+      "ethnicity",
+      "occupation"
+    ],
+    "occupation": "zemljoradnik",
+    "other_sources": [
+      {
+        "soldier_id": "0023000776",
+        "name": "Kuduzović Pašana Nazim",
+        "additional_info": "rođen 1918. godine u Mramoru - Tuzla, Musliman, zemljoradnik, u Brigadu stupio 17. 09. 1944. godine, borac.",
+        "pdf_file": "19-bircanska.pdf",
+        "pdf_page": 50,
+        "pdf_x": 113.8,
+        "pdf_y": 575.7,
+        "pdf_x_end": 268.9,
+        "pdf_y_end": 623.0,
+        "rank": "borac",
+        "since": "1944-09-17",
+        "unit_file": "19-bircanska-soldiers.json"
+      }
+    ]
   },
   {
     "last_name": "Kulišić",
@@ -16932,8 +17012,22 @@
         "pdf_y_end": 369.4,
         "pdf_x_left": 179.0,
         "ref_book": "tuzla-spomen-knjiga"
+      },
+      {
+        "soldier_id": "9022034230",
+        "name": "Rehić (Emin) Rasim",
+        "additional_info": "rođen 1922, Tuzla. Musliman, poginuo 1943. u NOBu, Bučija",
+        "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/BiH.pdf#page=2681",
+        "source_page": 2681,
+        "ref_book": "zrtve-rata-1964-bih"
       }
     ],
+    "ethnicity": "Musliman",
+    "borrowed": [
+      "death_place",
+      "ethnicity"
+    ],
+    "death_place": "Bučija",
     "birth_date": "27.04.1923"
   },
   {
@@ -17347,7 +17441,6 @@
     "fathers_name": "Meho",
     "full_name": "Salahović Mehin Mehmed",
     "additional_info": "veterinar, bolničar. 1925. Obodnica, Tuzla. U Odredu od oktobra 1943. do 1. 9. 1944.",
-    "birth_year": "",
     "pdf_page": 91,
     "pdf_y": 787.5,
     "pdf_x": 248.1,
@@ -17357,7 +17450,32 @@
     "pdf_x_end": 417.7,
     "birth_place": "Obodnica, Tuzla",
     "rank": "bolničar",
-    "occupation": "veterinar"
+    "occupation": "veterinar",
+    "birth_year": "1926",
+    "borrowed": [
+      "birth_year",
+      "ethnicity",
+      "party"
+    ],
+    "ethnicity": "Musliman",
+    "party": "SKOJ 1945",
+    "other_sources": [
+      {
+        "soldier_id": "0052001280",
+        "name": "Salamović Mehe Mehmed",
+        "additional_info": "rođen 1926. godine u Donjoj Obodnici, Tuzla, SRBiH, Musliman, zemljoradnik. U Brigadu stupio 9. 1. 1944. godine, veterinarski bolničar. Član SKOJ-a od 1945. godine.",
+        "pdf_file": "18-hrvatska.pdf",
+        "pdf_page": 89,
+        "pdf_x": 129.8,
+        "pdf_y": 134.1,
+        "pdf_x_end": 454.2,
+        "pdf_y_end": 163.7,
+        "pdf_x_left": 99.5,
+        "rank": "bolničar",
+        "since": "1944-01-09",
+        "unit_file": "18-hrvatska-soldiers.json"
+      }
+    ]
   },
   {
     "last_name": "Salahović",
@@ -21805,8 +21923,22 @@
         "pdf_x_end": 652.3,
         "pdf_y_end": 716.5,
         "ref_book": "tuzla-spomen-knjiga"
+      },
+      {
+        "soldier_id": "9022033950",
+        "name": "Đurić (Blagoje) Ljubomir",
+        "additional_info": "rođen 1897, Tuzla. Srbin, poginuo 1943. u NOBu, Romanija,sokola",
+        "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/BiH.pdf#page=2673",
+        "source_page": 2673,
+        "ref_book": "zrtve-rata-1964-bih"
       }
-    ]
+    ],
+    "ethnicity": "Srbin",
+    "borrowed": [
+      "death_place",
+      "ethnicity"
+    ],
+    "death_place": "Romanija, Sokolac"
   },
   {
     "last_name": "Đurić",

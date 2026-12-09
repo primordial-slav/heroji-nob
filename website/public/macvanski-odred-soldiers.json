@@ -1879,7 +1879,28 @@
     "death_type": "poginuo",
     "death_date": "20.10.1941",
     "death_place": "Korenita",
-    "rank": "ekonom"
+    "rank": "ekonom",
+    "other_sources": [
+      {
+        "soldier_id": "9025006968",
+        "name": "Bijukčić (Ivan) Živan",
+        "additional_info": "rođen 1895, Badovinci (Bogatić). Srbin, poginuo 1941. u NOBu, Korenita",
+        "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/Srb.pdf#page=286",
+        "source_page": 286,
+        "ref_book": "zrtve-rata-1964-srb"
+      }
+    ],
+    "birth_place": "Badovinci, Bogatić",
+    "borrowed": [
+      "birth_place",
+      "ethnicity"
+    ],
+    "ethnicity": "Srbin",
+    "variants": {
+      "born": [
+        "1895"
+      ]
+    }
   },
   {
     "last_name": "Biščić",
@@ -3504,7 +3525,30 @@
     "source_url": "https://znaci.org/00001/48_102.htm",
     "soldier_id": "0109000214",
     "death_type": "streljan",
-    "death_place": "Šabac"
+    "death_place": "Šabac",
+    "other_sources": [
+      {
+        "soldier_id": "9025018547",
+        "name": "Dimitrijević (Svetozar) Dobrivoj",
+        "additional_info": "rođen 1924, Lipnica (Loznica). Srbin, poginuo 1942. u NOBu, Šabac",
+        "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/Srb.pdf#page=753",
+        "source_page": 753,
+        "ref_book": "zrtve-rata-1964-srb"
+      }
+    ],
+    "birth_place": "Lipnica, Loznica",
+    "borrowed": [
+      "birth_place",
+      "death_date",
+      "ethnicity"
+    ],
+    "ethnicity": "Srbin",
+    "death_date": "1942",
+    "variants": {
+      "born": [
+        "1924"
+      ]
+    }
   },
   {
     "last_name": "Dimitrijević",
@@ -5073,16 +5117,34 @@
   },
   {
     "last_name": "Garibović",
-    "middle_name": "",
+    "middle_name": "Ranka",
     "first_name": "Katarina",
-    "fathers_name": "",
-    "full_name": "Garibović Katarina",
+    "fathers_name": "Ranko",
+    "full_name": "Garibović Ranka Katarina",
     "additional_info": "Badovinci (Mačvanski srez): zvani Kaja; r. 1921, učiteljica; porodica: roditelji; otac zemljoradnik, srednjeg imovnog stanja; stupila 3. 9.1941; član KPJ; sa grupom boraca Mačvanokog i Valjevskog PO prešla u Bosnu 6. 3. 1942. i priključila se jedinicama NOV i POJ.",
     "birth_year": "1921",
     "occupation": "učiteljica",
     "source_url": "https://znaci.org/00001/48_102.htm",
     "soldier_id": "0109000312",
-    "party": "KPJ"
+    "party": "KPJ",
+    "birth_place": "Badovinci, Šabac",
+    "borrowed": [
+      "birth_place"
+    ],
+    "other_sources": [
+      {
+        "soldier_id": "0044000240",
+        "name": "Garibović-Lalović Ranka Katarina",
+        "additional_info": "zvana Kaja; član politodela brigade, rođena 1921, Badovinci, Šabac, učenica učiteljske škole, Jugoslovenka, u NOB od 1941, član KPJ od 1941, krajem rata član PK SKOJ-a za Srbiju.",
+        "pdf_file": "borci-sutjeske-7-banijska.pdf",
+        "pdf_page": 13,
+        "pdf_x": 40.0,
+        "pdf_y": 537.0,
+        "pdf_x_end": 210.4,
+        "pdf_y_end": 579.3,
+        "unit_file": "7-banijska-soldiers.json"
+      }
+    ]
   },
   {
     "last_name": "Garibović",
@@ -6283,7 +6345,39 @@
     "soldier_id": "0109000388",
     "death_type": "ubijen",
     "death_date": "15.06.1944",
-    "party": "KPJ"
+    "party": "KPJ",
+    "other_sources": [
+      {
+        "soldier_id": "9016004250",
+        "name": "Ivković Ljubomira Miodrag — Mile Cust",
+        "additional_info": "student tehnike, rođen 1917. u Čačku; kao istaknuti član KPJ poslat 1941. od Pokrajinskog komiteta KPJ za Srbiju kao instruktor da pomogae u organizovanju ustanka u šabačkom kraju; uhvatili ga četnici u Ljubiću i predali Nemcima, koji su ga oterali u Banjički logor, pa u Mauthauzen, gde je stradao 15. juna 1944.",
+        "pdf_file": "cacanski-kraj-pali.pdf",
+        "pdf_page": 288,
+        "pdf_x": 80.2,
+        "pdf_y": 235.9,
+        "pdf_x_end": 405.6,
+        "pdf_y_end": 299.6,
+        "pdf_x_left": 47.8,
+        "role": "activist",
+        "ref_book": "cacanski-kraj-pali"
+      },
+      {
+        "soldier_id": "9025004961",
+        "name": "Ivković (Ljubomir) Miodrag",
+        "additional_info": "rođen 1917, Beograd-Stari Grad (Beograd Stari Grad). Srbin, ubijen od Nemaca 1944. kao zarobljenik prip. NOV i POJ, Mathauzen nemačka",
+        "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/Srb.pdf#page=177",
+        "source_page": 177,
+        "ref_book": "zrtve-rata-1964-srb"
+      }
+    ],
+    "birth_place": "Čačak",
+    "borrowed": [
+      "birth_place",
+      "death_place",
+      "ethnicity"
+    ],
+    "ethnicity": "Srbin",
+    "death_place": "Mathauzen nemačka"
   },
   {
     "last_name": "Ivanković",
@@ -6470,16 +6564,36 @@
   },
   {
     "last_name": "Ivković",
-    "middle_name": "",
+    "middle_name": "Ljubomira",
     "first_name": "Radmila",
-    "fathers_name": "",
-    "full_name": "Ivković Radmila",
+    "fathers_name": "Ljubomir",
+    "full_name": "Ivković Ljubomira Radmila",
     "additional_info": "Šabac (Pocerski srez): zvani Lala; r. 1915, Čačak, student agronomije u Beogradu; porodica: roditelji, 2 sestre i brat, otac inženjer, dobrog imovnog stanja; član KPJ; stupila pol. avgusta 1941, blagajnik Štaba Odreda, sekretar part. ćelije pri Štabu; pol. oktobra upućena u Užice, u druge jedinice NOV.",
     "birth_year": "1915",
     "birth_place": "Čačak",
     "source_url": "https://znaci.org/00001/48_102.htm",
     "soldier_id": "0109000398",
-    "party": "KPJ"
+    "party": "KPJ",
+    "ethnicity": "Srpkinja",
+    "borrowed": [
+      "ethnicity",
+      "occupation"
+    ],
+    "occupation": "inženjer agronomije",
+    "other_sources": [
+      {
+        "soldier_id": "0112000146",
+        "name": "Ivković-Nikoliš Ljubomira Radmila",
+        "additional_info": "zvana Lala; sekretar sanitetskog odseka VŠ, rođena 1915, Čačak, inženjer agronomije, Srpkinja, u NOB od 1941. godine, član KPJ.",
+        "pdf_file": "borci-sutjeske-vrhovni-stab.pdf",
+        "pdf_page": 10,
+        "pdf_x": 46.9,
+        "pdf_y": 300.5,
+        "pdf_x_end": 216.3,
+        "pdf_y_end": 351.9,
+        "unit_file": "vrhovni-stab-soldiers.json"
+      }
+    ]
   },
   {
     "last_name": "Ivković-Begenišić",
@@ -9918,7 +10032,28 @@
     "death_date": "12.10.1941",
     "death_place": "Prnjavor",
     "rank": "politički komesar čete",
-    "party": "KPJ"
+    "party": "KPJ",
+    "other_sources": [
+      {
+        "soldier_id": "9025026553",
+        "name": "Kulezić (Milorad) Dragomir",
+        "additional_info": "rođen 1907, Prnjavor. Srbin, poginuo 1941. u NOBu, Prnjavor",
+        "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/Srb.pdf#page=1045",
+        "source_page": 1045,
+        "ref_book": "zrtve-rata-1964-srb"
+      }
+    ],
+    "birth_place": "Prnjavor",
+    "borrowed": [
+      "birth_place",
+      "ethnicity"
+    ],
+    "ethnicity": "Srbin",
+    "variants": {
+      "born": [
+        "1907"
+      ]
+    }
   },
   {
     "last_name": "Kunaica",
@@ -10246,7 +10381,30 @@
     "source_url": "https://znaci.org/00001/48_102.htm",
     "soldier_id": "0109000645",
     "death_type": "streljan",
-    "death_place": "Šabac"
+    "death_place": "Šabac",
+    "other_sources": [
+      {
+        "soldier_id": "9027003153",
+        "name": "Sekarević (Stevo) Miladin",
+        "additional_info": "rođen 1921, Zasavica (Mačvanska Mitrovica). Srbin, poginuo 1944. u NOBu, Šabac",
+        "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/Voj.pdf#page=149",
+        "source_page": 149,
+        "ref_book": "zrtve-rata-1964-voj"
+      }
+    ],
+    "birth_place": "Zasavica, Mačvanska Mitrovica",
+    "borrowed": [
+      "birth_place",
+      "death_date",
+      "ethnicity"
+    ],
+    "ethnicity": "Srbin",
+    "death_date": "1944",
+    "variants": {
+      "born": [
+        "1921"
+      ]
+    }
   },
   {
     "last_name": "Lekarević",
@@ -11615,7 +11773,37 @@
     "soldier_id": "0109000729",
     "death_type": "streljan",
     "death_date": "02.02.1942",
-    "rank": "komandir čete"
+    "rank": "komandir čete",
+    "death_place": "u Šapc",
+    "borrowed": [
+      "death_place",
+      "party"
+    ],
+    "party": "KPJ",
+    "other_sources": [
+      {
+        "soldier_id": "0110001055",
+        "name": "Marković Dragin",
+        "additional_info": "rođen 1904, Debrc, Vladimirci, opančarski radnik. Član KPJ od pre rata. Bio komandir čete u 3. bataljonu. Ubijen u logoru u Šapcu marta 1942.",
+        "pdf_file": "posavski-odred.pdf",
+        "pdf_page": 136,
+        "pdf_x": 92.4,
+        "pdf_y": 193.8,
+        "pdf_x_end": 373.8,
+        "pdf_y_end": 220.1,
+        "unit_detail": "3. tamnavski i 4. posavotamnavski bataljon",
+        "rank": "komandir čete",
+        "unit_file": "posavski-odred-soldiers.json"
+      }
+    ],
+    "variants": {
+      "death": [
+        {
+          "date": "03.1942",
+          "place": "u Šapc"
+        }
+      ]
+    }
   },
   {
     "last_name": "Marković",
@@ -12336,7 +12524,27 @@
     "birth_year": "1922",
     "birth_place": "Laćarak",
     "source_url": "https://znaci.org/00001/48_102.htm",
-    "soldier_id": "0109000778"
+    "soldier_id": "0109000778",
+    "other_sources": [
+      {
+        "soldier_id": "9027008356",
+        "name": "Mihajlović (Milivoje) Živan",
+        "additional_info": "rođen 1922, Laćarak (Sremska Mitrovica). Srbin, poginuo 1944. u NOBu, Laćarak",
+        "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/Voj.pdf#page=437",
+        "source_page": 437,
+        "ref_book": "zrtve-rata-1964-voj"
+      }
+    ],
+    "ethnicity": "Srbin",
+    "borrowed": [
+      "death_date",
+      "death_place",
+      "death_type",
+      "ethnicity"
+    ],
+    "death_type": "poginuo",
+    "death_date": "1944",
+    "death_place": "Laćarak"
   },
   {
     "last_name": "Mihailović-Tepavčević",
@@ -16244,15 +16452,39 @@
   },
   {
     "last_name": "Petrović",
-    "middle_name": "",
+    "middle_name": "Mike",
     "first_name": "Mirko",
-    "fathers_name": "",
-    "full_name": "Petrović Mirko",
+    "fathers_name": "Mika",
+    "full_name": "Petrović Mike Mirko",
     "additional_info": "Dublje (Mačvanski srez): r. 1920, Gubin, ž. u Adi, izbeglica; osnovna šnola, radnik; porodica: roditelji, 4 brata i sestra, zemljoradnici, 5 ha; stupio 13. 8. 1941, četa „Radosavljević\", uhvaćen...",
     "birth_year": "1920",
     "birth_place": "Gubin",
     "source_url": "https://znaci.org/00001/48_102.htm",
-    "soldier_id": "0109001015"
+    "soldier_id": "0109001015",
+    "ethnicity": "Srbin",
+    "borrowed": [
+      "ethnicity",
+      "occupation",
+      "party"
+    ],
+    "occupation": "zemljoradnik",
+    "party": "SKOJ 1942, KPJ 1944",
+    "other_sources": [
+      {
+        "soldier_id": "0040001060",
+        "name": "Petrović Mike Marko",
+        "additional_info": "borac 1. čete 3. bataljona, rođen 1920, Gubin, Livno, zemljoradnik, Srbin, u NOB od 1941, član SKOJ-a od maja 1942, član KPJ od juna 1944. godine, krajem rata komandir čete.",
+        "pdf_file": "borci-sutjeske-4-proleterska.pdf",
+        "pdf_page": 67,
+        "pdf_x": 316.8,
+        "pdf_y": 640.7,
+        "pdf_x_end": 487.2,
+        "pdf_y_end": 705.1,
+        "unit_detail": "1. četa, 3. bataljon",
+        "rank": "borac",
+        "unit_file": "4-proleterska-soldiers.json"
+      }
+    ]
   },
   {
     "last_name": "Petrović",
@@ -18576,7 +18808,30 @@
     "death_type": "streljan",
     "rank": "vodnik",
     "death_place": "Šabac",
-    "party": "KPJ"
+    "party": "KPJ",
+    "other_sources": [
+      {
+        "soldier_id": "9021055717",
+        "name": "Spasojević (Nikola) Milorad",
+        "additional_info": "rođen 1912, Borovo (Vukovar). Srbin, obešen od Nemaca 1942. u NOBu, Šabac",
+        "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/Hrv.pdf#page=2716",
+        "source_page": 2716,
+        "ref_book": "zrtve-rata-1964-hrv"
+      }
+    ],
+    "birth_place": "Borovo, Vukovar",
+    "borrowed": [
+      "birth_place",
+      "death_date",
+      "ethnicity"
+    ],
+    "ethnicity": "Srbin",
+    "death_date": "1942",
+    "variants": {
+      "born": [
+        "1912"
+      ]
+    }
   },
   {
     "last_name": "Simeunović",
@@ -22284,12 +22539,29 @@
     "fathers_name": "",
     "full_name": "Vasić Đorđe",
     "additional_info": "Badovinci (Mačvanski srez): r. u Janji (Bijeljina), izbeglica; bolnica u Čokešini, komora, Devrša četa; uhvaćen pol. januara 1942. kod Vujinovače, streljan 14. 2. 1942. u š. logoru.",
-    "birth_year": "",
     "source_url": "https://znaci.org/00001/48_102.htm",
     "soldier_id": "0109001398",
     "death_type": "streljan",
     "death_date": "14.02.1942",
-    "death_place": "Šabac"
+    "death_place": "Šabac",
+    "other_sources": [
+      {
+        "soldier_id": "9022002843",
+        "name": "Vasić (Mićo) Đorđo",
+        "additional_info": "rođen 1922, Janja (Bijeljina). Srbin, poginuo 1942. u NOBu, Šabac",
+        "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/BiH.pdf#page=197",
+        "source_page": 197,
+        "ref_book": "zrtve-rata-1964-bih"
+      }
+    ],
+    "birth_place": "Janja, Bijeljina",
+    "borrowed": [
+      "birth_place",
+      "birth_year",
+      "ethnicity"
+    ],
+    "ethnicity": "Srbin",
+    "birth_year": "1922"
   },
   {
     "last_name": "Vasić",
@@ -22714,8 +22986,22 @@
         "source_url": "https://biblioteka.poreklo.rs/ResCarta/jsp/RcWebImageViewer.jsp?doc_id=6b106046-9636-495b-a1d2-ee797e7c60e3/00000001/00000001/00007645&pg_seq=322",
         "source_page": 318,
         "ref_book": "narodni-heroji-1982"
+      },
+      {
+        "soldier_id": "9027008417",
+        "name": "Vitasović (Ivan) Trivo",
+        "additional_info": "rođen 1922, Laćarak (Sremska Mitrovica). Srbin, poginuo 1944. u NOBu, Ratrovaca",
+        "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/Voj.pdf#page=439",
+        "source_page": 439,
+        "ref_book": "zrtve-rata-1964-voj"
       }
     ],
+    "ethnicity": "Srbin",
+    "borrowed": [
+      "death_place",
+      "ethnicity"
+    ],
+    "death_place": "Ratrovaca",
     "birth_date": "30.01.1922"
   },
   {
@@ -23051,16 +23337,70 @@
   },
   {
     "last_name": "Vračević",
-    "middle_name": "",
+    "middle_name": "Velizara",
     "first_name": "Miroslav",
-    "fathers_name": "",
-    "full_name": "Vračević Miroslav",
+    "fathers_name": "Velizar",
+    "full_name": "Vračević Velizara Miroslav",
     "additional_info": "Badovinci (Mačvanski srez): zvani Mirko; r. 1920, Loznica, građanska škola, službenik; porodica: roditelji, sestra i dva brata, otac službenik; čete Mikina i Lalina; ranjen 6. 9. 1941. u borbi u Banji Koviljači; kasnije prebačen na lečenje na Romaniju; stupio u 1. proletersku brigadu.",
     "birth_year": "1920",
     "occupation": "službenik",
     "birth_place": "Loznica",
     "source_url": "https://znaci.org/00001/48_102.htm",
-    "soldier_id": "0109001443"
+    "soldier_id": "0109001443",
+    "ethnicity": "Srbin",
+    "borrowed": [
+      "death_date",
+      "death_place",
+      "death_type",
+      "ethnicity",
+      "party"
+    ],
+    "death_type": "umro",
+    "death_date": "1984",
+    "death_place": "Beograd",
+    "party": "KPJ 1942",
+    "other_sources": [
+      {
+        "soldier_id": "0001013252",
+        "name": "Vračević Velizara Mirko",
+        "additional_info": "1920, Loznica, Srbija, Srbin, privatni nameštenik, član KPJ od 1942, u NOB od avgusta 1941, u brigadi od februara 1942, VI bataljon, intendant bataljona",
+        "pdf_file": "prva-proleterska-3.pdf",
+        "pdf_page": 338,
+        "pdf_x": 58.3,
+        "pdf_y": 480.7,
+        "pdf_x_end": 366.1,
+        "pdf_y_end": 512.3,
+        "unit_detail": "6. bataljon",
+        "rank": "intendant bataljona",
+        "since": "1942-02",
+        "unit_file": "prva-proleterska-soldiers.json"
+      },
+      {
+        "soldier_id": "0001101563",
+        "name": "Vračević Velizara Mirko",
+        "additional_info": "borac 6. bataljona, rođen 1920, Loznica, radnik, Srbin, u NOB od 1941, član KPJ od aprila 1942, krajem rata intendant bataljona. Umro 1984. u Beogradu.",
+        "pdf_file": "borci-sutjeske-prva-proleterska.pdf",
+        "pdf_page": 103,
+        "pdf_x": 45.3,
+        "pdf_y": 557.2,
+        "pdf_x_end": 215.2,
+        "pdf_y_end": 577.4,
+        "unit_file": "prva-proleterska-soldiers.json"
+      },
+      {
+        "soldier_id": "0001301883",
+        "name": "Vračević Mirko",
+        "additional_info": "Privatni nameštenik, rođen 1920, Loznica; član KPJ od aprila 1942. Borac Mačvanskog NOP odreda od avgusta 1941, u Beogradskom bataljonu od februara 1942. Danas major JNA u rezervi.",
+        "pdf_file": "beogradski-bataljon.pdf",
+        "pdf_page": 17,
+        "pdf_x": 240.5,
+        "pdf_y": 577.0,
+        "pdf_y_end": 638.3,
+        "pdf_x_end": 386.5,
+        "pdf_x_left": 232.5,
+        "unit_file": "prva-proleterska-soldiers.json"
+      }
+    ]
   },
   {
     "last_name": "Vraštanović",

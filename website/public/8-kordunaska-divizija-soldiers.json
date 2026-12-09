@@ -108,7 +108,21 @@
     "death_date": "06.05.1945",
     "death_place": "Ilirska Bistrica",
     "rank": "borac",
-    "pdf_x_end": 269.4
+    "pdf_x_end": 269.4,
+    "other_sources": [
+      {
+        "soldier_id": "9021055043",
+        "name": "Obramović (Toma) Ilija",
+        "additional_info": "rođen 1927, Velika Vranovina (Vrginmost). Hrvat, poginuo 1945. u NOBu, Ilirska bistric",
+        "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/Hrv.pdf#page=2689",
+        "source_page": 2689,
+        "ref_book": "zrtve-rata-1964-hrv"
+      }
+    ],
+    "ethnicity": "Hrvat",
+    "borrowed": [
+      "ethnicity"
+    ]
   },
   {
     "last_name": "Adamović",
@@ -898,7 +912,33 @@
     "death_date": "05.05.1945",
     "death_place": "Ilirska Bistrica",
     "rank": "borac",
-    "pdf_x_end": 276.5
+    "pdf_x_end": 276.5,
+    "other_sources": [
+      {
+        "soldier_id": "9022035242",
+        "name": "Bašić (Osman) Omer",
+        "additional_info": "rođen 1910, Kudići (Velika Kladuša). Musliman, poginuo 1945. u NOBu, Nepoznato",
+        "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/BiH.pdf#page=2735",
+        "source_page": 2735,
+        "ref_book": "zrtve-rata-1964-bih"
+      },
+      {
+        "soldier_id": "9040002451",
+        "name": "Bašić Osman Omer",
+        "additional_info": "Spisak palih boraca u Cazinskoj krajini, Kudići, opština Velika Kladuša: Bašić Osman Omer, 1910–1945",
+        "pdf_file": "cazinska-krajina-pali-borci.pdf",
+        "pdf_page": 30,
+        "pdf_x": 283.6,
+        "pdf_y": 340.0,
+        "pdf_x_end": 396.3,
+        "pdf_y_end": 349.0,
+        "ref_book": "cazinska-krajina-pali-borci"
+      }
+    ],
+    "ethnicity": "Musliman",
+    "borrowed": [
+      "ethnicity"
+    ]
   },
   {
     "last_name": "Backović",
@@ -4526,7 +4566,28 @@
     "death_date": "06.1943",
     "death_place": "Sutjeska",
     "rank": "borac",
-    "pdf_x_end": 262.8
+    "pdf_x_end": 262.8,
+    "ethnicity": "Srbin",
+    "borrowed": [
+      "ethnicity",
+      "occupation"
+    ],
+    "occupation": "zemljoradnik",
+    "other_sources": [
+      {
+        "soldier_id": "0117000053",
+        "name": "Bijelič Vasilija Božo",
+        "additional_info": "borac, rođen 1912, Pješćanica, Vrginmost, zemljoradnik, Srbin, u NOB od 1941, poginuo u bici na Sutjesci.",
+        "pdf_file": "borci-sutjeske-centralna-bolnica.pdf",
+        "pdf_page": 4,
+        "pdf_x": 194.2,
+        "pdf_y": 203.2,
+        "pdf_x_end": 364.8,
+        "pdf_y_end": 245.3,
+        "rank": "borac",
+        "unit_file": "centralna-bolnica-soldiers.json"
+      }
+    ]
   },
   {
     "last_name": "Bjelić",
@@ -4888,7 +4949,23 @@
     "death_type": "umro",
     "death_date": "20.04.1943",
     "rank": "borac",
-    "pdf_x_end": 443.4
+    "pdf_x_end": 443.4,
+    "other_sources": [
+      {
+        "soldier_id": "9021054604",
+        "name": "Bijelić (Ignjatije) Stojan",
+        "additional_info": "rođen 1919, Pješčanica (Vrginmost). Srbin, poginuo 1943. u NOBu, Krbarica",
+        "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/Hrv.pdf#page=2660",
+        "source_page": 2660,
+        "ref_book": "zrtve-rata-1964-hrv"
+      }
+    ],
+    "ethnicity": "Srbin",
+    "borrowed": [
+      "death_place",
+      "ethnicity"
+    ],
+    "death_place": "Krbarica"
   },
   {
     "last_name": "Bjelić",
@@ -19935,6 +20012,31 @@
         "ref_book": "cazinska-krajina-pali-borci"
       },
       {
+        "soldier_id": "0014000213",
+        "name": "Felić O Osme",
+        "additional_info": "rođen, 1916, s. Gata, Bihać, poginuo aprila 1945, Bihać, vodnik voda.",
+        "pdf_file": "8-krajiska.pdf",
+        "pdf_page": 15,
+        "pdf_x": 68.5,
+        "pdf_y": 102.1,
+        "pdf_x_end": 348.6,
+        "pdf_y_end": 119.2,
+        "rank": "vodnik",
+        "unit_file": "8-krajiska-soldiers.json"
+      },
+      {
+        "soldier_id": "0014010179",
+        "name": "Felić O Osme",
+        "additional_info": "rođen 1916, s. Gata, Bihać, poginuo aprila 1945, Bihać, vodnik voda.",
+        "pdf_file": "8-krajiska-sjecanja-poginuli.pdf",
+        "pdf_page": 6,
+        "pdf_x": 501.0,
+        "pdf_y": 182.6,
+        "pdf_y_end": 199.9,
+        "pdf_x_end": 783.2,
+        "unit_file": "8-krajiska-soldiers.json"
+      },
+      {
         "soldier_id": "0014010178",
         "name": "Felić O Osman",
         "additional_info": "zvani Osme; rođen 1916, s. Gata, Bihać, poginuo 28. marta 1945. kod Bihaća, komandant bataljona.",
@@ -19944,7 +20046,6 @@
         "pdf_y": 148.0,
         "pdf_x_end": 782.3,
         "pdf_y_end": 165.3,
-        "rank": "komandant bataljona",
         "unit_file": "8-krajiska-soldiers.json"
       }
     ],
@@ -19954,6 +20055,10 @@
     ],
     "variants": {
       "death": [
+        {
+          "date": "04.1945",
+          "place": "Zavalje, Bihać"
+        },
         {
           "date": "28.03.1945",
           "place": "Zavalje, Bihać"
@@ -20158,7 +20263,21 @@
     "death_date": "24.03.1945",
     "death_place": "Bihać",
     "rank": "borac",
-    "pdf_x_end": 272.2
+    "pdf_x_end": 272.2,
+    "other_sources": [
+      {
+        "soldier_id": "9040002495",
+        "name": "Galijašević Mujo Husejin",
+        "additional_info": "Spisak palih boraca u Cazinskoj krajini, Mala Kladuša, opština Velika Kladuša: Galijašević Mujo Husejin, 1927–1945",
+        "pdf_file": "cazinska-krajina-pali-borci.pdf",
+        "pdf_page": 30,
+        "pdf_x": 470.2,
+        "pdf_y": 375.3,
+        "pdf_x_end": 609.4,
+        "pdf_y_end": 384.3,
+        "ref_book": "cazinska-krajina-pali-borci"
+      }
+    ]
   },
   {
     "last_name": "Galijašević",
@@ -20322,7 +20441,23 @@
     "death_type": "umro",
     "death_date": "11.07.1943",
     "rank": "borac",
-    "pdf_x_end": 459.1
+    "pdf_x_end": 459.1,
+    "other_sources": [
+      {
+        "soldier_id": "9021055096",
+        "name": "Galagaža (Nikola) Rade",
+        "additional_info": "rođen 1916, Vrginmost. Srbin, poginuo 1943. u NOBu, Crevarska stran",
+        "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/Hrv.pdf#page=2692",
+        "source_page": 2692,
+        "ref_book": "zrtve-rata-1964-hrv"
+      }
+    ],
+    "ethnicity": "Srbin",
+    "borrowed": [
+      "death_place",
+      "ethnicity"
+    ],
+    "death_place": "Crevarska Strana"
   },
   {
     "last_name": "Galogaža",
@@ -21989,7 +22124,21 @@
     "death_date": "28.03.1945",
     "death_place": "Bihać",
     "rank": "komandir voda",
-    "pdf_x_end": 260.3
+    "pdf_x_end": 260.3,
+    "other_sources": [
+      {
+        "soldier_id": "9040002750",
+        "name": "Grahovac Redžo Emin",
+        "additional_info": "Spisak palih boraca u Cazinskoj krajini, Velika Kladuša, opština Velika Kladuša: Grahovac Redžo Emin, 1920–1945",
+        "pdf_file": "cazinska-krajina-pali-borci.pdf",
+        "pdf_page": 33,
+        "pdf_x": 415.6,
+        "pdf_y": 602.8,
+        "pdf_x_end": 539.7,
+        "pdf_y_end": 611.8,
+        "ref_book": "cazinska-krajina-pali-borci"
+      }
+    ]
   },
   {
     "last_name": "Graora",
@@ -24759,7 +24908,21 @@
     "death_date": "03.1945",
     "death_place": "Cazin",
     "rank": "borac",
-    "pdf_x_end": 480.4
+    "pdf_x_end": 480.4,
+    "other_sources": [
+      {
+        "soldier_id": "9040002755",
+        "name": "Hodžić Mehmed Šerif",
+        "additional_info": "Spisak palih boraca u Cazinskoj krajini, Velika Kladuša, opština Velika Kladuša: Hodžić Mehmed Šerif, 1924–1945",
+        "pdf_file": "cazinska-krajina-pali-borci.pdf",
+        "pdf_page": 33,
+        "pdf_x": 410.8,
+        "pdf_y": 658.3,
+        "pdf_x_end": 537.5,
+        "pdf_y_end": 667.3,
+        "ref_book": "cazinska-krajina-pali-borci"
+      }
+    ]
   },
   {
     "last_name": "Hajdin",
@@ -25298,7 +25461,21 @@
     "death_date": "06.05.1945",
     "death_place": "Ilirska Bistrica",
     "rank": "borac",
-    "pdf_x_end": 300.1
+    "pdf_x_end": 300.1,
+    "other_sources": [
+      {
+        "soldier_id": "9040001765",
+        "name": "Hrnjić Suljo Mujo",
+        "additional_info": "Spisak palih boraca u Cazinskoj krajini, Ostrožac, opština Cazin: Hrnjić Suljo Mujo, 1913–?",
+        "pdf_file": "cazinska-krajina-pali-borci.pdf",
+        "pdf_page": 21,
+        "pdf_x": 410.2,
+        "pdf_y": 408.2,
+        "pdf_x_end": 510.7,
+        "pdf_y_end": 417.2,
+        "ref_book": "cazinska-krajina-pali-borci"
+      }
+    ]
   },
   {
     "last_name": "Hrsan",
@@ -28703,7 +28880,26 @@
     "death_date": "09.12.1942",
     "death_place": "kod Banskog Kovačevca",
     "rank": "komandir odreda, komandir voda",
-    "pdf_x_end": 263.3
+    "pdf_x_end": 263.3,
+    "other_sources": [
+      {
+        "soldier_id": "9021054386",
+        "name": "Janić (Milko) Petar",
+        "additional_info": "rođen 1911, Ostrožin (Vrginmost). Srbin, poginuo 1942. u NOBu, Kovačevac-ljesa",
+        "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/Hrv.pdf#page=2643",
+        "source_page": 2643,
+        "ref_book": "zrtve-rata-1964-hrv"
+      }
+    ],
+    "ethnicity": "Srbin",
+    "borrowed": [
+      "ethnicity"
+    ],
+    "variants": {
+      "born": [
+        "1911"
+      ]
+    }
   },
   {
     "last_name": "Janjoš",
@@ -32288,7 +32484,21 @@
     "death_date": "07.04.1945",
     "death_place": "Bihać",
     "rank": "komandir voda",
-    "pdf_x_end": 265.9
+    "pdf_x_end": 265.9,
+    "other_sources": [
+      {
+        "soldier_id": "9040002497",
+        "name": "Kekić Hasan Huso",
+        "additional_info": "Spisak palih boraca u Cazinskoj krajini, Mala Kladuša, opština Velika Kladuša: Kekić Hasan Huso, 1920–1945",
+        "pdf_file": "cazinska-krajina-pali-borci.pdf",
+        "pdf_page": 30,
+        "pdf_x": 470.2,
+        "pdf_y": 398.6,
+        "pdf_x_end": 584.4,
+        "pdf_y_end": 407.6,
+        "ref_book": "cazinska-krajina-pali-borci"
+      }
+    ]
   },
   {
     "last_name": "Kekić",
@@ -35226,7 +35436,19 @@
         "pdf_x_end": 383.8,
         "pdf_y_end": 455.3,
         "ref_book": "hak-19-vojnic"
+      },
+      {
+        "soldier_id": "9021009015",
+        "name": "Končalović (Đuro) Mihailo",
+        "additional_info": "rođen 1910, Donji Skrad (Duga Resa). Srbin, poginuo 1943. u NOBu, 3 brigada 8 kordun.",
+        "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/Hrv.pdf#page=385",
+        "source_page": 385,
+        "ref_book": "zrtve-rata-1964-hrv"
       }
+    ],
+    "ethnicity": "Srbin",
+    "borrowed": [
+      "ethnicity"
     ]
   },
   {
@@ -35823,6 +36045,17 @@
     "rank": "načelnik štaba",
     "pdf_x_end": 444.2,
     "other_sources": [
+      {
+        "soldier_id": "0060010068",
+        "name": "Kosanović-Mudrak Dušan",
+        "additional_info": "Pregled komandnog kadra Osme udarne divizije: Štab Prve udarne brigade, načelnici štaba brigade, od novembra 1943. do 2. 7. 1944. Poginuo u Žumberku 1944; Prva udarna brigada, Drugi bataljon »Rade Dobrosavljević«, komandanti bataljona, od maja 1943. do nov. 1943.",
+        "pdf_file": "8-kordunaska-divizija-kadar.pdf",
+        "pdf_page": 3,
+        "pdf_x": 145.8,
+        "pdf_y": 630.3,
+        "pdf_x_end": 219.8,
+        "pdf_y_end": 646.9
+      },
       {
         "soldier_id": "9011000166",
         "name": "Kosanović Mirka Dušan",
@@ -40265,7 +40498,19 @@
         "source_url": "https://biblioteka.poreklo.rs/ResCarta/jsp/RcWebImageViewer.jsp?doc_id=6ab00107-1260-432c-bfa7-1985de4dbafc/00000001/00000001/00003071&pg_seq=179",
         "source_page": 179,
         "ref_book": "kordunski-rekvijem"
+      },
+      {
+        "soldier_id": "9021043538",
+        "name": "Kuhić (Simo) Božo",
+        "additional_info": "rođen 1914, Gornje Primišlje (Slunj). Srbin, poginuo 1943. u NOBu, Josipdol",
+        "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/Hrv.pdf#page=2101",
+        "source_page": 2101,
+        "ref_book": "zrtve-rata-1964-hrv"
       }
+    ],
+    "ethnicity": "Srbin",
+    "borrowed": [
+      "ethnicity"
     ]
   },
   {
@@ -40423,7 +40668,19 @@
         "source_url": "https://biblioteka.poreklo.rs/ResCarta/jsp/RcWebImageViewer.jsp?doc_id=6ab00107-1260-432c-bfa7-1985de4dbafc/00000001/00000001/00003071&pg_seq=179",
         "source_page": 179,
         "ref_book": "kordunski-rekvijem"
+      },
+      {
+        "soldier_id": "9021043537",
+        "name": "Kuhić (Milovan) Jovan",
+        "additional_info": "rođen 1920, Gornje Primišlje (Slunj). Srbin, poginuo 1943. u NOBu, Oštarije",
+        "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/Hrv.pdf#page=2101",
+        "source_page": 2101,
+        "ref_book": "zrtve-rata-1964-hrv"
       }
+    ],
+    "ethnicity": "Srbin",
+    "borrowed": [
+      "ethnicity"
     ]
   },
   {
@@ -40899,7 +41156,19 @@
         "source_url": "https://biblioteka.poreklo.rs/ResCarta/jsp/RcWebImageViewer.jsp?doc_id=6ab00107-1260-432c-bfa7-1985de4dbafc/00000001/00000001/00003071&pg_seq=179",
         "source_page": 179,
         "ref_book": "kordunski-rekvijem"
+      },
+      {
+        "soldier_id": "9021043536",
+        "name": "Kuhić (Đurđe) Vasilj",
+        "additional_info": "rođen 1922, Gornje Primišlje (Slunj). Srbin, poginuo 1944. u NOBu, Drežnik",
+        "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/Hrv.pdf#page=2100",
+        "source_page": 2100,
+        "ref_book": "zrtve-rata-1964-hrv"
       }
+    ],
+    "ethnicity": "Srbin",
+    "borrowed": [
+      "ethnicity"
     ]
   },
   {
@@ -43248,7 +43517,30 @@
     "death_type": "nestao",
     "death_date": "06.1943",
     "rank": "borac",
-    "pdf_x_end": 259.1
+    "pdf_x_end": 259.1,
+    "ethnicity": "Srbin",
+    "borrowed": [
+      "death_place",
+      "ethnicity",
+      "occupation"
+    ],
+    "occupation": "zemljoradnik",
+    "death_place": "Sutjeska",
+    "other_sources": [
+      {
+        "soldier_id": "0047000235",
+        "name": "Ljubišić Rada Teodor",
+        "additional_info": "borac, rođen 1900, Pješčanica, Vrginmost, zemljoradnik, Srbin, u NOB od oktobra 1942, kao ranjenik u Centralnoj bolnici poginuo na Sutjescijuna 1943.",
+        "pdf_file": "borci-sutjeske-16-banijska.pdf",
+        "pdf_page": 15,
+        "pdf_x": 39.3,
+        "pdf_y": 292.4,
+        "pdf_x_end": 210.2,
+        "pdf_y_end": 344.8,
+        "rank": "borac",
+        "unit_file": "16-banijska-soldiers.json"
+      }
+    ]
   },
   {
     "last_name": "Ljubičić",
@@ -52439,7 +52731,19 @@
         "pdf_x_end": 489.1,
         "pdf_y_end": 654.5,
         "ref_book": "hak-18-slunj-veljun"
+      },
+      {
+        "soldier_id": "9021043118",
+        "name": "Milić (Dragoje) Spasoje",
+        "additional_info": "rođen 1922, Crno Vrelo (Slunj). Srbin, poginuo 1943. u NOBu, Drenovac",
+        "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/Hrv.pdf#page=2080",
+        "source_page": 2080,
+        "ref_book": "zrtve-rata-1964-hrv"
       }
+    ],
+    "ethnicity": "Srbin",
+    "borrowed": [
+      "ethnicity"
     ]
   },
   {
@@ -52836,7 +53140,19 @@
         "pdf_x_end": 205.4,
         "pdf_y_end": 295.3,
         "ref_book": "hak-19-vojnic"
+      },
+      {
+        "soldier_id": "9021017001",
+        "name": "Miljanović (Petar) Milan",
+        "additional_info": "rođen 1924, Budačka Rijeka (Karlovac). Srbin, poginuo 1944. u NOBu, Vaganac",
+        "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/Hrv.pdf#page=816",
+        "source_page": 816,
+        "ref_book": "zrtve-rata-1964-hrv"
       }
+    ],
+    "ethnicity": "Srbin",
+    "borrowed": [
+      "ethnicity"
     ]
   },
   {
@@ -53306,7 +53622,15 @@
     "ethnicity": "Srbin",
     "borrowed": [
       "ethnicity"
-    ]
+    ],
+    "variants": {
+      "death": [
+        {
+          "date": "1943",
+          "place": "Drenovača, Lika"
+        }
+      ]
+    }
   },
   {
     "last_name": "Miljević",
@@ -58436,8 +58760,24 @@
         "pdf_x_end": 374.4,
         "pdf_y_end": 384.5,
         "ref_book": "hak-19-vojnic"
+      },
+      {
+        "soldier_id": "9021053031",
+        "name": "Mrđeković (Janko) Marko",
+        "additional_info": "rođen 1922, Živković-kosa (Vonjić). Srbin, poginuo 1943. u NOBu, Tušilović",
+        "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/Hrv.pdf#page=2554",
+        "source_page": 2554,
+        "ref_book": "zrtve-rata-1964-hrv"
       }
-    ]
+    ],
+    "ethnicity": "Srbin",
+    "borrowed": [
+      "death_date",
+      "death_place",
+      "ethnicity"
+    ],
+    "death_date": "1943",
+    "death_place": "Tušilović"
   },
   {
     "last_name": "Mrđenović",
@@ -58860,7 +59200,33 @@
     "death_date": "06.05.1945",
     "death_place": "Ilirska Bistrica",
     "rank": "borac",
-    "pdf_x_end": 259.1
+    "pdf_x_end": 259.1,
+    "other_sources": [
+      {
+        "soldier_id": "9022034964",
+        "name": "Mujakić (Haso) Haso",
+        "additional_info": "rođen 1919, Donji Šumatac (Velika Kladuša). Musliman, poginuo 1945. u NOBu, Nepoznato",
+        "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/BiH.pdf#page=2718",
+        "source_page": 2718,
+        "ref_book": "zrtve-rata-1964-bih"
+      },
+      {
+        "soldier_id": "9040002181",
+        "name": "Mujakić Haso Haso",
+        "additional_info": "Spisak palih boraca u Cazinskoj krajini, Donji Šumatac, opština Velika Kladuša: Mujakić Haso Haso, 1919–1945",
+        "pdf_file": "cazinska-krajina-pali-borci.pdf",
+        "pdf_page": 26,
+        "pdf_x": 461.3,
+        "pdf_y": 718.5,
+        "pdf_x_end": 579.4,
+        "pdf_y_end": 727.5,
+        "ref_book": "cazinska-krajina-pali-borci"
+      }
+    ],
+    "ethnicity": "Musliman",
+    "borrowed": [
+      "ethnicity"
+    ]
   },
   {
     "last_name": "Muljajić",
@@ -58988,7 +59354,21 @@
     "death_type": "poginuo",
     "death_date": "04.05.1945",
     "death_place": "Ilirska Bistrica",
-    "rank": "borac"
+    "rank": "borac",
+    "other_sources": [
+      {
+        "soldier_id": "9040001466",
+        "name": "Muvić Zaim Hasan",
+        "additional_info": "Spisak palih boraca u Cazinskoj krajini, Ćajići, opština Cazin: Muvić Zaim Hasan, 1912–1945",
+        "pdf_file": "cazinska-krajina-pali-borci.pdf",
+        "pdf_page": 17,
+        "pdf_x": 415.7,
+        "pdf_y": 513.6,
+        "pdf_x_end": 523.6,
+        "pdf_y_end": 522.6,
+        "ref_book": "cazinska-krajina-pali-borci"
+      }
+    ]
   },
   {
     "last_name": "Murtić",
@@ -63868,7 +64248,30 @@
     "death_type": "umro",
     "death_date": "01.12.1944",
     "rank": "borac",
-    "pdf_x_end": 267.9
+    "pdf_x_end": 267.9,
+    "other_sources": [
+      {
+        "soldier_id": "9021025484",
+        "name": "Pavković (Nikola) Dušan",
+        "additional_info": "rođen 1922, Popovac Subocki (Novska). Srbin, poginuo 1944. u NOBu, Kod okučana",
+        "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/Hrv.pdf#page=1247",
+        "source_page": 1247,
+        "ref_book": "zrtve-rata-1964-hrv"
+      }
+    ],
+    "birth_place": "Popovac Subocki, Novska",
+    "borrowed": [
+      "birth_place",
+      "death_place",
+      "ethnicity"
+    ],
+    "ethnicity": "Srbin",
+    "death_place": "Kod okučana",
+    "variants": {
+      "born": [
+        "1922"
+      ]
+    }
   },
   {
     "last_name": "Pavlović",
@@ -65945,8 +66348,22 @@
         "pdf_x_end": 382.1,
         "pdf_y_end": 417.9,
         "ref_book": "hak-19-vojnic"
+      },
+      {
+        "soldier_id": "9021017210",
+        "name": "Penrača (Ivan) Miroslav",
+        "additional_info": "rođen 1924, Gornji Budački (Karlovac). Srbin, poginuo 1943. u NOBu, Frkašić",
+        "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/Hrv.pdf#page=826",
+        "source_page": 826,
+        "ref_book": "zrtve-rata-1964-hrv"
       }
-    ]
+    ],
+    "ethnicity": "Srbin",
+    "borrowed": [
+      "death_place",
+      "ethnicity"
+    ],
+    "death_place": "Frkašić"
   },
   {
     "last_name": "Peuraca",
@@ -69665,7 +70082,19 @@
         "pdf_x_end": 459.8,
         "pdf_y_end": 423.9,
         "ref_book": "hak-18-slunj-veljun"
+      },
+      {
+        "soldier_id": "9021043857",
+        "name": "Pozdan (Milan) Ćiro",
+        "additional_info": "rođen 1925, Mašvina (Slunj). Srbin, poginuo 1942. u NOBu, Lasinja-karlova",
+        "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/Hrv.pdf#page=2134",
+        "source_page": 2134,
+        "ref_book": "zrtve-rata-1964-hrv"
       }
+    ],
+    "ethnicity": "Srbin",
+    "borrowed": [
+      "ethnicity"
     ]
   },
   {
@@ -74509,8 +74938,25 @@
         "pdf_x_end": 293.5,
         "pdf_y_end": 568.4,
         "ref_book": "hak-18-slunj-veljun"
+      },
+      {
+        "soldier_id": "9021043706",
+        "name": "Rastavac (Dane) Milan",
+        "additional_info": "rođen 1923, Kordunski Ljeskovac (Slunj). Srbin, poginuo 1945. u NOBu, Primišlje",
+        "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/Hrv.pdf#page=2120",
+        "source_page": 2120,
+        "ref_book": "zrtve-rata-1964-hrv"
       }
-    ]
+    ],
+    "ethnicity": "Srbin",
+    "borrowed": [
+      "ethnicity"
+    ],
+    "variants": {
+      "born": [
+        "1923"
+      ]
+    }
   },
   {
     "last_name": "Rastovac",
@@ -75121,7 +75567,19 @@
         "pdf_x_end": 468.9,
         "pdf_y_end": 343.9,
         "ref_book": "hak-18-slunj-veljun"
+      },
+      {
+        "soldier_id": "9021044158",
+        "name": "Relić (Savo) Đuro",
+        "additional_info": "rođen 1920, Tatar-varoš (Slunj). Srbin, poginuo 1943. u NOBu, Crevarska stran",
+        "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/Hrv.pdf#page=2162",
+        "source_page": 2162,
+        "ref_book": "zrtve-rata-1964-hrv"
       }
+    ],
+    "ethnicity": "Srbin",
+    "borrowed": [
+      "ethnicity"
     ]
   },
   {
@@ -75259,7 +75717,41 @@
     "death_date": "24.02.1943",
     "death_place": "kod Sertić Poljane",
     "rank": "borac",
-    "pdf_x_end": 264.8
+    "pdf_x_end": 264.8,
+    "other_sources": [
+      {
+        "soldier_id": "9018000909",
+        "name": "Relja Milića Dušan",
+        "additional_info": "Gornja Trebinja, općina Utinja: 1919, seljak, Srbin. Stupio u NOV 20. 1. 1943. Borac 2. brig. 8. div. Ubile ga ustaše kod Sertić Poljane 24. 2. 1943.",
+        "pdf_file": "hak-19-vojnic.pdf",
+        "pdf_page": 39,
+        "pdf_x": 43.9,
+        "pdf_y": 334.7,
+        "pdf_x_end": 215.8,
+        "pdf_y_end": 369.8,
+        "ref_book": "hak-19-vojnic"
+      },
+      {
+        "soldier_id": "9021017188",
+        "name": "Relja (Milić) Dušan",
+        "additional_info": "rođen 1919, Gornja Trebinja (Karlovac). Srbin, poginuo 1943. u NOBu, Drenovača",
+        "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/Hrv.pdf#page=825",
+        "source_page": 825,
+        "ref_book": "zrtve-rata-1964-hrv"
+      }
+    ],
+    "ethnicity": "Srbin",
+    "borrowed": [
+      "ethnicity"
+    ],
+    "variants": {
+      "death": [
+        {
+          "date": "1943",
+          "place": "Drenovača"
+        }
+      ]
+    }
   },
   {
     "last_name": "Relja",
@@ -76015,7 +76507,39 @@
     "death_date": "16.12.1942",
     "death_place": "na Topličkim Kosama kod Topuskog",
     "rank": "komandir odreda",
-    "pdf_x_end": 441.3
+    "pdf_x_end": 441.3,
+    "other_sources": [
+      {
+        "soldier_id": "0060010130",
+        "name": "Rkman Pero",
+        "additional_info": "Pregled komandnog kadra Osme udarne divizije: Druga udarna brigada, Drugi bataljon »Pero Rkman«, komandanti bataljona, od 16. 9. 1942. do 16. 12. 1942. Poginuo kod Topuskog 16. 12. 1942.",
+        "pdf_file": "8-kordunaska-divizija-kadar.pdf",
+        "pdf_page": 8,
+        "pdf_x": 144.2,
+        "pdf_y": 528.9,
+        "pdf_x_end": 194.9,
+        "pdf_y_end": 537.4
+      },
+      {
+        "soldier_id": "9021054478",
+        "name": "Rkman (Rade) Pero",
+        "additional_info": "rođen 1912, Pecka (Vrginmost). Srbin, poginuo 1942. u NOBu, Gređani",
+        "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/Hrv.pdf#page=2648",
+        "source_page": 2648,
+        "ref_book": "zrtve-rata-1964-hrv"
+      }
+    ],
+    "birth_place": "Pecka, Vrginmost",
+    "borrowed": [
+      "birth_place",
+      "ethnicity"
+    ],
+    "ethnicity": "Srbin",
+    "variants": {
+      "born": [
+        "1912"
+      ]
+    }
   },
   {
     "last_name": "Rkman",
@@ -76483,7 +77007,19 @@
         "pdf_x_end": 415.9,
         "pdf_y_end": 589.1,
         "ref_book": "sjenicak"
+      },
+      {
+        "soldier_id": "9021017143",
+        "name": "Rokvić (Vaso) Simo",
+        "additional_info": "rođen 1924, Donji Sjeničak (Karlovac). Srbin, poginuo 1943. u NOBu, Oštarije lika",
+        "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/Hrv.pdf#page=822",
+        "source_page": 822,
+        "ref_book": "zrtve-rata-1964-hrv"
       }
+    ],
+    "ethnicity": "Srbin",
+    "borrowed": [
+      "ethnicity"
     ]
   },
   {
@@ -78633,7 +79169,15 @@
     "ethnicity": "Srbin",
     "borrowed": [
       "ethnicity"
-    ]
+    ],
+    "variants": {
+      "death": [
+        {
+          "date": "1943",
+          "place": "Drenovača"
+        }
+      ]
+    }
   },
   {
     "last_name": "Selak",
@@ -79467,9 +80011,17 @@
         "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/Hrv.pdf#page=1287",
         "source_page": 1287,
         "ref_book": "zrtve-rata-1964-hrv"
+      },
+      {
+        "soldier_id": "0120000341",
+        "name": "Skorupan Ilije Vojo",
+        "additional_info": "1925, Plaški. Poginuo 1944. kod Donjeg Lipovca.",
+        "source_url": "https://biblioteka.poreklo.rs/ResCarta/jsp/RcWebImageViewer.jsp?doc_id=b6ed63f4-83a8-458b-80d7-1d3dff4a056f/00000001/00000001/00009291&pg_seq=297",
+        "source_page": 273,
+        "unit_file": "1-proleterski-bataljon-soldiers.json"
       }
     ],
-    "birth_place": "Lapat, Plaški",
+    "birth_place": "Plaški",
     "borrowed": [
       "birth_place",
       "ethnicity"
@@ -84559,7 +85111,21 @@
     "death_date": "02.05.1943",
     "death_place": "Gospić",
     "rank": "borac",
-    "pdf_x_end": 267.6
+    "pdf_x_end": 267.6,
+    "other_sources": [
+      {
+        "soldier_id": "9021054591",
+        "name": "Trkulja (Rade) Dušan",
+        "additional_info": "rođen 1923, Perna (Vrginmost). Srbin, poginuo 1943. u NOBu, Gospić",
+        "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/Hrv.pdf#page=2659",
+        "source_page": 2659,
+        "ref_book": "zrtve-rata-1964-hrv"
+      }
+    ],
+    "ethnicity": "Srbin",
+    "borrowed": [
+      "ethnicity"
+    ]
   },
   {
     "last_name": "Trkulja",
@@ -85403,7 +85969,19 @@
         "pdf_x_end": 280.1,
         "pdf_y_end": 527.8,
         "ref_book": "hak-18-slunj-veljun"
+      },
+      {
+        "soldier_id": "9021043814",
+        "name": "Uzelac (Mile) Nilivoj",
+        "additional_info": "rođen 1926, Maljevac (Slunj). Srbin, poginuo 1945. u NOBu, Vel.kladuša",
+        "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/Hrv.pdf#page=2130",
+        "source_page": 2130,
+        "ref_book": "zrtve-rata-1964-hrv"
       }
+    ],
+    "ethnicity": "Srbin",
+    "borrowed": [
+      "ethnicity"
     ]
   },
   {
@@ -85752,7 +86330,19 @@
         "pdf_x_end": 185.6,
         "pdf_y_end": 75.5,
         "ref_book": "hak-19-vojnic"
+      },
+      {
+        "soldier_id": "9021017927",
+        "name": "Velemirović (Simo) Božo",
+        "additional_info": "rođen 1921, Velika Crkvina (Karlovac). Srbin, poginuo 1943. u NOBu, Lička jasenica",
+        "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/Hrv.pdf#page=875",
+        "source_page": 875,
+        "ref_book": "zrtve-rata-1964-hrv"
       }
+    ],
+    "ethnicity": "Srbin",
+    "borrowed": [
+      "ethnicity"
     ]
   },
   {
@@ -86910,8 +87500,25 @@
         "pdf_x_end": 272.5,
         "pdf_y_end": 249.7,
         "ref_book": "hak-18-slunj-veljun"
+      },
+      {
+        "soldier_id": "9021042938",
+        "name": "Višnić (Đure) Branko",
+        "additional_info": "rođen 1924, Batnoga (Slunj). Srbin, poginuo 1943. u NOBu, Cetingrad",
+        "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/Hrv.pdf#page=2066",
+        "source_page": 2066,
+        "ref_book": "zrtve-rata-1964-hrv"
       }
-    ]
+    ],
+    "ethnicity": "Srbin",
+    "borrowed": [
+      "ethnicity"
+    ],
+    "variants": {
+      "born": [
+        "1924"
+      ]
+    }
   },
   {
     "last_name": "Višnjić",
@@ -87072,7 +87679,19 @@
         "pdf_x_end": 351.4,
         "pdf_y_end": 251.0,
         "ref_book": "hak-16-gornje-dubrave"
+      },
+      {
+        "soldier_id": "9021025911",
+        "name": "Višnić (Raco) Rade",
+        "additional_info": "rođen 1920, Gornje Dubrave (Ogulin). Srbin, poginuo 1945. u NOBu, Gornje dubrave",
+        "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/Hrv.pdf#page=1277",
+        "source_page": 1277,
+        "ref_book": "zrtve-rata-1964-hrv"
       }
+    ],
+    "ethnicity": "Srbin",
+    "borrowed": [
+      "ethnicity"
     ]
   },
   {
@@ -88128,7 +88747,21 @@
     "death_date": "09.12.1942",
     "death_place": "Skakavac",
     "rank": "borac",
-    "pdf_x_end": 266.9
+    "pdf_x_end": 266.9,
+    "other_sources": [
+      {
+        "soldier_id": "9021055077",
+        "name": "Vorkapić (Sima) Dušan",
+        "additional_info": "rođen 1910, Vorkapić (Vrginmost). Srbin, poginuo 1942. u NOBu, Skakavac",
+        "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/Hrv.pdf#page=2691",
+        "source_page": 2691,
+        "ref_book": "zrtve-rata-1964-hrv"
+      }
+    ],
+    "ethnicity": "Srbin",
+    "borrowed": [
+      "ethnicity"
+    ]
   },
   {
     "last_name": "Vorkapić",
@@ -88456,7 +89089,21 @@
     "death_date": "14.09.1943",
     "death_place": "kod Musulinskog potoka",
     "rank": "borac",
-    "pdf_x_end": 448.6
+    "pdf_x_end": 448.6,
+    "other_sources": [
+      {
+        "soldier_id": "9021055060",
+        "name": "Vorkapić (Marko) Miloš",
+        "additional_info": "rođen 1906, Vorkapić (Vrginmost). Srbin, poginuo 1943. u NOBu, Musolinov Potok",
+        "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/Hrv.pdf#page=2690",
+        "source_page": 2690,
+        "ref_book": "zrtve-rata-1964-hrv"
+      }
+    ],
+    "ethnicity": "Srbin",
+    "borrowed": [
+      "ethnicity"
+    ]
   },
   {
     "last_name": "Vorkapić",
@@ -88478,7 +89125,21 @@
     "death_date": "06.02.1943",
     "death_place": "na Drenovači",
     "rank": "borac",
-    "pdf_x_end": 445.9
+    "pdf_x_end": 445.9,
+    "other_sources": [
+      {
+        "soldier_id": "9021055058",
+        "name": "Vorkapić (Ilija) Miloš",
+        "additional_info": "rođen 1919, Vorkapić (Vrginmost). Srbin, poginuo 1943. u NOBu, Drenovača",
+        "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/Hrv.pdf#page=2690",
+        "source_page": 2690,
+        "ref_book": "zrtve-rata-1964-hrv"
+      }
+    ],
+    "ethnicity": "Srbin",
+    "borrowed": [
+      "ethnicity"
+    ]
   },
   {
     "last_name": "Vorkapić",
@@ -92160,6 +92821,17 @@
     "death_place": "Lipovača, Drežnik",
     "pdf_x_end": 252.4,
     "other_sources": [
+      {
+        "soldier_id": "0060010160",
+        "name": "Vukobratović-Likić Vaso",
+        "additional_info": "Pregled komandnog kadra Osme udarne divizije: Prva udarna brigada, Peti bataljon, komandanti bataljona, od augusta 1944. do novembra 1944. Poginuo na Lipovači kod Rakovice 1944.",
+        "pdf_file": "8-kordunaska-divizija-kadar.pdf",
+        "pdf_page": 6,
+        "pdf_x": 166.5,
+        "pdf_y": 622.7,
+        "pdf_x_end": 248.0,
+        "pdf_y_end": 639.4
+      },
       {
         "soldier_id": "9018000024",
         "name": "Vukobratović Dmitra Vaso",
@@ -96760,7 +97432,19 @@
         "pdf_x_end": 216.9,
         "pdf_y_end": 199.2,
         "ref_book": "hak-19-vojnic"
+      },
+      {
+        "soldier_id": "9021017603",
+        "name": "Zoraja (Bogić) Simo",
+        "additional_info": "rođen 1914, Krnjak (Karlovac). Srbin, poginuo 1943. u NOBu, Drenovac lika",
+        "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/Hrv.pdf#page=855",
+        "source_page": 855,
+        "ref_book": "zrtve-rata-1964-hrv"
       }
+    ],
+    "ethnicity": "Srbin",
+    "borrowed": [
+      "ethnicity"
     ]
   },
   {
@@ -97765,8 +98449,22 @@
         "pdf_x_end": 366.6,
         "pdf_y_end": 313.7,
         "ref_book": "hak-19-vojnic"
+      },
+      {
+        "soldier_id": "9021051733",
+        "name": "Ćosić (Dušan) Vladimir",
+        "additional_info": "rođen 1922, Brdo Utinjsko (Vonjić). Srbin, poginuo 1943. u NOBu, Plitvice",
+        "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/Hrv.pdf#page=2488",
+        "source_page": 2488,
+        "ref_book": "zrtve-rata-1964-hrv"
       }
-    ]
+    ],
+    "ethnicity": "Srbin",
+    "borrowed": [
+      "death_place",
+      "ethnicity"
+    ],
+    "death_place": "Plitvice"
   },
   {
     "last_name": "Ćosić",
@@ -105299,26 +105997,6 @@
     "rank": "pukovnik"
   },
   {
-    "last_name": "Kosanović-Mudrak",
-    "middle_name": "",
-    "first_name": "Dušan",
-    "fathers_name": "",
-    "full_name": "Kosanović-Mudrak Dušan",
-    "additional_info": "Pregled komandnog kadra Osme udarne divizije: Štab Prve udarne brigade, načelnici štaba brigade, od novembra 1943. do 2. 7. 1944. Poginuo u Žumberku 1944; Prva udarna brigada, Drugi bataljon »Rade Dobrosavljević«, komandanti bataljona, od maja 1943. do nov. 1943.",
-    "birth_year": "",
-    "pdf_page": 3,
-    "pdf_y": 630.3,
-    "pdf_x": 145.8,
-    "pdf_y_end": 646.9,
-    "pdf_file": "8-kordunaska-divizija-kadar.pdf",
-    "unit_detail": "prva udarna brigada",
-    "pdf_x_end": 219.8,
-    "soldier_id": "0060010068",
-    "death_type": "poginuo",
-    "death_date": "1944",
-    "death_place": "Žumberak"
-  },
-  {
     "last_name": "Kozlina",
     "middle_name": "",
     "first_name": "Simo",
@@ -106489,43 +107167,6 @@
     "soldier_id": "0060010129"
   },
   {
-    "last_name": "Rkman",
-    "middle_name": "",
-    "first_name": "Pero",
-    "fathers_name": "",
-    "full_name": "Rkman Pero",
-    "additional_info": "Pregled komandnog kadra Osme udarne divizije: Druga udarna brigada, Drugi bataljon »Pero Rkman«, komandanti bataljona, od 16. 9. 1942. do 16. 12. 1942. Poginuo kod Topuskog 16. 12. 1942.",
-    "pdf_page": 8,
-    "pdf_y": 528.9,
-    "pdf_x": 144.2,
-    "pdf_y_end": 537.4,
-    "pdf_file": "8-kordunaska-divizija-kadar.pdf",
-    "unit_detail": "druga udarna brigada, drugi bataljon »Pero Rkman«",
-    "pdf_x_end": 194.9,
-    "soldier_id": "0060010130",
-    "death_type": "poginuo",
-    "death_date": "16.12.1942",
-    "death_place": "Topusko",
-    "other_sources": [
-      {
-        "soldier_id": "9021054478",
-        "name": "Rkman (Rade) Pero",
-        "additional_info": "rođen 1912, Pecka (Vrginmost). Srbin, poginuo 1942. u NOBu, Gređani",
-        "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/Hrv.pdf#page=2648",
-        "source_page": 2648,
-        "ref_book": "zrtve-rata-1964-hrv"
-      }
-    ],
-    "birth_place": "Pecka, Vrginmost",
-    "borrowed": [
-      "birth_place",
-      "birth_year",
-      "ethnicity"
-    ],
-    "ethnicity": "Srbin",
-    "birth_year": "1912"
-  },
-  {
     "last_name": "Rudman",
     "middle_name": "",
     "first_name": "Stanko",
@@ -107060,26 +107701,6 @@
     "pdf_x_end": 205.7,
     "soldier_id": "0060010159",
     "rank": "potpukovnik"
-  },
-  {
-    "last_name": "Vukobratović-Likić",
-    "middle_name": "",
-    "first_name": "Vaso",
-    "fathers_name": "",
-    "full_name": "Vukobratović-Likić Vaso",
-    "additional_info": "Pregled komandnog kadra Osme udarne divizije: Prva udarna brigada, Peti bataljon, komandanti bataljona, od augusta 1944. do novembra 1944. Poginuo na Lipovači kod Rakovice 1944.",
-    "birth_year": "",
-    "pdf_page": 6,
-    "pdf_y": 622.7,
-    "pdf_x": 166.5,
-    "pdf_y_end": 639.4,
-    "pdf_file": "8-kordunaska-divizija-kadar.pdf",
-    "unit_detail": "prva udarna brigada, peti bataljon",
-    "pdf_x_end": 248.0,
-    "soldier_id": "0060010160",
-    "death_type": "poginuo",
-    "death_date": "1944",
-    "death_place": "Lipovača, Rakovica"
   },
   {
     "last_name": "Vunjak",
@@ -111788,6 +112409,23 @@
     "birth_place": "Tržić Primišljanski"
   },
   {
+    "soldier_id": "0060900394",
+    "last_name": "Kukić",
+    "middle_name": "",
+    "first_name": "Djuro",
+    "fathers_name": "",
+    "full_name": "Kukić Djuro",
+    "additional_info": "Nosilci »Partizanskega znaka 1941« (Partizanske spomenice 1941) v škofjeloški občini: KUKIĆ Djuro živi kot upokojenec v Škofji Loki. Rojen je bil 1918 v Kordunskem Leskovcu (SR Hrvatska). V NOV je vstopil julija 1941. Ves čas je sodeloval v operativnih enotah kot borec in vodnik ter bil nazadnje komandir voda v 8. kordunaški udarni diviziji. Po osvoboditvi je bil uslužbenec sekretariata za notranje zadeve v Beogradu.",
+    "birth_year": "1918",
+    "source_url": "https://www.dlib.si/details/URN:NBN:SI:DOC-KUBC4DEE",
+    "source_page": 170,
+    "former_ids": [
+      "0122969011"
+    ],
+    "rank": "borec, vodnik, komandir voda",
+    "birth_place": "Kordunski Leskovac"
+  },
+  {
     "soldier_id": "0060900311",
     "last_name": "Kukič",
     "middle_name": "Jose",
@@ -113231,7 +113869,7 @@
     "ethnicity": "Srbin",
     "death_type": "poginuo",
     "death_date": "15.02.1943",
-    "death_place": "Drenovača",
+    "death_place": "Drenovača, Lika",
     "from_columns": [
       "death_type",
       "death_date",
@@ -116172,7 +116810,7 @@
     "ethnicity": "Srbin",
     "death_type": "poginuo",
     "death_date": "30.01.1943",
-    "death_place": "Preboje",
+    "death_place": "Preboj",
     "from_columns": [
       "death_type",
       "death_date",

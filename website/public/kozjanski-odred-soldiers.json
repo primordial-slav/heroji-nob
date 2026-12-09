@@ -206,6 +206,20 @@
     "pdf_file": "kozjanski-odred.pdf",
     "soldier_id": "0164000011",
     "pdf_x_end": 452.6,
+    "other_sources": [
+      {
+        "soldier_id": "0061000001",
+        "name": "Aceto Bojan",
+        "additional_info": "1919, Brno",
+        "pdf_file": "cankarjeva.pdf",
+        "pdf_page": 1,
+        "pdf_x": 147.0,
+        "pdf_y": 297.5,
+        "pdf_x_end": 247.3,
+        "pdf_y_end": 307.5,
+        "unit_file": "cankarjeva-soldiers.json"
+      }
+    ],
     "birth_date": "27.05.1919"
   },
   {
@@ -6376,6 +6390,21 @@
     "pdf_file": "kozjanski-odred.pdf",
     "soldier_id": "0164000309",
     "pdf_x_end": 515.3,
+    "other_sources": [
+      {
+        "soldier_id": "0004000280",
+        "name": "Brenko Vladimir",
+        "additional_info": "zvani Lado; 1926, Dednja vas, Brežice",
+        "pdf_file": "ljubljanska-brigada.pdf",
+        "pdf_page": 400,
+        "pdf_x": 312.9,
+        "pdf_y": 333.6,
+        "pdf_x_end": 433.5,
+        "pdf_y_end": 349.6,
+        "pdf_x_left": 314.6,
+        "unit_file": "ljubljanska-soldiers.json"
+      }
+    ],
     "birth_date": "29.09.1926"
   },
   {
@@ -6622,6 +6651,28 @@
     "pdf_x_end": 499.0,
     "rank": "vodnik",
     "unit_detail": "1. četa, 1. bataljon",
+    "death_type": "poginuo",
+    "borrowed": [
+      "death_date",
+      "death_place",
+      "death_type"
+    ],
+    "death_date": "19.02.1945",
+    "death_place": "na Vrhu pri Dolžu",
+    "other_sources": [
+      {
+        "soldier_id": "0004000271",
+        "name": "Brečko Franc",
+        "additional_info": "1922, Razbor pri Zidanem mostu, padel 19.2.1945 na Vrhu pri Dolžu",
+        "pdf_file": "ljubljanska-brigada.pdf",
+        "pdf_page": 400,
+        "pdf_x": 312.9,
+        "pdf_y": 183.0,
+        "pdf_x_end": 455.0,
+        "pdf_y_end": 206.6,
+        "unit_file": "ljubljanska-soldiers.json"
+      }
+    ],
     "birth_date": "27.01.1922"
   },
   {
@@ -11703,6 +11754,20 @@
     "pdf_file": "kozjanski-odred.pdf",
     "soldier_id": "0164000575",
     "pdf_x_end": 495.7,
+    "other_sources": [
+      {
+        "soldier_id": "0069000289",
+        "name": "Dvoršak Miha",
+        "additional_info": "* 1904, Jurklošter, kmet",
+        "pdf_file": "braciceva.pdf",
+        "pdf_page": 31,
+        "pdf_x": 436.2,
+        "pdf_y": 532.5,
+        "pdf_x_end": 567.5,
+        "pdf_y_end": 550.8,
+        "unit_file": "braciceva-soldiers.json"
+      }
+    ],
     "birth_date": "28.09.1904"
   },
   {
@@ -15031,6 +15096,20 @@
     "pdf_file": "kozjanski-odred.pdf",
     "soldier_id": "0164000739",
     "pdf_x_end": 485.8,
+    "other_sources": [
+      {
+        "soldier_id": "0069000408",
+        "name": "Goter Alojz",
+        "additional_info": "* 1925, Doblatina, Laško, kmečki sin",
+        "pdf_file": "braciceva.pdf",
+        "pdf_page": 34,
+        "pdf_x": 415.5,
+        "pdf_y": 375.0,
+        "pdf_x_end": 526.1,
+        "pdf_y_end": 393.8,
+        "unit_file": "braciceva-soldiers.json"
+      }
+    ],
     "birth_date": "20.05.1925"
   },
   {
@@ -16262,6 +16341,22 @@
     "pdf_x_end": 509.8,
     "death_type": "poginuo",
     "death_date": "12.1944",
+    "other_sources": [
+      {
+        "soldier_id": "9020000600",
+        "name": "Srmovšek (Jože) Franc",
+        "additional_info": "rođen 1924, Pišece (Brežice). Slovenac, poginuo 1944. u NOBu, Boč na štajersk",
+        "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/Slo.pdf#page=25",
+        "source_page": 25,
+        "ref_book": "zrtve-rata-1964-slo"
+      }
+    ],
+    "ethnicity": "Slovenac",
+    "borrowed": [
+      "death_place",
+      "ethnicity"
+    ],
+    "death_place": "Boč na štajersk",
     "birth_date": "18.02.1924"
   },
   {
@@ -17319,6 +17414,26 @@
     "pdf_file": "kozjanski-odred.pdf",
     "soldier_id": "0164000849",
     "pdf_x_end": 497.1,
+    "other_sources": [
+      {
+        "soldier_id": "9020011397",
+        "name": "Herca (Jakob) Franc",
+        "additional_info": "rođen 1914, Vitomarci (Ptuj). Slovenac, poginuo 1944. u NOBu, Dolenjsko",
+        "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/Slo.pdf#page=409",
+        "source_page": 409,
+        "ref_book": "zrtve-rata-1964-slo"
+      }
+    ],
+    "ethnicity": "Slovenac",
+    "borrowed": [
+      "death_date",
+      "death_place",
+      "death_type",
+      "ethnicity"
+    ],
+    "death_type": "poginuo",
+    "death_date": "1944",
+    "death_place": "Dolenjsko",
     "birth_date": "04.08.1914"
   },
   {
@@ -33865,6 +33980,21 @@
     "soldier_id": "0164001671",
     "pdf_x_end": 519.9,
     "unit_detail": "2. bataljon",
+    "other_sources": [
+      {
+        "soldier_id": "0004001570",
+        "name": "Lopotič Franc",
+        "additional_info": "1922, Vihre, Krško",
+        "pdf_file": "ljubljanska-brigada.pdf",
+        "pdf_page": 421,
+        "pdf_x": 150.9,
+        "pdf_y": 463.9,
+        "pdf_x_end": 285.5,
+        "pdf_y_end": 471.9,
+        "pdf_x_left": 152.8,
+        "unit_file": "ljubljanska-soldiers.json"
+      }
+    ],
     "birth_date": "15.10.1922"
   },
   {
@@ -37620,6 +37750,21 @@
     "pdf_file": "kozjanski-odred.pdf",
     "soldier_id": "0164001854",
     "pdf_x_end": 514.1,
+    "other_sources": [
+      {
+        "soldier_id": "0004001810",
+        "name": "Moreš Stanko",
+        "additional_info": "1922, Senovo, Brežice",
+        "pdf_file": "ljubljanska-brigada.pdf",
+        "pdf_page": 425,
+        "pdf_x": 136.1,
+        "pdf_y": 420.9,
+        "pdf_x_end": 252.2,
+        "pdf_y_end": 437.6,
+        "pdf_x_left": 137.8,
+        "unit_file": "ljubljanska-soldiers.json"
+      }
+    ],
     "birth_date": "31.03.1922"
   },
   {
@@ -41136,6 +41281,20 @@
     "soldier_id": "0164002024",
     "pdf_x_end": 468.8,
     "unit_detail": "3. četa, 2. bataljon",
+    "other_sources": [
+      {
+        "soldier_id": "0167001414",
+        "name": "Pajduk Pavel",
+        "additional_info": "1906, Zdole",
+        "pdf_file": "deveta.pdf",
+        "pdf_page": 13,
+        "pdf_x": 136.1,
+        "pdf_y": 223.6,
+        "pdf_x_end": 182.9,
+        "pdf_y_end": 236.0,
+        "unit_file": "deveta-soldiers.json"
+      }
+    ],
     "birth_date": "23.01.1906"
   },
   {
@@ -43014,6 +43173,20 @@
     "pdf_file": "kozjanski-odred.pdf",
     "soldier_id": "0164002114",
     "pdf_x_end": 439.9,
+    "other_sources": [
+      {
+        "soldier_id": "0069001567",
+        "name": "Rezamovski Anton",
+        "additional_info": "* 1911, Kozjè, mesar",
+        "pdf_file": "braciceva.pdf",
+        "pdf_page": 58,
+        "pdf_x": 425.6,
+        "pdf_y": 360.9,
+        "pdf_x_end": 514.0,
+        "pdf_y_end": 379.9,
+        "unit_file": "braciceva-soldiers.json"
+      }
+    ],
     "birth_date": "06.04.1911"
   },
   {
@@ -43434,6 +43607,21 @@
     "pdf_file": "kozjanski-odred.pdf",
     "soldier_id": "0164002134",
     "pdf_x_end": 494.9,
+    "other_sources": [
+      {
+        "soldier_id": "0069000988",
+        "name": "Lesko Leopold",
+        "additional_info": "* 1926, Tratna, Grobelno, železničar",
+        "pdf_file": "braciceva.pdf",
+        "pdf_page": 46,
+        "pdf_x": 308.2,
+        "pdf_y": 528.6,
+        "pdf_x_end": 404.9,
+        "pdf_y_end": 547.0,
+        "pdf_x_left": 301.5,
+        "unit_file": "braciceva-soldiers.json"
+      }
+    ],
     "birth_date": "06.11.1926"
   },
   {
@@ -44379,6 +44567,20 @@
     "death_type": "poginuo",
     "death_date": "leta 1945",
     "death_place": "pri Črnomlju",
+    "other_sources": [
+      {
+        "soldier_id": "0070103303",
+        "name": "Planine Jože",
+        "additional_info": "* 1921 Črešnjevec † 1945 Črnomelj",
+        "pdf_file": "tomsiceva-4.pdf",
+        "pdf_page": 86,
+        "pdf_x": 144.7,
+        "pdf_y": 322.6,
+        "pdf_x_end": 333.0,
+        "pdf_y_end": 330.6,
+        "unit_file": "tomsiceva-soldiers.json"
+      }
+    ],
     "birth_date": "07.02.1921"
   },
   {
@@ -47131,6 +47333,20 @@
     "pdf_x_end": 512.2,
     "death_type": "poginuo",
     "death_date": "1944",
+    "other_sources": [
+      {
+        "soldier_id": "9020000584",
+        "name": "Presker (Martin) Jože",
+        "additional_info": "rođen 1927, Pavlova Vas (Brežice). Slovenac, poginuo 1944. u NOBu, Nepoznato",
+        "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/Slo.pdf#page=24",
+        "source_page": 24,
+        "ref_book": "zrtve-rata-1964-slo"
+      }
+    ],
+    "ethnicity": "Slovenac",
+    "borrowed": [
+      "ethnicity"
+    ],
     "birth_date": "11.01.1927"
   },
   {
@@ -59057,6 +59273,24 @@
     "soldier_id": "0164002891",
     "pdf_x_end": 385.4,
     "death_type": "poginuo",
+    "other_sources": [
+      {
+        "soldier_id": "9020014475",
+        "name": "Uzar (Jožef) Karl",
+        "additional_info": "rođen 1924, Kozje (Šmarje Pri Jelšah). Slovenac, poginuo 1944. u NOBu, Dolenjsko",
+        "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/Slo.pdf#page=509",
+        "source_page": 509,
+        "ref_book": "zrtve-rata-1964-slo"
+      }
+    ],
+    "ethnicity": "Slovenac",
+    "borrowed": [
+      "death_date",
+      "death_place",
+      "ethnicity"
+    ],
+    "death_date": "1944",
+    "death_place": "Dolenjsko",
     "birth_date": "11.10.1924"
   },
   {
@@ -63916,6 +64150,20 @@
     "pdf_file": "kozjanski-odred.pdf",
     "soldier_id": "0164003135",
     "pdf_x_end": 509.1,
+    "other_sources": [
+      {
+        "soldier_id": "0069001986",
+        "name": "Zupanc Anton",
+        "additional_info": "* 1925, Metni Vrh, Sevnica, kmečki delavec",
+        "pdf_file": "braciceva.pdf",
+        "pdf_page": 69,
+        "pdf_x": 428.2,
+        "pdf_y": 605.2,
+        "pdf_x_end": 540.7,
+        "pdf_y_end": 634.6,
+        "unit_file": "braciceva-soldiers.json"
+      }
+    ],
     "birth_date": "21.01.1925"
   },
   {
@@ -64264,6 +64512,20 @@
     "soldier_id": "0164003152",
     "pdf_x_end": 524.2,
     "unit_detail": "1. četa, 3. bataljon",
+    "other_sources": [
+      {
+        "soldier_id": "0062002991",
+        "name": "Župane Ivan",
+        "additional_info": "1925, Lahov graben — Jurklošter",
+        "pdf_file": "gubceva.pdf",
+        "pdf_page": 36,
+        "pdf_x": 24.7,
+        "pdf_y": 359.4,
+        "pdf_x_end": 127.2,
+        "pdf_y_end": 376.6,
+        "unit_file": "gubceva-soldiers.json"
+      }
+    ],
     "birth_date": "05.08.1925"
   },
   {
@@ -66249,6 +66511,26 @@
     "pdf_file": "kozjanski-odred.pdf",
     "soldier_id": "0164003248",
     "pdf_x_end": 493.9,
+    "other_sources": [
+      {
+        "soldier_id": "9020014443",
+        "name": "Šarlah (Franc) Vincenc",
+        "additional_info": "rođen 1909, Dobležiče (Šmarje Pri Jelšah). Slovenac, poginuo 1945. u NOBu, Žužemberk dolen",
+        "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/Slo.pdf#page=507",
+        "source_page": 507,
+        "ref_book": "zrtve-rata-1964-slo"
+      }
+    ],
+    "ethnicity": "Slovenac",
+    "borrowed": [
+      "death_date",
+      "death_place",
+      "death_type",
+      "ethnicity"
+    ],
+    "death_type": "poginuo",
+    "death_date": "1945",
+    "death_place": "Žužemberk dolen",
     "birth_date": "09.07.1909"
   },
   {
@@ -67482,6 +67764,24 @@
     "pdf_x_end": 524.6,
     "death_type": "poginuo",
     "rank": "borec",
+    "other_sources": [
+      {
+        "soldier_id": "9020014553",
+        "name": "Škorjanc (Roko) Martin",
+        "additional_info": "rođen 1924, Sopote (Šmarje Pri Jelšah). Slovenac, poginuo 1944. u NOBu, Kamnik",
+        "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/Slo.pdf#page=513",
+        "source_page": 513,
+        "ref_book": "zrtve-rata-1964-slo"
+      }
+    ],
+    "ethnicity": "Slovenac",
+    "borrowed": [
+      "death_date",
+      "death_place",
+      "ethnicity"
+    ],
+    "death_date": "1944",
+    "death_place": "Kamnik",
     "birth_date": "03.11.1924"
   },
   {

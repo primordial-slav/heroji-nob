@@ -872,7 +872,6 @@
     "fathers_name": "N",
     "full_name": "Brehner N Zvonimir",
     "additional_info": "1. bataljon, rođen u Dobroti — Kotor, poginuo na Ledenicama 15. 11. 1944. godine.",
-    "birth_year": "",
     "death_type": "poginuo",
     "pdf_page": 2,
     "pdf_y": 129.7,
@@ -896,9 +895,25 @@
         "pdf_y": 509.5,
         "pdf_x_end": 475.5,
         "pdf_y_end": 518.7
+      },
+      {
+        "soldier_id": "9035015342",
+        "name": "Brehler Nikolin Zvonimir",
+        "additional_info": "Spomenica crnogorskim antifašistima 1941-1945, Ulcinj: godina rođenja 1924; mjesto rođenja Dobrota; godina smrti 1944; mjesto pogibije Ledenice",
+        "pdf_file": "spomenica-crnogorskim-antifasistima.pdf",
+        "pdf_page": 376,
+        "pdf_x": 65.3,
+        "pdf_y": 425.4,
+        "pdf_x_end": 465.1,
+        "pdf_y_end": 435.2,
+        "ref_book": "spomenica-crnogorskim-antifasistima"
       }
     ],
-    "rank": "borac"
+    "rank": "borac",
+    "birth_year": "1924",
+    "borrowed": [
+      "birth_year"
+    ]
   },
   {
     "last_name": "Brkanović",
@@ -4947,14 +4962,29 @@
         "pdf_x_end": 498.2,
         "pdf_y_end": 406.2,
         "ref_book": "spomenica-crnogorskim-antifasistima"
+      },
+      {
+        "soldier_id": "9023001987",
+        "name": "Matović (Jovo) Krso",
+        "additional_info": "rođen 1922, Bijelske Kruševice (Hercegnovi). Crnogorac, poginuo 1944. u NOBu, Žlijebi.b.kotor",
+        "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/Crg.pdf#page=63",
+        "source_page": 63,
+        "ref_book": "zrtve-rata-1964-crg"
       }
     ],
     "rank": "borac",
     "death_place": "na Zlijebima",
     "birth_year": "1921",
     "borrowed": [
-      "birth_year"
-    ]
+      "birth_year",
+      "ethnicity"
+    ],
+    "ethnicity": "Crnogorac",
+    "variants": {
+      "born": [
+        "1922"
+      ]
+    }
   },
   {
     "last_name": "Matović",
@@ -6848,6 +6878,18 @@
         "pdf_x_end": 449.1,
         "pdf_y_end": 624.8,
         "ref_book": "spomenica-crnogorskim-antifasistima"
+      },
+      {
+        "soldier_id": "9080001320",
+        "name": "Popović Lazara Mići",
+        "additional_info": "Imena palih boraca u toku NOR-a, sa teritorije opštine Herceg-Novi: rođen, Mojdeš; poginuo 1944, Kotor",
+        "pdf_file": "niksicki-odred-pali-borci.pdf",
+        "pdf_page": 28,
+        "pdf_x": 2.4,
+        "pdf_y": 20.1,
+        "pdf_x_end": 366.5,
+        "pdf_y_end": 29.3,
+        "ref_book": "niksicki-odred-pali-borci"
       }
     ],
     "rank": "borac",
@@ -8330,7 +8372,6 @@
     "fathers_name": "B",
     "full_name": "Subotić B Veselin",
     "additional_info": "1. bataljon, rođen na Ledenicama — Kotor, zarobljen od Njemaca i strijeljan u Risnu 16. 11. 1944. godine.",
-    "birth_year": "",
     "pdf_page": 6,
     "pdf_y": 551.8,
     "pdf_x": 113.0,
@@ -8351,12 +8392,28 @@
         "pdf_y": 671.2,
         "pdf_x_end": 259.2,
         "pdf_y_end": 681.6
+      },
+      {
+        "soldier_id": "9035006433",
+        "name": "Subotić Blagojev Veselip",
+        "additional_info": "Spomenica crnogorskim antifašistima 1941-1945, Kotor: godina rođenja 1917; mjesto rođenja Ledenice; godina smrti 1944; mjesto pogibije Risan",
+        "pdf_file": "spomenica-crnogorskim-antifasistima.pdf",
+        "pdf_page": 161,
+        "pdf_x": 62.4,
+        "pdf_y": 672.0,
+        "pdf_x_end": 446.9,
+        "pdf_y_end": 681.2,
+        "ref_book": "spomenica-crnogorskim-antifasistima"
       }
     ],
     "rank": "borac",
     "death_type": "streljan",
     "death_date": "16.11.1944",
-    "unit_detail": "1. bataljon"
+    "unit_detail": "1. bataljon",
+    "birth_year": "1917",
+    "borrowed": [
+      "birth_year"
+    ]
   },
   {
     "last_name": "Todorović",
@@ -20381,7 +20438,6 @@
     "fathers_name": "Tomo",
     "full_name": "Frlekin Toma Krsto",
     "additional_info": "1. bataljon: zamjenik komandira čete",
-    "birth_year": "",
     "pdf_page": 3,
     "pdf_y": 484.3,
     "pdf_x": 134.4,
@@ -20390,7 +20446,64 @@
     "pdf_x_end": 466.1,
     "soldier_id": "0102010575",
     "rank": "zamjenik komandira čete",
-    "unit_detail": "1. bataljon"
+    "unit_detail": "1. bataljon",
+    "birth_year": "1919",
+    "borrowed": [
+      "birth_place",
+      "birth_year",
+      "death_date",
+      "death_type",
+      "ethnicity",
+      "occupation",
+      "party"
+    ],
+    "birth_place": "Prvić Luka, Šibenik",
+    "ethnicity": "Hrvat",
+    "occupation": "ribar",
+    "death_type": "umro",
+    "death_date": "1978",
+    "party": "KPJ",
+    "other_sources": [
+      {
+        "soldier_id": "0007001600",
+        "name": "Frlekin Tome Krste",
+        "additional_info": "21. 7. 1919. Prvić Luka, Šibenik. Hrvat, ribar. U NOV od 3. 10. 1942. u 2. dalm. brigadi. Rujna 1944. kao ranjenik upućen na liječenje u Italiju. Umro 1978.",
+        "pdf_file": "2-dalmatinska-proleterska.pdf",
+        "pdf_page": 55,
+        "pdf_x": 146.2,
+        "pdf_y": 224.3,
+        "pdf_x_end": 470.9,
+        "pdf_y_end": 248.1,
+        "unit_detail": "3. četa, 4. bataljon",
+        "rank": "komandir čete",
+        "unit_file": "2-dalmatinska-soldiers.json"
+      },
+      {
+        "soldier_id": "0007100315",
+        "name": "Frlekin Tome Krste",
+        "additional_info": "komandir 3. čete 4. bataljona, rođen 1919, Prvić Luka, Šibenik, ribar, EIrvat, u NOB od oktobra 1942, član KPJ, od septembra 1944. na lečenju u Italiji. Umro 1978. godine.",
+        "pdf_file": "borci-sutjeske-2-dalmatinska.pdf",
+        "pdf_page": 21,
+        "pdf_x": 225.0,
+        "pdf_y": 78.2,
+        "pdf_x_end": 395.4,
+        "pdf_y_end": 141.4,
+        "unit_file": "2-dalmatinska-soldiers.json"
+      },
+      {
+        "soldier_id": "0007010104",
+        "name": "Frlekin Krste",
+        "additional_info": "Pregled štabova i komandi 2. dalmatinske brigade: komandir 3. čete 4. bataljona.",
+        "pdf_file": "2-dalmatinska-stabovi.pdf",
+        "pdf_page": 12,
+        "pdf_x": 54.6,
+        "pdf_y": 238.4,
+        "pdf_x_end": 114.9,
+        "pdf_y_end": 248.4,
+        "unit_file": "2-dalmatinska-soldiers.json"
+      }
+    ],
+    "birth_date": "21.07.1919"
   },
   {
     "last_name": "Fudo",

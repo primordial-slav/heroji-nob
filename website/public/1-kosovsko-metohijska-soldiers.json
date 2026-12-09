@@ -3995,6 +3995,14 @@
         "pdf_y": 202.1,
         "pdf_y_end": 222.1,
         "pdf_x_end": 209.9
+      },
+      {
+        "soldier_id": "9026001126",
+        "name": "Dekić (Đorđe) Vetko",
+        "additional_info": "rođen 1920, Livađe (Lipljan). Srbin, poginuo 1943. u NOBu, Kičevo-makedoni",
+        "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/Kos.pdf#page=51",
+        "source_page": 51,
+        "ref_book": "zrtve-rata-1964-kos"
       }
     ],
     "death_type": "poginuo",
@@ -4508,7 +4516,28 @@
     "pdf_x_end": 359.8,
     "birth_place": "Buzeta",
     "ethnicity": "Slovenac",
-    "occupation": "radnik"
+    "occupation": "radnik",
+    "other_sources": [
+      {
+        "soldier_id": "9021002581",
+        "name": "Draščić (Anton) Ivan",
+        "additional_info": "rođen 1922, Martin pri Buzetu (Buzet). Hrvat, poginuo 1944. u NOBu, Nepoznato",
+        "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/Hrv.pdf#page=92",
+        "source_page": 92,
+        "ref_book": "zrtve-rata-1964-hrv"
+      }
+    ],
+    "death_type": "poginuo",
+    "borrowed": [
+      "death_date",
+      "death_type"
+    ],
+    "death_date": "1944",
+    "variants": {
+      "born": [
+        "1922"
+      ]
+    }
   },
   {
     "last_name": "Drakulić",
@@ -8971,6 +9000,14 @@
         "pdf_y": 434.2,
         "pdf_y_end": 454.0,
         "pdf_x_end": 184.0
+      },
+      {
+        "soldier_id": "9026002368",
+        "name": "Kostić (Damnjan) Ljuba",
+        "additional_info": "rođen 1912, Uroševac. Srbin, poginuo od ustaša 1944. u NOBu, Bogominje,dabar",
+        "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/Kos.pdf#page=106",
+        "source_page": 106,
+        "ref_book": "zrtve-rata-1964-kos"
       }
     ],
     "death_type": "poginuo",
@@ -8978,7 +9015,11 @@
     "pdf_x_end": 362.2,
     "birth_place": "Uroševac",
     "ethnicity": "Srbin",
-    "occupation": "radnik"
+    "occupation": "radnik",
+    "death_place": "Bogominje, Dabar",
+    "borrowed": [
+      "death_place"
+    ]
   },
   {
     "last_name": "Kostovski",
@@ -9761,12 +9802,31 @@
         "pdf_y": 211.9,
         "pdf_y_end": 232.0,
         "pdf_x_end": 357.5
+      },
+      {
+        "soldier_id": "0077001375",
+        "name": "Šeković Krsto",
+        "additional_info": "poginuo 25. 10. 1944., Dečani",
+        "pdf_file": "1-kosovsko-metohijska.pdf",
+        "pdf_page": 30,
+        "pdf_x": 223.8,
+        "pdf_y": 425.1,
+        "pdf_x_end": 383.5,
+        "pdf_y_end": 445.4
       }
     ],
     "death_type": "poginuo",
     "death_date": "05.11.1944",
     "death_place": "Dečani",
-    "pdf_x_end": 271.2
+    "pdf_x_end": 271.2,
+    "variants": {
+      "death": [
+        {
+          "date": "25.10.1944",
+          "place": "Dečani"
+        }
+      ]
+    }
   },
   {
     "last_name": "Leonardo",
@@ -10275,6 +10335,17 @@
         "pdf_y": 403.9,
         "pdf_y_end": 455.7,
         "pdf_x_end": 357.3
+      },
+      {
+        "soldier_id": "0077000626",
+        "name": "Menevski Sande",
+        "additional_info": "poginuo 26. 9. 1944., Šara",
+        "pdf_file": "1-kosovsko-metohijska.pdf",
+        "pdf_page": 27,
+        "pdf_x": 197.4,
+        "pdf_y": 499.9,
+        "pdf_x_end": 356.8,
+        "pdf_y_end": 520.2
       }
     ],
     "death_type": "poginuo",
@@ -10756,25 +10827,6 @@
     "ethnicity": "Italijan",
     "occupation": "radnik",
     "pdf_x_end": 378.6
-  },
-  {
-    "last_name": "Menevski",
-    "middle_name": "",
-    "first_name": "Sande",
-    "fathers_name": "",
-    "full_name": "Menevski Sande",
-    "additional_info": "poginuo 26. 9. 1944., Šara",
-    "birth_year": "",
-    "death_type": "poginuo",
-    "pdf_page": 27,
-    "pdf_y": 499.9,
-    "pdf_x": 197.4,
-    "pdf_y_end": 520.2,
-    "pdf_file": "1-kosovsko-metohijska.pdf",
-    "soldier_id": "0077000626",
-    "death_date": "26.09.1944",
-    "death_place": "Šara",
-    "pdf_x_end": 356.8
   },
   {
     "last_name": "Meta",
@@ -15027,7 +15079,6 @@
     "fathers_name": "",
     "full_name": "Popović Molosav",
     "additional_info": "poginuo 16. 11. 1943., Klenovac",
-    "birth_year": "",
     "death_type": "poginuo",
     "pdf_page": 29,
     "pdf_y": 162.3,
@@ -15037,7 +15088,25 @@
     "soldier_id": "0077000882",
     "death_date": "16.11.1943",
     "death_place": "Klenovac",
-    "pdf_x_end": 182.2
+    "pdf_x_end": 182.2,
+    "other_sources": [
+      {
+        "soldier_id": "9025033686",
+        "name": "Popović (Pera) Milosav",
+        "additional_info": "rođen 1920, Župa (Tutin). Srbin, poginuo 1943. u NOBu, Klenovo-kičevo",
+        "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/Srb.pdf#page=1266",
+        "source_page": 1266,
+        "ref_book": "zrtve-rata-1964-srb"
+      }
+    ],
+    "birth_place": "Župa, Tutin",
+    "borrowed": [
+      "birth_place",
+      "birth_year",
+      "ethnicity"
+    ],
+    "ethnicity": "Srbin",
+    "birth_year": "1920"
   },
   {
     "last_name": "Popović",
@@ -18896,7 +18965,6 @@
     "fathers_name": "",
     "full_name": "Stojanovski Stojan",
     "additional_info": "",
-    "birth_year": "",
     "pdf_page": 23,
     "pdf_y": 313.4,
     "pdf_x": 203.2,
@@ -18914,12 +18982,28 @@
         "pdf_y": 155.3,
         "pdf_y_end": 175.1,
         "pdf_x_end": 209.3
+      },
+      {
+        "soldier_id": "9024001874",
+        "name": "Stojanoski (Tanasko) Stojan",
+        "additional_info": "rođen 1922, Kičevo. Makedonac, poginuo 1944. u NOBu, S velmej",
+        "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/Mak.pdf#page=171",
+        "source_page": 171,
+        "ref_book": "zrtve-rata-1964-mak"
       }
     ],
     "death_type": "poginuo",
     "death_date": "29.04.1944",
     "death_place": "Velmej",
-    "pdf_x_end": 294.1
+    "pdf_x_end": 294.1,
+    "birth_place": "Kičevo",
+    "borrowed": [
+      "birth_place",
+      "birth_year",
+      "ethnicity"
+    ],
+    "ethnicity": "Makedonac",
+    "birth_year": "1922"
   },
   {
     "last_name": "Stojanovski",
@@ -19828,7 +19912,6 @@
     "fathers_name": "",
     "full_name": "Trajkovski Svetozar",
     "additional_info": "Kalugerec",
-    "birth_year": "",
     "pdf_page": 18,
     "pdf_y": 121.0,
     "pdf_x": 226.6,
@@ -19846,12 +19929,28 @@
         "pdf_y": 416.0,
         "pdf_y_end": 436.3,
         "pdf_x_end": 209.8
+      },
+      {
+        "soldier_id": "9024000401",
+        "name": "Trajkoski (Simjanov) Svetozar",
+        "additional_info": "rođen 1913, Kalugerec (Brod). Makedonac, poginuo 1944. u NOBu, Beli drim",
+        "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/Mak.pdf#page=59",
+        "source_page": 59,
+        "ref_book": "zrtve-rata-1964-mak"
       }
     ],
     "death_type": "poginuo",
     "birth_place": "Kalugerec",
     "death_date": "26.09.1944",
-    "pdf_x_end": 376.6
+    "pdf_x_end": 376.6,
+    "ethnicity": "Makedonac",
+    "borrowed": [
+      "birth_year",
+      "death_place",
+      "ethnicity"
+    ],
+    "birth_year": "1913",
+    "death_place": "Beli drim"
   },
   {
     "last_name": "Trajkovski",
@@ -23490,25 +23589,6 @@
     "pdf_x_end": 266.9
   },
   {
-    "last_name": "Šeković",
-    "middle_name": "",
-    "first_name": "Krsto",
-    "fathers_name": "",
-    "full_name": "Šeković Krsto",
-    "additional_info": "poginuo 25. 10. 1944., Dečani",
-    "birth_year": "",
-    "death_type": "poginuo",
-    "pdf_page": 30,
-    "pdf_y": 425.1,
-    "pdf_x": 223.8,
-    "pdf_y_end": 445.4,
-    "pdf_file": "1-kosovsko-metohijska.pdf",
-    "soldier_id": "0077001375",
-    "death_date": "25.10.1944",
-    "death_place": "Dečani",
-    "pdf_x_end": 383.5
-  },
-  {
     "last_name": "Šerčakov",
     "middle_name": "",
     "first_name": "Nikola",
@@ -23783,7 +23863,25 @@
     "soldier_id": "0077001392",
     "birth_place": "Vipava",
     "ethnicity": "Slovenac",
-    "pdf_x_end": 383.8
+    "pdf_x_end": 383.8,
+    "other_sources": [
+      {
+        "soldier_id": "9020000418",
+        "name": "Štekar (Jakob) Karlo",
+        "additional_info": "rođen 1921, Vipava (Ajdovščina). Slovenac, poginuo 1944. u NOBu, Ohri-jezero",
+        "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/Slo.pdf#page=11",
+        "source_page": 11,
+        "ref_book": "zrtve-rata-1964-slo"
+      }
+    ],
+    "death_type": "poginuo",
+    "borrowed": [
+      "death_date",
+      "death_place",
+      "death_type"
+    ],
+    "death_date": "1944",
+    "death_place": "Ohri, Jezero"
   },
   {
     "last_name": "Štekar",

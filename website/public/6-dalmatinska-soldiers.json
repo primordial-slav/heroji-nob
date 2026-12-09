@@ -428,7 +428,6 @@
     "fathers_name": "",
     "full_name": "Barić Nikola",
     "additional_info": "iz Novigrada, poginuo u borbi kod Ur~ kiča 31. VIII 1944. god.",
-    "birth_year": "",
     "death_type": "poginuo",
     "pdf_page": 1,
     "pdf_y": 364.2,
@@ -440,6 +439,12 @@
     "pdf_x_end": 353.2,
     "death_date": "31.08.1944",
     "death_place": "kod Kalinovika u Bosni",
+    "birth_year": "1923",
+    "borrowed": [
+      "birth_year",
+      "occupation"
+    ],
+    "occupation": "zemljoradnik",
     "other_sources": [
       {
         "soldier_id": "0006000362",
@@ -452,6 +457,19 @@
         "pdf_x_end": 463.4,
         "pdf_y_end": 473.4,
         "unit_file": "13-proleterska-soldiers.json"
+      },
+      {
+        "soldier_id": "0082004107",
+        "name": "Šarić Nikola",
+        "additional_info": "1923, Novi Slankamen, Stara Pazova, zemljoradnik, borac, poginuo 1944. u istočnoj Bosni.",
+        "pdf_file": "5-vojvodjanska.pdf",
+        "pdf_page": 135,
+        "pdf_x": 66.6,
+        "pdf_y": 281.9,
+        "pdf_x_end": 347.2,
+        "pdf_y_end": 300.8,
+        "rank": "borac",
+        "unit_file": "5-vojvodjanska-soldiers.json"
       }
     ],
     "variants": {
@@ -505,7 +523,6 @@
     "fathers_name": "",
     "full_name": "Barišić Mile",
     "additional_info": "iz Biograda, poginuo u borbi za Golubić 17. XII 1943. god.",
-    "birth_year": "",
     "death_type": "poginuo",
     "death_date": "17.12.1943",
     "pdf_page": 2,
@@ -516,7 +533,23 @@
     "death_place": "Golubić",
     "birth_place": "Biograd",
     "soldier_id": "0103000019",
-    "pdf_x_end": 189.9
+    "pdf_x_end": 189.9,
+    "other_sources": [
+      {
+        "soldier_id": "9021001049",
+        "name": "Barešić (Jakov) Mile",
+        "additional_info": "rođen 1921, Drage (Biograd). Hrvat, poginuo 1943. u NOBu, Golubić",
+        "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/Hrv.pdf#page=28",
+        "source_page": 28,
+        "ref_book": "zrtve-rata-1964-hrv"
+      }
+    ],
+    "ethnicity": "Hrvat",
+    "borrowed": [
+      "birth_year",
+      "ethnicity"
+    ],
+    "birth_year": "1921"
   },
   {
     "last_name": "Batin",
@@ -739,7 +772,6 @@
     "fathers_name": "Đ",
     "full_name": "Bjedov Đ Mile",
     "additional_info": "iz Gornjeg Zemunika, poginuo u borbi za Benkovac 5. X 1944. god.",
-    "birth_year": "",
     "death_type": "poginuo",
     "death_date": "05.10.1944",
     "pdf_page": 2,
@@ -753,6 +785,14 @@
     "birth_place": "Gornji Zemunik",
     "other_sources": [
       {
+        "soldier_id": "9021056543",
+        "name": "Bjedov (Đuro) Milan",
+        "additional_info": "rođen 1924, Gornji Zemunik (Zadar). Srbin, poginuo 1944. u NOBu, Benkovac",
+        "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/Hrv.pdf#page=2763",
+        "source_page": 2763,
+        "ref_book": "zrtve-rata-1964-hrv"
+      },
+      {
         "soldier_id": "0079000118",
         "name": "Bjedov Đ Mile",
         "additional_info": "iz Zemunika, u borbi u Bukovici, 6. IX 1944.",
@@ -765,6 +805,12 @@
         "unit_file": "19-sjevernodalmatinska-soldiers.json"
       }
     ],
+    "ethnicity": "Srbin",
+    "borrowed": [
+      "birth_year",
+      "ethnicity"
+    ],
+    "birth_year": "1924",
     "variants": {
       "death": [
         {
@@ -2582,7 +2628,6 @@
     "fathers_name": "",
     "full_name": "Grgos Ivan",
     "additional_info": "iz Rodoljica. poginuo u borbi za Knin 3. Xn 1944. god.",
-    "birth_year": "",
     "death_type": "poginuo",
     "pdf_page": 5,
     "pdf_y": 174.5,
@@ -2593,7 +2638,25 @@
     "pdf_x_end": 201.8,
     "pdf_x_left": 74.6,
     "death_date": "1944",
-    "birth_place": "Rodaljice"
+    "birth_place": "Rodaljice",
+    "other_sources": [
+      {
+        "soldier_id": "9021000817",
+        "name": "Grgas (Josip) Ivan",
+        "additional_info": "rođen 1922, Rodaljice (Benkovac). Hrvat, poginuo 1944. u NOBu, Knin",
+        "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/Hrv.pdf#page=23",
+        "source_page": 23,
+        "ref_book": "zrtve-rata-1964-hrv"
+      }
+    ],
+    "ethnicity": "Hrvat",
+    "borrowed": [
+      "birth_year",
+      "death_place",
+      "ethnicity"
+    ],
+    "birth_year": "1922",
+    "death_place": "Knin"
   },
   {
     "last_name": "Grgoveski",
@@ -3534,7 +3597,29 @@
     "pdf_x_end": 186.0,
     "death_date": "20.09.1944",
     "death_place": "Ražanac",
-    "birth_place": "Zlarin"
+    "birth_place": "Zlarin",
+    "other_sources": [
+      {
+        "soldier_id": "0079000460",
+        "name": "Klarin Grgo",
+        "additional_info": "iz Zlarina, u borbi na Ražancu, 21. IX 1944.",
+        "pdf_file": "19-sjevernodalmatinska.pdf",
+        "pdf_page": 19,
+        "pdf_x": 311.6,
+        "pdf_y": 531.4,
+        "pdf_x_end": 462.9,
+        "pdf_y_end": 551.3,
+        "unit_file": "19-sjevernodalmatinska-soldiers.json"
+      }
+    ],
+    "variants": {
+      "death": [
+        {
+          "date": "21.09.1944",
+          "place": "Ražanac"
+        }
+      ]
+    }
   },
   {
     "last_name": "Knežević",
@@ -3626,10 +3711,10 @@
   },
   {
     "last_name": "Kocan",
-    "middle_name": "",
+    "middle_name": "M",
     "first_name": "Mate",
-    "fathers_name": "",
-    "full_name": "Kocan Mate",
+    "fathers_name": "M",
+    "full_name": "Kocan M Mate",
     "additional_info": "iz Sotomišića, poginuo u borbi na Pađenima 16. XI 1944. god.",
     "birth_year": "",
     "death_type": "poginuo",
@@ -3642,7 +3727,24 @@
     "death_place": "Pađeni",
     "soldier_id": "0103000141",
     "pdf_x_end": 339.4,
-    "birth_place": ""
+    "birth_place": "Preko",
+    "borrowed": [
+      "birth_place"
+    ],
+    "other_sources": [
+      {
+        "soldier_id": "0079000424",
+        "name": "Kacan M Mate",
+        "additional_info": "iz Preka, u borbi na Pađenima, 16. XI 1944.",
+        "pdf_file": "19-sjevernodalmatinska.pdf",
+        "pdf_page": 18,
+        "pdf_x": 124.1,
+        "pdf_y": 607.8,
+        "pdf_x_end": 276.1,
+        "pdf_y_end": 628.5,
+        "unit_file": "19-sjevernodalmatinska-soldiers.json"
+      }
+    ]
   },
   {
     "last_name": "Kokić",
@@ -5173,7 +5275,6 @@
     "fathers_name": "",
     "full_name": "Matić Špiro",
     "additional_info": "iz Smokovića, poginuo u borbi za Ražanac Ž1. IX 1944. god.",
-    "birth_year": "",
     "death_type": "poginuo",
     "pdf_page": 8,
     "pdf_y": 502.2,
@@ -5184,7 +5285,23 @@
     "soldier_id": "0103000198",
     "pdf_x_end": 185.3,
     "death_date": "21.09.1944",
-    "death_place": "Ražanac"
+    "death_place": "Ražanac",
+    "other_sources": [
+      {
+        "soldier_id": "9021057447",
+        "name": "Matić (Krsta) Špira",
+        "additional_info": "rođen 1914, Smoković (Zadar). Srbin, poginuo 1944. u NOBu, Ražanac",
+        "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/Hrv.pdf#page=2781",
+        "source_page": 2781,
+        "ref_book": "zrtve-rata-1964-hrv"
+      }
+    ],
+    "ethnicity": "Srbin",
+    "borrowed": [
+      "birth_year",
+      "ethnicity"
+    ],
+    "birth_year": "1914"
   },
   {
     "last_name": "Mašić",
@@ -5751,7 +5868,28 @@
     "death_place": "Mokro Polje",
     "birth_place": "Benkovac",
     "soldier_id": "0103000218",
-    "pdf_x_end": 202.2
+    "pdf_x_end": 202.2,
+    "other_sources": [
+      {
+        "soldier_id": "0079000798",
+        "name": "Nimac Marko",
+        "additional_info": "iz Benkovca, u borbi na Prevjesu, 30. IX 1944.",
+        "pdf_file": "19-sjevernodalmatinska.pdf",
+        "pdf_page": 30,
+        "pdf_x": 122.6,
+        "pdf_y": 161.6,
+        "pdf_x_end": 274.3,
+        "pdf_y_end": 181.4,
+        "unit_file": "19-sjevernodalmatinska-soldiers.json"
+      }
+    ],
+    "variants": {
+      "death": [
+        {
+          "date": "30.09.1944"
+        }
+      ]
+    }
   },
   {
     "last_name": "Njegić",
@@ -6187,7 +6325,21 @@
     "death_place": "Mokro Polje",
     "birth_place": "Zemunik",
     "soldier_id": "0103000235",
-    "pdf_x_end": 356.2
+    "pdf_x_end": 356.2,
+    "other_sources": [
+      {
+        "soldier_id": "0079000864",
+        "name": "Perica Krsto",
+        "additional_info": "iz Zemunika, u borbi kod Mokrog Polja, 17. XI 1944.",
+        "pdf_file": "19-sjevernodalmatinska.pdf",
+        "pdf_page": 32,
+        "pdf_x": 109.4,
+        "pdf_y": 545.0,
+        "pdf_x_end": 260.8,
+        "pdf_y_end": 576.3,
+        "unit_file": "19-sjevernodalmatinska-soldiers.json"
+      }
+    ]
   },
   {
     "last_name": "Perin",
@@ -7252,7 +7404,6 @@
     "fathers_name": "",
     "full_name": "Rupovac Marko",
     "additional_info": "iz Rašteviča .poginuo u borbi kod Knina 3. XII 1944. god.",
-    "birth_year": "",
     "death_type": "poginuo",
     "death_date": "03.12.1944",
     "pdf_page": 11,
@@ -7263,7 +7414,23 @@
     "death_place": "Knin",
     "soldier_id": "0103000276",
     "pdf_x_end": 199.7,
-    "birth_place": "Raštevič"
+    "birth_place": "Raštevič",
+    "other_sources": [
+      {
+        "soldier_id": "9021000803",
+        "name": "Pupovac (Stanko) Marko",
+        "additional_info": "rođen 1918, Raštević (Benkovac). Srbin, poginuo 1944. u NOBu, Knin",
+        "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/Hrv.pdf#page=23",
+        "source_page": 23,
+        "ref_book": "zrtve-rata-1964-hrv"
+      }
+    ],
+    "ethnicity": "Srbin",
+    "borrowed": [
+      "birth_year",
+      "ethnicity"
+    ],
+    "birth_year": "1918"
   },
   {
     "last_name": "Sahac",
@@ -7323,7 +7490,28 @@
     "death_place": "Oton",
     "birth_place": "Kistanje",
     "soldier_id": "0103000279",
-    "pdf_x_end": 186.3
+    "pdf_x_end": 186.3,
+    "other_sources": [
+      {
+        "soldier_id": "0079000569",
+        "name": "Lalić Stevan",
+        "additional_info": "iz Kistanja, u borbi kod Kita, 5. XI 1944.",
+        "pdf_file": "19-sjevernodalmatinska.pdf",
+        "pdf_page": 23,
+        "pdf_x": 140.8,
+        "pdf_y": 238.9,
+        "pdf_x_end": 293.0,
+        "pdf_y_end": 259.5,
+        "unit_file": "19-sjevernodalmatinska-soldiers.json"
+      }
+    ],
+    "variants": {
+      "death": [
+        {
+          "date": "05.11.1944"
+        }
+      ]
+    }
   },
   {
     "last_name": "Samardžić",
@@ -7655,7 +7843,6 @@
     "fathers_name": "",
     "full_name": "Sarić Đuro",
     "additional_info": "iz Obrovca, poginuo u borbi kod Senja 9. IV 1945. god.",
-    "birth_year": "",
     "death_type": "poginuo",
     "death_date": "09.04.1945",
     "pdf_page": 12,
@@ -7666,7 +7853,23 @@
     "death_place": "Senj",
     "birth_place": "Obrovac",
     "soldier_id": "0103000291",
-    "pdf_x_end": 340.6
+    "pdf_x_end": 340.6,
+    "other_sources": [
+      {
+        "soldier_id": "9021025658",
+        "name": "Šarić (Martin) Jure",
+        "additional_info": "rođen 1911, Medviđa (Obrovac). Hrvat, poginuo 1945. u NOBu, Senj",
+        "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/Hrv.pdf#page=1265",
+        "source_page": 1265,
+        "ref_book": "zrtve-rata-1964-hrv"
+      }
+    ],
+    "ethnicity": "Hrvat",
+    "borrowed": [
+      "birth_year",
+      "ethnicity"
+    ],
+    "birth_year": "1911"
   },
   {
     "last_name": "Saroden",
@@ -8086,7 +8289,21 @@
     "death_place": "Mokro Polje",
     "soldier_id": "0103000307",
     "pdf_x_end": 354.8,
-    "birth_place": "Vodice"
+    "birth_place": "Vodice",
+    "other_sources": [
+      {
+        "soldier_id": "0079001057",
+        "name": "Srdar Boško",
+        "additional_info": "iz Vodica, u borbi kod Mokrog Polja, 18. XI 1944.",
+        "pdf_file": "19-sjevernodalmatinska.pdf",
+        "pdf_page": 38,
+        "pdf_x": 105.1,
+        "pdf_y": 351.8,
+        "pdf_x_end": 256.7,
+        "pdf_y_end": 382.6,
+        "unit_file": "19-sjevernodalmatinska-soldiers.json"
+      }
+    ]
   },
   {
     "last_name": "Stanković",
@@ -8561,10 +8778,10 @@
   },
   {
     "last_name": "Tampolja",
-    "middle_name": "",
+    "middle_name": "Obrada",
     "first_name": "Jovan",
-    "fathers_name": "",
-    "full_name": "Tampolja Jovan",
+    "fathers_name": "Obrad",
+    "full_name": "Tampolja Obrada Jovan",
     "additional_info": "iz Benkovca, poginuo u borbi kod Očestova 1. XII 1944. god.",
     "birth_year": "",
     "death_type": "poginuo",
@@ -8577,7 +8794,21 @@
     "death_place": "Očestovo",
     "birth_place": "Benkovac",
     "soldier_id": "0103000327",
-    "pdf_x_end": 198.2
+    "pdf_x_end": 198.2,
+    "other_sources": [
+      {
+        "soldier_id": "0079001103",
+        "name": "Tampalja Obrada Jovan",
+        "additional_info": "iz Benkovca, u borbi na Oćestovu, 1. XII 1944.",
+        "pdf_file": "19-sjevernodalmatinska.pdf",
+        "pdf_page": 41,
+        "pdf_x": 130.1,
+        "pdf_y": 635.8,
+        "pdf_x_end": 282.6,
+        "pdf_y_end": 666.4,
+        "unit_file": "19-sjevernodalmatinska-soldiers.json"
+      }
+    ]
   },
   {
     "last_name": "Tanjiga",
@@ -8586,7 +8817,6 @@
     "fathers_name": "",
     "full_name": "Tanjiga Stevo",
     "additional_info": "iz Očestova, poginuo u borbi kod Mokrog Polja 25. XI 1944. god.",
-    "birth_year": "",
     "death_type": "poginuo",
     "death_date": "25.11.1944",
     "pdf_page": 13,
@@ -8597,7 +8827,23 @@
     "death_place": "Mokro Polje",
     "birth_place": "Očestovo",
     "soldier_id": "0103000328",
-    "pdf_x_end": 352.3
+    "pdf_x_end": 352.3,
+    "other_sources": [
+      {
+        "soldier_id": "9021018847",
+        "name": "Tanjga (Špira) Stevo",
+        "additional_info": "rođen 1924, Oćestovo (Knin). Srbin, poginuo 1944. u NOBu, Prevjev-m.polje",
+        "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/Hrv.pdf#page=902",
+        "source_page": 902,
+        "ref_book": "zrtve-rata-1964-hrv"
+      }
+    ],
+    "ethnicity": "Srbin",
+    "borrowed": [
+      "birth_year",
+      "ethnicity"
+    ],
+    "birth_year": "1924"
   },
   {
     "last_name": "Tekić",
@@ -9424,7 +9670,6 @@
     "fathers_name": "N",
     "full_name": "Škorić N Niko",
     "additional_info": "iz Obrovca, poginuo u borbi kod Sušaka 15. IV 1945. god.",
-    "birth_year": "",
     "death_type": "poginuo",
     "death_date": "15.04.1945",
     "pdf_page": 13,
@@ -9435,7 +9680,23 @@
     "death_place": "Sušak",
     "birth_place": "Obrovac",
     "soldier_id": "0103000356",
-    "pdf_x_end": 197.7
+    "pdf_x_end": 197.7,
+    "other_sources": [
+      {
+        "soldier_id": "9021025661",
+        "name": "Škorić (Nikola) Nikola",
+        "additional_info": "rođen 1921, Medviđa (Obrovac). Srbin, poginuo 1945. u NOBu, Sušak",
+        "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/Hrv.pdf#page=1265",
+        "source_page": 1265,
+        "ref_book": "zrtve-rata-1964-hrv"
+      }
+    ],
+    "ethnicity": "Srbin",
+    "borrowed": [
+      "birth_year",
+      "ethnicity"
+    ],
+    "birth_year": "1921"
   },
   {
     "last_name": "Škorić",
@@ -9479,10 +9740,10 @@
   },
   {
     "last_name": "Šolić",
-    "middle_name": "",
+    "middle_name": "A",
     "first_name": "Stipe",
-    "fathers_name": "",
-    "full_name": "Šolić Stipe",
+    "fathers_name": "A",
+    "full_name": "Šolić A Stipe",
     "additional_info": "iz Tijesnog, poginuo u borbi na Oćestovu Ž. XI 1944. god.",
     "birth_year": "",
     "death_type": "poginuo",
@@ -9495,7 +9756,21 @@
     "soldier_id": "0103000359",
     "pdf_x_end": 354.4,
     "death_date": "02.11.1944",
-    "death_place": "Oćestovo"
+    "death_place": "Oćestovo",
+    "other_sources": [
+      {
+        "soldier_id": "0079001049",
+        "name": "Smolic A Stipe",
+        "additional_info": "iz Tijesnoga, u borbi na Oćestovu, 2. XI 1944.",
+        "pdf_file": "19-sjevernodalmatinska.pdf",
+        "pdf_page": 37,
+        "pdf_x": 321.9,
+        "pdf_y": 609.1,
+        "pdf_x_end": 473.6,
+        "pdf_y_end": 630.1,
+        "unit_file": "19-sjevernodalmatinska-soldiers.json"
+      }
+    ]
   },
   {
     "last_name": "Špar",
@@ -9550,7 +9825,38 @@
     "birth_place": "Kistanje",
     "soldier_id": "0103000361",
     "pdf_x_end": 197.8,
-    "pdf_x_left": 71.3
+    "pdf_x_left": 71.3,
+    "other_sources": [
+      {
+        "soldier_id": "0036001734",
+        "name": "Sarić Ivan",
+        "additional_info": "rođen u Kistanju — Knin, borac 1 bat, poginuo kod Visa,maja 1944. godine na \"Marin 2\".",
+        "source_url": "https://znaci.org/00001/32_1.htm",
+        "unit_detail": "1. bataljon",
+        "rank": "borac",
+        "unit_file": "1-dalmatinska-soldiers.json"
+      },
+      {
+        "soldier_id": "0036019013",
+        "name": "Sarić Ivan",
+        "additional_info": "rođen u Kistanji — Knin, borac I bat., poginuo kod Visa, maja 1944. godine na »Marin 2«.",
+        "pdf_file": "1-dalmatinska-monografija.pdf",
+        "pdf_page": 101,
+        "pdf_x": 77.6,
+        "pdf_y": 39.5,
+        "pdf_x_end": 414.5,
+        "pdf_y_end": 56.9,
+        "pdf_x_left": 56.2,
+        "unit_file": "1-dalmatinska-soldiers.json"
+      }
+    ],
+    "variants": {
+      "death": [
+        {
+          "date": "05.1944"
+        }
+      ]
+    }
   },
   {
     "last_name": "Štivić",

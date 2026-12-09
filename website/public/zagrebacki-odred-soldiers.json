@@ -1199,7 +1199,30 @@
     "pdf_x_end": 846.2,
     "birth_place": "Borčec, Zagreb",
     "death_type": "poginuo",
-    "death_date": "1944"
+    "death_date": "1944",
+    "ethnicity": "Hrvat",
+    "borrowed": [
+      "ethnicity",
+      "occupation",
+      "party"
+    ],
+    "occupation": "radnik",
+    "party": "KPJ",
+    "other_sources": [
+      {
+        "soldier_id": "0035100794",
+        "name": "Birač Dragutin",
+        "additional_info": "zvani Gavran; s. Borčec Vrapče, Zagreb, Susedgrad, Hrvat, radnik, čl. KPJ, NOV 1942.",
+        "pdf_file": "32-divizija-borci.pdf",
+        "pdf_page": 173,
+        "pdf_x": 123.9,
+        "pdf_y": 431.4,
+        "pdf_x_end": 275.6,
+        "pdf_y_end": 457.1,
+        "unit_detail": "I udarna zagorska brigada",
+        "unit_file": "32-divizija-soldiers.json"
+      }
+    ]
   },
   {
     "last_name": "Birač",
@@ -1577,7 +1600,21 @@
     "death_date": "1944",
     "birth_place": "Dugo Selo",
     "death_type": "poginuo",
-    "death_place": "Oborovo"
+    "death_place": "Oborovo",
+    "other_sources": [
+      {
+        "soldier_id": "9015000008",
+        "name": "Bobinec Stjepan — Šumski",
+        "additional_info": "Pali u bici kod Oborova 29. III 1944: 8. Bobinec Stjepan — »Šumski«",
+        "pdf_file": "bitka-kod-oborova-poginuli.pdf",
+        "pdf_page": 1,
+        "pdf_x": 84.7,
+        "pdf_y": 376.0,
+        "pdf_x_end": 175.3,
+        "pdf_y_end": 395.5,
+        "ref_book": "bitka-kod-oborova-poginuli"
+      }
+    ]
   },
   {
     "last_name": "Bobić",
@@ -3898,10 +3935,10 @@
   },
   {
     "last_name": "Djuriš",
-    "middle_name": "",
+    "middle_name": "Martina",
     "first_name": "Ivan",
-    "fathers_name": "",
-    "full_name": "Djuriš Ivan",
+    "fathers_name": "Martin",
+    "full_name": "Djuriš Martina Ivan",
     "additional_info": "Dugoselska Greda, Dugo Selo",
     "pdf_page": 3,
     "pdf_y": 701.3670000000002,
@@ -3919,20 +3956,42 @@
         "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/Hrv.pdf#page=410",
         "source_page": 410,
         "ref_book": "zrtve-rata-1964-hrv"
+      },
+      {
+        "soldier_id": "0035102180",
+        "name": "Duriš Martina Ivan",
+        "additional_info": "r. 1913, s. Dugoselska Greda, Dugo Selo, Hrvat, poljopriv., čl. KPJ, NOV 1943.",
+        "pdf_file": "32-divizija-borci.pdf",
+        "pdf_page": 98,
+        "pdf_x": 300.8,
+        "pdf_y": 640.4,
+        "pdf_x_end": 452.2,
+        "pdf_y_end": 666.2,
+        "unit_detail": "brigada Matija Gubec",
+        "unit_file": "32-divizija-soldiers.json"
       }
     ],
-    "ethnicity": "Hrvat",
+    "birth_year": "1913",
     "borrowed": [
       "birth_year",
       "death_date",
       "death_place",
       "death_type",
-      "ethnicity"
+      "ethnicity",
+      "occupation",
+      "party"
     ],
-    "birth_year": "1912",
+    "ethnicity": "Hrvat",
+    "occupation": "poljoprivrednik",
+    "party": "KPJ",
     "death_type": "poginuo",
     "death_date": "1944",
-    "death_place": "U borbi, N. Grad"
+    "death_place": "U borbi, N. Grad",
+    "variants": {
+      "born": [
+        "1912"
+      ]
+    }
   },
   {
     "last_name": "Dobrila",
@@ -4485,7 +4544,6 @@
     "fathers_name": "Josip",
     "full_name": "Dragija Josipa Đuro",
     "additional_info": "Kalinje, Zelina, poginuo 20. 3. 1945. u Drenovi Gornjoj, Zelina",
-    "birth_year": "",
     "pdf_page": 3,
     "pdf_y": 1040.2670000000003,
     "pdf_x": 310.3,
@@ -4496,7 +4554,23 @@
     "birth_place": "Kalinje, Zelina",
     "death_type": "poginuo",
     "death_date": "20.03.1945",
-    "death_place": "Drenova Gornja, Zelina"
+    "death_place": "Drenova Gornja, Zelina",
+    "other_sources": [
+      {
+        "soldier_id": "9021059680",
+        "name": "Dragija (Josip) Gjuro",
+        "additional_info": "rođen 1922, Kalinje (Zelina). Hrvat, poginuo 1945. u NOBu, Drenova gornja",
+        "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/Hrv.pdf#page=2996",
+        "source_page": 2996,
+        "ref_book": "zrtve-rata-1964-hrv"
+      }
+    ],
+    "ethnicity": "Hrvat",
+    "borrowed": [
+      "birth_year",
+      "ethnicity"
+    ],
+    "birth_year": "1922"
   },
   {
     "last_name": "Drempetić",
@@ -4755,7 +4829,6 @@
     "fathers_name": "Nikola",
     "full_name": "Eršek Nikole Fudolf",
     "additional_info": "Bistra Donja, Zaprešić",
-    "birth_year": "",
     "pdf_page": 3,
     "pdf_y": 731.6670000000001,
     "pdf_x": 614.0,
@@ -4763,7 +4836,30 @@
     "pdf_file": "zagrebacki-odred.pdf",
     "soldier_id": "0147000206",
     "pdf_x_end": 802.1,
-    "birth_place": "Bistra Donja, Zaprešić"
+    "birth_place": "Bistra Donja, Zaprešić",
+    "birth_year": "1923",
+    "borrowed": [
+      "birth_year",
+      "ethnicity",
+      "occupation"
+    ],
+    "ethnicity": "Hrvat",
+    "occupation": "poljoprivrednik",
+    "other_sources": [
+      {
+        "soldier_id": "0035102216",
+        "name": "Eršek Nikole Rudolf",
+        "additional_info": "r. 1923, s. Donja Bistra, Zaprešić, Hrvat, poljopriv., NOV 1944, ranjen 1944.",
+        "pdf_file": "32-divizija-borci.pdf",
+        "pdf_page": 180,
+        "pdf_x": 118.6,
+        "pdf_y": 219.9,
+        "pdf_x_end": 270.2,
+        "pdf_y_end": 246.1,
+        "unit_detail": "I udarna zagorska brigada",
+        "unit_file": "32-divizija-soldiers.json"
+      }
+    ]
   },
   {
     "last_name": "Eršek",
@@ -6953,7 +7049,6 @@
     "fathers_name": "Nikola",
     "full_name": "Grošinić Nikole Mato",
     "additional_info": "Orešje Gornje, Zelina, poginuo 10. 3. 1945. u Šimljaniku kod Daruvara",
-    "birth_year": "",
     "pdf_page": 4,
     "pdf_y": 557.5669999999998,
     "pdf_x": 603.6,
@@ -6964,7 +7059,23 @@
     "birth_place": "Orešje Gornje, Zelina",
     "death_type": "poginuo",
     "death_date": "10.03.1945",
-    "death_place": "Šimljanik, Daruvar"
+    "death_place": "Šimljanik, Daruvar",
+    "other_sources": [
+      {
+        "soldier_id": "9021059671",
+        "name": "Grošenić (Nikola) Mato",
+        "additional_info": "rođen 1911, Gornje Orešje (Zelina). Hrvat, poginuo 1945. u NOBu, Šimljanice",
+        "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/Hrv.pdf#page=2996",
+        "source_page": 2996,
+        "ref_book": "zrtve-rata-1964-hrv"
+      }
+    ],
+    "ethnicity": "Hrvat",
+    "borrowed": [
+      "birth_year",
+      "ethnicity"
+    ],
+    "birth_year": "1911"
   },
   {
     "last_name": "Grošinić",
@@ -17511,7 +17622,6 @@
     "fathers_name": "Mijo",
     "full_name": "Pavlak Mije Marko",
     "additional_info": "Orešje Gornje, Zelina",
-    "birth_year": "",
     "pdf_page": 8,
     "pdf_y": 810.8369999999995,
     "pdf_x": 602.2,
@@ -17519,7 +17629,32 @@
     "pdf_file": "zagrebacki-odred.pdf",
     "soldier_id": "0147000768",
     "pdf_x_end": 786.1,
-    "birth_place": "Orešje Gornje, Zelina"
+    "birth_place": "Orešje Gornje, Zelina",
+    "birth_year": "1927",
+    "borrowed": [
+      "birth_year",
+      "ethnicity",
+      "occupation",
+      "party"
+    ],
+    "ethnicity": "Hrvat",
+    "occupation": "poljoprivrednik",
+    "party": "SKOJ",
+    "other_sources": [
+      {
+        "soldier_id": "0035108355",
+        "name": "Pavlar Mije Marko",
+        "additional_info": "r. 1927, s. Orešje Gornje, Zelina, Hrvat, poljopriv., čl. SKOJ-a, NOV 1944, ranjen 1944 i 1945.",
+        "pdf_file": "32-divizija-borci.pdf",
+        "pdf_page": 205,
+        "pdf_x": 120.0,
+        "pdf_y": 360.4,
+        "pdf_x_end": 271.7,
+        "pdf_y_end": 386.1,
+        "unit_detail": "I udarna zagorska brigada",
+        "unit_file": "32-divizija-soldiers.json"
+      }
+    ]
   },
   {
     "last_name": "Pavlak",
@@ -19159,7 +19294,6 @@
     "fathers_name": "Petar",
     "full_name": "Poslončec Petra Stjepan",
     "additional_info": "Bistra Donja, Zaprešić",
-    "birth_year": "",
     "pdf_page": 9,
     "pdf_y": 1057.1519999999996,
     "pdf_x": 314.5,
@@ -19167,7 +19301,34 @@
     "pdf_file": "zagrebacki-odred.pdf",
     "soldier_id": "0147000840",
     "pdf_x_end": 524.2,
-    "birth_place": "Bistra Donja, Zaprešić"
+    "birth_place": "Bistra Donja, Zaprešić",
+    "birth_year": "1923",
+    "borrowed": [
+      "birth_year",
+      "death_date",
+      "death_type",
+      "ethnicity",
+      "occupation"
+    ],
+    "ethnicity": "Hrvat",
+    "occupation": "poljoprivrednik",
+    "death_type": "poginuo",
+    "death_date": "1946",
+    "other_sources": [
+      {
+        "soldier_id": "0035109012",
+        "name": "Poslonjčec Petra Stjepan",
+        "additional_info": "r. 1923, s. Donja Bistrica, Zaprešić, Hrvat, poljopriv., NOV 1944, poginuo 1946, od križara",
+        "pdf_file": "32-divizija-borci.pdf",
+        "pdf_page": 124,
+        "pdf_x": 292.1,
+        "pdf_y": 281.1,
+        "pdf_x_end": 443.6,
+        "pdf_y_end": 307.0,
+        "unit_detail": "brigada Matija Gubec",
+        "unit_file": "32-divizija-soldiers.json"
+      }
+    ]
   },
   {
     "last_name": "Posuda",
@@ -19299,7 +19460,6 @@
     "fathers_name": "Blaž",
     "full_name": "Poturica Blaža Franjo",
     "additional_info": "Jakovlje, Donja Stubica",
-    "birth_year": "",
     "pdf_page": 9,
     "pdf_y": 1156.3519999999996,
     "pdf_x": 314.2,
@@ -19307,7 +19467,29 @@
     "pdf_file": "zagrebacki-odred.pdf",
     "soldier_id": "0147000847",
     "pdf_x_end": 519.2,
-    "birth_place": "Jakovlje, Donja Stubica"
+    "birth_place": "Jakovlje, Donja Stubica",
+    "birth_year": "1923",
+    "other_sources": [
+      {
+        "soldier_id": "9021006283",
+        "name": "Poturica (Blaža) Franja",
+        "additional_info": "rođen 1923, Jakovlje (Donja Stubica). Hrvat, poginuo 1943. u NOBu, Jakovlje",
+        "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/Hrv.pdf#page=284",
+        "source_page": 284,
+        "ref_book": "zrtve-rata-1964-hrv"
+      }
+    ],
+    "ethnicity": "Hrvat",
+    "borrowed": [
+      "birth_year",
+      "death_date",
+      "death_place",
+      "death_type",
+      "ethnicity"
+    ],
+    "death_type": "poginuo",
+    "death_date": "1943",
+    "death_place": "Jakovlje"
   },
   {
     "last_name": "Poturica",
@@ -26099,7 +26281,6 @@
     "fathers_name": "Franjo",
     "full_name": "Čvrljak Franje Dragutin",
     "additional_info": "Bosna, Zelina, poginuo 3. 5. I944. u Zadrkovcu — Zelina",
-    "birth_year": "",
     "pdf_page": 2,
     "pdf_y": 1004.2369999999994,
     "pdf_x": 602.2,
@@ -26108,7 +26289,27 @@
     "soldier_id": "0147001148",
     "pdf_x_end": 836.0,
     "birth_place": "Bosna, Zelina",
-    "death_type": "poginuo"
+    "death_type": "poginuo",
+    "birth_year": "1921",
+    "other_sources": [
+      {
+        "soldier_id": "9021059650",
+        "name": "Cvrlja (Franjo) Dragutin",
+        "additional_info": "rođen 1921, Bosna (Zelina). Hrvat, poginuo 1944. u NOBu, Zadrkovec",
+        "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/Hrv.pdf#page=2994",
+        "source_page": 2994,
+        "ref_book": "zrtve-rata-1964-hrv"
+      }
+    ],
+    "ethnicity": "Hrvat",
+    "borrowed": [
+      "birth_year",
+      "death_date",
+      "death_place",
+      "ethnicity"
+    ],
+    "death_date": "1944",
+    "death_place": "Zadrkovec"
   },
   {
     "last_name": "Đermek",

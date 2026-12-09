@@ -597,7 +597,21 @@
     "pdf_file": "deveta.pdf",
     "soldier_id": "0167000027",
     "pdf_x_end": 114.9,
-    "birth_place": "Stara Cerkev"
+    "birth_place": "Stara Cerkev",
+    "other_sources": [
+      {
+        "soldier_id": "0004000041",
+        "name": "Andolšek Albin",
+        "additional_info": "zvani Bine; 1923, Stara Cerkev, Kočevje",
+        "pdf_file": "ljubljanska-brigada.pdf",
+        "pdf_page": 396,
+        "pdf_x": 320.5,
+        "pdf_y": 305.7,
+        "pdf_x_end": 456.7,
+        "pdf_y_end": 321.6,
+        "unit_file": "ljubljanska-soldiers.json"
+      }
+    ]
   },
   {
     "last_name": "Andoljšek",
@@ -876,7 +890,53 @@
     "pdf_file": "deveta.pdf",
     "soldier_id": "0167000042",
     "pdf_x_end": 182.1,
-    "birth_place": "Daljni Vrh"
+    "birth_place": "Daljni Vrh",
+    "death_type": "poginuo",
+    "borrowed": [
+      "death_date",
+      "death_place",
+      "death_type"
+    ],
+    "death_date": "1944",
+    "death_place": "Istra",
+    "other_sources": [
+      {
+        "soldier_id": "0068000017",
+        "name": "Avbar Ivan",
+        "additional_info": "1924, Dalnji Vrh",
+        "pdf_file": "zapadnodolenjski-odred.pdf",
+        "pdf_page": 1,
+        "pdf_x": 31.4,
+        "pdf_y": 307.2,
+        "pdf_x_end": 122.9,
+        "pdf_y_end": 313.7,
+        "unit_file": "zapadnodolenjski-odred-soldiers.json"
+      },
+      {
+        "soldier_id": "0070000023",
+        "name": "Avbar Ivan",
+        "additional_info": "* 1924 Daljni vrh",
+        "pdf_file": "tomsiceva-2.pdf",
+        "pdf_page": 1,
+        "pdf_x": 136.2,
+        "pdf_y": 512.4,
+        "pdf_x_end": 244.1,
+        "pdf_y_end": 520.4,
+        "unit_file": "tomsiceva-soldiers.json"
+      },
+      {
+        "soldier_id": "0070100091",
+        "name": "Avbar Ivan",
+        "additional_info": "* 1924 Daljni Vrh † 1944 Istra",
+        "pdf_file": "tomsiceva-4.pdf",
+        "pdf_page": 2,
+        "pdf_x": 149.3,
+        "pdf_y": 344.5,
+        "pdf_y_end": 352.5,
+        "pdf_x_end": 311.4,
+        "unit_file": "tomsiceva-soldiers.json"
+      }
+    ]
   },
   {
     "last_name": "Avguštin",
@@ -925,12 +985,22 @@
         "pdf_x_end": 219.6,
         "pdf_y_end": 357.5,
         "ref_book": "iskra-in-plamen-padli"
+      },
+      {
+        "soldier_id": "9020006371",
+        "name": "Ovsec (Tone) Jože",
+        "additional_info": "rođen 1910, Jarše (Ljubljana-Moste-Polje). Slovenac, ubijen 1943. u NOBu, Vrbovka hrvatsk",
+        "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/Slo.pdf#page=226",
+        "source_page": 226,
+        "ref_book": "zrtve-rata-1964-slo"
       }
     ],
     "birth_place": "Jarše Kove, Ljubljana",
     "borrowed": [
-      "birth_place"
-    ]
+      "birth_place",
+      "ethnicity"
+    ],
+    "ethnicity": "Slovenac"
   },
   {
     "last_name": "Avsec",
@@ -3475,7 +3545,22 @@
     "pdf_file": "deveta.pdf",
     "soldier_id": "0167000168",
     "pdf_x_end": 186.0,
-    "birth_place": "Boršt"
+    "birth_place": "Boršt",
+    "other_sources": [
+      {
+        "soldier_id": "0067000113",
+        "name": "Boneta Anton",
+        "additional_info": "6. 1. 1913, Boršt pri Trstu",
+        "pdf_file": "istrski-odred.pdf",
+        "pdf_page": 3,
+        "pdf_x": 54.2,
+        "pdf_y": 299.3,
+        "pdf_x_end": 179.2,
+        "pdf_y_end": 315.7,
+        "unit_file": "istrski-odred-soldiers.json"
+      }
+    ],
+    "birth_date": "06.01.1913"
   },
   {
     "last_name": "Bončič",
@@ -3524,7 +3609,21 @@
     "pdf_file": "deveta.pdf",
     "soldier_id": "0167000171",
     "pdf_x_end": 289.0,
-    "birth_place": "Sinji Vrh, Vinica"
+    "birth_place": "Sinji Vrh, Vinica",
+    "other_sources": [
+      {
+        "soldier_id": "0061000090",
+        "name": "Barič Peter",
+        "additional_info": "1910, Sinji vrh",
+        "pdf_file": "cankarjeva.pdf",
+        "pdf_page": 2,
+        "pdf_x": 177.6,
+        "pdf_y": 365.1,
+        "pdf_x_end": 278.6,
+        "pdf_y_end": 373.1,
+        "unit_file": "cankarjeva-soldiers.json"
+      }
+    ]
   },
   {
     "last_name": "Bork",
@@ -3849,7 +3948,6 @@
     "fathers_name": "",
     "full_name": "Bratovž Stane",
     "additional_info": "p. 1943 Vrbovsko",
-    "birth_year": "",
     "death_type": "poginuo",
     "death_date": "1943",
     "death_place": "Vrbovsko",
@@ -3859,7 +3957,25 @@
     "pdf_y_end": 225.4,
     "pdf_file": "deveta.pdf",
     "soldier_id": "0167000187",
-    "pdf_x_end": 291.1
+    "pdf_x_end": 291.1,
+    "other_sources": [
+      {
+        "soldier_id": "9020014256",
+        "name": "Bratož (Josip) Stanislav",
+        "additional_info": "rođen 1916, Pragersko (Slovenska Bistrica). Slovenac, poginuo 1943. u NOBu, Vrbovsko",
+        "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/Slo.pdf#page=499",
+        "source_page": 499,
+        "ref_book": "zrtve-rata-1964-slo"
+      }
+    ],
+    "birth_place": "Pragersko, Slovenska Bistrica",
+    "borrowed": [
+      "birth_place",
+      "birth_year",
+      "ethnicity"
+    ],
+    "ethnicity": "Slovenac",
+    "birth_year": "1916"
   },
   {
     "last_name": "Bračina",
@@ -4475,7 +4591,27 @@
     "pdf_file": "deveta.pdf",
     "soldier_id": "0167000221",
     "pdf_x_end": 104.4,
-    "birth_place": "Podpeč"
+    "birth_place": "Podpeč",
+    "other_sources": [
+      {
+        "soldier_id": "9020007462",
+        "name": "Caserman (Jože) Gabriel",
+        "additional_info": "rođen 1913, Podpeč (Ljubljana-Vič-Rudnik). Slovenac, poginuo 1944. u NOBu, Šmarje sap",
+        "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/Slo.pdf#page=263",
+        "source_page": 263,
+        "ref_book": "zrtve-rata-1964-slo"
+      }
+    ],
+    "ethnicity": "Slovenac",
+    "borrowed": [
+      "death_date",
+      "death_place",
+      "death_type",
+      "ethnicity"
+    ],
+    "death_type": "poginuo",
+    "death_date": "1944",
+    "death_place": "Šmarje Sap"
   },
   {
     "last_name": "Ceculin",
@@ -6174,7 +6310,27 @@
     "pdf_file": "deveta.pdf",
     "soldier_id": "0167000312",
     "pdf_x_end": 80.1,
-    "birth_place": "Kočevje"
+    "birth_place": "Kočevje",
+    "other_sources": [
+      {
+        "soldier_id": "0150000067",
+        "name": "Dombi Vlado",
+        "additional_info": "22.6.1925, Kočevje; 25",
+        "pdf_file": "zascitna-enota-vpv.pdf",
+        "pdf_page": 3,
+        "pdf_x": 145.4,
+        "pdf_y": 538.3,
+        "pdf_x_end": 286.5,
+        "pdf_y_end": 546.8,
+        "unit_detail": "baza 25",
+        "unit_file": "zascitna-enota-soldiers.json"
+      }
+    ],
+    "variants": {
+      "born": [
+        "22.06.1925"
+      ]
+    }
   },
   {
     "last_name": "Dombi",
@@ -6290,6 +6446,18 @@
         "pdf_y_end": 309.8,
         "pdf_x_left": 314.5,
         "unit_file": "ljubljanska-soldiers.json"
+      },
+      {
+        "soldier_id": "0070100658",
+        "name": "Dougan Tone",
+        "additional_info": "* 1909 Vrbica",
+        "pdf_file": "tomsiceva-4.pdf",
+        "pdf_page": 8,
+        "pdf_x": 138.1,
+        "pdf_y": 422.0,
+        "pdf_x_end": 246.4,
+        "pdf_y_end": 430.0,
+        "unit_file": "tomsiceva-soldiers.json"
       }
     ]
   },
@@ -10187,7 +10355,26 @@
     "pdf_y_end": 287.1,
     "pdf_file": "deveta.pdf",
     "soldier_id": "0167000518",
-    "pdf_x_end": 307.7
+    "pdf_x_end": 307.7,
+    "other_sources": [
+      {
+        "soldier_id": "9020004266",
+        "name": "Hefrle (Rudolf) Marija",
+        "additional_info": "rođena 1915, Kočevje. Slovenka, poginula 1944. u NOBu, Makoše",
+        "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/Slo.pdf#page=152",
+        "source_page": 152,
+        "ref_book": "zrtve-rata-1964-slo"
+      }
+    ],
+    "ethnicity": "Slovenka",
+    "borrowed": [
+      "ethnicity"
+    ],
+    "variants": {
+      "born": [
+        "1915"
+      ]
+    }
   },
   {
     "last_name": "Hegler",
@@ -11965,7 +12152,21 @@
     "pdf_file": "deveta.pdf",
     "soldier_id": "0167000616",
     "pdf_x_end": 203.7,
-    "birth_place": "Miliči, Adlešiči"
+    "birth_place": "Miliči, Adlešiči",
+    "other_sources": [
+      {
+        "soldier_id": "0004000962",
+        "name": "Jakovac Milan",
+        "additional_info": "1924, Miliči, Adlešiči",
+        "pdf_file": "ljubljanska-brigada.pdf",
+        "pdf_page": 411,
+        "pdf_x": 316.2,
+        "pdf_y": 376.1,
+        "pdf_x_end": 451.7,
+        "pdf_y_end": 383.1,
+        "unit_file": "ljubljanska-soldiers.json"
+      }
+    ]
   },
   {
     "last_name": "Jaksetič",
@@ -12189,7 +12390,49 @@
     "pdf_file": "deveta.pdf",
     "soldier_id": "0167000628",
     "pdf_x_end": 280.5,
-    "birth_place": "Gerovo"
+    "birth_place": "Gerovo",
+    "other_sources": [
+      {
+        "soldier_id": "0067000423",
+        "name": "Janež Ivan",
+        "additional_info": "6. 2. 1919, Gerovo",
+        "pdf_file": "istrski-odred.pdf",
+        "pdf_page": 8,
+        "pdf_x": 183.6,
+        "pdf_y": 286.9,
+        "pdf_x_end": 303.1,
+        "pdf_y_end": 294.9,
+        "unit_detail": "4. bataljon 9. in 18. brigade, 2. četa",
+        "unit_file": "istrski-odred-soldiers.json"
+      },
+      {
+        "soldier_id": "0067010016",
+        "name": "Janež Ivan",
+        "additional_info": "Poveljniški kader Istrskega odreda: 4. bataljon 9. in 18. brigade, 2. četa, komandirji, od 24. 12. 1944 do 2. 3. 1944 (začasno); 4. bataljon 9. in 18. brigade, 2. četa, namestniki komandirja, od 3. 3. 1945 do 9. 5. 1945.",
+        "pdf_file": "istrski-odred-kader.pdf",
+        "pdf_page": 5,
+        "pdf_x": 49.4,
+        "pdf_y": 123.4,
+        "pdf_x_end": 130.0,
+        "pdf_y_end": 131.4,
+        "pdf_rects": [
+          [
+            49.4,
+            123.4,
+            130.0,
+            131.4
+          ],
+          [
+            49.5,
+            256.1,
+            91.6,
+            264.1
+          ]
+        ],
+        "unit_file": "istrski-odred-soldiers.json"
+      }
+    ],
+    "birth_date": "06.02.1919"
   },
   {
     "last_name": "Janež",
@@ -22338,7 +22581,25 @@
     "pdf_y_end": 453.1,
     "pdf_file": "deveta.pdf",
     "soldier_id": "0167001115",
-    "pdf_x_end": 314.4
+    "pdf_x_end": 314.4,
+    "birth_place": "Gorenja vas pri Ribnici",
+    "borrowed": [
+      "birth_place"
+    ],
+    "other_sources": [
+      {
+        "soldier_id": "0068000377",
+        "name": "Malešič Franc",
+        "additional_info": "zvani Štefan; 1921, Gorenja vas pri Ribnici",
+        "pdf_file": "zapadnodolenjski-odred.pdf",
+        "pdf_page": 4,
+        "pdf_x": 25.9,
+        "pdf_y": 396.4,
+        "pdf_x_end": 115.5,
+        "pdf_y_end": 410.9,
+        "unit_file": "zapadnodolenjski-odred-soldiers.json"
+      }
+    ]
   },
   {
     "last_name": "Mali",
@@ -27605,7 +27866,6 @@
     "fathers_name": "",
     "full_name": "Okorn Franci",
     "additional_info": "Litija, p. 1944 Suha krajina",
-    "birth_year": "",
     "death_type": "poginuo",
     "death_date": "1944",
     "death_place": "Suha krajina",
@@ -27616,7 +27876,23 @@
     "pdf_y_end": 339.0,
     "pdf_file": "deveta.pdf",
     "soldier_id": "0167001384",
-    "pdf_x_end": 108.5
+    "pdf_x_end": 108.5,
+    "other_sources": [
+      {
+        "soldier_id": "9020005696",
+        "name": "Okorn (Mihael) Franc",
+        "additional_info": "rođen 1911, Podroje (Litija). Slovenac, poginuo 1944. u NOBu, Suha krajina",
+        "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/Slo.pdf#page=203",
+        "source_page": 203,
+        "ref_book": "zrtve-rata-1964-slo"
+      }
+    ],
+    "ethnicity": "Slovenac",
+    "borrowed": [
+      "birth_year",
+      "ethnicity"
+    ],
+    "birth_year": "1911"
   },
   {
     "last_name": "Omahen",
@@ -28126,7 +28402,21 @@
     "pdf_file": "deveta.pdf",
     "soldier_id": "0167001408",
     "pdf_x_end": 205.7,
-    "birth_place": "Cvibelj, Dvor"
+    "birth_place": "Cvibelj, Dvor",
+    "other_sources": [
+      {
+        "soldier_id": "0068000475",
+        "name": "Ožbolt Marija",
+        "additional_info": "1919, Cvibelj",
+        "pdf_file": "zapadnodolenjski-odred.pdf",
+        "pdf_page": 5,
+        "pdf_x": 29.5,
+        "pdf_y": 194.4,
+        "pdf_x_end": 118.2,
+        "pdf_y_end": 200.9,
+        "unit_file": "zapadnodolenjski-odred-soldiers.json"
+      }
+    ]
   },
   {
     "last_name": "Ožir",
@@ -28240,7 +28530,27 @@
     "pdf_file": "deveta.pdf",
     "soldier_id": "0167001414",
     "pdf_x_end": 182.9,
-    "birth_place": "Zdole"
+    "birth_place": "Zdole",
+    "occupation": "rudar",
+    "borrowed": [
+      "occupation"
+    ],
+    "other_sources": [
+      {
+        "soldier_id": "0164002024",
+        "name": "Pajduh Pavel",
+        "additional_info": "rojen 23.1.1906, Zdole; v NOV in POS od VI. 1944; rudar; Bil je v 3. četi 2. bataljona",
+        "pdf_file": "kozjanski-odred.pdf",
+        "pdf_page": 205,
+        "pdf_x": 72.7,
+        "pdf_y": 114.7,
+        "pdf_x_end": 468.8,
+        "pdf_y_end": 134.3,
+        "unit_detail": "3. četa, 2. bataljon",
+        "unit_file": "kozjanski-odred-soldiers.json"
+      }
+    ],
+    "birth_date": "23.01.1906"
   },
   {
     "last_name": "Pajer",
@@ -28962,7 +29272,27 @@
     "pdf_file": "deveta.pdf",
     "soldier_id": "0167001449",
     "pdf_x_end": 327.0,
-    "birth_place": "Žalec"
+    "birth_place": "Žalec",
+    "death_type": "umro",
+    "borrowed": [
+      "death_date",
+      "death_type"
+    ],
+    "death_date": "1953",
+    "other_sources": [
+      {
+        "soldier_id": "0068000493",
+        "name": "Perger Tatjana",
+        "additional_info": "zvana Maijanca; 1919, Žalec † 1953",
+        "pdf_file": "zapadnodolenjski-odred.pdf",
+        "pdf_page": 5,
+        "pdf_x": 29.3,
+        "pdf_y": 433.4,
+        "pdf_x_end": 109.0,
+        "pdf_y_end": 447.8,
+        "unit_file": "zapadnodolenjski-odred-soldiers.json"
+      }
+    ]
   },
   {
     "last_name": "Perinčič",
@@ -31299,7 +31629,6 @@
     "fathers_name": "",
     "full_name": "Presečnik Franci",
     "additional_info": "Šoštanj, p. 1944 Žužemberk",
-    "birth_year": "",
     "death_type": "poginuo",
     "death_date": "1944",
     "death_place": "Žužemberk",
@@ -31310,7 +31639,23 @@
     "pdf_y_end": 315.7,
     "pdf_file": "deveta.pdf",
     "soldier_id": "0167001575",
-    "pdf_x_end": 314.7
+    "pdf_x_end": 314.7,
+    "other_sources": [
+      {
+        "soldier_id": "9020016235",
+        "name": "Presečnik (Franc) Franc",
+        "additional_info": "rođen 1921, Šoštanj (Velenje). Slovenac, poginuo 1944. u NOBu, Žužemberk",
+        "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/Slo.pdf#page=564",
+        "source_page": 564,
+        "ref_book": "zrtve-rata-1964-slo"
+      }
+    ],
+    "ethnicity": "Slovenac",
+    "borrowed": [
+      "birth_year",
+      "ethnicity"
+    ],
+    "birth_year": "1921"
   },
   {
     "last_name": "Presl",
@@ -33990,7 +34335,37 @@
     "pdf_file": "deveta.pdf",
     "soldier_id": "0167001711",
     "pdf_x_end": 99.8,
-    "birth_place": "Metlika"
+    "birth_place": "Metlika",
+    "death_type": "umro",
+    "borrowed": [
+      "death_type"
+    ],
+    "other_sources": [
+      {
+        "soldier_id": "0070001187",
+        "name": "Ružič Tinko",
+        "additional_info": "* 1920 Metlika † po osvoboditvi",
+        "pdf_file": "tomsiceva-2.pdf",
+        "pdf_page": 23,
+        "pdf_x": 134.6,
+        "pdf_y": 564.3,
+        "pdf_x_end": 265.5,
+        "pdf_y_end": 570.8,
+        "unit_file": "tomsiceva-soldiers.json"
+      },
+      {
+        "soldier_id": "0070103851",
+        "name": "Ružič Tlnko",
+        "additional_info": "* 1920 Metlika † po osvoboditvi",
+        "pdf_file": "tomsiceva-4.pdf",
+        "pdf_page": 36,
+        "pdf_x": 149.0,
+        "pdf_y": 256.9,
+        "pdf_y_end": 264.9,
+        "pdf_x_end": 328.2,
+        "unit_file": "tomsiceva-soldiers.json"
+      }
+    ]
   },
   {
     "last_name": "Ružič",
@@ -36292,7 +36667,21 @@
     "pdf_y_end": 158.3,
     "pdf_file": "deveta.pdf",
     "soldier_id": "0167001840",
-    "pdf_x_end": 119.0
+    "pdf_x_end": 119.0,
+    "other_sources": [
+      {
+        "soldier_id": "9020015770",
+        "name": "Strajnar (Franc) Vincenc",
+        "additional_info": "rođen 1906, Škrjanče (Trebnje). Slovenac, poginuo 1945. u NOBu, Okići",
+        "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/Slo.pdf#page=549",
+        "source_page": 549,
+        "ref_book": "zrtve-rata-1964-slo"
+      }
+    ],
+    "ethnicity": "Slovenac",
+    "borrowed": [
+      "ethnicity"
+    ]
   },
   {
     "last_name": "Stramec",
@@ -42713,7 +43102,21 @@
     "pdf_file": "deveta.pdf",
     "soldier_id": "0167002176",
     "pdf_x_end": 287.0,
-    "birth_place": "Metlika"
+    "birth_place": "Metlika",
+    "other_sources": [
+      {
+        "soldier_id": "0061002731",
+        "name": "Černič Ivan",
+        "additional_info": "1927, Metlika",
+        "pdf_file": "cankarjeva.pdf",
+        "pdf_page": 4,
+        "pdf_x": 321.0,
+        "pdf_y": 490.2,
+        "pdf_x_end": 419.9,
+        "pdf_y_end": 498.2,
+        "unit_file": "cankarjeva-soldiers.json"
+      }
+    ]
   },
   {
     "last_name": "Črnič",
@@ -43839,7 +44242,35 @@
     "pdf_file": "deveta.pdf",
     "soldier_id": "0167002236",
     "pdf_x_end": 294.5,
-    "birth_place": "Srebotmik ob Kolpi"
+    "birth_place": "Srebotmik ob Kolpi",
+    "other_sources": [
+      {
+        "soldier_id": "0067001240",
+        "name": "Škvarča Anton",
+        "additional_info": "23. 12. 1920, Srebotnik",
+        "pdf_file": "istrski-odred.pdf",
+        "pdf_page": 19,
+        "pdf_x": 199.7,
+        "pdf_y": 53.5,
+        "pdf_x_end": 314.7,
+        "pdf_y_end": 69.9,
+        "unit_detail": "4. bataljon 9. in 18. brigade, 4. četa",
+        "unit_file": "istrski-odred-soldiers.json"
+      },
+      {
+        "soldier_id": "0067010062",
+        "name": "Škvarča Anton",
+        "additional_info": "Poveljniški kader Istrskega odreda: 4. bataljon 9. in 18. brigade, 4. četa, namestniki političnega komisarja, od 6. 9. 1944 do 9. 5. 1945.",
+        "pdf_file": "istrski-odred-kader.pdf",
+        "pdf_page": 6,
+        "pdf_x": 38.6,
+        "pdf_y": 322.9,
+        "pdf_x_end": 96.0,
+        "pdf_y_end": 330.9,
+        "unit_file": "istrski-odred-soldiers.json"
+      }
+    ],
+    "birth_date": "23.12.1920"
   },
   {
     "last_name": "Šmalc",

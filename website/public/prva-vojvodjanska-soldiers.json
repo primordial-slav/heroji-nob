@@ -773,7 +773,30 @@
     "pdf_file": "prva-vojvodjanska.pdf",
     "death_type": "poginuo",
     "death_place": "u Posavskoj Podgorici",
-    "pdf_x_end": 196.7
+    "pdf_x_end": 196.7,
+    "other_sources": [
+      {
+        "soldier_id": "9025039121",
+        "name": "Bogner (Andrija) Siniša",
+        "additional_info": "rođen 1925, Batanjica (Zemun). Hrvat, poginuo 1943. u NOBu, Pozor. Podgorci",
+        "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/Srb.pdf#page=1413",
+        "source_page": 1413,
+        "ref_book": "zrtve-rata-1964-srb"
+      }
+    ],
+    "birth_place": "Batanjica, Zemun",
+    "borrowed": [
+      "birth_place",
+      "death_date",
+      "ethnicity"
+    ],
+    "ethnicity": "Hrvat",
+    "death_date": "1943",
+    "variants": {
+      "born": [
+        "1925"
+      ]
+    }
   },
   {
     "last_name": "Bajić",
@@ -2498,7 +2521,26 @@
     "pdf_x": 219.8,
     "pdf_y_end": 289.2,
     "birth_place": "Beška (Inđija)",
-    "pdf_x_end": 361.9
+    "pdf_x_end": 361.9,
+    "occupation": "zemljoradnik",
+    "borrowed": [
+      "occupation"
+    ],
+    "other_sources": [
+      {
+        "soldier_id": "0082000150",
+        "name": "Bajić Stevan Gojko",
+        "additional_info": "1926, Beška, Sremski Karlovci, zemljoradnik, borac.",
+        "pdf_file": "5-vojvodjanska.pdf",
+        "pdf_page": 7,
+        "pdf_x": 71.5,
+        "pdf_y": 340.9,
+        "pdf_x_end": 351.9,
+        "pdf_y_end": 359.5,
+        "rank": "borac",
+        "unit_file": "5-vojvodjanska-soldiers.json"
+      }
+    ]
   },
   {
     "soldier_id": "0009001528",
@@ -2825,9 +2867,9 @@
   {
     "last_name": "Brševac",
     "first_name": "Ivan",
-    "middle_name": "",
-    "fathers_name": "",
-    "full_name": "Brševac Ivan",
+    "middle_name": "Mate",
+    "fathers_name": "Mate",
+    "full_name": "Brševac Mate Ivan",
     "additional_info": "1921, Volar, Prijedor, komandir čete, zarobljen na Međedniku",
     "birth_year": "1921",
     "soldier_id": "0009000126",
@@ -2838,7 +2880,45 @@
     "pdf_file": "prva-vojvodjanska.pdf",
     "birth_place": "Volar, Prijedor",
     "rank": "komandir čete",
-    "pdf_x_end": 194.2
+    "pdf_x_end": 194.2,
+    "ethnicity": "Hrvat",
+    "borrowed": [
+      "ethnicity",
+      "occupation",
+      "party"
+    ],
+    "occupation": "stolar",
+    "party": "KPJ 1942",
+    "other_sources": [
+      {
+        "soldier_id": "0007000699",
+        "name": "Briševac Mate Ivan",
+        "additional_info": "16. 3. 1921. Volar, Prijedor. Hrvat, stolar. Član KPJ od 1942. U NOV od 1941. u 5. kozaračkoj brigadi. U 2. dalm. od veljače 1943. Srpnja 1943. upućen na liječenje u Semberiju, zatim u 2. vojvođansku brigadu.",
+        "pdf_file": "2-dalmatinska-proleterska.pdf",
+        "pdf_page": 24,
+        "pdf_x": 131.2,
+        "pdf_y": 625.9,
+        "pdf_x_end": 452.7,
+        "pdf_y_end": 650.0,
+        "unit_detail": "1. četa, 3. bataljon",
+        "rank": "politički delegat voda",
+        "since": "1943-02",
+        "unit_file": "2-dalmatinska-soldiers.json"
+      },
+      {
+        "soldier_id": "0007100154",
+        "name": "Briševac Mate Ivan",
+        "additional_info": "zvani Vanja; politički delegat voda u 1. četi 3. bataljona, rođen 1921, Volar, Prijedor, radnik, Jugosloven, u NOB od juna 1942, član KPJ od avgusta 1942. godine, krajem rata komandir čete.",
+        "pdf_file": "borci-sutjeske-2-dalmatinska.pdf",
+        "pdf_page": 9,
+        "pdf_x": 42.4,
+        "pdf_y": 516.6,
+        "pdf_x_end": 213.0,
+        "pdf_y_end": 579.8,
+        "unit_file": "2-dalmatinska-soldiers.json"
+      }
+    ],
+    "birth_date": "16.03.1921"
   },
   {
     "last_name": "Bubeskov",
@@ -3573,7 +3653,25 @@
     "death_type": "poginuo",
     "death_place": "Jabuka",
     "rank": "borac",
-    "pdf_x_end": 347.6
+    "pdf_x_end": 347.6,
+    "death_date": "19.08.1944",
+    "borrowed": [
+      "death_date"
+    ],
+    "other_sources": [
+      {
+        "soldier_id": "0076000142",
+        "name": "Cvetković Đoka",
+        "additional_info": "ratar, rođen 1925, Brestač — Srem, poginuo 19. VIII 1944. u s. Jabuka",
+        "pdf_file": "4-vojvodjanska.pdf",
+        "pdf_page": 34,
+        "pdf_x": 68.3,
+        "pdf_y": 284.7,
+        "pdf_x_end": 347.7,
+        "pdf_y_end": 299.5,
+        "unit_file": "4-vojvodjanska-soldiers.json"
+      }
+    ]
   },
   {
     "last_name": "Dacević",
@@ -6231,7 +6329,25 @@
     "death_type": "poginuo",
     "death_place": "Majevica",
     "rank": "borac",
-    "pdf_x_end": 345.5
+    "pdf_x_end": 345.5,
+    "other_sources": [
+      {
+        "soldier_id": "9027009621",
+        "name": "Grujin (Čeda) Milivoje",
+        "additional_info": "rođen 1927, Vojka (Stara Pazova). Srbin, poginuo 1944. u NOBu, Majevica",
+        "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/Voj.pdf#page=499",
+        "source_page": 499,
+        "ref_book": "zrtve-rata-1964-voj"
+      }
+    ],
+    "birth_place": "Vojka, Stara Pazova",
+    "borrowed": [
+      "birth_place",
+      "death_date",
+      "ethnicity"
+    ],
+    "ethnicity": "Srbin",
+    "death_date": "1944"
   },
   {
     "last_name": "Grujić",
@@ -8409,7 +8525,26 @@
     "birth_place": "Čerević",
     "occupation": "đak",
     "rank": "borac",
-    "pdf_x_end": 348.6
+    "pdf_x_end": 348.6,
+    "party": "SKOJ",
+    "borrowed": [
+      "party"
+    ],
+    "other_sources": [
+      {
+        "soldier_id": "0076000324",
+        "name": "Jeremić Marija",
+        "additional_info": "domaćica, rođena 1923. u Čereviću (Srem), u NOB od 1943, član SKOJ-a, vodna bolničarka",
+        "pdf_file": "4-vojvodjanska.pdf",
+        "pdf_page": 11,
+        "pdf_x": 82.4,
+        "pdf_y": 278.0,
+        "pdf_x_end": 350.1,
+        "pdf_y_end": 292.8,
+        "rank": "bolničarka",
+        "unit_file": "4-vojvodjanska-soldiers.json"
+      }
+    ]
   },
   {
     "last_name": "Jeremić",
@@ -9712,14 +9847,27 @@
         "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/Voj.pdf#page=91",
         "source_page": 91,
         "ref_book": "zrtve-rata-1964-voj"
+      },
+      {
+        "soldier_id": "0082001347",
+        "name": "Juričić Mata Petar",
+        "additional_info": "1926, Novi Slankamen, Stara Pazova, zemljoradnik, borac, poginuo 9. XII 1944. u Vukovaru.",
+        "pdf_file": "5-vojvodjanska.pdf",
+        "pdf_page": 57,
+        "pdf_x": 73.0,
+        "pdf_y": 234.9,
+        "pdf_x_end": 353.4,
+        "pdf_y_end": 253.7,
+        "rank": "borac",
+        "unit_file": "5-vojvodjanska-soldiers.json"
       }
     ],
-    "ethnicity": "Hrvat",
+    "death_date": "09.12.1944",
     "borrowed": [
       "death_date",
       "ethnicity"
     ],
-    "death_date": "1944"
+    "ethnicity": "Hrvat"
   },
   {
     "last_name": "Kafol",
@@ -11948,7 +12096,23 @@
     "death_type": "poginuo",
     "death_place": "Trnava",
     "rank": "kurir",
-    "pdf_x_end": 349.6
+    "pdf_x_end": 349.6,
+    "other_sources": [
+      {
+        "soldier_id": "9025030670",
+        "name": "Krstić (Dušan) Boro",
+        "additional_info": "rođen 1928, Dobanovci (Surčin). Srbin, poginuo 1944. u NOBu, Trnava.bosna",
+        "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/Srb.pdf#page=1174",
+        "source_page": 1174,
+        "ref_book": "zrtve-rata-1964-srb"
+      }
+    ],
+    "ethnicity": "Srbin",
+    "borrowed": [
+      "death_date",
+      "ethnicity"
+    ],
+    "death_date": "1944"
   },
   {
     "last_name": "Krstić",
@@ -12284,7 +12448,27 @@
     "rank": "borac",
     "occupation": "zemljoradnik",
     "pdf_y_end": 482.2,
-    "pdf_x_end": 350.1
+    "pdf_x_end": 350.1,
+    "other_sources": [
+      {
+        "soldier_id": "9027002264",
+        "name": "Kuzmanov (Milan) Branislav",
+        "additional_info": "rođen 1925, Bašaid (Kikinda). Srbin, poginuo 1945. u NOBu, Čađavica",
+        "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/Voj.pdf#page=116",
+        "source_page": 116,
+        "ref_book": "zrtve-rata-1964-voj"
+      }
+    ],
+    "birth_place": "Bašaid, Kikinda",
+    "borrowed": [
+      "birth_place",
+      "death_date",
+      "death_type",
+      "ethnicity"
+    ],
+    "ethnicity": "Srbin",
+    "death_type": "poginuo",
+    "death_date": "1945"
   },
   {
     "last_name": "Kuzminac",
@@ -25342,7 +25526,27 @@
     "pdf_file": "prva-vojvodjanska.pdf",
     "birth_place": "Stara Pazova",
     "rank": "telefonista",
-    "pdf_x_end": 190.3
+    "pdf_x_end": 190.3,
+    "other_sources": [
+      {
+        "soldier_id": "9027009468",
+        "name": "Valent (Palja) Jano",
+        "additional_info": "rođen 1923, Stara Pazova. Slovak, poginuo 1945. u NOBu, Čađavica",
+        "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/Voj.pdf#page=493",
+        "source_page": 493,
+        "ref_book": "zrtve-rata-1964-voj"
+      }
+    ],
+    "ethnicity": "Slovak",
+    "borrowed": [
+      "death_date",
+      "death_place",
+      "death_type",
+      "ethnicity"
+    ],
+    "death_type": "poginuo",
+    "death_date": "1945",
+    "death_place": "Čađavica"
   },
   {
     "last_name": "Vekić",
@@ -26092,7 +26296,27 @@
     "birth_place": "Bavaniš'te (Kovin)",
     "occupation": "zemljoradnik",
     "rank": "borac",
-    "pdf_x_end": 199.8
+    "pdf_x_end": 199.8,
+    "other_sources": [
+      {
+        "soldier_id": "9027002736",
+        "name": "Vrlamski (Rade) Dušan",
+        "additional_info": "rođen 1925, Bavanište (Kovin). Srbin, poginuo 1945. u NOBu, Petarda",
+        "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/Voj.pdf#page=134",
+        "source_page": 134,
+        "ref_book": "zrtve-rata-1964-voj"
+      }
+    ],
+    "ethnicity": "Srbin",
+    "borrowed": [
+      "death_date",
+      "death_place",
+      "death_type",
+      "ethnicity"
+    ],
+    "death_type": "poginuo",
+    "death_date": "1945",
+    "death_place": "Petarda"
   },
   {
     "last_name": "Vrvilo",
@@ -28049,10 +28273,10 @@
   {
     "soldier_id": "0009001558",
     "last_name": "Ćirin",
-    "middle_name": "",
+    "middle_name": "Petra",
     "first_name": "Ana",
-    "fathers_name": "",
-    "full_name": "Ćirin Ana",
+    "fathers_name": "Petar",
+    "full_name": "Ćirin Petra Ana",
     "additional_info": "zvana Beba; 1915, Vršac, prinrmeštniv vatni referent saniteta Brigade",
     "birth_year": "1915",
     "pdf_file": "prva-vojvodjanska.pdf",
@@ -28062,7 +28286,32 @@
     "pdf_y_end": 267.4,
     "pdf_x_end": 356.8,
     "birth_place": "Vršac",
-    "rank": "referent saniteta brigade"
+    "rank": "referent saniteta brigade",
+    "ethnicity": "Srpkinja",
+    "borrowed": [
+      "ethnicity",
+      "occupation",
+      "party"
+    ],
+    "occupation": "radnica",
+    "party": "KPJ 1941",
+    "other_sources": [
+      {
+        "soldier_id": "0001001854",
+        "name": "Ćirin-Jovićić Petra Ana",
+        "additional_info": "zvana Beba; 1915, Vršac, Vojvodina, Srpkinja, radnica, član KPJ od 1941, u NOB od jula 1941, u brigadi od decembra 1941, III bataljon, referent saniteta bataljona",
+        "pdf_file": "prva-proleterska-1.pdf",
+        "pdf_page": 149,
+        "pdf_x": 49.4,
+        "pdf_y": 239.4,
+        "pdf_x_end": 356.1,
+        "pdf_y_end": 269.1,
+        "unit_detail": "3. bataljon",
+        "rank": "referent saniteta bataljona",
+        "since": "1941-12",
+        "unit_file": "prva-proleterska-soldiers.json"
+      }
+    ]
   },
   {
     "soldier_id": "0009001559",
@@ -28080,7 +28329,6 @@
     "death_type": "poginuo",
     "rank": "borac",
     "pdf_x_end": 357.0,
-    "birth_year": "1927",
     "other_sources": [
       {
         "soldier_id": "9027002028",
@@ -28089,9 +28337,22 @@
         "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/Voj.pdf#page=104",
         "source_page": 104,
         "ref_book": "zrtve-rata-1964-voj"
+      },
+      {
+        "soldier_id": "0022003358",
+        "name": "Ćirin Jovan Bora",
+        "additional_info": "1927, Rivica, 2. jula 1944, borac.",
+        "pdf_file": "7-vojvodjanska.pdf",
+        "pdf_page": 134,
+        "pdf_x": 78.2,
+        "pdf_y": 422.3,
+        "pdf_x_end": 298.0,
+        "pdf_y_end": 432.3,
+        "rank": "borac",
+        "unit_file": "7-vojvodjanska-soldiers.json"
       }
     ],
-    "birth_place": "Rivica, Irig",
+    "birth_year": "1927",
     "borrowed": [
       "birth_place",
       "birth_year",
@@ -28099,6 +28360,7 @@
       "death_place",
       "ethnicity"
     ],
+    "birth_place": "Rivica",
     "ethnicity": "Srbin",
     "death_date": "1944",
     "death_place": "Ribnica"

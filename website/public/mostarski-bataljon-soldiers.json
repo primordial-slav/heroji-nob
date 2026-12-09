@@ -1003,7 +1003,27 @@
     "occupation": "đak",
     "rank": "bolničarka",
     "pdf_x_end": 273.3,
-    "party": "SKOJ 1939"
+    "party": "SKOJ 1939",
+    "ethnicity": "Muslimanka",
+    "borrowed": [
+      "ethnicity"
+    ],
+    "other_sources": [
+      {
+        "soldier_id": "0043000045",
+        "name": "Arpadžić-Spužić Saliha Mubera",
+        "additional_info": "zvana Bera; borac 3. čete 3. bataljona, rođena 1921, Mostar, učenica, Muslimanka, u NOB od 1941, član SKOJ-a od 1939. godine.",
+        "pdf_file": "borci-sutjeske-10-hercegovacka.pdf",
+        "pdf_page": 3,
+        "pdf_x": 130.2,
+        "pdf_y": 571.6,
+        "pdf_x_end": 299.4,
+        "pdf_y_end": 624.0,
+        "unit_detail": "3. četa, 3. bataljon",
+        "rank": "borac",
+        "unit_file": "10-hercegovacka-soldiers.json"
+      }
+    ]
   },
   {
     "last_name": "Arslanagić",
@@ -2163,7 +2183,21 @@
     "death_place": "Pijesci, Mostar",
     "rank": "borac",
     "pdf_x_end": 292.9,
-    "birth_place": "Sarajevo"
+    "birth_place": "Sarajevo",
+    "other_sources": [
+      {
+        "soldier_id": "0100000137",
+        "name": "Bilić Arif",
+        "additional_info": "Sarajevo, 27. 10. 1944, Pijesci",
+        "pdf_file": "13-hercegovacka.pdf",
+        "pdf_page": 2,
+        "pdf_x": 25.7,
+        "pdf_y": 34.6,
+        "pdf_x_end": 220.8,
+        "pdf_y_end": 43.0,
+        "unit_file": "13-hercegovacka-soldiers.json"
+      }
+    ]
   },
   {
     "last_name": "Bijavica",
@@ -4600,7 +4634,27 @@
     "occupation": "brijač",
     "rank": "intendant bataljona",
     "pdf_x_end": 262.2,
-    "party": "SKOJ 1940"
+    "party": "SKOJ 1940",
+    "ethnicity": "Jugosloven",
+    "borrowed": [
+      "ethnicity"
+    ],
+    "other_sources": [
+      {
+        "soldier_id": "0043000230",
+        "name": "Dizdar Avde Šensudin",
+        "additional_info": "zvani Strateg; intendant 3. bataljona, rođen 1920, Mostar, radnik, Jugosloven, u NOB od 1941, član SKOJ-a od 1940, član KPJ od 1942. godine.",
+        "pdf_file": "borci-sutjeske-10-hercegovacka.pdf",
+        "pdf_page": 15,
+        "pdf_x": 313.2,
+        "pdf_y": 262.9,
+        "pdf_x_end": 483.3,
+        "pdf_y_end": 316.3,
+        "unit_detail": "3. bataljon",
+        "rank": "intendant",
+        "unit_file": "10-hercegovacka-soldiers.json"
+      }
+    ]
   },
   {
     "last_name": "Dizdarević",
@@ -5635,7 +5689,26 @@
     "death_date": "10.1944",
     "death_place": "Ostrošac, Jablanica",
     "rank": "ekonom čete",
-    "pdf_x_end": 280.8
+    "pdf_x_end": 280.8,
+    "other_sources": [
+      {
+        "soldier_id": "9022023131",
+        "name": "Fejić (Muhamed) Đemal",
+        "additional_info": "rođen 1913, Mostar. Musliman, poginuo 1944. u NOBu, Ostrožac",
+        "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/BiH.pdf#page=1856",
+        "source_page": 1856,
+        "ref_book": "zrtve-rata-1964-bih"
+      }
+    ],
+    "ethnicity": "Musliman",
+    "borrowed": [
+      "ethnicity"
+    ],
+    "variants": {
+      "born": [
+        "1913"
+      ]
+    }
   },
   {
     "last_name": "Fejić",
@@ -9243,7 +9316,21 @@
     "death_date": "04.1942",
     "death_place": "Janjina, Konjic",
     "rank": "desetar",
-    "pdf_x_end": 474.4
+    "pdf_x_end": 474.4,
+    "other_sources": [
+      {
+        "soldier_id": "9022023188",
+        "name": "Jusufović (Alija) Ektem",
+        "additional_info": "rođen 1922, Mostar. Musliman, poginuo 1942. u NOBu, Janjina konjic",
+        "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/BiH.pdf#page=1859",
+        "source_page": 1859,
+        "ref_book": "zrtve-rata-1964-bih"
+      }
+    ],
+    "ethnicity": "Musliman",
+    "borrowed": [
+      "ethnicity"
+    ]
   },
   {
     "last_name": "Jusufović",
@@ -10901,13 +10988,9 @@
       "death_place",
       "ethnicity"
     ],
-    "death_place": "Bijela",
+    "death_place": "Konjic",
     "variants": {
       "death": [
-        {
-          "date": "1943",
-          "place": "Konjic"
-        },
         {
           "date": "1943",
           "place": "Nevesinje"
@@ -11601,7 +11684,21 @@
     "death_date": "jesen 1944",
     "death_place": "u Đanićima kod Konjica",
     "pdf_x_end": 275.2,
-    "party": "SKOJ 1941"
+    "party": "SKOJ 1941",
+    "other_sources": [
+      {
+        "soldier_id": "9022037280",
+        "name": "Krpo (Sulejman) Eljub",
+        "additional_info": "rođen 1922, Mostar. Musliman, poginuo 1944. u NOBu, Konjic",
+        "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/BiH.pdf#page=1861",
+        "source_page": 1861,
+        "ref_book": "zrtve-rata-1964-bih"
+      }
+    ],
+    "ethnicity": "Musliman",
+    "borrowed": [
+      "ethnicity"
+    ]
   },
   {
     "last_name": "Krpo",
@@ -14285,7 +14382,31 @@
     "occupation": "konobar",
     "rank": "komandir voda",
     "pdf_x_end": 267.2,
-    "party": "SKOJ 1942"
+    "party": "SKOJ 1942",
+    "ethnicity": "Srbin",
+    "borrowed": [
+      "death_date",
+      "death_type",
+      "ethnicity"
+    ],
+    "death_type": "umro",
+    "death_date": "1982",
+    "other_sources": [
+      {
+        "soldier_id": "0043000822",
+        "name": "Mićević Jove Stevan",
+        "additional_info": "komandir voda u 3. bataljonu, rođen 1923, Borci, Konjic, zemljoradnik, Srbin, u NOB od 1941, član KPJ. Umro 1982.",
+        "pdf_file": "borci-sutjeske-10-hercegovacka.pdf",
+        "pdf_page": 42,
+        "pdf_x": 282.7,
+        "pdf_y": 684.6,
+        "pdf_x_end": 453.2,
+        "pdf_y_end": 704.6,
+        "unit_detail": "3. bataljon",
+        "rank": "komandir voda",
+        "unit_file": "10-hercegovacka-soldiers.json"
+      }
+    ]
   },
   {
     "last_name": "Mićković",
@@ -17386,7 +17507,46 @@
     "death_place": "Pijesci, Mostar",
     "rank": "komesar čete",
     "pdf_x_end": 281.0,
-    "party": "KPJ 1941"
+    "party": "KPJ 1941",
+    "other_sources": [
+      {
+        "soldier_id": "0100001365",
+        "name": "Račić Jeremije Stevo",
+        "additional_info": "1921, Zijemlji, novembra 1944. na Pijescima, 1. bat.",
+        "pdf_file": "13-hercegovacka.pdf",
+        "pdf_page": 10,
+        "pdf_x": 13.6,
+        "pdf_y": 43.0,
+        "pdf_x_end": 348.2,
+        "pdf_y_end": 63.0,
+        "unit_detail": "1. bataljon",
+        "rank": "pomoćnik političkog komesara",
+        "unit_file": "13-hercegovacka-soldiers.json"
+      },
+      {
+        "soldier_id": "0100010153",
+        "name": "Račić Stevo",
+        "additional_info": "Starješinski sastav Trinaeste hercegovačke NOU brigade: pomoćnik političkog komesara 2. čete 1. bataljona.",
+        "pdf_file": "13-hercegovacka-starjesine.pdf",
+        "pdf_page": 5,
+        "pdf_x": 61.9,
+        "pdf_y": 72.2,
+        "pdf_x_end": 122.1,
+        "pdf_y_end": 80.7,
+        "unit_file": "13-hercegovacka-soldiers.json"
+      }
+    ],
+    "variants": {
+      "born": [
+        "1921"
+      ],
+      "death": [
+        {
+          "date": "11.1944",
+          "place": "Pijesci, Mostar"
+        }
+      ]
+    }
   },
   {
     "last_name": "Raco",
@@ -17457,6 +17617,20 @@
         "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/BiH.pdf#page=1867",
         "source_page": 1867,
         "ref_book": "zrtve-rata-1964-bih"
+      },
+      {
+        "soldier_id": "0043001510",
+        "name": "Radan P Boro",
+        "additional_info": "zamenik komandira čete u 1. bataljonu, rođen u Mostaru, radnik, Srbin, u NOB od 1941, član KPJ, poginuo na Kamenoj Gori kod Mostara jula 1943. godine.",
+        "pdf_file": "borci-sutjeske-10-hercegovacka.pdf",
+        "pdf_page": 56,
+        "pdf_x": 273.1,
+        "pdf_y": 572.0,
+        "pdf_x_end": 446.1,
+        "pdf_y_end": 624.4,
+        "unit_detail": "1. bataljon",
+        "rank": "zamenik komandira čete",
+        "unit_file": "10-hercegovacka-soldiers.json"
       }
     ],
     "ethnicity": "Srbin",
@@ -17916,7 +18090,29 @@
     "death_place": "Sutjeska",
     "rank": "borac",
     "pdf_x_end": 484.2,
-    "party": "SKOJ 1941"
+    "party": "SKOJ 1941",
+    "ethnicity": "Musliman",
+    "borrowed": [
+      "death_date",
+      "ethnicity"
+    ],
+    "death_date": "06.1943",
+    "other_sources": [
+      {
+        "soldier_id": "0043001038",
+        "name": "Ridžanović Ahmeta Ekrem",
+        "additional_info": "borac 3. bataljona, rođen 1923, Mostar, đak, Musliman, u NOB od 1941, član SKOJ-a od 1941, poginuo na Sutjesci juna 1943. godine.",
+        "pdf_file": "borci-sutjeske-10-hercegovacka.pdf",
+        "pdf_page": 58,
+        "pdf_x": 280.8,
+        "pdf_y": 392.1,
+        "pdf_x_end": 451.3,
+        "pdf_y_end": 444.5,
+        "unit_detail": "3. bataljon",
+        "rank": "borac",
+        "unit_file": "10-hercegovacka-soldiers.json"
+      }
+    ]
   },
   {
     "last_name": "Riđanović",
@@ -18757,7 +18953,31 @@
     "occupation": "zemljoradnik",
     "rank": "komandir voda",
     "pdf_x_end": 271.0,
-    "party": "SKOJ 1943"
+    "party": "SKOJ 1943",
+    "ethnicity": "Srbin",
+    "borrowed": [
+      "ethnicity"
+    ],
+    "other_sources": [
+      {
+        "soldier_id": "0043001082",
+        "name": "Savčić Lazara Savo",
+        "additional_info": "borac 10. hercegovačke brigade, rođen 1922, Ribari, Konjic, zemljoradnik, Srbin, u NOB od februara 1943, član KPJ od 1944, krajem rata komandir čete.",
+        "pdf_file": "borci-sutjeske-10-hercegovacka.pdf",
+        "pdf_page": 60,
+        "pdf_x": 98.0,
+        "pdf_y": 599.2,
+        "pdf_x_end": 265.1,
+        "pdf_y_end": 652.6,
+        "rank": "borac",
+        "unit_file": "10-hercegovacka-soldiers.json"
+      }
+    ],
+    "variants": {
+      "born": [
+        "1922"
+      ]
+    }
   },
   {
     "last_name": "Savio",
@@ -18778,7 +18998,27 @@
     "occupation": "podoficir",
     "rank": "komandir voda",
     "pdf_x_end": 281.3,
-    "party": "SKOJ 1941"
+    "party": "SKOJ 1941",
+    "ethnicity": "Srbin",
+    "borrowed": [
+      "ethnicity"
+    ],
+    "other_sources": [
+      {
+        "soldier_id": "0043001079",
+        "name": "Savić Danila Špiro",
+        "additional_info": "borac 3. bataljona, rođen 1920. godine, Baćevići, Mostar, radnik, Srbin.",
+        "pdf_file": "borci-sutjeske-10-hercegovacka.pdf",
+        "pdf_page": 60,
+        "pdf_x": 277.3,
+        "pdf_y": 241.2,
+        "pdf_x_end": 447.7,
+        "pdf_y_end": 272.0,
+        "unit_detail": "3. bataljon",
+        "rank": "borac",
+        "unit_file": "10-hercegovacka-soldiers.json"
+      }
+    ]
   },
   {
     "last_name": "Sašić",
@@ -19577,7 +19817,29 @@
     "birth_place": "Livno",
     "occupation": "vozač",
     "rank": "borac",
-    "pdf_x_end": 463.2
+    "pdf_x_end": 463.2,
+    "ethnicity": "Musliman",
+    "borrowed": [
+      "ethnicity",
+      "party"
+    ],
+    "party": "SKOJ",
+    "other_sources": [
+      {
+        "soldier_id": "0043001111",
+        "name": "Smailagić Ferhata Jakup",
+        "additional_info": "zvani Kubo; borac 3. čete 3. bataljona, rođen 1924, Livno, radnik, Musliman, u NOB od 1942. godine, član SKOJ-a.",
+        "pdf_file": "borci-sutjeske-10-hercegovacka.pdf",
+        "pdf_page": 62,
+        "pdf_x": 100.3,
+        "pdf_y": 180.4,
+        "pdf_x_end": 271.2,
+        "pdf_y_end": 222.0,
+        "unit_detail": "3. četa, 3. bataljon",
+        "rank": "borac",
+        "unit_file": "10-hercegovacka-soldiers.json"
+      }
+    ]
   },
   {
     "last_name": "Smrkić",
@@ -24031,7 +24293,23 @@
     "death_place": "Sutjeska",
     "rank": "bolničarka",
     "pdf_x_end": 478.3,
-    "party": "SKOJ 1942"
+    "party": "SKOJ 1942",
+    "other_sources": [
+      {
+        "soldier_id": "9022023127",
+        "name": "Džilitović (Jusuf) Zehra",
+        "additional_info": "rođena 1925, Mostar. Muslimanka, poginula 1943. u NOBu, Sutjeska",
+        "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/BiH.pdf#page=1856",
+        "source_page": 1856,
+        "ref_book": "zrtve-rata-1964-bih"
+      }
+    ],
+    "ethnicity": "Muslimanka",
+    "borrowed": [
+      "death_date",
+      "ethnicity"
+    ],
+    "death_date": "1943"
   },
   {
     "last_name": "Đokić",

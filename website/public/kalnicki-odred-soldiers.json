@@ -474,7 +474,23 @@
     "pdf_x_end": 467.1,
     "birth_place": "Štefanec, Čakovec",
     "death_type": "poginuo",
-    "death_place": "Kalnik"
+    "death_place": "Kalnik",
+    "other_sources": [
+      {
+        "soldier_id": "9021003139",
+        "name": "Antunović (Ivan) Stjepan",
+        "additional_info": "rođen 1923, Štefanec (Čakovec). Hrvat, poginuo 1944. u NOBu, Kalnik",
+        "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/Hrv.pdf#page=128",
+        "source_page": 128,
+        "ref_book": "zrtve-rata-1964-hrv"
+      }
+    ],
+    "ethnicity": "Hrvat",
+    "borrowed": [
+      "death_date",
+      "ethnicity"
+    ],
+    "death_date": "1944"
   },
   {
     "last_name": "Anđelić",
@@ -960,7 +976,30 @@
     "pdf_file": "kalnicki-odred.pdf",
     "soldier_id": "0058000039",
     "pdf_x_end": 281.2,
-    "birth_place": "Poznanovec, Zabok"
+    "birth_place": "Poznanovec, Zabok",
+    "ethnicity": "Hrvat",
+    "borrowed": [
+      "ethnicity",
+      "occupation",
+      "party"
+    ],
+    "occupation": "radnik",
+    "party": "SKOJ",
+    "other_sources": [
+      {
+        "soldier_id": "0035100225",
+        "name": "Bajza Josipa Antun",
+        "additional_info": "r. 1924, s. Poznanovec, Zabok, Hrvat, radnik, čl. SKOJ-a, NOV 1943.",
+        "pdf_file": "32-divizija-borci.pdf",
+        "pdf_page": 17,
+        "pdf_x": 298.4,
+        "pdf_y": 372.4,
+        "pdf_x_end": 449.9,
+        "pdf_y_end": 398.2,
+        "unit_detail": "udarna brigada Braća Radić",
+        "unit_file": "32-divizija-soldiers.json"
+      }
+    ]
   },
   {
     "last_name": "Bakran",
@@ -1618,10 +1657,10 @@
   },
   {
     "last_name": "Barbarić-Hajnić",
-    "middle_name": "",
+    "middle_name": "H",
     "first_name": "Jelica",
-    "fathers_name": "",
-    "full_name": "Barbarić-Hajnić Jelica",
+    "fathers_name": "H",
+    "full_name": "Barbarić-Hajnić H Jelica",
     "additional_info": "r. 1923; Vrapće, Zagreb; u KPO od 1943; poginula 3. listopada 1943. u Šemnicu (Varaždin), kao pomoćnik p/m u brigadi \"Braća Radić\".",
     "birth_year": "1923",
     "pdf_page": 3,
@@ -1648,7 +1687,36 @@
         "pdf_y_end": 294.3,
         "source_page": 85,
         "ref_book": "ludbreg-poginuli"
+      },
+      {
+        "soldier_id": "0035100337",
+        "name": "Barbarič H Jelica",
+        "additional_info": "rođ. Hajnić; r. 1923, Vrapče, Zagreb, Hrvatica, NOV 1943, poginula 1943.",
+        "pdf_file": "32-divizija-borci.pdf",
+        "pdf_page": 18,
+        "pdf_x": 111.7,
+        "pdf_y": 405.3,
+        "pdf_x_end": 263.0,
+        "pdf_y_end": 431.1,
+        "unit_detail": "udarna brigada Braća Radić",
+        "unit_file": "32-divizija-soldiers.json"
+      },
+      {
+        "soldier_id": "0035000319",
+        "name": "Barbarić H Jelica",
+        "additional_info": "poginuo u NOB",
+        "pdf_file": "32-divizija.pdf",
+        "pdf_page": 3,
+        "pdf_x": 66.5,
+        "pdf_y": 101.2,
+        "pdf_x_end": 161.5,
+        "pdf_y_end": 110.7,
+        "unit_file": "32-divizija-soldiers.json"
       }
+    ],
+    "ethnicity": "Hrvatica",
+    "borrowed": [
+      "ethnicity"
     ]
   },
   {
@@ -2524,7 +2592,30 @@
     "pdf_file": "kalnicki-odred.pdf",
     "soldier_id": "0058000103",
     "pdf_x_end": 281.1,
-    "birth_place": "Lasovac, Bjelovar"
+    "birth_place": "Lasovac, Bjelovar",
+    "ethnicity": "Srbin",
+    "borrowed": [
+      "ethnicity",
+      "occupation",
+      "party"
+    ],
+    "occupation": "poljoprivrednik",
+    "party": "SKOJ",
+    "other_sources": [
+      {
+        "soldier_id": "0035100445",
+        "name": "Batinac Save Jovo",
+        "additional_info": "r. 1926, s. Lasovac, Bjelovar, Srbin, poljopriv., čl. SKOJ-a, NOV 1942.",
+        "pdf_file": "32-divizija-borci.pdf",
+        "pdf_page": 18,
+        "pdf_x": 290.7,
+        "pdf_y": 392.8,
+        "pdf_x_end": 442.6,
+        "pdf_y_end": 418.5,
+        "unit_detail": "udarna brigada Braća Radić",
+        "unit_file": "32-divizija-soldiers.json"
+      }
+    ]
   },
   {
     "last_name": "Batinec",
@@ -3762,7 +3853,33 @@
     "pdf_file": "kalnicki-odred.pdf",
     "soldier_id": "0058000155",
     "pdf_x_end": 289.8,
-    "birth_place": "Vrbovec"
+    "birth_place": "Vrbovec",
+    "ethnicity": "Hrvat",
+    "borrowed": [
+      "ethnicity",
+      "occupation"
+    ],
+    "occupation": "poljoprivrednik",
+    "other_sources": [
+      {
+        "soldier_id": "0035113517",
+        "name": "Benaček Josipa Đuro",
+        "additional_info": "r. 1922, s. Vinkovec, Vrbovec, Hrvat, poljopriv., NOV 1943, ranjen 1945.",
+        "pdf_file": "32-divizija-borci.pdf",
+        "pdf_page": 91,
+        "pdf_x": 294.4,
+        "pdf_y": 203.7,
+        "pdf_x_end": 445.6,
+        "pdf_y_end": 229.9,
+        "unit_detail": "brigada Matija Gubec",
+        "unit_file": "32-divizija-soldiers.json"
+      }
+    ],
+    "variants": {
+      "born": [
+        "1922"
+      ]
+    }
   },
   {
     "last_name": "Bendelja",
@@ -6308,7 +6425,30 @@
     "birth_place": "Vinogora, Pregrada",
     "death_type": "poginuo",
     "death_date": "30.06.1944",
-    "rank": "komesar čete"
+    "rank": "komesar čete",
+    "ethnicity": "Hrvat",
+    "borrowed": [
+      "ethnicity",
+      "occupation",
+      "party"
+    ],
+    "occupation": "poljoprivrednik",
+    "party": "SKOJ",
+    "other_sources": [
+      {
+        "soldier_id": "0035101025",
+        "name": "Borišić Milana Ignac",
+        "additional_info": "r. 1925, s. Vinagora, Pregrada, Hrvat, poljopriv., čl. SKOJ-a, NOV 1943.",
+        "pdf_file": "32-divizija-borci.pdf",
+        "pdf_page": 93,
+        "pdf_x": 129.8,
+        "pdf_y": 230.1,
+        "pdf_x_end": 281.2,
+        "pdf_y_end": 256.3,
+        "unit_detail": "brigada Matija Gubec",
+        "unit_file": "32-divizija-soldiers.json"
+      }
+    ]
   },
   {
     "last_name": "Bos",
@@ -8670,7 +8810,28 @@
     "pdf_file": "kalnicki-odred.pdf",
     "soldier_id": "0058000344",
     "pdf_x_end": 280.9,
-    "birth_place": "Vujići"
+    "birth_place": "Vujići",
+    "ethnicity": "Srbin",
+    "borrowed": [
+      "ethnicity",
+      "occupation"
+    ],
+    "occupation": "poljoprivrednik",
+    "other_sources": [
+      {
+        "soldier_id": "0035108583",
+        "name": "Petlin Jove Andrija",
+        "additional_info": "r. 1915, s. Vujiči, Križevci, Srbin, poljopriv., NOV 1943.",
+        "pdf_file": "32-divizija-borci.pdf",
+        "pdf_page": 63,
+        "pdf_x": 299.4,
+        "pdf_y": 391.1,
+        "pdf_x_end": 449.1,
+        "pdf_y_end": 407.4,
+        "unit_detail": "udarna brigada Braća Radić",
+        "unit_file": "32-divizija-soldiers.json"
+      }
+    ]
   },
   {
     "last_name": "Cetlin",
@@ -9430,15 +9591,32 @@
         "pdf_y_end": 326.2,
         "source_page": 85,
         "ref_book": "ludbreg-poginuli"
+      },
+      {
+        "soldier_id": "0035101679",
+        "name": "Crnićić Tome Ivan",
+        "additional_info": "S. Sudovec, Križevci, Hrvat, poljopriv., NOV 1943, poginuo 1943.",
+        "pdf_file": "32-divizija-borci.pdf",
+        "pdf_page": 24,
+        "pdf_x": 288.8,
+        "pdf_y": 202.5,
+        "pdf_x_end": 440.2,
+        "pdf_y_end": 220.3,
+        "unit_detail": "udarna brigada Braća Radić",
+        "unit_file": "32-divizija-soldiers.json"
       }
     ],
-    "death_type": "poginuo",
+    "ethnicity": "Hrvat",
     "borrowed": [
       "death_date",
       "death_place",
-      "death_type"
+      "death_type",
+      "ethnicity",
+      "occupation"
     ],
-    "death_date": "03.10.1943",
+    "occupation": "poljoprivrednik",
+    "death_type": "poginuo",
+    "death_date": "1943",
     "death_place": "Šemovec"
   },
   {
@@ -11085,7 +11263,32 @@
     "pdf_file": "kalnicki-odred.pdf",
     "soldier_id": "0058000437",
     "pdf_x_end": 281.3,
-    "birth_place": "Osijek Vojakovački, Križevci"
+    "birth_place": "Osijek Vojakovački, Križevci",
+    "other_sources": [
+      {
+        "soldier_id": "9021021535",
+        "name": "Dragošević (Đuro) Milovan",
+        "additional_info": "rođen 1922, Osijek Vojakovački (Križevci). Srbin, ubijen 1943. u NOBu, Voćin",
+        "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/Hrv.pdf#page=1027",
+        "source_page": 1027,
+        "ref_book": "zrtve-rata-1964-hrv"
+      }
+    ],
+    "ethnicity": "Srbin",
+    "borrowed": [
+      "death_date",
+      "death_place",
+      "death_type",
+      "ethnicity"
+    ],
+    "death_type": "ubijen",
+    "death_date": "1943",
+    "death_place": "Voćin",
+    "variants": {
+      "born": [
+        "1922"
+      ]
+    }
   },
   {
     "last_name": "Dragašić",
@@ -11139,7 +11342,28 @@
     "pdf_file": "kalnicki-odred.pdf",
     "soldier_id": "0058000440",
     "pdf_x_end": 281.6,
-    "birth_place": "Vinkovec, Vrbovec"
+    "birth_place": "Vinkovec, Vrbovec",
+    "ethnicity": "Hrvat",
+    "borrowed": [
+      "ethnicity",
+      "occupation"
+    ],
+    "occupation": "poljoprivrednik",
+    "other_sources": [
+      {
+        "soldier_id": "0035102043",
+        "name": "Dragonija Josipa Ivan",
+        "additional_info": "r. 1907, s. Vinkovec, Vrbovec, Hrvat, poljopriv., NOV 1943.",
+        "pdf_file": "32-divizija-borci.pdf",
+        "pdf_page": 98,
+        "pdf_x": 123.9,
+        "pdf_y": 232.9,
+        "pdf_x_end": 273.4,
+        "pdf_y_end": 249.5,
+        "unit_detail": "brigada Matija Gubec",
+        "unit_file": "32-divizija-soldiers.json"
+      }
+    ]
   },
   {
     "last_name": "Dragonije",
@@ -11159,7 +11383,28 @@
     "birth_place": "Vinkovec Vrbovec",
     "death_type": "poginuo",
     "death_date": "1945",
-    "rank": "borac"
+    "rank": "borac",
+    "ethnicity": "Hrvat",
+    "borrowed": [
+      "ethnicity",
+      "occupation"
+    ],
+    "occupation": "poljoprivrednik",
+    "other_sources": [
+      {
+        "soldier_id": "0035113580",
+        "name": "Dragonija Ivana Josip",
+        "additional_info": "r. 1928, s. Vinkovec, Vrbovec, Hrvat, poljopriv., NOV 1943, poginuo 1945.",
+        "pdf_file": "32-divizija-borci.pdf",
+        "pdf_page": 28,
+        "pdf_x": 110.5,
+        "pdf_y": 154.0,
+        "pdf_x_end": 261.8,
+        "pdf_y_end": 179.7,
+        "unit_detail": "udarna brigada Braća Radić",
+        "unit_file": "32-divizija-soldiers.json"
+      }
+    ]
   },
   {
     "last_name": "Dragonije",
@@ -11177,7 +11422,28 @@
     "soldier_id": "0058000442",
     "pdf_x_end": 281.5,
     "birth_place": "Vinkovec",
-    "rank": "borac"
+    "rank": "borac",
+    "ethnicity": "Hrvat",
+    "borrowed": [
+      "ethnicity",
+      "occupation"
+    ],
+    "occupation": "poljoprivrednik",
+    "other_sources": [
+      {
+        "soldier_id": "0035113581",
+        "name": "Dragonija Josipa Stjepan",
+        "additional_info": "r. 1919, s. Vinkovec, Vrbovec, Hrvat, poljopriv., NOV 1943.",
+        "pdf_file": "32-divizija-borci.pdf",
+        "pdf_page": 28,
+        "pdf_x": 110.3,
+        "pdf_y": 182.0,
+        "pdf_x_end": 261.8,
+        "pdf_y_end": 208.3,
+        "unit_detail": "udarna brigada Braća Radić",
+        "unit_file": "32-divizija-soldiers.json"
+      }
+    ]
   },
   {
     "last_name": "Dragosavljević",
@@ -12425,7 +12691,40 @@
     "pdf_x_end": 289.9,
     "birth_place": "Vilusi, Bosanska Gradiška, BiH",
     "rank": "bolničarka",
-    "party": "SKOJ, KPJ"
+    "party": "SKOJ, KPJ",
+    "ethnicity": "Srpkinja",
+    "borrowed": [
+      "ethnicity",
+      "occupation"
+    ],
+    "occupation": "poljoprivrednica",
+    "other_sources": [
+      {
+        "soldier_id": "0035105985",
+        "name": "Kukrić Milka",
+        "additional_info": "r. 1924, s. Vilusi, Bosanska Gradiška, Srpkinja, poljopriv., NOV 1944.",
+        "pdf_file": "32-divizija-borci.pdf",
+        "pdf_page": 113,
+        "pdf_x": 114.5,
+        "pdf_y": 392.8,
+        "pdf_x_end": 265.8,
+        "pdf_y_end": 418.5,
+        "unit_detail": "brigada Matija Gubec",
+        "unit_file": "32-divizija-soldiers.json"
+      },
+      {
+        "soldier_id": "0035200284",
+        "name": "Kukrić Milka",
+        "additional_info": "Komandni sastav 32. divizije i njenih brigada: zamjenik referenta saniteta brigade »Matija Gubec«.",
+        "pdf_file": "32-divizija-kadar.pdf",
+        "pdf_page": 5,
+        "pdf_x": 314.2,
+        "pdf_y": 614.1,
+        "pdf_x_end": 372.8,
+        "pdf_y_end": 623.6,
+        "unit_file": "32-divizija-soldiers.json"
+      }
+    ]
   },
   {
     "last_name": "Dušić",
@@ -12479,7 +12778,23 @@
     "pdf_x_end": 466.9,
     "birth_place": "Marija na Muri, Čakovec",
     "death_type": "poginuo",
-    "death_date": "1945"
+    "death_date": "1945",
+    "other_sources": [
+      {
+        "soldier_id": "9021003068",
+        "name": "Dvarski (Mirko) Mirko",
+        "additional_info": "rođen 1921, Marija na Muri (Čakovec). Hrvat, poginuo 1945. u NOBu, Đelekovec",
+        "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/Hrv.pdf#page=124",
+        "source_page": 124,
+        "ref_book": "zrtve-rata-1964-hrv"
+      }
+    ],
+    "ethnicity": "Hrvat",
+    "borrowed": [
+      "death_place",
+      "ethnicity"
+    ],
+    "death_place": "Đelekovec"
   },
   {
     "last_name": "Ebar",
@@ -13929,7 +14244,28 @@
     "soldier_id": "0058000539",
     "pdf_x_end": 289.8,
     "birth_place": "Novakovec, Jalžabet, Varaždin",
-    "rank": "bolničarka"
+    "rank": "bolničarka",
+    "ethnicity": "Hrvatica",
+    "borrowed": [
+      "ethnicity",
+      "occupation"
+    ],
+    "occupation": "radnica",
+    "other_sources": [
+      {
+        "soldier_id": "0035102483",
+        "name": "Frigo-Vadla Valenta Marija",
+        "additional_info": "rođ. Piljak; r. 1923, s. Novakovec Jalžabet, Varaždin, Hrvatica, radnica, NOV 1943.",
+        "pdf_file": "32-divizija-borci.pdf",
+        "pdf_page": 100,
+        "pdf_x": 119.4,
+        "pdf_y": 235.6,
+        "pdf_x_end": 270.8,
+        "pdf_y_end": 261.1,
+        "unit_detail": "brigada Matija Gubec",
+        "unit_file": "32-divizija-soldiers.json"
+      }
+    ]
   },
   {
     "last_name": "Frigo",
@@ -15129,7 +15465,6 @@
     "fathers_name": "",
     "full_name": "Gerić Dragutin",
     "additional_info": "iz Hrženice, Ludbreg; poginuo 1945. u Ivancu, Varaždin.",
-    "birth_year": "",
     "pdf_page": 19,
     "pdf_y": 636.7,
     "pdf_x": 127.6,
@@ -15140,7 +15475,23 @@
     "birth_place": "Hrženica, Ludbreg",
     "death_type": "poginuo",
     "death_date": "1945",
-    "death_place": "Ivanec, Varaždin"
+    "death_place": "Ivanec, Varaždin",
+    "other_sources": [
+      {
+        "soldier_id": "9021022976",
+        "name": "Gerić (Mate) Drago",
+        "additional_info": "rođen 1922, Hrženica (Ludbreg). Hrvat, poginuo 1945. u NOBu, Vel.ivanec",
+        "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/Hrv.pdf#page=1073",
+        "source_page": 1073,
+        "ref_book": "zrtve-rata-1964-hrv"
+      }
+    ],
+    "ethnicity": "Hrvat",
+    "borrowed": [
+      "birth_year",
+      "ethnicity"
+    ],
+    "birth_year": "1922"
   },
   {
     "last_name": "Gerić",
@@ -16789,7 +17140,40 @@
     "pdf_file": "kalnicki-odred.pdf",
     "soldier_id": "0058000646",
     "pdf_x_end": 280.9,
-    "birth_place": "Ledina, Vrbovec"
+    "birth_place": "Ledina, Vrbovec",
+    "ethnicity": "Hrvat",
+    "borrowed": [
+      "ethnicity",
+      "occupation"
+    ],
+    "occupation": "poljoprivrednik",
+    "other_sources": [
+      {
+        "soldier_id": "0035102662",
+        "name": "Gašparec Mate Đuro",
+        "additional_info": "r. 1911, s. Ledine, Vrbovec, Hrvat, poljopriv., NOV 1943, ranjen 1944.",
+        "pdf_file": "32-divizija-borci.pdf",
+        "pdf_page": 100,
+        "pdf_x": 295.8,
+        "pdf_y": 465.8,
+        "pdf_x_end": 447.0,
+        "pdf_y_end": 491.3,
+        "unit_detail": "brigada Matija Gubec",
+        "unit_file": "32-divizija-soldiers.json"
+      },
+      {
+        "soldier_id": "0035002127",
+        "name": "Gašparec Đuro",
+        "additional_info": "",
+        "pdf_file": "32-divizija.pdf",
+        "pdf_page": 12,
+        "pdf_x": 81.9,
+        "pdf_y": 733.6,
+        "pdf_x_end": 155.3,
+        "pdf_y_end": 743.1,
+        "unit_file": "32-divizija-soldiers.json"
+      }
+    ]
   },
   {
     "last_name": "Gotal",
@@ -17200,7 +17584,26 @@
     "soldier_id": "0058000665",
     "pdf_x_end": 458.7,
     "birth_place": "Mokrice, Donja Stubica",
-    "party": "SKOJ"
+    "party": "SKOJ",
+    "occupation": "radnik",
+    "borrowed": [
+      "occupation"
+    ],
+    "other_sources": [
+      {
+        "soldier_id": "0035102932",
+        "name": "Gradičak Alojza Božo",
+        "additional_info": "r. 1925, s. Mokrice, Donja Stubica, radnik, čl. SKOJ-a, NOV 1943, ranjen 1944.",
+        "pdf_file": "32-divizija-borci.pdf",
+        "pdf_page": 32,
+        "pdf_x": 293.7,
+        "pdf_y": 658.4,
+        "pdf_x_end": 445.1,
+        "pdf_y_end": 684.2,
+        "unit_detail": "udarna brigada Braća Radić",
+        "unit_file": "32-divizija-soldiers.json"
+      }
+    ]
   },
   {
     "last_name": "Gredičak",
@@ -17390,7 +17793,28 @@
     "pdf_file": "kalnicki-odred.pdf",
     "soldier_id": "0058000672",
     "pdf_x_end": 458.7,
-    "birth_place": "Mala Subotica, Čakovec"
+    "birth_place": "Mala Subotica, Čakovec",
+    "ethnicity": "Hrvat",
+    "borrowed": [
+      "ethnicity",
+      "occupation"
+    ],
+    "occupation": "poljoprivrednik",
+    "other_sources": [
+      {
+        "soldier_id": "0035102984",
+        "name": "Gregorinčić Imbre Ivan",
+        "additional_info": "r. 1907, Mala Subotica, Hrvat, poljopriv., NOV 1944.",
+        "pdf_file": "32-divizija-borci.pdf",
+        "pdf_page": 102,
+        "pdf_x": 115.7,
+        "pdf_y": 283.6,
+        "pdf_x_end": 267.7,
+        "pdf_y_end": 300.2,
+        "unit_detail": "brigada Matija Gubec",
+        "unit_file": "32-divizija-soldiers.json"
+      }
+    ]
   },
   {
     "last_name": "Gregurić",
@@ -19401,7 +19825,21 @@
     "birth_place": "Preseka, Vrbovec",
     "death_type": "poginuo",
     "death_date": "1944",
-    "death_place": "Preseka"
+    "death_place": "Preseka",
+    "other_sources": [
+      {
+        "soldier_id": "9021053303",
+        "name": "Hosan (Stjepan) Mijo",
+        "additional_info": "rođen 1919, Preseka (Vrbovec). Hrvat, poginuo 1944. u NOBu, Preseka",
+        "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/Hrv.pdf#page=2565",
+        "source_page": 2565,
+        "ref_book": "zrtve-rata-1964-hrv"
+      }
+    ],
+    "ethnicity": "Hrvat",
+    "borrowed": [
+      "ethnicity"
+    ]
   },
   {
     "last_name": "Hasanec",
@@ -19492,7 +19930,28 @@
     "pdf_file": "kalnicki-odred.pdf",
     "soldier_id": "0058000748",
     "pdf_x_end": 458.3,
-    "birth_place": "Preseka, Vrbovec"
+    "birth_place": "Preseka, Vrbovec",
+    "ethnicity": "Hrvat",
+    "borrowed": [
+      "ethnicity",
+      "occupation"
+    ],
+    "occupation": "radnik",
+    "other_sources": [
+      {
+        "soldier_id": "0035103721",
+        "name": "Hotlak Josipa Gustav",
+        "additional_info": "r. 1908, Preseka, Macinec, Čakovec, Hrvat, radnik, NOV 1944.",
+        "pdf_file": "32-divizija-borci.pdf",
+        "pdf_page": 7,
+        "pdf_x": 308.2,
+        "pdf_y": 619.6,
+        "pdf_x_end": 459.5,
+        "pdf_y_end": 645.3,
+        "unit_detail": "prištapske jedinice",
+        "unit_file": "32-divizija-soldiers.json"
+      }
+    ]
   },
   {
     "last_name": "Hatlak",
@@ -20384,7 +20843,28 @@
     "soldier_id": "0058000785",
     "pdf_x_end": 466.8,
     "birth_place": "Ludbreg",
-    "party": "SKOJ, KPJ"
+    "party": "SKOJ, KPJ",
+    "ethnicity": "Hrvat",
+    "borrowed": [
+      "ethnicity",
+      "occupation"
+    ],
+    "occupation": "učenik",
+    "other_sources": [
+      {
+        "soldier_id": "0035103487",
+        "name": "Hlastec Josipa Ivica",
+        "additional_info": "r. 1925, Ludbreg, Hrvat, učenik, čl. SKOJ-a, NOV 1943, ranjen",
+        "pdf_file": "32-divizija-borci.pdf",
+        "pdf_page": 35,
+        "pdf_x": 301.2,
+        "pdf_y": 312.2,
+        "pdf_x_end": 452.7,
+        "pdf_y_end": 338.4,
+        "unit_detail": "udarna brigada Braća Radić",
+        "unit_file": "32-divizija-soldiers.json"
+      }
+    ]
   },
   {
     "last_name": "Hlašć",
@@ -20736,7 +21216,28 @@
     "pdf_file": "kalnicki-odred.pdf",
     "soldier_id": "0058000800",
     "pdf_x_end": 281.7,
-    "birth_place": "Gardinovec, Čakovec"
+    "birth_place": "Gardinovec, Čakovec",
+    "ethnicity": "Hrvat",
+    "borrowed": [
+      "ethnicity",
+      "occupation"
+    ],
+    "occupation": "muzičar",
+    "other_sources": [
+      {
+        "soldier_id": "0035103566",
+        "name": "Horvat Fabijana Drago",
+        "additional_info": "r. 1925, s. Gardinovec, Čakovec, Hrvat, muzičar, NOV 1943, ranjen",
+        "pdf_file": "32-divizija-borci.pdf",
+        "pdf_page": 36,
+        "pdf_x": 119.4,
+        "pdf_y": 251.1,
+        "pdf_x_end": 270.4,
+        "pdf_y_end": 277.5,
+        "unit_detail": "udarna brigada Braća Radić",
+        "unit_file": "32-divizija-soldiers.json"
+      }
+    ]
   },
   {
     "last_name": "Horvat",
@@ -21152,7 +21653,21 @@
     "birth_place": "Čakovec",
     "death_type": "poginuo",
     "death_date": "03.02.1944",
-    "death_place": "u Gornjoj Batini kod Zlatara"
+    "death_place": "u Gornjoj Batini kod Zlatara",
+    "other_sources": [
+      {
+        "soldier_id": "9021002993",
+        "name": "Horvat (Antun) Đuro",
+        "additional_info": "rođen 1925, Čehovec (Čakovec). Hrvat, poginuo 1944. u NOBu, Gor.i d.batina",
+        "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/Hrv.pdf#page=118",
+        "source_page": 118,
+        "ref_book": "zrtve-rata-1964-hrv"
+      }
+    ],
+    "ethnicity": "Hrvat",
+    "borrowed": [
+      "ethnicity"
+    ]
   },
   {
     "last_name": "Horvat",
@@ -22312,7 +22827,25 @@
     "soldier_id": "0058000867",
     "pdf_x_end": 467.3,
     "birth_place": "Turčišće, Čakovec",
-    "death_type": "ubijen"
+    "death_type": "ubijen",
+    "other_sources": [
+      {
+        "soldier_id": "9021003148",
+        "name": "Horvatić (Ivan) Mato",
+        "additional_info": "rođen 1923, Turčišće (Čakovec). Hrvat, poginuo 1944. u NOBu, Kod koprivnice",
+        "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/Hrv.pdf#page=129",
+        "source_page": 129,
+        "ref_book": "zrtve-rata-1964-hrv"
+      }
+    ],
+    "ethnicity": "Hrvat",
+    "borrowed": [
+      "death_date",
+      "death_place",
+      "ethnicity"
+    ],
+    "death_date": "1944",
+    "death_place": "Kod koprivnice"
   },
   {
     "last_name": "Horvatić",
@@ -24323,7 +24856,28 @@
     "pdf_file": "kalnicki-odred.pdf",
     "soldier_id": "0058000944",
     "pdf_x_end": 466.8,
-    "birth_place": "Veliki Bukovec, Ludbreg"
+    "birth_place": "Veliki Bukovec, Ludbreg",
+    "ethnicity": "Hrvat",
+    "borrowed": [
+      "ethnicity",
+      "occupation"
+    ],
+    "occupation": "radnik",
+    "other_sources": [
+      {
+        "soldier_id": "0035104002",
+        "name": "Ivaćić Đure Alojz",
+        "additional_info": "r. 1908, s. Veliki Bukovec, Ludbreg, Hrvat, radnik, NOV 1942, ranjen 1945.",
+        "pdf_file": "32-divizija-borci.pdf",
+        "pdf_page": 148,
+        "pdf_x": 292.8,
+        "pdf_y": 549.9,
+        "pdf_x_end": 444.2,
+        "pdf_y_end": 575.6,
+        "unit_detail": "brigada Mihovil Pavlek Miškina",
+        "unit_file": "32-divizija-soldiers.json"
+      }
+    ]
   },
   {
     "last_name": "Ivančić",
@@ -25477,7 +26031,33 @@
     "death_date": "1944",
     "death_place": "Zagreb",
     "unit_detail": "1. bataljon",
-    "party": "SKOJ, KPJ"
+    "party": "SKOJ, KPJ",
+    "other_sources": [
+      {
+        "soldier_id": "9021056218",
+        "name": "Jakuš (Lacko) Anđela",
+        "additional_info": "rođena 1927, Lug Poznanovečki (Zabok). Hrvatica, ubijena 1944. kao zarobljenik prip. NOV i POJ, Zagreb-maksimir",
+        "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/Hrv.pdf#page=2755",
+        "source_page": 2755,
+        "ref_book": "zrtve-rata-1964-hrv"
+      },
+      {
+        "soldier_id": "9036000597",
+        "name": "Jakuš (Lacka) Anđela",
+        "additional_info": "rođena 1927. u Lugu—Poznanovec, poginula 1944. u Zagrebu kao zarobljeni borac brigade »Braća Radić«.",
+        "pdf_file": "hrvatsko-zagorje-1981.pdf",
+        "pdf_page": 27,
+        "pdf_x": 40.6,
+        "pdf_y": 361.4,
+        "pdf_x_end": 395.3,
+        "pdf_y_end": 379.1,
+        "ref_book": "hrvatsko-zagorje-1981"
+      }
+    ],
+    "ethnicity": "Hrvatica",
+    "borrowed": [
+      "ethnicity"
+    ]
   },
   {
     "last_name": "Jakuš-Mejarec",
@@ -25511,7 +26091,30 @@
     "pdf_file": "kalnicki-odred.pdf",
     "soldier_id": "0058000990",
     "pdf_x_end": 290.6,
-    "birth_place": "Lug Poznanovečki, Zabok"
+    "birth_place": "Lug Poznanovečki, Zabok",
+    "ethnicity": "Hrvatica",
+    "borrowed": [
+      "ethnicity",
+      "occupation",
+      "party"
+    ],
+    "occupation": "kućanica",
+    "party": "KPJ",
+    "other_sources": [
+      {
+        "soldier_id": "0035104161",
+        "name": "Jakuš Josipa Anka",
+        "additional_info": "r. 1923, s. Poznanovec, Zabok, Hrvatica, kućanica, čl. KPJ, NOV 1943.",
+        "pdf_file": "32-divizija-borci.pdf",
+        "pdf_page": 8,
+        "pdf_x": 105.9,
+        "pdf_y": 458.7,
+        "pdf_x_end": 257.5,
+        "pdf_y_end": 484.4,
+        "unit_detail": "prištapske jedinice",
+        "unit_file": "32-divizija-soldiers.json"
+      }
+    ]
   },
   {
     "last_name": "Jalušić",
@@ -25574,7 +26177,6 @@
     "fathers_name": "Franjo",
     "full_name": "Jalšić Franje Antun",
     "additional_info": "iz Svetog Petra, Ludbreg; poginuo 1942. na Kalniku kao borac KPO.",
-    "birth_year": "",
     "pdf_page": 31,
     "pdf_y": 423.8,
     "pdf_x": 126.4,
@@ -25586,7 +26188,23 @@
     "death_type": "poginuo",
     "death_date": "1942",
     "death_place": "Kalnik",
-    "rank": "borac"
+    "rank": "borac",
+    "birth_year": "1923",
+    "other_sources": [
+      {
+        "soldier_id": "9021023041",
+        "name": "Jolšić (Franjo) Anton",
+        "additional_info": "rođen 1923, Petar Ludbreški (Ludbreg). Hrvat, poginuo 1942. u NOBu, Kalnik",
+        "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/Hrv.pdf#page=1076",
+        "source_page": 1076,
+        "ref_book": "zrtve-rata-1964-hrv"
+      }
+    ],
+    "ethnicity": "Hrvat",
+    "borrowed": [
+      "birth_year",
+      "ethnicity"
+    ]
   },
   {
     "last_name": "Jalšić",
@@ -25614,7 +26232,6 @@
     "fathers_name": "Franjo",
     "full_name": "Jalšić Franje Valent",
     "additional_info": "iz Svetog Petra, Ludbreg; poginuo kao borac KPO; kada i gdje, nije utvrđeno.",
-    "birth_year": "",
     "pdf_page": 31,
     "pdf_y": 488.2,
     "pdf_x": 126.4,
@@ -25624,7 +26241,27 @@
     "pdf_x_end": 281.3,
     "birth_place": "Sveti Petar, Ludbreg",
     "death_type": "poginuo",
-    "rank": "borac"
+    "rank": "borac",
+    "birth_year": "1926",
+    "other_sources": [
+      {
+        "soldier_id": "9021023042",
+        "name": "Jolšić (Franjo) Valent",
+        "additional_info": "rođen 1926, Petar Ludbreški (Ludbreg). Hrvat, poginuo 1944. u NOBu, Bolfan",
+        "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/Hrv.pdf#page=1076",
+        "source_page": 1076,
+        "ref_book": "zrtve-rata-1964-hrv"
+      }
+    ],
+    "ethnicity": "Hrvat",
+    "borrowed": [
+      "birth_year",
+      "death_date",
+      "death_place",
+      "ethnicity"
+    ],
+    "death_date": "1944",
+    "death_place": "Bolfan"
   },
   {
     "last_name": "Jalšovec",
@@ -26074,7 +26711,6 @@
     "fathers_name": "",
     "full_name": "Janković Blagoje",
     "additional_info": "iz Osijeka Vojakovačkog, Križevci; član KP; pripadnik Osječko-kalničke oružane grupe 1941; poginuo kao borac KPO od ožujka 1942.",
-    "birth_year": "",
     "pdf_page": 30,
     "pdf_y": 587.8,
     "pdf_x": 312.2,
@@ -26086,7 +26722,23 @@
     "birth_place": "Osijek Vojakovački, Križevci",
     "death_type": "poginuo",
     "death_date": "03.1942",
-    "rank": "borac"
+    "rank": "borac",
+    "other_sources": [
+      {
+        "soldier_id": "9021021537",
+        "name": "Janković (Miško) Blagoja",
+        "additional_info": "rođen 1905, Osijek Vojakovački (Križevci). Srbin, poginuo 1942. u NOBu, Nepoznato",
+        "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/Hrv.pdf#page=1027",
+        "source_page": 1027,
+        "ref_book": "zrtve-rata-1964-hrv"
+      }
+    ],
+    "ethnicity": "Srbin",
+    "borrowed": [
+      "birth_year",
+      "ethnicity"
+    ],
+    "birth_year": "1905"
   },
   {
     "last_name": "Janković",
@@ -26249,7 +26901,28 @@
     "pdf_file": "kalnicki-odred.pdf",
     "soldier_id": "0058001021",
     "pdf_x_end": 280.9,
-    "birth_place": "Ledina, Vrbovec"
+    "birth_place": "Ledina, Vrbovec",
+    "ethnicity": "Hrvat",
+    "borrowed": [
+      "ethnicity",
+      "occupation"
+    ],
+    "occupation": "poljoprivrednik",
+    "other_sources": [
+      {
+        "soldier_id": "0035104279",
+        "name": "Jantouak Blaža Mijo",
+        "additional_info": "r. 1923, s. Ledine, Vrbovec, Hrvat, poljopriv., NOV 1944.",
+        "pdf_file": "32-divizija-borci.pdf",
+        "pdf_page": 107,
+        "pdf_x": 118.0,
+        "pdf_y": 282.4,
+        "pdf_x_end": 269.6,
+        "pdf_y_end": 298.8,
+        "unit_detail": "brigada Matija Gubec",
+        "unit_file": "32-divizija-soldiers.json"
+      }
+    ]
   },
   {
     "last_name": "Jantol",
@@ -26669,7 +27342,28 @@
     "pdf_file": "kalnicki-odred.pdf",
     "soldier_id": "0058001038",
     "pdf_x_end": 458.7,
-    "birth_place": "Subotica Podravska, Koprivnica"
+    "birth_place": "Subotica Podravska, Koprivnica",
+    "ethnicity": "Hrvat",
+    "borrowed": [
+      "ethnicity",
+      "occupation"
+    ],
+    "occupation": "radnik",
+    "other_sources": [
+      {
+        "soldier_id": "0035104366",
+        "name": "Jenbrek Milana Franjo",
+        "additional_info": "r. 1918, s. Subotica, Koprivnica, Hrvat, radnik, NOV 1943.",
+        "pdf_file": "32-divizija-borci.pdf",
+        "pdf_page": 41,
+        "pdf_x": 123.0,
+        "pdf_y": 132.9,
+        "pdf_x_end": 274.4,
+        "pdf_y_end": 149.3,
+        "unit_detail": "udarna brigada Braća Radić",
+        "unit_file": "32-divizija-soldiers.json"
+      }
+    ]
   },
   {
     "last_name": "Jenkać",
@@ -27304,7 +27998,28 @@
     "pdf_file": "kalnicki-odred.pdf",
     "soldier_id": "0058001061",
     "pdf_x_end": 289.4,
-    "birth_place": "Varaždin"
+    "birth_place": "Varaždin",
+    "ethnicity": "Hrvat",
+    "borrowed": [
+      "ethnicity",
+      "occupation"
+    ],
+    "occupation": "radnik",
+    "other_sources": [
+      {
+        "soldier_id": "0035104377",
+        "name": "Jerec Stjepana Rudolf",
+        "additional_info": "r. 1927, Varaždin, Hrvat, radnik, NOV 1943.",
+        "pdf_file": "32-divizija-borci.pdf",
+        "pdf_page": 41,
+        "pdf_x": 122.7,
+        "pdf_y": 211.4,
+        "pdf_x_end": 274.3,
+        "pdf_y_end": 228.0,
+        "unit_detail": "udarna brigada Braća Radić",
+        "unit_file": "32-divizija-soldiers.json"
+      }
+    ]
   },
   {
     "last_name": "Jurec",
@@ -27882,7 +28597,28 @@
     "pdf_file": "kalnicki-odred.pdf",
     "soldier_id": "0058001077",
     "pdf_x_end": 467.0,
-    "birth_place": "Čakovec"
+    "birth_place": "Čakovec",
+    "ethnicity": "Hrvat",
+    "borrowed": [
+      "ethnicity",
+      "occupation"
+    ],
+    "occupation": "radnik",
+    "other_sources": [
+      {
+        "soldier_id": "0035104522",
+        "name": "Juršić Mije Josip",
+        "additional_info": "r. 1920, Čakovec, Hrvat, radnik, NOV 1944.",
+        "pdf_file": "32-divizija-borci.pdf",
+        "pdf_page": 107,
+        "pdf_x": 296.1,
+        "pdf_y": 509.4,
+        "pdf_x_end": 447.4,
+        "pdf_y_end": 528.7,
+        "unit_detail": "brigada Matija Gubec",
+        "unit_file": "32-divizija-soldiers.json"
+      }
+    ]
   },
   {
     "last_name": "Jurjević",
@@ -28048,7 +28784,28 @@
     "pdf_file": "kalnicki-odred.pdf",
     "soldier_id": "0058001083",
     "pdf_x_end": 466.6,
-    "birth_place": "Žitomir, Sveti Ivan Zelina"
+    "birth_place": "Žitomir, Sveti Ivan Zelina",
+    "ethnicity": "Hrvat",
+    "borrowed": [
+      "ethnicity",
+      "occupation"
+    ],
+    "occupation": "poljoprivrednik",
+    "other_sources": [
+      {
+        "soldier_id": "0035104540",
+        "name": "Kadoič Mije Nikola",
+        "additional_info": "r. 1919, s. Žitomir, Zelina, Hrvat, poljopriv., NOV 1943.",
+        "pdf_file": "32-divizija-borci.pdf",
+        "pdf_page": 42,
+        "pdf_x": 107.7,
+        "pdf_y": 386.8,
+        "pdf_x_end": 259.2,
+        "pdf_y_end": 404.8,
+        "unit_detail": "udarna brigada Braća Radić",
+        "unit_file": "32-divizija-soldiers.json"
+      }
+    ]
   },
   {
     "last_name": "Kadović",
@@ -30896,7 +31653,28 @@
     "pdf_x_end": 289.8,
     "birth_place": "Slanje, Ludbreg",
     "rank": "bolničarka",
-    "party": "SKOJ"
+    "party": "SKOJ",
+    "ethnicity": "Hrvatica",
+    "borrowed": [
+      "ethnicity",
+      "occupation"
+    ],
+    "occupation": "poljoprivrednica",
+    "other_sources": [
+      {
+        "soldier_id": "0035104909",
+        "name": "Klemen Valenta Nada",
+        "additional_info": "r. 1926, s. Slanje, Ludbreg, Hrvatica, poljopriv., čl. SKOJ-a, NOV 1943, ranjena",
+        "pdf_file": "32-divizija-borci.pdf",
+        "pdf_page": 43,
+        "pdf_x": 294.5,
+        "pdf_y": 627.0,
+        "pdf_x_end": 445.3,
+        "pdf_y_end": 652.7,
+        "unit_detail": "udarna brigada Braća Radić",
+        "unit_file": "32-divizija-soldiers.json"
+      }
+    ]
   },
   {
     "last_name": "Klemen",
@@ -32508,7 +33286,28 @@
     "soldier_id": "0058001253",
     "pdf_x_end": 458.6,
     "birth_place": "Rasinja, Koprivnica",
-    "party": "SKOJ"
+    "party": "SKOJ",
+    "ethnicity": "Hrvatica",
+    "borrowed": [
+      "ethnicity",
+      "occupation"
+    ],
+    "occupation": "poljoprivrednica",
+    "other_sources": [
+      {
+        "soldier_id": "0035110407",
+        "name": "Srnec Josipa Emilija",
+        "additional_info": "r. 1925, s. Rasinja, Koprivnica, Hrvatica, poljopriv., čl. SKOJ-a, NOV 1942.",
+        "pdf_file": "32-divizija-borci.pdf",
+        "pdf_page": 73,
+        "pdf_x": 297.0,
+        "pdf_y": 262.6,
+        "pdf_x_end": 448.1,
+        "pdf_y_end": 288.4,
+        "unit_detail": "udarna brigada Braća Radić",
+        "unit_file": "32-divizija-soldiers.json"
+      }
+    ]
   },
   {
     "last_name": "Kolenko",
@@ -33280,7 +34079,27 @@
     "pdf_file": "kalnicki-odred.pdf",
     "soldier_id": "0058001281",
     "pdf_x_end": 466.8,
-    "birth_place": "Turčišće, Čakovec"
+    "birth_place": "Turčišće, Čakovec",
+    "other_sources": [
+      {
+        "soldier_id": "9021003150",
+        "name": "Karen (Jakob) Pavao",
+        "additional_info": "rođen 1920, Turčišće (Čakovec). Hrvat, poginuo 1944. u NOBu, Kod čakovca",
+        "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/Hrv.pdf#page=130",
+        "source_page": 130,
+        "ref_book": "zrtve-rata-1964-hrv"
+      }
+    ],
+    "ethnicity": "Hrvat",
+    "borrowed": [
+      "death_date",
+      "death_place",
+      "death_type",
+      "ethnicity"
+    ],
+    "death_type": "poginuo",
+    "death_date": "1944",
+    "death_place": "Kod čakovca"
   },
   {
     "last_name": "Koren",
@@ -35686,7 +36505,40 @@
     "soldier_id": "0058001375",
     "pdf_x_end": 468.2,
     "birth_place": "Sveti Đurđ, Ludbreg",
-    "party": "SKOJ, KPJ"
+    "party": "SKOJ, KPJ",
+    "ethnicity": "Hrvat",
+    "borrowed": [
+      "ethnicity",
+      "occupation"
+    ],
+    "occupation": "poljoprivrednik",
+    "other_sources": [
+      {
+        "soldier_id": "0035105585",
+        "name": "Kraljić Đure Vid",
+        "additional_info": "r. 1927, s. Đurđ, Ludbreg, Hrvat, poljopriv., čl. KPJ, NOV 1943.",
+        "pdf_file": "32-divizija-borci.pdf",
+        "pdf_page": 48,
+        "pdf_x": 117.0,
+        "pdf_y": 152.9,
+        "pdf_x_end": 268.4,
+        "pdf_y_end": 177.9,
+        "unit_detail": "udarna brigada Braća Radić",
+        "unit_file": "32-divizija-soldiers.json"
+      },
+      {
+        "soldier_id": "0035004220",
+        "name": "Kraljić Vid",
+        "additional_info": "",
+        "pdf_file": "32-divizija.pdf",
+        "pdf_page": 21,
+        "pdf_x": 471.6,
+        "pdf_y": 452.3,
+        "pdf_x_end": 527.2,
+        "pdf_y_end": 461.8,
+        "unit_file": "32-divizija-soldiers.json"
+      }
+    ]
   },
   {
     "last_name": "Kralj",
@@ -36179,7 +37031,32 @@
     "pdf_file": "kalnicki-odred.pdf",
     "soldier_id": "0058001396",
     "pdf_x_end": 280.8,
-    "birth_place": "Đelekovec, Koprivnica"
+    "birth_place": "Đelekovec, Koprivnica",
+    "other_sources": [
+      {
+        "soldier_id": "9021019294",
+        "name": "Krančec (Dragutin) Mijo",
+        "additional_info": "rođen 1923, Đelekovec (Koprivnica). Hrvat, poginuo 1943. u NOBu, Donji vakuf",
+        "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/Hrv.pdf#page=915",
+        "source_page": 915,
+        "ref_book": "zrtve-rata-1964-hrv"
+      }
+    ],
+    "ethnicity": "Hrvat",
+    "borrowed": [
+      "death_date",
+      "death_place",
+      "death_type",
+      "ethnicity"
+    ],
+    "death_type": "poginuo",
+    "death_date": "1943",
+    "death_place": "Donji Vakuf",
+    "variants": {
+      "born": [
+        "1923"
+      ]
+    }
   },
   {
     "last_name": "Kranjčec",
@@ -37351,7 +38228,28 @@
     "soldier_id": "0058001435",
     "pdf_x_end": 466.9,
     "birth_place": "Prigorje, Krapina",
-    "party": "SKOJ"
+    "party": "SKOJ",
+    "ethnicity": "Hrvat",
+    "borrowed": [
+      "ethnicity",
+      "occupation"
+    ],
+    "occupation": "učenik",
+    "other_sources": [
+      {
+        "soldier_id": "0035105818",
+        "name": "Krog Josipa Drago",
+        "additional_info": "r. 1928, s. Prigorje, Krapina, Hrvat, učenik, čl. SKOJ-a, NOV 1943, ranjen 1944.",
+        "pdf_file": "32-divizija-borci.pdf",
+        "pdf_page": 48,
+        "pdf_x": 293.9,
+        "pdf_y": 610.1,
+        "pdf_x_end": 445.1,
+        "pdf_y_end": 635.5,
+        "unit_detail": "udarna brigada Braća Radić",
+        "unit_file": "32-divizija-soldiers.json"
+      }
+    ]
   },
   {
     "last_name": "Krsnik",
@@ -38365,7 +39263,28 @@
     "pdf_file": "kalnicki-odred.pdf",
     "soldier_id": "0058001470",
     "pdf_x_end": 458.7,
-    "birth_place": "Martinišće, Zabok"
+    "birth_place": "Martinišće, Zabok",
+    "ethnicity": "Hrvat",
+    "borrowed": [
+      "ethnicity",
+      "occupation"
+    ],
+    "occupation": "radnik",
+    "other_sources": [
+      {
+        "soldier_id": "0035105982",
+        "name": "Kukolja Petra Dragutin",
+        "additional_info": "r. 1922, s. Martinišće, Zabok, Hrvat, radnik, NOV 1943.",
+        "pdf_file": "32-divizija-borci.pdf",
+        "pdf_page": 49,
+        "pdf_x": 295.2,
+        "pdf_y": 631.4,
+        "pdf_x_end": 446.8,
+        "pdf_y_end": 647.8,
+        "unit_detail": "udarna brigada Braća Radić",
+        "unit_file": "32-divizija-soldiers.json"
+      }
+    ]
   },
   {
     "last_name": "Kumrić",
@@ -38757,7 +39676,28 @@
     "pdf_file": "kalnicki-odred.pdf",
     "soldier_id": "0058001487",
     "pdf_x_end": 281.6,
-    "birth_place": "Kutnjak, Ludbreg"
+    "birth_place": "Kutnjak, Ludbreg",
+    "ethnicity": "Hrvat",
+    "borrowed": [
+      "ethnicity",
+      "occupation"
+    ],
+    "occupation": "radnik",
+    "other_sources": [
+      {
+        "soldier_id": "0035106088",
+        "name": "Kućan Stjepana Drago",
+        "additional_info": "r. 1912, s. Kutnjak, Ludbreg, Hrvat, radnik, NOV 1943.",
+        "pdf_file": "32-divizija-borci.pdf",
+        "pdf_page": 113,
+        "pdf_x": 115.7,
+        "pdf_y": 182.0,
+        "pdf_x_end": 266.9,
+        "pdf_y_end": 198.6,
+        "unit_detail": "brigada Matija Gubec",
+        "unit_file": "32-divizija-soldiers.json"
+      }
+    ]
   },
   {
     "last_name": "Kučan-Santo",
@@ -39113,7 +40053,28 @@
     "soldier_id": "0058001499",
     "pdf_x_end": 290.8,
     "party": "KPJ",
-    "birth_place": "Ivanec, Varaždin"
+    "birth_place": "Ivanec, Varaždin",
+    "ethnicity": "Hrvat",
+    "borrowed": [
+      "ethnicity",
+      "occupation"
+    ],
+    "occupation": "radnik",
+    "other_sources": [
+      {
+        "soldier_id": "0035106149",
+        "name": "Kuštar Tome Stevo",
+        "additional_info": "r. 1923, Ivanec, Varaždin, Hrvat, radnik, čl. KPJ, NOV 1943, ranjen",
+        "pdf_file": "32-divizija-borci.pdf",
+        "pdf_page": 50,
+        "pdf_x": 301.7,
+        "pdf_y": 227.7,
+        "pdf_x_end": 453.2,
+        "pdf_y_end": 255.4,
+        "unit_detail": "udarna brigada Braća Radić",
+        "unit_file": "32-divizija-soldiers.json"
+      }
+    ]
   },
   {
     "last_name": "Kušter",
@@ -39522,7 +40483,28 @@
     "pdf_file": "kalnicki-odred.pdf",
     "soldier_id": "0058001517",
     "pdf_x_end": 468.3,
-    "birth_place": "Borčec, Stenjevec, Zagreb"
+    "birth_place": "Borčec, Stenjevec, Zagreb",
+    "ethnicity": "Hrvatica",
+    "borrowed": [
+      "ethnicity",
+      "occupation"
+    ],
+    "occupation": "domaćica",
+    "other_sources": [
+      {
+        "soldier_id": "0035101793",
+        "name": "Dalić Mije Regina",
+        "additional_info": "r. 1925, s. Borčec, Susedgrad, Zagreb, Hrvatica, domaćica, NOV 1943, ranjena",
+        "pdf_file": "32-divizija-borci.pdf",
+        "pdf_page": 97,
+        "pdf_x": 118.4,
+        "pdf_y": 374.4,
+        "pdf_x_end": 270.1,
+        "pdf_y_end": 400.1,
+        "unit_detail": "brigada Matija Gubec",
+        "unit_file": "32-divizija-soldiers.json"
+      }
+    ]
   },
   {
     "last_name": "Landripet",
@@ -40018,14 +41000,35 @@
     "pdf_file": "kalnicki-odred.pdf",
     "soldier_id": "0058001537",
     "pdf_x_end": 281.3,
-    "birth_place": "Vinkovec, Vrbovec"
+    "birth_place": "Vinkovec, Vrbovec",
+    "ethnicity": "Hrvat",
+    "borrowed": [
+      "ethnicity",
+      "occupation"
+    ],
+    "occupation": "poljoprivrednik",
+    "other_sources": [
+      {
+        "soldier_id": "0035106283",
+        "name": "Lendl Josipa Valent",
+        "additional_info": "r. 1925, s. Vinkovec, Vrbovec, Hrvat, poljopriv., NOV 1943.",
+        "pdf_file": "32-divizija-borci.pdf",
+        "pdf_page": 114,
+        "pdf_x": 114.8,
+        "pdf_y": 299.7,
+        "pdf_x_end": 266.1,
+        "pdf_y_end": 316.3,
+        "unit_detail": "brigada Matija Gubec",
+        "unit_file": "32-divizija-soldiers.json"
+      }
+    ]
   },
   {
     "last_name": "Lendl",
-    "middle_name": "",
+    "middle_name": "Ivana",
     "first_name": "Slavko",
-    "fathers_name": "",
-    "full_name": "Lendl Slavko",
+    "fathers_name": "Ivan",
+    "full_name": "Lendl Ivana Slavko",
     "additional_info": "r. 1922; Vinkovec, Vrbovec; u KPO od studenog 1943; borac MČ.",
     "birth_year": "1922",
     "pdf_page": 45,
@@ -40036,7 +41039,28 @@
     "soldier_id": "0058001538",
     "pdf_x_end": 281.6,
     "birth_place": "Vinkovec, Vrbovec",
-    "rank": "borac"
+    "rank": "borac",
+    "ethnicity": "Hrvat",
+    "borrowed": [
+      "ethnicity",
+      "occupation"
+    ],
+    "occupation": "poljoprivrednik",
+    "other_sources": [
+      {
+        "soldier_id": "0035113813",
+        "name": "Lendal Ivana Slavko",
+        "additional_info": "r. 1922, s. Vinkovec, Hrvat, poljopriv., NOV 1943, ranjen",
+        "pdf_file": "32-divizija-borci.pdf",
+        "pdf_page": 51,
+        "pdf_x": 298.6,
+        "pdf_y": 184.6,
+        "pdf_x_end": 450.0,
+        "pdf_y_end": 201.2,
+        "unit_detail": "udarna brigada Braća Radić",
+        "unit_file": "32-divizija-soldiers.json"
+      }
+    ]
   },
   {
     "last_name": "Lepen",
@@ -41045,10 +42069,29 @@
         "pdf_y": 595.2,
         "pdf_x_end": 306.0,
         "pdf_y_end": 606.7
+      },
+      {
+        "soldier_id": "0035106411",
+        "name": "Livada Nikole Pavao",
+        "additional_info": "zvani Pajo; r. 1922, s. Primišalj, Slunj, Srbin, poljopriv., čl. SKOJa, čl. KPJ, NOV 1941.",
+        "pdf_file": "32-divizija-borci.pdf",
+        "pdf_page": 114,
+        "pdf_x": 293.4,
+        "pdf_y": 340.8,
+        "pdf_x_end": 445.1,
+        "pdf_y_end": 367.0,
+        "unit_detail": "brigada Matija Gubec",
+        "unit_file": "32-divizija-soldiers.json"
       }
     ],
     "unit_detail": "2. bataljon",
-    "party": "SKOJ, KPJ"
+    "party": "SKOJ, KPJ",
+    "ethnicity": "Srbin",
+    "borrowed": [
+      "ethnicity",
+      "occupation"
+    ],
+    "occupation": "poljoprivrednik"
   },
   {
     "last_name": "Livić",
@@ -41412,7 +42455,40 @@
     "death_date": "1944",
     "death_place": "Papuk",
     "rank": "borac",
-    "party": "SKOJ"
+    "party": "SKOJ",
+    "ethnicity": "Hrvat",
+    "borrowed": [
+      "ethnicity",
+      "occupation"
+    ],
+    "occupation": "poljoprivrednik",
+    "other_sources": [
+      {
+        "soldier_id": "0035106474",
+        "name": "Lončar Stjepana Tomo",
+        "additional_info": "r. 1925, s. Jarek, Zlatar Bistrica, Hrvat, poljopriv., NOV 1943, poginuo 1944.",
+        "pdf_file": "32-divizija-borci.pdf",
+        "pdf_page": 198,
+        "pdf_x": 105.5,
+        "pdf_y": 281.2,
+        "pdf_x_end": 256.5,
+        "pdf_y_end": 307.8,
+        "unit_detail": "I udarna zagorska brigada",
+        "unit_file": "32-divizija-soldiers.json"
+      },
+      {
+        "soldier_id": "0035004855",
+        "name": "Lončar Tomo",
+        "additional_info": "",
+        "pdf_file": "32-divizija.pdf",
+        "pdf_page": 24,
+        "pdf_x": 76.1,
+        "pdf_y": 312.1,
+        "pdf_x_end": 142.6,
+        "pdf_y_end": 321.6,
+        "unit_file": "32-divizija-soldiers.json"
+      }
+    ]
   },
   {
     "last_name": "Lončar",
@@ -41611,7 +42687,6 @@
     "fathers_name": "Mato",
     "full_name": "Lončarić Mate Đuro",
     "additional_info": "iz Hrženice, Ludbreg.",
-    "birth_year": "",
     "pdf_page": 46,
     "pdf_y": 393.1,
     "pdf_x": 312.1,
@@ -41619,7 +42694,44 @@
     "pdf_file": "kalnicki-odred.pdf",
     "soldier_id": "0058001599",
     "pdf_x_end": 466.5,
-    "birth_place": "Hrženica, Ludbreg"
+    "birth_place": "Hrženica, Ludbreg",
+    "birth_year": "1907",
+    "borrowed": [
+      "birth_year",
+      "ethnicity",
+      "occupation",
+      "party"
+    ],
+    "ethnicity": "Hrvat",
+    "occupation": "glazbenik",
+    "party": "KPJ",
+    "other_sources": [
+      {
+        "soldier_id": "0035106487",
+        "name": "Lončarić Mate Juraj",
+        "additional_info": "r. 1907, s. Hrženica, Ludbreg, Hrvat, glazbenik, čl. KPJ, NOV 1944.",
+        "pdf_file": "32-divizija-borci.pdf",
+        "pdf_page": 3,
+        "pdf_x": 119.3,
+        "pdf_y": 504.2,
+        "pdf_x_end": 271.4,
+        "pdf_y_end": 529.9,
+        "unit_detail": "štab divizije",
+        "unit_file": "32-divizija-soldiers.json"
+      },
+      {
+        "soldier_id": "0035200312",
+        "name": "Lončarić Juraj",
+        "additional_info": "Komandni sastav 32. divizije i njenih brigada: kapelnik divizijske glazbe 32. divizije.",
+        "pdf_file": "32-divizija-kadar.pdf",
+        "pdf_page": 2,
+        "pdf_x": 258.1,
+        "pdf_y": 389.7,
+        "pdf_x_end": 322.3,
+        "pdf_y_end": 399.2,
+        "unit_file": "32-divizija-soldiers.json"
+      }
+    ]
   },
   {
     "last_name": "Lončarić-Mikulčić",
@@ -42097,7 +43209,40 @@
     "soldier_id": "0058001622",
     "pdf_x_end": 458.7,
     "birth_place": "Mala Gora, Pregrada",
-    "party": "KPJ"
+    "party": "KPJ",
+    "ethnicity": "Hrvat",
+    "borrowed": [
+      "ethnicity",
+      "occupation"
+    ],
+    "occupation": "poljoprivrednik",
+    "other_sources": [
+      {
+        "soldier_id": "0035106635",
+        "name": "Majcenić Augusta Ivan",
+        "additional_info": "r. 1922, s. Mala Gora, Pregrada, Hrvat, poljopriv., čl. « SKOJ-a, NOV 1943.",
+        "pdf_file": "32-divizija-borci.pdf",
+        "pdf_page": 115,
+        "pdf_x": 294.5,
+        "pdf_y": 299.5,
+        "pdf_x_end": 445.6,
+        "pdf_y_end": 325.2,
+        "unit_detail": "brigada Matija Gubec",
+        "unit_file": "32-divizija-soldiers.json"
+      },
+      {
+        "soldier_id": "0035106636",
+        "name": "Majcenić Augusta Ivan",
+        "additional_info": "r. 1922 s. Mala Gora, Pregrada, Hrvat, radnik, čl. KPJ, NOV 1943, ranjen",
+        "pdf_file": "32-divizija-borci.pdf",
+        "pdf_page": 199,
+        "pdf_x": 123.9,
+        "pdf_y": 204.4,
+        "pdf_y_end": 230.1,
+        "pdf_x_end": 275.4,
+        "unit_file": "32-divizija-soldiers.json"
+      }
+    ]
   },
   {
     "last_name": "Majdak",
@@ -43033,7 +44178,28 @@
     "pdf_file": "kalnicki-odred.pdf",
     "soldier_id": "0058001658",
     "pdf_x_end": 467.1,
-    "birth_place": "Piškovec, Križevci"
+    "birth_place": "Piškovec, Križevci",
+    "ethnicity": "Hrvatica",
+    "borrowed": [
+      "ethnicity",
+      "occupation"
+    ],
+    "occupation": "poljoprivrednica",
+    "other_sources": [
+      {
+        "soldier_id": "0035106803",
+        "name": "Marenšćak Ivana Štefica",
+        "additional_info": "r. 1924., s. Piškovec, Orehovec, Hrvatica, poljopriv., NOV 1943, ranjena 1944.",
+        "pdf_file": "32-divizija-borci.pdf",
+        "pdf_page": 116,
+        "pdf_x": 116.1,
+        "pdf_y": 626.3,
+        "pdf_x_end": 267.8,
+        "pdf_y_end": 652.5,
+        "unit_detail": "brigada Matija Gubec",
+        "unit_file": "32-divizija-soldiers.json"
+      }
+    ]
   },
   {
     "last_name": "Margetić",
@@ -43803,7 +44969,28 @@
     "pdf_file": "kalnicki-odred.pdf",
     "soldier_id": "0058001685",
     "pdf_x_end": 458.6,
-    "birth_place": "Podevčevo, Novi Marof"
+    "birth_place": "Podevčevo, Novi Marof",
+    "ethnicity": "Hrvat",
+    "borrowed": [
+      "ethnicity",
+      "occupation"
+    ],
+    "occupation": "radnik",
+    "other_sources": [
+      {
+        "soldier_id": "0035106951",
+        "name": "Martinac Mije Andrija",
+        "additional_info": "r. 1914, s. Podiščiva, Novi Marof, Hrvat, radnik, NOV 1943.",
+        "pdf_file": "32-divizija-borci.pdf",
+        "pdf_page": 55,
+        "pdf_x": 305.0,
+        "pdf_y": 136.0,
+        "pdf_x_end": 456.5,
+        "pdf_y_end": 161.7,
+        "unit_detail": "udarna brigada Braća Radić",
+        "unit_file": "32-divizija-soldiers.json"
+      }
+    ]
   },
   {
     "last_name": "Martinec",
@@ -44245,7 +45432,21 @@
     "pdf_x_end": 289.2,
     "birth_place": "Ludbreg",
     "death_type": "ubijen",
-    "death_date": "1942"
+    "death_date": "1942",
+    "other_sources": [
+      {
+        "soldier_id": "9021023018",
+        "name": "Matašić (Šimun) Stanko",
+        "additional_info": "rođen 1920, Ludbreg. Hrvat, poginuo 1942. u NOBu, Nepoznato",
+        "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/Hrv.pdf#page=1075",
+        "source_page": 1075,
+        "ref_book": "zrtve-rata-1964-hrv"
+      }
+    ],
+    "ethnicity": "Hrvat",
+    "borrowed": [
+      "ethnicity"
+    ]
   },
   {
     "last_name": "Matišić",
@@ -45768,7 +46969,28 @@
     "soldier_id": "0058001767",
     "pdf_x_end": 282.2,
     "birth_place": "Varaždin Breg, Varaždin",
-    "rank": "bolničarka"
+    "rank": "bolničarka",
+    "ethnicity": "Hrvatica",
+    "borrowed": [
+      "ethnicity",
+      "occupation"
+    ],
+    "occupation": "domaćica",
+    "other_sources": [
+      {
+        "soldier_id": "0035107576",
+        "name": "Modrić Stjepana Dragica",
+        "additional_info": "r. 1926, s. Varaždinbreg, Varaždin, Hrvatica, domaćica, NOV 1943.",
+        "pdf_file": "32-divizija-borci.pdf",
+        "pdf_page": 201,
+        "pdf_x": 296.2,
+        "pdf_y": 576.6,
+        "pdf_x_end": 447.7,
+        "pdf_y_end": 602.3,
+        "unit_detail": "I udarna zagorska brigada",
+        "unit_file": "32-divizija-soldiers.json"
+      }
+    ]
   },
   {
     "last_name": "Mihalković",
@@ -46192,7 +47414,28 @@
     "soldier_id": "0058001785",
     "pdf_x_end": 290.2,
     "birth_place": "Turnišče Desinićko, Pregrada",
-    "party": "SKOJ"
+    "party": "SKOJ",
+    "ethnicity": "Hrvat",
+    "borrowed": [
+      "ethnicity",
+      "occupation"
+    ],
+    "occupation": "radnik",
+    "other_sources": [
+      {
+        "soldier_id": "0035107336",
+        "name": "Miklenčić Jakova Vjekoslav",
+        "additional_info": "r. 1927, s. Turnišće, Pregrada, Hrvat, radnik, čl. SKOJa, NOV 1943, ranjen.",
+        "pdf_file": "32-divizija-borci.pdf",
+        "pdf_page": 57,
+        "pdf_x": 126.4,
+        "pdf_y": 257.6,
+        "pdf_x_end": 277.6,
+        "pdf_y_end": 283.3,
+        "unit_detail": "udarna brigada Braća Radić",
+        "unit_file": "32-divizija-soldiers.json"
+      }
+    ]
   },
   {
     "last_name": "Miklečić",
@@ -47893,7 +49136,28 @@
     "soldier_id": "0058001843",
     "pdf_x_end": 458.4,
     "birth_place": "Jalžabet, Varaždin",
-    "party": "SKOJ"
+    "party": "SKOJ",
+    "ethnicity": "Hrvatica",
+    "borrowed": [
+      "ethnicity",
+      "occupation"
+    ],
+    "occupation": "poljoprivrednica",
+    "other_sources": [
+      {
+        "soldier_id": "0035110688",
+        "name": "Tafra Roka Ljubica",
+        "additional_info": "r. 1925, s. Jalžabet, Varaždin, Hrvatica, poljopriv., čl. KPJ, NOV 1943.",
+        "pdf_file": "32-divizija-borci.pdf",
+        "pdf_page": 79,
+        "pdf_x": 122.0,
+        "pdf_y": 621.7,
+        "pdf_x_end": 273.6,
+        "pdf_y_end": 647.4,
+        "unit_detail": "udarna brigada Braća Radić",
+        "unit_file": "32-divizija-soldiers.json"
+      }
+    ]
   },
   {
     "last_name": "Modruša",
@@ -49121,7 +50385,32 @@
     "pdf_file": "kalnicki-odred.pdf",
     "soldier_id": "0058001880",
     "pdf_x_end": 467.0,
-    "birth_place": "Pogančec, Vrbovec"
+    "birth_place": "Pogančec, Vrbovec",
+    "ethnicity": "Hrvat",
+    "borrowed": [
+      "death_date",
+      "death_type",
+      "ethnicity",
+      "occupation"
+    ],
+    "occupation": "poljoprivrednik",
+    "death_type": "poginuo",
+    "death_date": "1944",
+    "other_sources": [
+      {
+        "soldier_id": "0035107618",
+        "name": "Mošak Valenta Valent",
+        "additional_info": "r. 1914, s. Pogančec, Vrbovec, Hrvat, poljopriv., NOV 1943, poginuo 1944.",
+        "pdf_file": "32-divizija-borci.pdf",
+        "pdf_page": 58,
+        "pdf_x": 290.5,
+        "pdf_y": 189.1,
+        "pdf_x_end": 441.8,
+        "pdf_y_end": 214.8,
+        "unit_detail": "udarna brigada Braća Radić",
+        "unit_file": "32-divizija-soldiers.json"
+      }
+    ]
   },
   {
     "last_name": "Muškov",
@@ -51988,7 +53277,30 @@
     "pdf_y_end": 612.8,
     "pdf_file": "kalnicki-odred.pdf",
     "soldier_id": "0058002006",
-    "pdf_x_end": 459.9
+    "pdf_x_end": 459.9,
+    "birth_place": "Donji Mihaljevec, Čakovec",
+    "borrowed": [
+      "birth_place",
+      "ethnicity",
+      "occupation"
+    ],
+    "ethnicity": "Hrvat",
+    "occupation": "radnik",
+    "other_sources": [
+      {
+        "soldier_id": "0035108082",
+        "name": "Ostrognaj Stjepana Petar",
+        "additional_info": "r. 1908, s. Donji Mihaljevec, Čakovec, Hrvat, radnik, NOV 1944, ranjen 1945.",
+        "pdf_file": "32-divizija-borci.pdf",
+        "pdf_page": 60,
+        "pdf_x": 295.9,
+        "pdf_y": 593.7,
+        "pdf_x_end": 447.4,
+        "pdf_y_end": 619.9,
+        "unit_detail": "udarna brigada Braća Radić",
+        "unit_file": "32-divizija-soldiers.json"
+      }
+    ]
   },
   {
     "last_name": "Ovčar",
@@ -52566,7 +53878,28 @@
     "pdf_file": "kalnicki-odred.pdf",
     "soldier_id": "0058002023",
     "pdf_x_end": 289.5,
-    "birth_place": "Goričanovec, Krapina"
+    "birth_place": "Goričanovec, Krapina",
+    "ethnicity": "Hrvat",
+    "borrowed": [
+      "ethnicity",
+      "occupation"
+    ],
+    "occupation": "poljoprivrednik",
+    "other_sources": [
+      {
+        "soldier_id": "0035108674",
+        "name": "Peček Martina Josip",
+        "additional_info": "r. 1922, s. Goričanovac, Krapina, Hrvat, poljopriv., NOV 1943.",
+        "pdf_file": "32-divizija-borci.pdf",
+        "pdf_page": 122,
+        "pdf_x": 108.4,
+        "pdf_y": 519.7,
+        "pdf_x_end": 259.8,
+        "pdf_y_end": 545.9,
+        "unit_detail": "brigada Matija Gubec",
+        "unit_file": "32-divizija-soldiers.json"
+      }
+    ]
   },
   {
     "last_name": "Paganić",
@@ -52899,7 +54232,38 @@
     "soldier_id": "0058002038",
     "pdf_x_end": 467.0,
     "birth_place": "Drenovec, Gospić",
-    "party": "SKOJ, KPJ"
+    "party": "SKOJ, KPJ",
+    "occupation": "domaćica",
+    "borrowed": [
+      "occupation"
+    ],
+    "other_sources": [
+      {
+        "soldier_id": "0035108255",
+        "name": "Parazajda Đure Mira",
+        "additional_info": "r. 1928, s. Drenovec, Medak, Jugoslavenka, domaćica, čl. SKOJ-a, NOV 1943, ranjena 1944.",
+        "pdf_file": "32-divizija-borci.pdf",
+        "pdf_page": 61,
+        "pdf_x": 300.0,
+        "pdf_y": 348.5,
+        "pdf_x_end": 451.0,
+        "pdf_y_end": 374.7,
+        "unit_detail": "udarna brigada Braća Radić",
+        "unit_file": "32-divizija-soldiers.json"
+      },
+      {
+        "soldier_id": "0035006210",
+        "name": "Parazajda Mira",
+        "additional_info": "",
+        "pdf_file": "32-divizija.pdf",
+        "pdf_page": 28,
+        "pdf_x": 495.6,
+        "pdf_y": 394.9,
+        "pdf_x_end": 571.1,
+        "pdf_y_end": 404.4,
+        "unit_file": "32-divizija-soldiers.json"
+      }
+    ]
   },
   {
     "last_name": "Pariz",
@@ -53091,7 +54455,21 @@
     "death_type": "poginuo",
     "death_date": "1943",
     "death_place": "Slanje, Ludbreg",
-    "rank": "borac"
+    "rank": "borac",
+    "other_sources": [
+      {
+        "soldier_id": "9021003162",
+        "name": "Patofta (Matija) Matija",
+        "additional_info": "rođen 1921, Turčišće (Čakovec). Hrvat, poginuo 1943. u NOBu, Kod ludbrega",
+        "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/Hrv.pdf#page=130",
+        "source_page": 130,
+        "ref_book": "zrtve-rata-1964-hrv"
+      }
+    ],
+    "ethnicity": "Hrvat",
+    "borrowed": [
+      "ethnicity"
+    ]
   },
   {
     "last_name": "Patafta",
@@ -53238,10 +54616,10 @@
   },
   {
     "last_name": "Pavešić",
-    "middle_name": "",
+    "middle_name": "Nikole",
     "first_name": "Zvonko",
-    "fathers_name": "",
-    "full_name": "Pavešić Zvonko",
+    "fathers_name": "Nikola",
+    "full_name": "Pavešić Nikole Zvonko",
     "additional_info": "r. 1927; Apatovac, Križevci.",
     "birth_year": "1927",
     "pdf_page": 59,
@@ -53251,7 +54629,45 @@
     "pdf_file": "kalnicki-odred.pdf",
     "soldier_id": "0058002051",
     "pdf_x_end": 281.0,
-    "birth_place": "Apatovac, Križevci"
+    "birth_place": "Apatovac, Križevci",
+    "ethnicity": "Hrvat",
+    "borrowed": [
+      "ethnicity",
+      "occupation"
+    ],
+    "occupation": "poljoprivrednik",
+    "other_sources": [
+      {
+        "soldier_id": "0035108347",
+        "name": "Pavišić Nikole Zvonko",
+        "additional_info": "r. 1928, s. Apatovac, Križevci, Hrvat, poljopriv., NOV 1943.",
+        "pdf_file": "32-divizija-borci.pdf",
+        "pdf_page": 62,
+        "pdf_x": 115.0,
+        "pdf_y": 318.1,
+        "pdf_x_end": 266.1,
+        "pdf_y_end": 344.6,
+        "unit_detail": "udarna brigada Braća Radić",
+        "unit_file": "32-divizija-soldiers.json"
+      },
+      {
+        "soldier_id": "0035006285",
+        "name": "Pavišić Zvonko",
+        "additional_info": "",
+        "pdf_file": "32-divizija.pdf",
+        "pdf_page": 29,
+        "pdf_x": 63.6,
+        "pdf_y": 451.3,
+        "pdf_x_end": 138.2,
+        "pdf_y_end": 460.8,
+        "unit_file": "32-divizija-soldiers.json"
+      }
+    ],
+    "variants": {
+      "born": [
+        "1928"
+      ]
+    }
   },
   {
     "last_name": "Pavić",
@@ -56350,7 +57766,32 @@
     "soldier_id": "0058002163",
     "pdf_x_end": 289.2,
     "birth_place": "Turčišće",
-    "rank": "borac"
+    "rank": "borac",
+    "other_sources": [
+      {
+        "soldier_id": "9021003165",
+        "name": "Pintar (Ivan) Ignjac",
+        "additional_info": "rođen 1923, Turčišće (Čakovec). Hrvat, poginuo 1944. u NOBu, Čakovec",
+        "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/Hrv.pdf#page=130",
+        "source_page": 130,
+        "ref_book": "zrtve-rata-1964-hrv"
+      }
+    ],
+    "ethnicity": "Hrvat",
+    "borrowed": [
+      "death_date",
+      "death_place",
+      "death_type",
+      "ethnicity"
+    ],
+    "death_type": "poginuo",
+    "death_date": "1944",
+    "death_place": "Čakovec",
+    "variants": {
+      "born": [
+        "1923"
+      ]
+    }
   },
   {
     "last_name": "Pintar",
@@ -57182,7 +58623,28 @@
     "soldier_id": "0058002193",
     "pdf_x_end": 466.7,
     "party": "SKOJ",
-    "birth_place": "Zagreb"
+    "birth_place": "Zagreb",
+    "ethnicity": "Hrvat",
+    "borrowed": [
+      "ethnicity",
+      "occupation"
+    ],
+    "occupation": "radnik",
+    "other_sources": [
+      {
+        "soldier_id": "0035108859",
+        "name": "Pogačič Josipa Ivan",
+        "additional_info": "r. 1926, Zagreb, Hrvat, radnik, čl. SKOJ-a, NOV 1943.",
+        "pdf_file": "32-divizija-borci.pdf",
+        "pdf_page": 65,
+        "pdf_x": 123.2,
+        "pdf_y": 431.1,
+        "pdf_x_end": 274.7,
+        "pdf_y_end": 447.5,
+        "unit_detail": "udarna brigada Braća Radić",
+        "unit_file": "32-divizija-soldiers.json"
+      }
+    ]
   },
   {
     "last_name": "Pokos",
@@ -59398,7 +60860,28 @@
     "soldier_id": "0058002279",
     "pdf_x_end": 281.6,
     "birth_place": "Ludbreg",
-    "rank": "bolničarka"
+    "rank": "bolničarka",
+    "ethnicity": "Hrvatica",
+    "borrowed": [
+      "ethnicity",
+      "occupation"
+    ],
+    "occupation": "domaćica",
+    "other_sources": [
+      {
+        "soldier_id": "0035108806",
+        "name": "Plepelič Josipa Ljubica",
+        "additional_info": "r. 1920, Ludbreg, Hrvatica, domaćica, NOV 1943.",
+        "pdf_file": "32-divizija-borci.pdf",
+        "pdf_page": 65,
+        "pdf_x": 124.4,
+        "pdf_y": 135.0,
+        "pdf_x_end": 275.7,
+        "pdf_y_end": 151.3,
+        "unit_detail": "udarna brigada Braća Radić",
+        "unit_file": "32-divizija-soldiers.json"
+      }
+    ]
   },
   {
     "last_name": "Presečki",
@@ -60829,7 +62312,40 @@
     "soldier_id": "0058002335",
     "pdf_x_end": 466.7,
     "birth_place": "Črnomerec, Zagreb",
-    "party": "SKOJ"
+    "party": "SKOJ",
+    "ethnicity": "Hrvat",
+    "borrowed": [
+      "ethnicity",
+      "occupation"
+    ],
+    "occupation": "učenik",
+    "other_sources": [
+      {
+        "soldier_id": "0035109432",
+        "name": "Rahle Đure Dragan",
+        "additional_info": "r. 1926, Črnomerec, Zagreb, Hrvat, učenik, čl. SKOJ-a, NOV 1943, ranjen 1944.",
+        "pdf_file": "32-divizija-borci.pdf",
+        "pdf_page": 68,
+        "pdf_x": 120.1,
+        "pdf_y": 553.8,
+        "pdf_x_end": 271.4,
+        "pdf_y_end": 580.0,
+        "unit_detail": "udarna brigada Braća Radić",
+        "unit_file": "32-divizija-soldiers.json"
+      },
+      {
+        "soldier_id": "0035007041",
+        "name": "Rahle Dragan",
+        "additional_info": "",
+        "pdf_file": "32-divizija.pdf",
+        "pdf_page": 31,
+        "pdf_x": 477.9,
+        "pdf_y": 125.6,
+        "pdf_x_end": 545.4,
+        "pdf_y_end": 135.1,
+        "unit_file": "32-divizija-soldiers.json"
+      }
+    ]
   },
   {
     "last_name": "Rajaković",
@@ -61616,7 +63132,28 @@
     "pdf_file": "kalnicki-odred.pdf",
     "soldier_id": "0058002366",
     "pdf_x_end": 458.4,
-    "birth_place": "Kraljev Vrh, Vrbovec"
+    "birth_place": "Kraljev Vrh, Vrbovec",
+    "ethnicity": "Hrvatica",
+    "borrowed": [
+      "ethnicity",
+      "occupation"
+    ],
+    "occupation": "učenica",
+    "other_sources": [
+      {
+        "soldier_id": "0035109686",
+        "name": "Rosler-Kurtanjek Izidora Edita",
+        "additional_info": "r. 1926, s. Kolje Vrh, Vrbovec, Hrvatica, učenica, NOV 1943.",
+        "pdf_file": "32-divizija-borci.pdf",
+        "pdf_page": 69,
+        "pdf_x": 303.6,
+        "pdf_y": 526.0,
+        "pdf_x_end": 454.9,
+        "pdf_y_end": 551.8,
+        "unit_detail": "udarna brigada Braća Radić",
+        "unit_file": "32-divizija-soldiers.json"
+      }
+    ]
   },
   {
     "last_name": "Resnec",
@@ -62329,7 +63866,28 @@
     "soldier_id": "0058002393",
     "pdf_x_end": 290.1,
     "birth_place": "Lobor, Zlatar-Bistrica",
-    "party": "SKOJ, KPJ"
+    "party": "SKOJ, KPJ",
+    "ethnicity": "Hrvat",
+    "borrowed": [
+      "ethnicity",
+      "occupation"
+    ],
+    "occupation": "poljoprivrednik",
+    "other_sources": [
+      {
+        "soldier_id": "0035109644",
+        "name": "Rogin Franje Drago",
+        "additional_info": "r. 1925, s. Lobor, Zlatar, Hrvat, poljopriv., čl. SKOJ-a, NOV 1943.",
+        "pdf_file": "32-divizija-borci.pdf",
+        "pdf_page": 69,
+        "pdf_x": 304.1,
+        "pdf_y": 238.5,
+        "pdf_x_end": 455.3,
+        "pdf_y_end": 264.2,
+        "unit_detail": "udarna brigada Braća Radić",
+        "unit_file": "32-divizija-soldiers.json"
+      }
+    ]
   },
   {
     "last_name": "Rogin",
@@ -63305,7 +64863,28 @@
     "pdf_file": "kalnicki-odred.pdf",
     "soldier_id": "0058002427",
     "pdf_x_end": 281.6,
-    "birth_place": "Veliki Poganac, Koprivnica"
+    "birth_place": "Veliki Poganac, Koprivnica",
+    "ethnicity": "Srbin",
+    "borrowed": [
+      "ethnicity",
+      "occupation"
+    ],
+    "occupation": "poljoprivrednik",
+    "other_sources": [
+      {
+        "soldier_id": "0035109838",
+        "name": "Sabolović Nikole Stevan",
+        "additional_info": "r. 1918, s. Veliki Poganac, Koprivnica, Srbin, poljopriv., NOV 1943.",
+        "pdf_file": "32-divizija-borci.pdf",
+        "pdf_page": 70,
+        "pdf_x": 293.8,
+        "pdf_y": 525.0,
+        "pdf_x_end": 445.4,
+        "pdf_y_end": 550.7,
+        "unit_detail": "udarna brigada Braća Radić",
+        "unit_file": "32-divizija-soldiers.json"
+      }
+    ]
   },
   {
     "last_name": "Sabolović",
@@ -63575,7 +65154,28 @@
     "pdf_file": "kalnicki-odred.pdf",
     "soldier_id": "0058002439",
     "pdf_x_end": 289.9,
-    "birth_place": "Novi Bošnjani, Križevci"
+    "birth_place": "Novi Bošnjani, Križevci",
+    "ethnicity": "Hrvatica",
+    "borrowed": [
+      "ethnicity",
+      "occupation"
+    ],
+    "occupation": "domaćica",
+    "other_sources": [
+      {
+        "soldier_id": "0035114046",
+        "name": "Šalamon Vinka Marija",
+        "additional_info": "r. 1928, s. Novi Bošnjani, Križevci, Hrvatica, domaćica, NOV 1942.",
+        "pdf_file": "32-divizija-borci.pdf",
+        "pdf_page": 130,
+        "pdf_x": 295.5,
+        "pdf_y": 318.2,
+        "pdf_x_end": 446.9,
+        "pdf_y_end": 343.9,
+        "unit_detail": "brigada Matija Gubec",
+        "unit_file": "32-divizija-soldiers.json"
+      }
+    ]
   },
   {
     "last_name": "Salvaz",
@@ -64620,7 +66220,28 @@
     "soldier_id": "0058002477",
     "pdf_x_end": 290.0,
     "birth_place": "Gardinovec, Čakovec",
-    "party": "SKOJ"
+    "party": "SKOJ",
+    "ethnicity": "Hrvat",
+    "borrowed": [
+      "ethnicity",
+      "occupation"
+    ],
+    "occupation": "poljoprivrednik",
+    "other_sources": [
+      {
+        "soldier_id": "0035114154",
+        "name": "Sormek Bartola Matija",
+        "additional_info": "r. 1918, s. Gardinovec, Čakovec, Hrvat, poljopriv., čl. KPJ, NOV 1943, ranjen 1945.",
+        "pdf_file": "32-divizija-borci.pdf",
+        "pdf_page": 212,
+        "pdf_x": 118.5,
+        "pdf_y": 233.4,
+        "pdf_x_end": 270.1,
+        "pdf_y_end": 259.1,
+        "unit_detail": "I udarna zagorska brigada",
+        "unit_file": "32-divizija-soldiers.json"
+      }
+    ]
   },
   {
     "last_name": "Sertić",
@@ -65182,7 +66803,40 @@
     "soldier_id": "0058002496",
     "pdf_x_end": 466.8,
     "birth_place": "Zagreb",
-    "party": "SKOJ"
+    "party": "SKOJ",
+    "ethnicity": "Hrvat",
+    "borrowed": [
+      "ethnicity",
+      "occupation"
+    ],
+    "occupation": "učenik",
+    "other_sources": [
+      {
+        "soldier_id": "0035110103",
+        "name": "Sinković Stjepana Drago",
+        "additional_info": "r. 1928, Zagreb, Hrvat, učenik, čl. SKOJ-a, NOV 1942, ranjen",
+        "pdf_file": "32-divizija-borci.pdf",
+        "pdf_page": 72,
+        "pdf_x": 111.8,
+        "pdf_y": 265.5,
+        "pdf_x_end": 262.9,
+        "pdf_y_end": 291.2,
+        "unit_detail": "udarna brigada Braća Radić",
+        "unit_file": "32-divizija-soldiers.json"
+      },
+      {
+        "soldier_id": "0035009117",
+        "name": "Šinković Drago",
+        "additional_info": "",
+        "pdf_file": "32-divizija.pdf",
+        "pdf_page": 33,
+        "pdf_x": 192.5,
+        "pdf_y": 408.1,
+        "pdf_x_end": 268.0,
+        "pdf_y_end": 417.6,
+        "unit_file": "32-divizija-soldiers.json"
+      }
+    ]
   },
   {
     "last_name": "Sitar",
@@ -65434,7 +67088,30 @@
     "pdf_file": "kalnicki-odred.pdf",
     "soldier_id": "0058002505",
     "pdf_x_end": 289.7,
-    "birth_place": "Krušljevec, Vrbovec"
+    "birth_place": "Krušljevec, Vrbovec",
+    "ethnicity": "Hrvat",
+    "borrowed": [
+      "ethnicity",
+      "occupation",
+      "party"
+    ],
+    "occupation": "poljoprivrednik",
+    "party": "SKOJ",
+    "other_sources": [
+      {
+        "soldier_id": "0035114144",
+        "name": "Škrlac Pavla Ivan",
+        "additional_info": "r. 1926, s. Krušljevac, Vrbovec, Hrvat, poljopriv., čl. SKOJ-a, NOV 1943, ranjen",
+        "pdf_file": "32-divizija-borci.pdf",
+        "pdf_page": 132,
+        "pdf_x": 121.6,
+        "pdf_y": 161.0,
+        "pdf_x_end": 273.0,
+        "pdf_y_end": 187.2,
+        "unit_detail": "brigada Matija Gubec",
+        "unit_file": "32-divizija-soldiers.json"
+      }
+    ]
   },
   {
     "last_name": "Skrovec",
@@ -66837,7 +68514,21 @@
     "birth_place": "Palinovec, Čakovec",
     "death_type": "poginuo",
     "death_date": "1944",
-    "death_place": "u Leskovcu Topličkom, Novi Marof"
+    "death_place": "u Leskovcu Topličkom, Novi Marof",
+    "other_sources": [
+      {
+        "soldier_id": "9021003103",
+        "name": "Srpak (Marko) Mate",
+        "additional_info": "rođen 1921, Palinovec (Čakovec). Hrvat, poginuo 1944. u NOBu, Leskovec",
+        "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/Hrv.pdf#page=126",
+        "source_page": 126,
+        "ref_book": "zrtve-rata-1964-hrv"
+      }
+    ],
+    "ethnicity": "Hrvat",
+    "borrowed": [
+      "ethnicity"
+    ]
   },
   {
     "last_name": "Srpak",
@@ -67348,7 +69039,28 @@
     "pdf_file": "kalnicki-odred.pdf",
     "soldier_id": "0058002576",
     "pdf_x_end": 467.2,
-    "birth_place": "Luka Ludbreška, Ludbreg"
+    "birth_place": "Luka Ludbreška, Ludbreg",
+    "ethnicity": "Hrvat",
+    "borrowed": [
+      "ethnicity",
+      "occupation"
+    ],
+    "occupation": "poljoprivrednik",
+    "other_sources": [
+      {
+        "soldier_id": "0035110459",
+        "name": "Stančin Franje Josip",
+        "additional_info": "r. 1911, s. Luka, Ludbreg, Hrvat, poljopriv., NOV 1944, ranjen 1945.",
+        "pdf_file": "32-divizija-borci.pdf",
+        "pdf_page": 73,
+        "pdf_x": 296.7,
+        "pdf_y": 462.8,
+        "pdf_x_end": 448.4,
+        "pdf_y_end": 488.5,
+        "unit_detail": "udarna brigada Braća Radić",
+        "unit_file": "32-divizija-soldiers.json"
+      }
+    ]
   },
   {
     "last_name": "Stančić",
@@ -68101,7 +69813,30 @@
     "pdf_file": "kalnicki-odred.pdf",
     "soldier_id": "0058002604",
     "pdf_x_end": 288.8,
-    "birth_place": "Prozor, Otočac"
+    "birth_place": "Prozor, Otočac",
+    "ethnicity": "Hrvat",
+    "borrowed": [
+      "ethnicity",
+      "occupation",
+      "party"
+    ],
+    "occupation": "radnik",
+    "party": "KPJ",
+    "other_sources": [
+      {
+        "soldier_id": "0035101765",
+        "name": "Cvitković Tomo",
+        "additional_info": "r. 1925, s. Prozor, Otočac, Hrvat, radnik, čl. KPJ, NOV 1943, ranjen",
+        "pdf_file": "32-divizija-borci.pdf",
+        "pdf_page": 25,
+        "pdf_x": 124.8,
+        "pdf_y": 129.3,
+        "pdf_x_end": 276.2,
+        "pdf_y_end": 145.6,
+        "unit_detail": "udarna brigada Braća Radić",
+        "unit_file": "32-divizija-soldiers.json"
+      }
+    ]
   },
   {
     "last_name": "Svrabić",
@@ -68410,7 +70145,28 @@
     "death_type": "poginuo",
     "death_date": "1944",
     "death_place": "Zaistovec, Vrbovec",
-    "rank": "borac"
+    "rank": "borac",
+    "ethnicity": "Hrvat",
+    "borrowed": [
+      "ethnicity",
+      "occupation"
+    ],
+    "occupation": "poljoprivrednik",
+    "other_sources": [
+      {
+        "soldier_id": "0035110950",
+        "name": "Tošner Milana Vinko",
+        "additional_info": "r. 1917, s. Vinkovec, Vrbovec, Hrvat, poljopriv., NOV 1943, . poginuo 1944.",
+        "pdf_file": "32-divizija-borci.pdf",
+        "pdf_page": 134,
+        "pdf_x": 291.5,
+        "pdf_y": 458.5,
+        "pdf_x_end": 443.1,
+        "pdf_y_end": 484.2,
+        "unit_detail": "brigada Matija Gubec",
+        "unit_file": "32-divizija-soldiers.json"
+      }
+    ]
   },
   {
     "last_name": "Tašner",
@@ -68522,12 +70278,43 @@
         "pdf_y": 554.8,
         "pdf_x_end": 348.6,
         "pdf_y_end": 566.3
+      },
+      {
+        "soldier_id": "0006006958",
+        "name": "Tepšić Mile Stevan",
+        "additional_info": "1921. V. Zdenci, Grubišno Polje.",
+        "pdf_file": "13-proleterska-spisak.pdf",
+        "pdf_page": 95,
+        "pdf_x": 308.8,
+        "pdf_y": 441.9,
+        "pdf_x_end": 480.6,
+        "pdf_y_end": 458.2,
+        "unit_file": "13-proleterska-soldiers.json"
+      },
+      {
+        "soldier_id": "0035110744",
+        "name": "Tepšić Milana Stevan",
+        "additional_info": "r. 1921, s. Vel. Zdenci, Grubišno Polje, Srbin, poljopriv., čl. KPJ, NOV 1942, ranjen",
+        "pdf_file": "32-divizija-borci.pdf",
+        "pdf_page": 134,
+        "pdf_x": 113.6,
+        "pdf_y": 409.3,
+        "pdf_x_end": 265.2,
+        "pdf_y_end": 435.0,
+        "unit_detail": "brigada Matija Gubec",
+        "unit_file": "32-divizija-soldiers.json"
       }
     ],
     "unit_detail": "1. bataljon",
     "party": "SKOJ, KPJ",
     "birth_place": "Veliki Zdenci, Grubišno Polje",
-    "rank": "komandir čete, komandant bataljona"
+    "rank": "komandir čete, komandant bataljona",
+    "ethnicity": "Srbin",
+    "borrowed": [
+      "ethnicity",
+      "occupation"
+    ],
+    "occupation": "poljoprivrednik"
   },
   {
     "last_name": "Terandek",
@@ -72987,7 +74774,32 @@
     "soldier_id": "0058002791",
     "pdf_x_end": 282.0,
     "birth_place": "Lovrečan, Ivanec",
-    "party": "SKOJ"
+    "party": "SKOJ",
+    "ethnicity": "Hrvat",
+    "borrowed": [
+      "death_date",
+      "death_type",
+      "ethnicity",
+      "occupation"
+    ],
+    "occupation": "poljoprivrednik",
+    "death_type": "poginuo",
+    "death_date": "1944",
+    "other_sources": [
+      {
+        "soldier_id": "0035114084",
+        "name": "Vidović Josipa Dragan",
+        "additional_info": "r. 1925, s. Lovrečan, Varaždin, Hrvat, poljopriv., čl. SKOJ-a, NOV 1943, poginuo 1944.",
+        "pdf_file": "32-divizija-borci.pdf",
+        "pdf_page": 83,
+        "pdf_x": 299.2,
+        "pdf_y": 234.2,
+        "pdf_x_end": 450.4,
+        "pdf_y_end": 260.2,
+        "unit_detail": "udarna brigada Braća Radić",
+        "unit_file": "32-divizija-soldiers.json"
+      }
+    ]
   },
   {
     "last_name": "Vidović",
@@ -73812,7 +75624,30 @@
     "pdf_x_end": 289.9,
     "birth_place": "Hudovo, Vrbovec",
     "death_type": "poginuo",
-    "death_date": "1947"
+    "death_date": "1947",
+    "ethnicity": "Čeh",
+    "borrowed": [
+      "ethnicity",
+      "occupation",
+      "party"
+    ],
+    "occupation": "poljoprivrednik",
+    "party": "KPJ",
+    "other_sources": [
+      {
+        "soldier_id": "0035111610",
+        "name": "Vitomvas Stjepana Vlado",
+        "additional_info": "r. 1913, s. Hudovo, Vrbovec, Čeh, poljopriv., čl. KPJ, NOV 1943, poginuo 1947, od križara.",
+        "pdf_file": "32-divizija-borci.pdf",
+        "pdf_page": 84,
+        "pdf_x": 110.7,
+        "pdf_y": 652.2,
+        "pdf_x_end": 262.1,
+        "pdf_y_end": 678.0,
+        "unit_detail": "udarna brigada Braća Radić",
+        "unit_file": "32-divizija-soldiers.json"
+      }
+    ]
   },
   {
     "last_name": "Vitanović",
@@ -76460,7 +78295,28 @@
     "pdf_x_end": 281.3,
     "birth_place": "Salnik, Sveti Ivan Zelina",
     "rank": "delegat voda",
-    "party": "SKOJ, KPJ"
+    "party": "SKOJ, KPJ",
+    "ethnicity": "Srbin",
+    "borrowed": [
+      "ethnicity",
+      "occupation"
+    ],
+    "occupation": "radnik",
+    "other_sources": [
+      {
+        "soldier_id": "0035111939",
+        "name": "Vukšić Anđelije Branko",
+        "additional_info": "r. 1923, s. Salnik, Zelina, Srbin, radnik, čl. SKOJ-a, NOV 1943.",
+        "pdf_file": "32-divizija-borci.pdf",
+        "pdf_page": 86,
+        "pdf_x": 123.0,
+        "pdf_y": 275.1,
+        "pdf_x_end": 274.5,
+        "pdf_y_end": 300.4,
+        "unit_detail": "udarna brigada Braća Radić",
+        "unit_file": "32-divizija-soldiers.json"
+      }
+    ]
   },
   {
     "last_name": "Vukušić",
@@ -77511,10 +79367,10 @@
   },
   {
     "last_name": "Zlaman",
-    "middle_name": "",
+    "middle_name": "Franje",
     "first_name": "Josip",
-    "fathers_name": "",
-    "full_name": "Zlaman Josip",
+    "fathers_name": "Franjo",
+    "full_name": "Zlaman Franje Josip",
     "additional_info": "r. 1923; Vinkovec, Vrbovec u KPO od studenog 1943; borac OČ.",
     "birth_year": "1923",
     "pdf_page": 88,
@@ -77525,7 +79381,32 @@
     "soldier_id": "0058002959",
     "pdf_x_end": 290.2,
     "birth_place": "Vinkovec",
-    "rank": "borac"
+    "rank": "borac",
+    "ethnicity": "Hrvat",
+    "borrowed": [
+      "death_date",
+      "death_type",
+      "ethnicity",
+      "occupation"
+    ],
+    "occupation": "poljoprivrednik",
+    "death_type": "poginuo",
+    "death_date": "1944",
+    "other_sources": [
+      {
+        "soldier_id": "0035112119",
+        "name": "Zlamal Franje Josip",
+        "additional_info": "r. 1923, s. Vinkovec, Vrbovec, Hrvat, poljopriv., NOV 1943, poginuo 1944.",
+        "pdf_file": "32-divizija-borci.pdf",
+        "pdf_page": 86,
+        "pdf_x": 301.6,
+        "pdf_y": 272.5,
+        "pdf_x_end": 452.9,
+        "pdf_y_end": 298.2,
+        "unit_detail": "udarna brigada Braća Radić",
+        "unit_file": "32-divizija-soldiers.json"
+      }
+    ]
   },
   {
     "last_name": "Zlatar",
@@ -78459,7 +80340,41 @@
     "pdf_x_end": 290.1,
     "party": "SKOJ",
     "birth_place": "Palinovec, Čakovec",
-    "rank": "bolničarka"
+    "rank": "bolničarka",
+    "ethnicity": "Hrvatica",
+    "borrowed": [
+      "ethnicity",
+      "occupation"
+    ],
+    "occupation": "radnica",
+    "other_sources": [
+      {
+        "soldier_id": "0035112252",
+        "name": "Čanadi Franje Jelica",
+        "additional_info": "r. 1927, s. Palinovec, Čakovec, Hrvatica, radnica, čl. SKOJ-a, čl. KPJ, NOV 1943.",
+        "pdf_file": "32-divizija-borci.pdf",
+        "pdf_page": 96,
+        "pdf_x": 109.6,
+        "pdf_y": 439.4,
+        "pdf_x_end": 261.0,
+        "pdf_y_end": 465.1,
+        "unit_detail": "brigada Matija Gubec",
+        "rank": "referent saniteta",
+        "unit_file": "32-divizija-soldiers.json"
+      },
+      {
+        "soldier_id": "0035200530",
+        "name": "Čanadi Jelica",
+        "additional_info": "Komandni sastav 32. divizije i njenih brigada: referent saniteta 3. bataljona brigade »Matija Gubec«.",
+        "pdf_file": "32-divizija-kadar.pdf",
+        "pdf_page": 7,
+        "pdf_x": 367.9,
+        "pdf_y": 339.8,
+        "pdf_x_end": 423.3,
+        "pdf_y_end": 349.3,
+        "unit_file": "32-divizija-soldiers.json"
+      }
+    ]
   },
   {
     "last_name": "Čanaki",
@@ -79503,7 +81418,41 @@
     "soldier_id": "0058003028",
     "pdf_x_end": 281.6,
     "birth_place": "Vinogradi Ludbreški, Ludbreg",
-    "party": "KPJ"
+    "party": "KPJ",
+    "ethnicity": "Hrvat",
+    "borrowed": [
+      "ethnicity",
+      "occupation"
+    ],
+    "occupation": "radnik",
+    "other_sources": [
+      {
+        "soldier_id": "0035112394",
+        "name": "Čotra Mojsija Božo",
+        "additional_info": "r. 1917, s. Ludbreški Vinogradi, Ludbreg, Hrvat, radnik, čl. KPJ, NOV 1943, ranjen 1943.",
+        "pdf_file": "32-divizija-borci.pdf",
+        "pdf_page": 26,
+        "pdf_x": 106.2,
+        "pdf_y": 289.6,
+        "pdf_x_end": 257.5,
+        "pdf_y_end": 315.4,
+        "unit_detail": "udarna brigada Braća Radić",
+        "rank": "politički komesar",
+        "unit_file": "32-divizija-soldiers.json"
+      },
+      {
+        "soldier_id": "0035200537",
+        "name": "Čotra Božo",
+        "additional_info": "Komandni sastav 32. divizije i njenih brigada: politički komesar prateće čete brigade »Braća Radić«.",
+        "pdf_file": "32-divizija-kadar.pdf",
+        "pdf_page": 5,
+        "pdf_x": 328.2,
+        "pdf_y": 307.6,
+        "pdf_x_end": 376.0,
+        "pdf_y_end": 317.1,
+        "unit_file": "32-divizija-soldiers.json"
+      }
+    ]
   },
   {
     "last_name": "Čotra",
@@ -80174,7 +82123,28 @@
     "pdf_file": "kalnicki-odred.pdf",
     "soldier_id": "0058003056",
     "pdf_x_end": 289.1,
-    "birth_place": "Ravnice, Zabok"
+    "birth_place": "Ravnice, Zabok",
+    "ethnicity": "Hrvat",
+    "borrowed": [
+      "ethnicity",
+      "occupation"
+    ],
+    "occupation": "poljoprivrednik",
+    "other_sources": [
+      {
+        "soldier_id": "0035112564",
+        "name": "Šafta Franje Martin",
+        "additional_info": "r. 1926, s. Ravnice Vel. Trgovišće, Zabok, Hrvat, poljopriv., NOV 1943.",
+        "pdf_file": "32-divizija-borci.pdf",
+        "pdf_page": 213,
+        "pdf_x": 306.0,
+        "pdf_y": 425.4,
+        "pdf_x_end": 457.5,
+        "pdf_y_end": 451.1,
+        "unit_detail": "I udarna zagorska brigada",
+        "unit_file": "32-divizija-soldiers.json"
+      }
+    ]
   },
   {
     "last_name": "Šafran",
@@ -80511,7 +82481,30 @@
     "death_type": "poginuo",
     "death_date": "02.07.1944",
     "death_place": "Apatovac",
-    "rank": "delegat voda"
+    "rank": "delegat voda",
+    "ethnicity": "Hrvatica",
+    "borrowed": [
+      "ethnicity",
+      "occupation",
+      "party"
+    ],
+    "occupation": "radnica",
+    "party": "KPJ",
+    "other_sources": [
+      {
+        "soldier_id": "0035108696",
+        "name": "Pikija Stjepana Terezija",
+        "additional_info": "r. 1922, s. Mađarevo, Novi Marof, Hrvatica, radnica, čl. KPJ, NOV 1942, poginula",
+        "pdf_file": "32-divizija-borci.pdf",
+        "pdf_page": 123,
+        "pdf_x": 118.1,
+        "pdf_y": 644.5,
+        "pdf_x_end": 269.8,
+        "pdf_y_end": 670.2,
+        "unit_detail": "brigada Matija Gubec",
+        "unit_file": "32-divizija-soldiers.json"
+      }
+    ]
   },
   {
     "last_name": "Šantić",
@@ -82028,7 +84021,28 @@
     "pdf_file": "kalnicki-odred.pdf",
     "soldier_id": "0058003135",
     "pdf_x_end": 290.0,
-    "birth_place": "Krušljevec, Vrbovec"
+    "birth_place": "Krušljevec, Vrbovec",
+    "ethnicity": "Hrvatica",
+    "borrowed": [
+      "ethnicity",
+      "occupation"
+    ],
+    "occupation": "domaćica",
+    "other_sources": [
+      {
+        "soldier_id": "0035114145",
+        "name": "Škrlac Ivana Pavica",
+        "additional_info": "r. 1923, s. Krušljevac, Vrbovec, Hrvatica, domaćica, NOV 1943.",
+        "pdf_file": "32-divizija-borci.pdf",
+        "pdf_page": 132,
+        "pdf_x": 122.0,
+        "pdf_y": 189.8,
+        "pdf_x_end": 273.4,
+        "pdf_y_end": 216.5,
+        "unit_detail": "brigada Matija Gubec",
+        "unit_file": "32-divizija-soldiers.json"
+      }
+    ]
   },
   {
     "last_name": "Škvorc",
@@ -83583,7 +85597,28 @@
     "soldier_id": "0058003192",
     "pdf_x_end": 458.3,
     "birth_place": "Koprivnica",
-    "party": "SKOJ"
+    "party": "SKOJ",
+    "ethnicity": "Hrvatica",
+    "borrowed": [
+      "ethnicity",
+      "occupation"
+    ],
+    "occupation": "domaćica",
+    "other_sources": [
+      {
+        "soldier_id": "0035113189",
+        "name": "Štok-Blažeković Franje Dragica",
+        "additional_info": "r. 1923, Koprivnica, Hrvatica, domaćica, čl. SKOJ-a, NOV 1943.",
+        "pdf_file": "32-divizija-borci.pdf",
+        "pdf_page": 133,
+        "pdf_x": 127.0,
+        "pdf_y": 676.7,
+        "pdf_x_end": 277.4,
+        "pdf_y_end": 683.7,
+        "unit_detail": "brigada Matija Gubec",
+        "unit_file": "32-divizija-soldiers.json"
+      }
+    ]
   },
   {
     "last_name": "Štorga",
@@ -83971,7 +86006,28 @@
     "soldier_id": "0058003205",
     "pdf_x_end": 289.1,
     "birth_place": "Krapina",
-    "party": "SKOJ"
+    "party": "SKOJ",
+    "ethnicity": "Hrvatica",
+    "borrowed": [
+      "ethnicity",
+      "occupation"
+    ],
+    "occupation": "radnica",
+    "other_sources": [
+      {
+        "soldier_id": "0035107782",
+        "name": "Napan Milica",
+        "additional_info": "rođ. Strok; r. 1922, Krapina, Hrvatica, radnica, čl. SKOJ-a, NOV 1944.",
+        "pdf_file": "32-divizija-borci.pdf",
+        "pdf_page": 12,
+        "pdf_x": 109.0,
+        "pdf_y": 464.3,
+        "pdf_x_end": 260.3,
+        "pdf_y_end": 491.2,
+        "unit_detail": "prištapske jedinice",
+        "unit_file": "32-divizija-soldiers.json"
+      }
+    ]
   },
   {
     "last_name": "Štrucelj",
@@ -84006,7 +86062,28 @@
     "soldier_id": "0058003207",
     "pdf_x_end": 289.4,
     "birth_place": "Ozalj, Karlovac",
-    "party": "KPJ"
+    "party": "KPJ",
+    "ethnicity": "Hrvat",
+    "borrowed": [
+      "ethnicity",
+      "occupation"
+    ],
+    "occupation": "obrtnik",
+    "other_sources": [
+      {
+        "soldier_id": "0035113222",
+        "name": "Štrucef Stjepana Janko",
+        "additional_info": "r. 1912, s. Ozalj, Karlovac, Hrvat, obrtnik, čl. KPJ, NOV 1944.",
+        "pdf_file": "32-divizija-borci.pdf",
+        "pdf_page": 78,
+        "pdf_x": 290.5,
+        "pdf_y": 680.0,
+        "pdf_x_end": 441.8,
+        "pdf_y_end": 687.0,
+        "unit_detail": "udarna brigada Braća Radić",
+        "unit_file": "32-divizija-soldiers.json"
+      }
+    ]
   },
   {
     "last_name": "Šuka",
@@ -84921,7 +86998,28 @@
     "pdf_file": "kalnicki-odred.pdf",
     "soldier_id": "0058003246",
     "pdf_x_end": 281.5,
-    "birth_place": "Ljubeščica, Novi Marof"
+    "birth_place": "Ljubeščica, Novi Marof",
+    "ethnicity": "Hrvat",
+    "borrowed": [
+      "ethnicity",
+      "occupation"
+    ],
+    "occupation": "radnik",
+    "other_sources": [
+      {
+        "soldier_id": "0035113347",
+        "name": "Žeželić Franje Drago",
+        "additional_info": "r. 1922, s. Ljubeščica, Novi Marof, Hrvat, radnik, NOV",
+        "pdf_file": "32-divizija-borci.pdf",
+        "pdf_page": 87,
+        "pdf_x": 298.6,
+        "pdf_y": 310.4,
+        "pdf_x_end": 450.0,
+        "pdf_y_end": 327.0,
+        "unit_detail": "udarna brigada Braća Radić",
+        "unit_file": "32-divizija-soldiers.json"
+      }
+    ]
   },
   {
     "last_name": "Žeželj",
@@ -85149,7 +87247,40 @@
     "pdf_file": "kalnicki-odred.pdf",
     "soldier_id": "0058003255",
     "pdf_x_end": 281.5,
-    "birth_place": "Stara Gradiška"
+    "birth_place": "Stara Gradiška",
+    "ethnicity": "Jugoslaven",
+    "borrowed": [
+      "ethnicity",
+      "occupation"
+    ],
+    "occupation": "učenik",
+    "other_sources": [
+      {
+        "soldier_id": "0035113382",
+        "name": "Žimbrek Juraja Dragutin",
+        "additional_info": "r. 1925, s. Stara Gradiška, Jugoslaven, učenik, NOV 1944.",
+        "pdf_file": "32-divizija-borci.pdf",
+        "pdf_page": 87,
+        "pdf_x": 296.9,
+        "pdf_y": 594.4,
+        "pdf_x_end": 448.0,
+        "pdf_y_end": 620.6,
+        "unit_detail": "udarna brigada Braća Radić",
+        "unit_file": "32-divizija-soldiers.json"
+      },
+      {
+        "soldier_id": "0035009894",
+        "name": "Žimbrek Dragutin",
+        "additional_info": "",
+        "pdf_file": "32-divizija.pdf",
+        "pdf_page": 41,
+        "pdf_x": 56.4,
+        "pdf_y": 165.7,
+        "pdf_x_end": 145.6,
+        "pdf_y_end": 175.2,
+        "unit_file": "32-divizija-soldiers.json"
+      }
+    ]
   },
   {
     "last_name": "Žitnjak",

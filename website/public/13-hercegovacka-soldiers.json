@@ -50,7 +50,21 @@
     "pdf_file": "13-hercegovacka.pdf",
     "soldier_id": "0100000003",
     "pdf_x_end": 354.3,
-    "unit_detail": "2. bataljon"
+    "unit_detail": "2. bataljon",
+    "other_sources": [
+      {
+        "soldier_id": "9022019890",
+        "name": "Avramović (Đorđe) Milan",
+        "additional_info": "rođen 1926, Čelebići (Konjic). Srbin, poginuo 1945. u NOBu, Blažuj",
+        "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/BiH.pdf#page=1669",
+        "source_page": 1669,
+        "ref_book": "zrtve-rata-1964-bih"
+      }
+    ],
+    "ethnicity": "Srbin",
+    "borrowed": [
+      "ethnicity"
+    ]
   },
   {
     "last_name": "Adžović",
@@ -822,7 +836,30 @@
     "pdf_file": "13-hercegovacka.pdf",
     "soldier_id": "0100000040",
     "unit_detail": "2. bataljon",
-    "pdf_x_end": 351.1
+    "pdf_x_end": 351.1,
+    "other_sources": [
+      {
+        "soldier_id": "0101000005",
+        "name": "Arar J Niko",
+        "additional_info": "rođen 1911. god. u Šurmancima. Borac. Poginuo u februaru 1945. god. u Ostrošcu-Konjic.",
+        "pdf_file": "12-hercegovacka.pdf",
+        "pdf_page": 13,
+        "pdf_x": 25.6,
+        "pdf_y": 311.2,
+        "pdf_x_end": 356.2,
+        "pdf_y_end": 331.3,
+        "rank": "borac",
+        "unit_file": "12-hercegovacka-soldiers.json"
+      }
+    ],
+    "variants": {
+      "death": [
+        {
+          "date": "02.1945",
+          "place": "Ostrošac, Konjic"
+        }
+      ]
+    }
   },
   {
     "last_name": "Arnautović",
@@ -2761,7 +2798,23 @@
     "pdf_y_end": 43.0,
     "pdf_file": "13-hercegovacka.pdf",
     "soldier_id": "0100000137",
-    "pdf_x_end": 220.8
+    "pdf_x_end": 220.8,
+    "other_sources": [
+      {
+        "soldier_id": "0125000079",
+        "name": "Bibić Arif",
+        "additional_info": "iz Sarajeva, u Bataljonu od januara 1944, borac, poginuo na Pijescima kod Mostara oktobra 1944.",
+        "pdf_file": "mostarski-bataljon.pdf",
+        "pdf_page": 51,
+        "pdf_x": 127.0,
+        "pdf_y": 175.7,
+        "pdf_x_end": 292.9,
+        "pdf_y_end": 222.9,
+        "unit_detail": "Mostarski bataljon u Mostarskom partizanskom odredu (juni 1943 — maj 1944)",
+        "rank": "borac",
+        "unit_file": "mostarski-bataljon-soldiers.json"
+      }
+    ]
   },
   {
     "last_name": "Bilić",
@@ -5535,7 +5588,30 @@
     "pdf_file": "13-hercegovacka.pdf",
     "soldier_id": "0100000275",
     "unit_detail": "4. bataljon",
-    "pdf_x_end": 355.6
+    "pdf_x_end": 355.6,
+    "other_sources": [
+      {
+        "soldier_id": "9022003492",
+        "name": "Čarlija (Nikola) Vasilj",
+        "additional_info": "rođen 1917, Kačanj (Bileća). Srbin, poginuo 1944. u NOBu, Žegulja",
+        "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/BiH.pdf#page=225",
+        "source_page": 225,
+        "ref_book": "zrtve-rata-1964-bih"
+      }
+    ],
+    "ethnicity": "Srbin",
+    "borrowed": [
+      "death_date",
+      "death_place",
+      "ethnicity"
+    ],
+    "death_date": "1944",
+    "death_place": "Žegulja",
+    "variants": {
+      "born": [
+        "1917"
+      ]
+    }
   },
   {
     "last_name": "Corlija",
@@ -6030,7 +6106,30 @@
     "soldier_id": "0100000300",
     "birth_place": "G. Paprasko, Jablanica",
     "unit_detail": "2. bataljon",
-    "pdf_x_end": 356.5
+    "pdf_x_end": 356.5,
+    "other_sources": [
+      {
+        "soldier_id": "9022018235",
+        "name": "Dželmo (Hasan) Ismet",
+        "additional_info": "rođen 1920, Gornje Paprasko (Jablanica). Musliman, poginuo 1945. u NOBu, Slovenija",
+        "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/BiH.pdf#page=1562",
+        "source_page": 1562,
+        "ref_book": "zrtve-rata-1964-bih"
+      }
+    ],
+    "ethnicity": "Musliman",
+    "borrowed": [
+      "death_date",
+      "death_place",
+      "ethnicity"
+    ],
+    "death_date": "1945",
+    "death_place": "Slovenija",
+    "variants": {
+      "born": [
+        "1920"
+      ]
+    }
   },
   {
     "last_name": "Delmo",
@@ -6049,7 +6148,25 @@
     "soldier_id": "0100000301",
     "birth_place": "G. Paprasko, Jablanica",
     "unit_detail": "3. bataljon",
-    "pdf_x_end": 356.5
+    "pdf_x_end": 356.5,
+    "other_sources": [
+      {
+        "soldier_id": "9022018236",
+        "name": "Dželmo (Hasan) Sadik",
+        "additional_info": "rođen 1917, Gornje Paprasko (Jablanica). Musliman, poginuo 1945. u NOBu, Ivan sedlo",
+        "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/BiH.pdf#page=1562",
+        "source_page": 1562,
+        "ref_book": "zrtve-rata-1964-bih"
+      }
+    ],
+    "ethnicity": "Musliman",
+    "borrowed": [
+      "death_date",
+      "death_place",
+      "ethnicity"
+    ],
+    "death_date": "1945",
+    "death_place": "Ivan sedlo"
   },
   {
     "last_name": "Demirović",
@@ -8101,7 +8218,6 @@
     "fathers_name": "",
     "full_name": "Fafner Mladen",
     "additional_info": "Jablanica, poginuo 27. 3. 1945, Ivan-planina",
-    "birth_year": "",
     "birth_place": "Jablanica",
     "death_date": "27.03.1945",
     "death_place": "Ivan-planina",
@@ -8112,7 +8228,23 @@
     "pdf_y_end": 161.1,
     "pdf_file": "13-hercegovacka.pdf",
     "soldier_id": "0100000403",
-    "pdf_x_end": 335.4
+    "pdf_x_end": 335.4,
+    "other_sources": [
+      {
+        "soldier_id": "9022018260",
+        "name": "Safner (Boško) Mladen",
+        "additional_info": "rođen 1926, Jablanica. Srbin, poginuo 1945. u NOBu, Ivan Pl.bradina",
+        "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/BiH.pdf#page=1563",
+        "source_page": 1563,
+        "ref_book": "zrtve-rata-1964-bih"
+      }
+    ],
+    "ethnicity": "Srbin",
+    "borrowed": [
+      "birth_year",
+      "ethnicity"
+    ],
+    "birth_year": "1926"
   },
   {
     "last_name": "Falak",
@@ -11124,7 +11256,26 @@
     "pdf_file": "13-hercegovacka.pdf",
     "soldier_id": "0100000552",
     "unit_detail": "2. bataljon",
-    "pdf_x_end": 366.5
+    "pdf_x_end": 366.5,
+    "other_sources": [
+      {
+        "soldier_id": "9022018250",
+        "name": "Honđo (Salko) Safet",
+        "additional_info": "rođen 1926, Jablanica. Musliman, poginuo 1945. u NOBu, Ivan Pl.bradina",
+        "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/BiH.pdf#page=1563",
+        "source_page": 1563,
+        "ref_book": "zrtve-rata-1964-bih"
+      }
+    ],
+    "ethnicity": "Musliman",
+    "borrowed": [
+      "ethnicity"
+    ],
+    "variants": {
+      "born": [
+        "1926"
+      ]
+    }
   },
   {
     "last_name": "Horvatić",
@@ -16239,7 +16390,21 @@
     "pdf_file": "13-hercegovacka.pdf",
     "soldier_id": "0100000803",
     "unit_detail": "3. bataljon",
-    "pdf_x_end": 362.8
+    "pdf_x_end": 362.8,
+    "other_sources": [
+      {
+        "soldier_id": "9022013050",
+        "name": "Kudra (Smajo) Mirzo",
+        "additional_info": "rođen 1924, Tasovčići (Čapljina). Srbin, poginuo 1945. u NOBu, Ostrožac",
+        "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/BiH.pdf#page=1158",
+        "source_page": 1158,
+        "ref_book": "zrtve-rata-1964-bih"
+      }
+    ],
+    "ethnicity": "Srbin",
+    "borrowed": [
+      "ethnicity"
+    ]
   },
   {
     "last_name": "Kudra",
@@ -25440,7 +25605,6 @@
     "fathers_name": "Andrija",
     "full_name": "Prelac Andrije Stjepan",
     "additional_info": "Martinske Vasi, Križevci, 28. 3. 1945, Ivan--planina, 3. bat.",
-    "birth_year": "",
     "birth_place": "Martinske Vasi, Križevci",
     "death_date": "28.03.1945",
     "death_place": "Ivan-planina",
@@ -25452,7 +25616,23 @@
     "pdf_file": "13-hercegovacka.pdf",
     "soldier_id": "0100001283",
     "unit_detail": "3. bataljon",
-    "pdf_x_end": 346.0
+    "pdf_x_end": 346.0,
+    "other_sources": [
+      {
+        "soldier_id": "9021053240",
+        "name": "Prelec (Andro) Stjepan",
+        "additional_info": "rođen 1919, Martinova Ves (Vrbovec). Hrvat, poginuo 1945. u NOBu, Ivan Planina",
+        "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/Hrv.pdf#page=2562",
+        "source_page": 2562,
+        "ref_book": "zrtve-rata-1964-hrv"
+      }
+    ],
+    "ethnicity": "Hrvat",
+    "borrowed": [
+      "birth_year",
+      "ethnicity"
+    ],
+    "birth_year": "1919"
   },
   {
     "last_name": "Premilovac",
@@ -26958,13 +27138,42 @@
         "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/BiH.pdf#page=1881",
         "source_page": 1881,
         "ref_book": "zrtve-rata-1964-bih"
+      },
+      {
+        "soldier_id": "0125000566",
+        "name": "Racio J Stevo",
+        "additional_info": "rođen 1922, Zijemlji, Mostar, trgovački pomoćnik, član KPJ od 1941, u Bataljonu od septembra 1941, komesar čete, poginuo u Pijescima kod Mostara oktobra 1944.",
+        "pdf_file": "mostarski-bataljon.pdf",
+        "pdf_page": 27,
+        "pdf_x": 115.0,
+        "pdf_y": 182.5,
+        "pdf_x_end": 281.0,
+        "pdf_y_end": 267.8,
+        "unit_detail": "Konjički bataljon (septembar 1941 — juni 1942)",
+        "rank": "komesar čete",
+        "unit_file": "mostarski-bataljon-soldiers.json"
       }
     ],
     "rank": "pomoćnik političkog komesara",
-    "ethnicity": "Srbin",
+    "occupation": "trgovački pomoćnik",
     "borrowed": [
-      "ethnicity"
-    ]
+      "ethnicity",
+      "occupation",
+      "party"
+    ],
+    "party": "KPJ 1941",
+    "ethnicity": "Srbin",
+    "variants": {
+      "born": [
+        "1922"
+      ],
+      "death": [
+        {
+          "date": "10.1944",
+          "place": "Pijesci"
+        }
+      ]
+    }
   },
   {
     "last_name": "Rašić",
@@ -28933,7 +29142,26 @@
     "pdf_file": "13-hercegovacka.pdf",
     "soldier_id": "0100001456",
     "unit_detail": "1. bataljon",
-    "pdf_x_end": 348.8
+    "pdf_x_end": 348.8,
+    "other_sources": [
+      {
+        "soldier_id": "9022032190",
+        "name": "Selimić (Alija) Ahmet",
+        "additional_info": "rođen 1929, Dabrica (Stolac). Musliman, poginuo 1945. u NOBu, Ivan sedlo",
+        "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/BiH.pdf#page=2584",
+        "source_page": 2584,
+        "ref_book": "zrtve-rata-1964-bih"
+      }
+    ],
+    "ethnicity": "Musliman",
+    "borrowed": [
+      "ethnicity"
+    ],
+    "variants": {
+      "born": [
+        "1929"
+      ]
+    }
   },
   {
     "last_name": "Selimić",

@@ -7044,7 +7044,17 @@
     "pdf_file": "18-srpska.pdf",
     "soldier_id": "0128000353",
     "pdf_x_end": 371.0,
-    "birth_place": "Makce"
+    "birth_place": "Makce",
+    "other_sources": [
+      {
+        "soldier_id": "9005001867",
+        "name": "Bogić Dragoslav",
+        "additional_info": "1926",
+        "source_url": "https://biblioteka.poreklo.rs/ResCarta/jsp/RcWebImageViewer.jsp?doc_id=0fa57049-5775-4da5-a8e6-fb3d1a4ecdad/00000001/00000001/00000430&pg_seq=68",
+        "source_page": 64,
+        "ref_book": "seoske-hronike"
+      }
+    ]
   },
   {
     "last_name": "Bogin",
@@ -8698,7 +8708,24 @@
     "birth_place": "Rabrovo",
     "death_type": "poginuo",
     "death_date": "03.1945",
-    "death_place": "u rejonu Gradačca"
+    "death_place": "u rejonu Gradačca",
+    "other_sources": [
+      {
+        "soldier_id": "0019000061",
+        "name": "Brsanović Radulj",
+        "additional_info": "borac bojne komore 18. srpske brigade, rođen u selu Rabrovu kod Kučeva, poginuo 18. marta 1945. god. kod sela Turića blizu Gradačca u borbi protiv četnika; sahranjen u selu Turiću.",
+        "pdf_file": "25-srpska-divizija.pdf",
+        "pdf_page": 53,
+        "pdf_x": 114.6,
+        "pdf_y": 463.5,
+        "pdf_x_end": 373.6,
+        "pdf_y_end": 498.0,
+        "pdf_x_left": 93.4,
+        "unit_detail": "18. srpska brigada",
+        "rank": "borac",
+        "unit_file": "25-srpska-divizija-soldiers.json"
+      }
+    ]
   },
   {
     "last_name": "Brsanović",
@@ -9841,10 +9868,10 @@
   },
   {
     "last_name": "Cenić",
-    "middle_name": "",
+    "middle_name": "O",
     "first_name": "Čedomir",
-    "fathers_name": "",
-    "full_name": "Cenić Čedomir",
+    "fathers_name": "O",
+    "full_name": "Cenić O Čedomir",
     "additional_info": "1921, Kaona. Ranjen aprila 1945. u rejonu Modriče",
     "birth_year": "1921",
     "pdf_page": 110,
@@ -9854,7 +9881,35 @@
     "pdf_file": "18-srpska.pdf",
     "soldier_id": "0128000497",
     "pdf_x_end": 366.0,
-    "birth_place": "Kaona"
+    "birth_place": "Kaona",
+    "death_type": "umro",
+    "borrowed": [
+      "death_date",
+      "death_place",
+      "death_type"
+    ],
+    "death_date": "1960",
+    "death_place": "Kaona",
+    "other_sources": [
+      {
+        "soldier_id": "0073000766",
+        "name": "Jenić O Čedomir",
+        "additional_info": "rođen 1920. u Kaoni, Kučevo, u NOVJ od oktobra 1944, borac 19. srpske brigade, umro 1960. u Kaoni.",
+        "pdf_file": "19-srpska.pdf",
+        "pdf_page": 105,
+        "pdf_x": 74.8,
+        "pdf_y": 35.7,
+        "pdf_x_end": 380.3,
+        "pdf_y_end": 52.5,
+        "rank": "borac",
+        "unit_file": "19-srpska-soldiers.json"
+      }
+    ],
+    "variants": {
+      "born": [
+        "1920"
+      ]
+    }
   },
   {
     "last_name": "Serafimović",
@@ -9945,7 +10000,21 @@
     "birth_place": "Veliki Izvor",
     "death_type": "poginuo",
     "death_date": "02.1945",
-    "death_place": "Zvornik"
+    "death_place": "Zvornik",
+    "other_sources": [
+      {
+        "soldier_id": "9025038935",
+        "name": "Calović (Cvetko) Milan",
+        "additional_info": "rođen 1923, Veliki Izvor (Zaječar). Srbin, poginuo 1945. u NOBu, Zvornik",
+        "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/Srb.pdf#page=1408",
+        "source_page": 1408,
+        "ref_book": "zrtve-rata-1964-srb"
+      }
+    ],
+    "ethnicity": "Srbin",
+    "borrowed": [
+      "ethnicity"
+    ]
   },
   {
     "last_name": "Colović",
@@ -10029,7 +10098,24 @@
     "birth_place": "Veliki Izvor",
     "death_type": "poginuo",
     "death_date": "12.1944",
-    "death_place": "Požega"
+    "death_place": "Požega",
+    "other_sources": [
+      {
+        "soldier_id": "0019000074",
+        "name": "Calović Mirče",
+        "additional_info": "ili Colović; borac 3. bataljona 18. srpske brigade, rođen 1919. god. u selu Velikom Izvoru kod Zaječara, nestao 5. decembra 1944. god. kod sela Krstaca blizu Požege u borbi protiv Nemaca.",
+        "pdf_file": "25-srpska-divizija.pdf",
+        "pdf_page": 17,
+        "pdf_x": 117.7,
+        "pdf_y": 320.7,
+        "pdf_x_end": 376.3,
+        "pdf_y_end": 355.1,
+        "pdf_x_left": 95.9,
+        "unit_detail": "3. bataljon, 18. srpska brigada",
+        "rank": "borac",
+        "unit_file": "25-srpska-divizija-soldiers.json"
+      }
+    ]
   },
   {
     "last_name": "Colović",
@@ -13012,7 +13098,27 @@
     "pdf_file": "18-srpska.pdf",
     "soldier_id": "0128000654",
     "pdf_x_end": 202.8,
-    "birth_place": "Sena"
+    "birth_place": "Sena",
+    "other_sources": [
+      {
+        "soldier_id": "9025016292",
+        "name": "Dagić (Radenko) Milan",
+        "additional_info": "rođen 1920, Sena (Kučevo). Srbin, poginuo od ustaša 1945. u NOBu, Posavina",
+        "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/Srb.pdf#page=664",
+        "source_page": 664,
+        "ref_book": "zrtve-rata-1964-srb"
+      }
+    ],
+    "ethnicity": "Srbin",
+    "borrowed": [
+      "death_date",
+      "death_place",
+      "death_type",
+      "ethnicity"
+    ],
+    "death_type": "poginuo",
+    "death_date": "1945",
+    "death_place": "Posavina"
   },
   {
     "last_name": "Dragić",
@@ -17546,7 +17652,28 @@
     "death_type": "poginuo",
     "death_date": "02.1945",
     "death_place": "Zvornik",
-    "rank": "politički komesar čete"
+    "rank": "politički komesar čete",
+    "occupation": "trgovački pomoćnik",
+    "borrowed": [
+      "occupation"
+    ],
+    "other_sources": [
+      {
+        "soldier_id": "0019000140",
+        "name": "Ilić Borislav",
+        "additional_info": "poručnik, politički komesar 6. čete 1. bataljona 18. srpske brigade, trgovački pomoćnik, rođen 1925. god. u selu Kamenici (verovatno kod Aleksinca — prim. red.), poginuo 3 februara 1945. god. kod Zvornika u borbi protiv Nemaca; sahranjen u Zvorniku.",
+        "pdf_file": "25-srpska-divizija.pdf",
+        "pdf_page": 45,
+        "pdf_x": 120.2,
+        "pdf_y": 348.0,
+        "pdf_x_end": 379.3,
+        "pdf_y_end": 391.1,
+        "pdf_x_left": 98.8,
+        "unit_detail": "6. četa, 1. bataljon, 18. srpska brigada",
+        "rank": "poručnik, politički komesar",
+        "unit_file": "25-srpska-divizija-soldiers.json"
+      }
+    ]
   },
   {
     "last_name": "Ilić",
@@ -25162,10 +25289,10 @@
   },
   {
     "last_name": "Jevtić",
-    "middle_name": "",
+    "middle_name": "P",
     "first_name": "Vojislav",
-    "fathers_name": "",
-    "full_name": "Jevtić Vojislav",
+    "fathers_name": "P",
+    "full_name": "Jevtić P Vojislav",
     "additional_info": "1906, Stamnica",
     "birth_year": "1906",
     "pdf_page": 36,
@@ -25175,7 +25302,23 @@
     "pdf_file": "18-srpska.pdf",
     "soldier_id": "0128001249",
     "pdf_x_end": 360.2,
-    "birth_place": "Stamnica"
+    "birth_place": "Stamnica",
+    "other_sources": [
+      {
+        "soldier_id": "0073000748",
+        "name": "Jeftić P Vojislav",
+        "additional_info": "rođen 1906. u Stamnici, Petrovac na Mlavi, u NOVJ od oktobra 1944, borac trupne komore 2. bataljona 19. srpske brigade (kasnije u trupnoj komori 18. srpske brigade).",
+        "pdf_file": "19-srpska.pdf",
+        "pdf_page": 106,
+        "pdf_x": 57.8,
+        "pdf_y": 239.9,
+        "pdf_x_end": 363.1,
+        "pdf_y_end": 265.8,
+        "unit_detail": "2. bataljon",
+        "rank": "borac",
+        "unit_file": "19-srpska-soldiers.json"
+      }
+    ]
   },
   {
     "last_name": "Jevtić",
@@ -30436,7 +30579,21 @@
     "birth_place": "Nikodičevo",
     "death_type": "poginuo",
     "death_date": "11.1944",
-    "death_place": "Kraljevo"
+    "death_place": "Kraljevo",
+    "other_sources": [
+      {
+        "soldier_id": "9025038887",
+        "name": "Jonović (Stanoje) Sergije",
+        "additional_info": "rođen 1908, Nikoličevo (Zaječar). Srbin, poginuo 1944. u NOBu, Kod kraljeva",
+        "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/Srb.pdf#page=1406",
+        "source_page": 1406,
+        "ref_book": "zrtve-rata-1964-srb"
+      }
+    ],
+    "ethnicity": "Srbin",
+    "borrowed": [
+      "ethnicity"
+    ]
   },
   {
     "last_name": "Jovović",
@@ -36204,7 +36361,22 @@
     "birth_place": "Kamenovo",
     "death_type": "nestao",
     "death_date": "02.1945",
-    "death_place": "Zvornik"
+    "death_place": "Zvornik",
+    "other_sources": [
+      {
+        "soldier_id": "0073001182",
+        "name": "Lukić Milić",
+        "additional_info": "iz Kamenova, borac 19. brigade, poginuo 15. februara 1945. godine, kod Zvornika.",
+        "pdf_file": "19-srpska.pdf",
+        "pdf_page": 53,
+        "pdf_x": 53.6,
+        "pdf_y": 230.0,
+        "pdf_x_end": 359.2,
+        "pdf_y_end": 246.8,
+        "rank": "borac",
+        "unit_file": "19-srpska-soldiers.json"
+      }
+    ]
   },
   {
     "last_name": "Lukić",
@@ -39175,10 +39347,10 @@
   },
   {
     "last_name": "Marković",
-    "middle_name": "",
+    "middle_name": "Ž",
     "first_name": "Andrija",
-    "fathers_name": "",
-    "full_name": "Marković Andrija",
+    "fathers_name": "Ž",
+    "full_name": "Marković Ž Andrija",
     "additional_info": "1907, Vrćenovica. Umro na frontu od bolesti",
     "birth_year": "1907",
     "pdf_page": 52,
@@ -39189,7 +39361,27 @@
     "soldier_id": "0128001939",
     "pdf_x_end": 363.7,
     "birth_place": "Vrćenovica",
-    "death_type": "umro"
+    "death_type": "umro",
+    "death_date": "02.1945",
+    "borrowed": [
+      "death_date"
+    ],
+    "other_sources": [
+      {
+        "soldier_id": "0073001292",
+        "name": "Marković Ž Andreja",
+        "additional_info": "rođen 1907. u Vrćenovici, borac (verovatno 2. čete 1. bataljona) 19. srpske brigade, poginuo februara 1945. sahranjen u Vrćenovici.",
+        "pdf_file": "19-srpska.pdf",
+        "pdf_page": 54,
+        "pdf_x": 79.2,
+        "pdf_y": 34.5,
+        "pdf_x_end": 384.9,
+        "pdf_y_end": 59.9,
+        "unit_detail": "2. četa, 1. bataljon",
+        "rank": "borac",
+        "unit_file": "19-srpska-soldiers.json"
+      }
+    ]
   },
   {
     "last_name": "Marković",
@@ -50661,7 +50853,28 @@
     "birth_place": "Rabrovo",
     "death_type": "poginuo",
     "death_date": "01.1945",
-    "death_place": "u rejonu Drinjače"
+    "death_place": "u rejonu Drinjače",
+    "occupation": "zemljoradnik",
+    "borrowed": [
+      "occupation"
+    ],
+    "other_sources": [
+      {
+        "soldier_id": "0019000418",
+        "name": "Milošević Milan",
+        "additional_info": "borac 4. bataljona 18. srpske brigade, zemljoradnik, rođen 1926. god. u selu Rabrovu kod Kučeva, poginuo 24. januara 1945. god. kod Mijatovića blizu sela Drinjače (Zvornik) u borbi protiv Nemaca.",
+        "pdf_file": "25-srpska-divizija.pdf",
+        "pdf_page": 43,
+        "pdf_x": 126.6,
+        "pdf_y": 362.6,
+        "pdf_x_end": 385.4,
+        "pdf_y_end": 397.0,
+        "pdf_x_left": 105.5,
+        "unit_detail": "4. bataljon, 18. srpska brigada",
+        "rank": "borac",
+        "unit_file": "25-srpska-divizija-soldiers.json"
+      }
+    ]
   },
   {
     "last_name": "Milošević",
@@ -50953,7 +51166,24 @@
     "pdf_x_end": 364.5,
     "death_type": "poginuo",
     "death_date": "07.1944",
-    "death_place": "kod Šatre"
+    "death_place": "kod Šatre",
+    "other_sources": [
+      {
+        "soldier_id": "0019000483",
+        "name": "Nilošević Rade",
+        "additional_info": "borac 3. bataljona 18. srpske brigade, rođen 1927. god., poginuo 20. jula 1944. god. kod sela Šatre blizu Kuršumlije u borbi protiv četnika.",
+        "pdf_file": "25-srpska-divizija.pdf",
+        "pdf_page": 6,
+        "pdf_x": 88.1,
+        "pdf_y": 175.6,
+        "pdf_x_end": 346.5,
+        "pdf_y_end": 201.4,
+        "pdf_x_left": 67.0,
+        "unit_detail": "3. bataljon, 18. srpska brigada",
+        "rank": "borac",
+        "unit_file": "25-srpska-divizija-soldiers.json"
+      }
+    ]
   },
   {
     "last_name": "Milošević",
@@ -54582,7 +54812,24 @@
     "death_type": "poginuo",
     "death_date": "01.1945",
     "death_place": "Vlasenica",
-    "rank": "politički komesar čete"
+    "rank": "politički komesar čete",
+    "other_sources": [
+      {
+        "soldier_id": "0019000453",
+        "name": "Nedeljković Voško",
+        "additional_info": "borac 3. čete 2. bataljona 18. srpske brigade, rođen 1924. god. u selu Gumerištu kod Vranja, poginuo 11. januara 1945. god. na brdu Kiku kod sela Šekovića blizu Vlasenice u borbi protiv Nemaca; sahranjen u selu Stuparima kod Vlasenice.",
+        "pdf_file": "25-srpska-divizija.pdf",
+        "pdf_page": 21,
+        "pdf_x": 117.4,
+        "pdf_y": 279.2,
+        "pdf_x_end": 375.5,
+        "pdf_y_end": 322.3,
+        "pdf_x_left": 95.6,
+        "unit_detail": "3. četa, 2. bataljon, 18. srpska brigada",
+        "rank": "borac",
+        "unit_file": "25-srpska-divizija-soldiers.json"
+      }
+    ]
   },
   {
     "last_name": "Nedeljković",
@@ -58444,7 +58691,23 @@
     "pdf_x_end": 363.7,
     "birth_place": "Rabrovo",
     "death_type": "poginuo",
-    "death_place": "Bosna"
+    "death_place": "Bosna",
+    "other_sources": [
+      {
+        "soldier_id": "9025016208",
+        "name": "Ćirković (Miloš) Blagoje",
+        "additional_info": "rođen 1910, Rabrovo (Kučevo). Srbin, poginuo 1945. u NOBu, Garevica,bosna",
+        "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/Srb.pdf#page=661",
+        "source_page": 661,
+        "ref_book": "zrtve-rata-1964-srb"
+      }
+    ],
+    "ethnicity": "Srbin",
+    "borrowed": [
+      "death_date",
+      "ethnicity"
+    ],
+    "death_date": "1945"
   },
   {
     "last_name": "Nitin",
@@ -59478,7 +59741,21 @@
     "birth_place": "Šetoljs",
     "death_type": "poginuo",
     "death_date": "11.1944",
-    "death_place": "Kraljevo"
+    "death_place": "Kraljevo",
+    "other_sources": [
+      {
+        "soldier_id": "9025024578",
+        "name": "Obradović (Ranko) Stano",
+        "additional_info": "rođen 1925, Šetonje (Petrovac). Srbin, poginuo 1944. u NOBu, Kraljevo",
+        "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/Srb.pdf#page=954",
+        "source_page": 954,
+        "ref_book": "zrtve-rata-1964-srb"
+      }
+    ],
+    "ethnicity": "Srbin",
+    "borrowed": [
+      "ethnicity"
+    ]
   },
   {
     "last_name": "Obradović",
@@ -65321,7 +65598,22 @@
     "pdf_x_end": 219.7,
     "birth_place": "Kučevo",
     "death_type": "poginuo",
-    "death_place": "Bosna"
+    "death_place": "Bosna",
+    "other_sources": [
+      {
+        "soldier_id": "0073002238",
+        "name": "Perišić Vlado",
+        "additional_info": "rođen 1914. godine, u Kučevu, borac 19. brigade, poginuo u Bosni.",
+        "pdf_file": "19-srpska.pdf",
+        "pdf_page": 57,
+        "pdf_x": 53.7,
+        "pdf_y": 186.6,
+        "pdf_x_end": 359.8,
+        "pdf_y_end": 203.2,
+        "rank": "borac",
+        "unit_file": "19-srpska-soldiers.json"
+      }
+    ]
   },
   {
     "last_name": "Perković",
@@ -74429,7 +74721,29 @@
     "pdf_x_end": 223.2,
     "birth_place": "Varšava",
     "death_type": "poginuo",
-    "death_date": "1945"
+    "death_date": "1945",
+    "death_place": "kod sela Kadara blizu Modriča",
+    "borrowed": [
+      "death_place"
+    ],
+    "other_sources": [
+      {
+        "soldier_id": "0019000615",
+        "name": "Račinski Boris",
+        "additional_info": "borac 2. bataljona 18. srpske brigade, rođen 23. jula 1923. god. u Varšavi (Poljska) poginuo 23. aprila 1945. god. kod sela Kadara blizu Modriča u borbi protiv ustaša; sahranjen na položaju.",
+        "pdf_file": "25-srpska-divizija.pdf",
+        "pdf_page": 78,
+        "pdf_x": 83.5,
+        "pdf_y": 407.1,
+        "pdf_x_end": 342.7,
+        "pdf_y_end": 442.2,
+        "pdf_x_left": 62.1,
+        "unit_detail": "2. bataljon, 18. srpska brigada",
+        "rank": "borac",
+        "unit_file": "25-srpska-divizija-soldiers.json"
+      }
+    ],
+    "birth_date": "23.07.1923"
   },
   {
     "last_name": "Rašić",
@@ -77587,7 +77901,24 @@
     "birth_place": "Velika Plana",
     "death_type": "poginuo",
     "death_date": "08.1944",
-    "death_place": "Niševac"
+    "death_place": "Niševac",
+    "other_sources": [
+      {
+        "soldier_id": "0019000646",
+        "name": "Simonović Ljubomir",
+        "additional_info": "borac 3. bataljona 18. srpske brigade, rođen u selu Velikoj Plani kod Prokuplja, poginuo 18. avgusta 1944. god. kod sela Niševca blizu Svrljiga u borbi protiv Bugara.",
+        "pdf_file": "25-srpska-divizija.pdf",
+        "pdf_page": 5,
+        "pdf_x": 113.8,
+        "pdf_y": 326.0,
+        "pdf_x_end": 372.2,
+        "pdf_y_end": 361.1,
+        "pdf_x_left": 92.5,
+        "unit_detail": "3. bataljon, 18. srpska brigada",
+        "rank": "borac",
+        "unit_file": "25-srpska-divizija-soldiers.json"
+      }
+    ]
   },
   {
     "last_name": "Simonović",
@@ -81649,7 +81980,24 @@
     "birth_place": "Makce",
     "death_type": "poginuo",
     "death_date": "01.1945",
-    "death_place": "Vlasenica"
+    "death_place": "Vlasenica",
+    "other_sources": [
+      {
+        "soldier_id": "0019000701",
+        "name": "Stekić Slobodan",
+        "additional_info": "borac 3. čete 3. bataljona 18. srpske brigade, rođen u selu Makcima kod Velikog Gradišta, poginuo 11. januara 1945. god. kod Vlasenice u borbi protiv Nemaca; sahranjen u selu Capardima kod Zvornika.",
+        "pdf_file": "25-srpska-divizija.pdf",
+        "pdf_page": 25,
+        "pdf_x": 118.4,
+        "pdf_y": 304.2,
+        "pdf_x_end": 377.9,
+        "pdf_y_end": 338.6,
+        "pdf_x_left": 97.3,
+        "unit_detail": "3. četa, 3. bataljon, 18. srpska brigada",
+        "rank": "borac",
+        "unit_file": "25-srpska-divizija-soldiers.json"
+      }
+    ]
   },
   {
     "last_name": "Stepić",
@@ -88854,7 +89202,32 @@
     "pdf_file": "18-srpska.pdf",
     "soldier_id": "0128004399",
     "pdf_x_end": 388.3,
-    "birth_place": "Tulare"
+    "birth_place": "Tulare",
+    "other_sources": [
+      {
+        "soldier_id": "9025027167",
+        "name": "Timonijević (Miodrag) Radivoje",
+        "additional_info": "rođen 1921, Tulare (Prokuplje). Srbin, poginuo 1945. u NOBu, Kišovnica-zvorn",
+        "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/Srb.pdf#page=1067",
+        "source_page": 1067,
+        "ref_book": "zrtve-rata-1964-srb"
+      }
+    ],
+    "ethnicity": "Srbin",
+    "borrowed": [
+      "death_date",
+      "death_place",
+      "death_type",
+      "ethnicity"
+    ],
+    "death_type": "poginuo",
+    "death_date": "1945",
+    "death_place": "Kišovnica, Zvornik",
+    "variants": {
+      "born": [
+        "1921"
+      ]
+    }
   },
   {
     "last_name": "Tinomić",
@@ -90383,7 +90756,34 @@
     "pdf_file": "18-srpska.pdf",
     "soldier_id": "0128004474",
     "pdf_x_end": 385.3,
-    "birth_place": "Gamzigrad"
+    "birth_place": "Gamzigrad",
+    "occupation": "zemljoradnik",
+    "borrowed": [
+      "death_date",
+      "death_place",
+      "death_type",
+      "occupation"
+    ],
+    "death_type": "nestao",
+    "death_date": "27.01.1945",
+    "death_place": "na Sokoliću kod sela Drinjače blizu Zvornika",
+    "other_sources": [
+      {
+        "soldier_id": "0019000760",
+        "name": "Trailović Stojan",
+        "additional_info": "borac 4. bataljona 18. srpske brigade, zemljoradnik, rođen 1913. god. u selu Gamzigradu kod Zaječara, nestao 27. januara 1945. god. na Sokoliću kod sela Drinjače blizu Zvornika u borbi protiv Nemaca.",
+        "pdf_file": "25-srpska-divizija.pdf",
+        "pdf_page": 42,
+        "pdf_x": 81.2,
+        "pdf_y": 46.5,
+        "pdf_x_end": 339.9,
+        "pdf_y_end": 90.5,
+        "pdf_x_left": 60.1,
+        "unit_detail": "4. bataljon, 18. srpska brigada",
+        "rank": "borac",
+        "unit_file": "25-srpska-divizija-soldiers.json"
+      }
+    ]
   },
   {
     "last_name": "Trajilović",
@@ -92724,7 +93124,21 @@
     "birth_place": "Busur",
     "death_type": "poginuo",
     "death_date": "11.1944",
-    "death_place": "Kraljevo"
+    "death_place": "Kraljevo",
+    "other_sources": [
+      {
+        "soldier_id": "9025024202",
+        "name": "Viduljević (Bosnjak) Božidar",
+        "additional_info": "rođen 1920, Busur (Petrovac). Srbin, poginuo 1944. u NOBu, Kraljevo",
+        "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/Srb.pdf#page=946",
+        "source_page": 946,
+        "ref_book": "zrtve-rata-1964-srb"
+      }
+    ],
+    "ethnicity": "Srbin",
+    "borrowed": [
+      "ethnicity"
+    ]
   },
   {
     "last_name": "Vinulović",
@@ -94532,13 +94946,33 @@
         "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/Srb.pdf#page=290",
         "source_page": 290,
         "ref_book": "zrtve-rata-1964-srb"
+      },
+      {
+        "soldier_id": "0019000810",
+        "name": "Zorić Dragoljub",
+        "additional_info": "borac 1. bataljona 18. srpske brigade, zemljoradnik, rođen 1926. god. u selu Češljevoj Bari kod Velikog Gradišta, poginuo 1. februara 1945. god. kod Zvornika u borbi protiv Nemaca; sahranjen u Zvorniku.",
+        "pdf_file": "25-srpska-divizija.pdf",
+        "pdf_page": 45,
+        "pdf_x": 119.4,
+        "pdf_y": 81.6,
+        "pdf_x_end": 378.3,
+        "pdf_y_end": 116.0,
+        "pdf_x_left": 98.3,
+        "unit_detail": "1. bataljon, 18. srpska brigada",
+        "rank": "borac",
+        "unit_file": "25-srpska-divizija-soldiers.json"
       }
     ],
-    "ethnicity": "Srbin",
+    "occupation": "zemljoradnik",
     "borrowed": [
-      "ethnicity"
+      "ethnicity",
+      "occupation"
     ],
+    "ethnicity": "Srbin",
     "variants": {
+      "born": [
+        "1926"
+      ],
       "death": [
         {
           "date": "1945",
