@@ -2017,6 +2017,17 @@ export const familyContributions: FamilyContribution[] = [
     from: 'V. Vuksa, praunuk',
     date: '2026-12',
   },
+  {
+    soldierId: '0001006833', // Mašanović Mirka (Marka, by the family) Andrija of Ceklin, Prva proleterska: his grandson's form of
+    // 2026-12-09 00:45 (text, photos and name allowed), his words, with one photo and a postwar video; father and death by 344075,
+    // the war in the life line by Porodična arhiva 9990000145 (344074)
+    photo: '0001006833-1.jpg',
+    photoCaption: 'U oficirskoj uniformi',
+    text: 'Teško je ranjen na Pljevljima 1. decembra 1941, nakon čega je poslije tri dana prebačen na slobodnu teritoriju, u bolnicu na Žabljak. Bio je na Sremskom frontu i učestvovao u oslobođenju Beograda. U poslijeratnom snimku govori o Trinaestojulskom ustanku u Crnoj Gori i o bici na Košćelama, 15. jula 1941, u kojoj je i sam učestvovao. Umro je u dubokoj starosti, u 88. godini života; na ispraćaju mu je govor držao Jovo Kapičić.',
+    video: 'https://youtu.be/n7JLJvmobt4',
+    from: 'V. Mašanović, unuk',
+    date: '2026-12',
+  },
 ]
 
 export function contributionsFor(soldierId: string, otherIds: (string | undefined)[] = []): FamilyContribution[] {
