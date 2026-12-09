@@ -3393,7 +3393,6 @@
     "additional_info": "Okrog, Motnik, 1905—1944",
     "birth_year": "1905",
     "death_type": "poginuo",
-    "death_date": "1944",
     "pdf_page": 4,
     "pdf_y": 452.5,
     "pdf_x": 268.3,
@@ -3411,6 +3410,14 @@
         "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/Slo.pdf#page=143",
         "source_page": 143,
         "ref_book": "zrtve-rata-1964-slo"
+      },
+      {
+        "soldier_id": "9193060302",
+        "name": "Drolc Janez",
+        "additional_info": "Žrtve po župnijah in krajih, Okrog pri Motniku (župnija Motnik): 2. DROLC, Janez, DROLČEV, h. št. 05, 11. 08. 1905, 08. 11. 1944, Ivančna Gorica, v boju, Nemci, partizan, kmet/sin",
+        "source_url": "https://www.dlib.si/details/URN:NBN:SI:DOC-QOV8O1ZW",
+        "source_page": 30,
+        "ref_book": "kamnik-zbornik"
       },
       {
         "soldier_id": "0070100710",
@@ -3437,8 +3444,10 @@
         "unit_file": "tomsiceva-soldiers.json"
       }
     ],
+    "death_date": "08.11.1944",
     "ethnicity": "Slovenac",
     "borrowed": [
+      "death_date",
       "ethnicity"
     ]
   },
@@ -10773,7 +10782,6 @@
     "additional_info": "Zg. Motnik, 1920—1944",
     "birth_year": "1920",
     "death_type": "poginuo",
-    "death_date": "1944",
     "pdf_page": 9,
     "pdf_y": 506.1,
     "pdf_x": 444.0,
@@ -10781,7 +10789,23 @@
     "pdf_file": "zidanskova.pdf",
     "soldier_id": "0065000470",
     "pdf_x_end": 557.5,
-    "birth_place": "Zg. Motnik"
+    "birth_place": "Zg. Motnik",
+    "death_date": "26.12.1944",
+    "other_sources": [
+      {
+        "soldier_id": "9193060606",
+        "name": "Kropivšek Franc",
+        "additional_info": "Žrtve po župnijah in krajih, Zgornji Motnik (župnija Motnik): 6. KROPIVŠEK, Franc, ANŽETOVČEV, h. št. 06, 08. 01. 1920, 26. 12. 1944, Sp. Slivna, v boju, Nemci, partizan, kmet/sin",
+        "source_url": "https://www.dlib.si/details/URN:NBN:SI:DOC-QOV8O1ZW",
+        "source_page": 32,
+        "ref_book": "kamnik-zbornik"
+      }
+    ],
+    "death_place": "Spodnja Slivna",
+    "borrowed": [
+      "death_date",
+      "death_place"
+    ]
   },
   {
     "last_name": "Kropušek",

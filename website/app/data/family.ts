@@ -2028,6 +2028,31 @@ export const familyContributions: FamilyContribution[] = [
     from: 'V. Mašanović, unuk',
     date: '2026-12',
   },
+  {
+    soldierId: '0043900142', // Gaćinović Miro Branko of Meka Gruda, Porodična arhiva 9990000139 (a record of 122 until the chain of
+    // 2026-12-09 moved him to the 10. hercegovačka): his son's forms of 2026-12-05 09:30 and 09:44 (text and photo yes, name no);
+    // the photo a postwar army postcard ("Uspomena iz vojske"), rotated; death by 345008
+    photo: '0043900142-1.jpg',
+    photoCaption: 'Posle rata',
+    text: 'Bio je borac od početka rata, a 1944. prešao je u Gardu u Beogradu. Ostao je vojno lice i penzionisan je kao kapetan. Umro je 2004. u Novom Sadu.',
+    from: 'iz porodične arhive',
+    date: '2026-12',
+  },
+  {
+    soldierId: '0122969455', // Petković Frane Mate of Vrpolje, Porodična arhiva 9990000140: S. Rak's form of 2026-12-05 07:46 (his
+    // granddaughter; text yes, name as initial, surname and relation); his brothers Marko 0036001486 and Nikola 0001009254, Josip
+    // 0122969456; her words on another Mate Petković "born on Zlarin" are left for 05
+    text: 'Kao mladić je u Kraljevini služio vojsku na Zlarinu, gdje se oženio i imao petero djece. U rat je otišao dan nakon pada Italije. Njegova braća Marko i Nikola poginuli su kao borci 1. proleterske dalmatinske brigade.',
+    from: 'S. Rak, unuka',
+    date: '2026-12',
+  },
+  {
+    soldierId: '0122969456', // Petković Frane Josip of Vrpolje, Porodična arhiva 9990000141: S. Rak's form of 2026-12-05 07:54 (his
+    // brother Mate's granddaughter); death patched (2012, Vrpolje)
+    text: 'Kao maloljetan bio je kurir-padobranac. Kad su fašisti do smrti istukli njegova oca Franu, a braća Marko i Nikola poginula, partizani su ga poslali na Vis, gdje je počela njegova karijera vojnog lica. Umirovljen je 1969. kao major padobranstva. Umro je 2012. u Vrpolju, a sahranjen je u Splitu.',
+    from: 'S. Rak, unuka brata',
+    date: '2026-12',
+  },
 ]
 
 export function contributionsFor(soldierId: string, otherIds: (string | undefined)[] = []): FamilyContribution[] {

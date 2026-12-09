@@ -11095,13 +11095,29 @@
         "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/Slo.pdf#page=145",
         "source_page": 145,
         "ref_book": "zrtve-rata-1964-slo"
+      },
+      {
+        "soldier_id": "9193121402",
+        "name": "Erzin Ivan",
+        "additional_info": "Žrtve po župnijah in krajih, Šmartno v Tuhinju (župnija Šmartno v Tuhinju): 2. ERZIN, Ivan, ERZINOV, h. št. 18, 07. 02. 1910, 08. 10. 1944, Notranjska, v boju, Nemci, partizan, kmet/sin",
+        "source_url": "https://www.dlib.si/details/URN:NBN:SI:DOC-QOV8O1ZW",
+        "source_page": 50,
+        "ref_book": "kamnik-zbornik"
       }
     ],
     "ethnicity": "Slovenac",
     "borrowed": [
       "birth_year",
       "ethnicity"
-    ]
+    ],
+    "variants": {
+      "death": [
+        {
+          "date": "08.10.1944",
+          "place": "pri Radij eku na Notranjskem"
+        }
+      ]
+    }
   },
   {
     "last_name": "Eržen",
@@ -16605,7 +16621,25 @@
     "death_date": "04.11.1943",
     "death_place": "Gabrje pod Ilovo goro",
     "pdf_x_end": 258.4,
-    "pdf_x_left": 140.9
+    "pdf_x_left": 140.9,
+    "other_sources": [
+      {
+        "soldier_id": "9193150103",
+        "name": "Hribar Alojz",
+        "additional_info": "Žrtve po župnijah in krajih, Cirkuše v Tuhinju (župnija Zgornji Tuhinj): 3. HRIBAR, Alojz, MATUŽETOV, h. št. 12, 21. 06. 1926, 12. 1943, Mirna, v boju, Nemci, partizan, dijak",
+        "source_url": "https://www.dlib.si/details/URN:NBN:SI:DOC-QOV8O1ZW",
+        "source_page": 54,
+        "ref_book": "kamnik-zbornik"
+      }
+    ],
+    "variants": {
+      "death": [
+        {
+          "date": "1943",
+          "place": "Mirna"
+        }
+      ]
+    }
   },
   {
     "last_name": "Hribar",
@@ -40714,7 +40748,25 @@
     "birth_place": "Šmartno v Tuhinju",
     "death_type": "poginuo",
     "death_date": "17.05.1944",
-    "death_place": "v Kačji ridi pri Novem mestu"
+    "death_place": "v Kačji ridi pri Novem mestu",
+    "other_sources": [
+      {
+        "soldier_id": "9193030308",
+        "name": "Podobnik Danilo",
+        "additional_info": "Žrtve po župnijah in krajih, Graben (župnija Kamnik): 8. PODOBNIK, Danilo, 14. 06. 1919, 18. 05. 1944, Kal pri N. mestu, v boju, Nemci, partizan, študent",
+        "source_url": "https://www.dlib.si/details/URN:NBN:SI:DOC-QOV8O1ZW",
+        "source_page": 15,
+        "ref_book": "kamnik-zbornik"
+      }
+    ],
+    "variants": {
+      "death": [
+        {
+          "date": "18.05.1944",
+          "place": "v Kačji ridi pri Novem mestu"
+        }
+      ]
+    }
   },
   {
     "last_name": "Podrebšek",
@@ -60649,7 +60701,21 @@
     "death_type": "umro",
     "death_date": "06.11.1944",
     "pdf_x_end": 261.2,
-    "pdf_x_left": 144.8
+    "pdf_x_left": 144.8,
+    "other_sources": [
+      {
+        "soldier_id": "9193010410",
+        "name": "Žavbi Stanislav",
+        "additional_info": "Žrtve po župnijah in krajih, Pšajnovica (župnija Češnjice): 10. ŽAVBI, Stanislav, GREMČEV, h. št. 03, 21. 11. 1926, 06. 11. 1944, Dolenjska, ustreljen, partizan, delavec",
+        "source_url": "https://www.dlib.si/details/URN:NBN:SI:DOC-QOV8O1ZW",
+        "source_page": 10,
+        "ref_book": "kamnik-zbornik"
+      }
+    ],
+    "death_place": "Dolenjska",
+    "borrowed": [
+      "death_place"
+    ]
   },
   {
     "last_name": "Žavbi",

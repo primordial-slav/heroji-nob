@@ -4065,6 +4065,14 @@
         "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/Slo.pdf#page=146",
         "source_page": 146,
         "ref_book": "zrtve-rata-1964-slo"
+      },
+      {
+        "soldier_id": "9193031001",
+        "name": "Borin Vincenc",
+        "additional_info": "Žrtve po župnijah in krajih, Volčji Potok (župnija Kamnik): 1. BORIN, Vincenc, ŠUŠTARJEV, h. št. 42, 1913, 02. 1945, Trebnje, v boju, domobranci, partizan, delavec",
+        "source_url": "https://www.dlib.si/details/URN:NBN:SI:DOC-QOV8O1ZW",
+        "source_page": 18,
+        "ref_book": "kamnik-zbornik"
       }
     ],
     "ethnicity": "Slovenac",
@@ -4072,7 +4080,7 @@
       "death_place",
       "ethnicity"
     ],
-    "death_place": "Dolenjska",
+    "death_place": "Trebnje",
     "variants": {
       "born": [
         "1913"
@@ -40087,6 +40095,14 @@
         "pdf_y_end": 611.9,
         "source_page": 310,
         "ref_book": "korosko-zdravstvo"
+      },
+      {
+        "soldier_id": "9193150816",
+        "name": "Podbevšek Franc",
+        "additional_info": "Žrtve po župnijah in krajih, Zgornji Tuhinj (župnija Zgornji Tuhinj): 16. PODBEVŠEK, Franc, TIŠLARJEV, h. št. 17, 20. 03. 1922, 18. 08. 1943, Sv. Gora, v boju, Nemci, partizan, mizar",
+        "source_url": "https://www.dlib.si/details/URN:NBN:SI:DOC-QOV8O1ZW",
+        "source_page": 56,
+        "ref_book": "kamnik-zbornik"
       }
     ]
   },
@@ -43455,7 +43471,25 @@
     "pdf_y_end": 432.1,
     "pdf_file": "cankarjeva.pdf",
     "soldier_id": "0061001983",
-    "pdf_x_end": 274.5
+    "pdf_x_end": 274.5,
+    "other_sources": [
+      {
+        "soldier_id": "9193080107",
+        "name": "Rems Franc",
+        "additional_info": "Žrtve po župnijah in krajih, Rudnik pri Radomljah (župnija Radomlje): 7. REMS, Franc, GRDAVOV, h. št. 11, 1904, 04. 02. 1945, Žužemberk, v boju, Nemci, partizan, delavec",
+        "source_url": "https://www.dlib.si/details/URN:NBN:SI:DOC-QOV8O1ZW",
+        "source_page": 35,
+        "ref_book": "kamnik-zbornik"
+      }
+    ],
+    "variants": {
+      "death": [
+        {
+          "date": "04.02.1945",
+          "place": "Žužemberk"
+        }
+      ]
+    }
   },
   {
     "last_name": "Remuta",
@@ -46139,7 +46173,6 @@
     "additional_info": "zvani Peter; Duplica 1913—1945",
     "birth_year": "1913",
     "death_type": "poginuo",
-    "death_date": "1945",
     "birth_place": "Duplica",
     "pdf_page": 43,
     "pdf_y": 476.5,
@@ -46169,6 +46202,14 @@
         "ref_book": "zrtve-rata-1964-slo"
       },
       {
+        "soldier_id": "9193110117",
+        "name": "Semeja Franc",
+        "additional_info": "Žrtve po župnijah in krajih, Duplica (župnija Šmarca): 17. SEMEJA, Franc, MATEVHOV, h. št. 20, 31. 03. 1914, 20. 02. 1945, Žvirče, v boju, Nemci, partizan, mizar",
+        "source_url": "https://www.dlib.si/details/URN:NBN:SI:DOC-QOV8O1ZW",
+        "source_page": 44,
+        "ref_book": "kamnik-zbornik"
+      },
+      {
         "soldier_id": "0062002266",
         "name": "Semeja Franc",
         "additional_info": "zvani Peter; Duplica, 1913—1945",
@@ -46182,12 +46223,14 @@
       }
     ],
     "unit_detail": "štab brigade",
+    "death_date": "20.02.1945",
     "ethnicity": "Slovenac",
     "borrowed": [
+      "death_date",
       "death_place",
       "ethnicity"
     ],
-    "death_place": "Žarmberk",
+    "death_place": "Žvirče",
     "variants": {
       "born": [
         "1914"
