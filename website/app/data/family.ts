@@ -289,10 +289,11 @@ export const familyContributions: FamilyContribution[] = [
   {
     soldierId: '0029000349', // Lukić Risto Veljko "Kurjak", narodni heroj, first commander of the 17. majevička; a visitor's form of 2026-11-20 22:00
     // two wartime photos as printed in a book (photographed from its pages), with the book's captions; no text, and no
-    // relation given, so a visitor's; his portrait stays the one the site had
+    // relation given, so a visitor's; his portrait stays the one the site had. The book, by his mail of 2026-12-09 18:16:
+    // Radivoje Kovačević, Kurjak s Majevice
     pieces: [
-      { kind: 'photo', file: '0029000349-1.jpg', caption: 'Na konju levo, kao komandant Majevičkog odreda, sa Rodoljubom Čolakovićem, u selu Vršani' },
-      { kind: 'photo', file: '0029000349-2.jpg', caption: 'Slijeva nadesno: Haso Burić, Veljko Lukić Kurjak, Rodoljub Čolaković, Cviko Radovanović i Nikola Simić (april 1943, selo Vršani)' },
+      { kind: 'photo', file: '0029000349-1.jpg', caption: 'Na konju levo, kao komandant Majevičkog odreda, sa Rodoljubom Čolakovićem, u selu Vršani (iz knjige Radivoja Kovačevića „Kurjak s Majevice“)' },
+      { kind: 'photo', file: '0029000349-2.jpg', caption: 'Slijeva nadesno: Haso Burić, Veljko Lukić Kurjak, Rodoljub Čolaković, Cviko Radovanović i Nikola Simić (april 1943, selo Vršani; iz knjige Radivoja Kovačevića „Kurjak s Majevice“)' },
     ],
     from: 'N. Zarić',
     origin: 'visitor',
@@ -2051,6 +2052,17 @@ export const familyContributions: FamilyContribution[] = [
     // brother Mate's granddaughter); death patched (2012, Vrpolje)
     text: 'Kao maloljetan bio je kurir-padobranac. Kad su fašisti do smrti istukli njegova oca Franu, a braća Marko i Nikola poginula, partizani su ga poslali na Vis, gdje je počela njegova karijera vojnog lica. Umirovljen je 1969. kao major padobranstva. Umro je 2012. u Vrpolju, a sahranjen je u Splitu.',
     from: 'S. Rak, unuka brata',
+    date: '2026-12',
+  },
+  {
+    soldierId: '0132030253', // Matić Mate Vjekoslav "Luvijo" of Pazin (the census's Brtoši, Golagonica): his grandson's form of
+    // 2026-12-10 10:05 (text, photos and name allowed), his words shortened to the man (the village's day of the Italian raid
+    // cut to a line), his Istrian Croatian kept; one family photo, his portrait cut from it; death by patch_record
+    photo: '0132030253-1.jpg',
+    photoCaption: 'S porodične fotografije',
+    pieces: [{ kind: 'photo', file: '0132030253-2.jpg', caption: 'Sa suprugom Lizom i kćerima' }],
+    text: 'Kršten je 7. veljače 1907. kao Aloysius Emeraldus Luigi Mattich, ali su ga svi zvali Luvijo; jugoslavenske su vlasti to ime prevele kao Vjekoslav. Godine 1937. oženio je Elizabetu (Lizu) Lovrinić iz Lovrinića i dobili su tri kćeri. Živjeli su u zaseoku Matići, oko 2 km od Pazina. Na sijenu iznad njihove štale jedno je vrijeme boravio Rudo Bertoša, glavni partizan u okolici, ponekad i drugi; Liza im je kuhala i noću šivala košulje, kape i hlače. Nakon partizanske zasjede kod sela talijanski su vojnici zapalili jednu štalu u Matićima. Dana 6. rujna 1943. preuzeo je zadatak da ranjenog Marka Matejčića iz Bača otprati u partizansku bolnicu u Gologorici. Pri povratku, prečicom preko brda Sv. Juraj, spazili su ga talijanski vojnici i ubili na licu mjesta, zajedno s trinaestogodišnjim Franićem, koji je ondje čuvao krave. Obojica su sahranjena zajedno, umotani u istu plahtu, na groblju u Gologorici, a njegovi su posmrtni ostaci nakon četrdesetak dana preneseni na groblje u Pazin.',
+    from: 'R. Sloković, unuk',
     date: '2026-12',
   },
 ]
