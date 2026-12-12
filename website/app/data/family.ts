@@ -2065,6 +2065,32 @@ export const familyContributions: FamilyContribution[] = [
     from: 'R. Sloković, unuk',
     date: '2026-12',
   },
+  {
+    soldierId: '0135000288', // Milošev (Miloševski) Risto Atanas of Novaci, Bitola: his brother's grandson's forms of 2026-12-12 03:29 and
+    // 03:32 (text, photos and name allowed), in English, translated; two books' entries on him against the census (patch_record), his
+    // oral history as the family's, not in the fields; the portrait is the book's halftone, the coloured version he sent in the album.
+    // The next chain joins Porodična arhiva 9990000148 to the census entry (same_as): if the record gets a 0122 ID, change this key
+    photo: '0135000288-1.jpg',
+    photoCaption: 'Iz knjige o palim borcima Bitole i okoline',
+    pieces: [
+      { kind: 'photo', file: '0135000288-2.jpg', caption: 'Ista fotografija, naknadno obojena' },
+      {
+        kind: 'document',
+        file: '0135000288-3.jpg',
+        caption: 'Iz knjige o palim borcima Bitole i okoline (str. 82)',
+        transcripts: ['Miloševski Ristev Atanas, rođen 1921. u selu Novaci kod Bitole. Po zanimanju zemljoradnik. Narodnooslobodilačkoj vojsci Jugoslavije priključio se 6. septembra 1944. Učestvovao je u borbama koje je vodio 15. korpus. Poginuo je kao borac Druge makedonske brigade u borbama kod Slavonske Požege 21. aprila 1945. (prevod s makedonskog)'],
+      },
+      {
+        kind: 'document',
+        file: '0135000288-4.jpg',
+        caption: 'Iz pregleda palih boraca po datumima (21. april, str. 128)',
+        transcripts: ['Poginuo Miloševski Ristev Atanas (1921, Novaci – 21. april 1945, u blizini Slavonske Požege). Bio je zemljoradnik. Priključio se Narodnooslobodilačkoj vojsci Jugoslavije 6. septembra 1944. Učestvovao je u borbama Petnaestog korpusa protiv fašističkih jedinica na Sremskom frontu. Poginuo je kao pripadnik Druge makedonske brigade, u toku borbe u blizini Slavonske Požege. (prevod s makedonskog)'],
+      },
+    ],
+    text: 'Podaci o njegovoj smrti se razlikuju. Po knjigama o palim borcima Bitole i okoline poginuo je 21. aprila 1945. kod Slavonske Požege, a po popisu žrtava rata 1944. u mestu Srem-Vrpolje. U porodici se prenosi svedočenje saborca koji je s njim bio na Sremskom frontu: Atanas je na vojnoj obuci, po jakoj kiši, stao na neotkrivenu minu. Taj saborac ga je sahranio, javio porodici u Novacima da je poginuo, a posle rata otišao s njima u Srem po njegove posmrtne ostatke. Porodica zasad ne može da utvrdi koji je podatak tačan.',
+    from: 'N. Milosevski, unuk njegovog brata',
+    date: '2026-12',
+  },
 ]
 
 export function contributionsFor(soldierId: string, otherIds: (string | undefined)[] = []): FamilyContribution[] {
