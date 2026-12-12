@@ -2091,6 +2091,13 @@ export const familyContributions: FamilyContribution[] = [
     from: 'N. Milosevski, unuk njegovog brata',
     date: '2026-12',
   },
+  {
+    soldierId: '0030000211', // Galović Jovo (Jovan) of Dragalić, 25. brodska: his granddaughter's form of 2026-12-12 19:02 (text and
+    // name allowed); she offers photos, 13 asks for them; name, birthplace and death by 344080
+    text: 'Dr. Jovan Galović rođen je u Dragaliću, u Slavoniji. Studirao je medicinu u Beogradu. Nakon rata radio je kao lekar u mirovnim misijama Ujedinjenih nacija. Umro je 2015. godine.',
+    from: 'M. Mirić, unuka',
+    date: '2026-12',
+  },
 ]
 
 export function contributionsFor(soldierId: string, otherIds: (string | undefined)[] = []): FamilyContribution[] {
