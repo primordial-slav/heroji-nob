@@ -2369,6 +2369,16 @@ export const sources: PdfSource[] = [
     description: 'Pali borci i žrtve fašističkog terora po selima Imotske krajine (str. 163–472), s rođenjem, putem u NOV i smrću. Uneti su pali borci iz dela koji knjiga za svako selo naslovljava »Poginuli borci«, a skojevci, komunisti i politički radnici koje knjiga tamo ubraja označeni su kao aktivisti; žrtve terora nisu unete. Knjiga nije vezana za jednu jedinicu. Gde je sigurno da je reč o borcu koji je već na sajtu, ono što knjiga piše o njemu dodali smo njegovom zapisu.'
   },
   {
+    // znaci.org 00003/506, the list alone (the book's pp. 10-358); the PDF there is the OCR's text set anew
+    id: 'sibenik-zrtvama-do-pobjede-i-slobode',
+    title: 'Žrtvama do pobjede i slobode',
+    author: 'Dane Berović (ur.)',
+    pdfPath: '/pdfs/sibenik-zrtvama-do-pobjede-i-slobode.pdf',
+    thumbnail: '/images/pdf-thumbs/sibenik-zrtvama-do-pobjede-i-slobode.jpg',
+    brigadeName: '',
+    description: 'Zbornik poginulih boraca, žrtava fašističkog terora i žrtava rata šibenske općine 1941–1945. (Općinski odbor SUBNOR-a Šibenik, 1978), po abecednom redu, s rođenjem, putem u NOV i smrću svakoga od njih. Uneti su borci i, označeni kao aktivisti, oni za koje knjiga piše da su radili za NOP ili ga pomagali, članovi KPJ, SKOJ-a i NOO-a; ostale žrtve terora i rata nisu unete. Knjiga nije vezana za jednu jedinicu. Gde je sigurno da je reč o borcu koji je već na sajtu, ono što knjiga piše o njemu dodali smo njegovom zapisu. Ostali su među Borcima drugih jedinica.'
+  },
+  {
     id: 'knjazevac-pomenik',
     title: 'Pomenik žrtava Drugog svetskog rata područja opštine Knjaževac',
     author: 'Radiša Dragićević (prir.)',
