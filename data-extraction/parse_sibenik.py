@@ -259,8 +259,15 @@ def titled(word: str, part: str) -> str:
     return '-'.join(kl.spelled(p, part) for p in upper_all(word).split('-') if p)
 
 
+# letters the OCR lost or took for others in the names (2026-12-13); a surname's "-ič" is its -ić (Petrovič, Popovič, Jurišič: nobody in this district)
+NAME_SLIPS = dict(p.split('=') for p in ('Änte=Ante|/>nte=Ante|/nte=Ante|Ivg=Ive|Frone=Frane|Duš/jn=Dušan|Milf=Mile|Virgiliia=Virgilija|Feliciia=Felicija|Dure=Đure|Šoire=Špire|'
+                                         'Patra=Petra|Saue=Save|Kiižana=Križana|Fsrde=Ferde|Ai.eksa=Aleksa|Čo3anov=Čobanov|Sk.orvć=Skorić|Radi=Radić|Lućev=Lučev').split('|'))
+INITIAL_LOST = {'RAK ANA ž. Petra': 'ERAK ANA ž. Petra'}                                  # the E stands in the line above
+
+
 def name_of(head: str) -> dict:
     h = re.sub(r'\s+', ' ', head.replace(', ', ' ')).strip()
+    h = INITIAL_LOST.get(h, h)
     if h in HEADS:
         last, first, nick, father, more = HEADS[h]
         born = re.findall(r'rođ\. (\S+?)(?:,|$)', more)
@@ -307,6 +314,8 @@ def name_of(head: str) -> dict:
     first = kl.spelled(given, 'first') if given else ''
     nick = ' '.join('-'.join(kl.title(p) for p in upper_all(w).split('-') if p) for w in nick.split())
     father = SLIPS.get(father, father)
+    last, first, father = (NAME_SLIPS.get(x, x) for x in (last, first, father))
+    last = re.sub(r'ič\b', 'ić', last)
     return {'last': last, 'first': first, 'nick': nick, 'father': father[:1].upper() + father[1:], 'more': ', '.join(more), 'born_name': born_name}
 
 
@@ -431,7 +440,7 @@ UNITS = [(r'\b(?:4\.?|IV\.?)\s*splitsk|\b4\.?\s*dalmatinsk', 8), (r'\b(?:1\.?|I\
          (r'\b6\.?\s*(?:proletersk\w*\s+)?istočno-?\s?bosansk', 42), (r'\b13\.?\s*proletersk', 6), (r'Mosorsk\w*\s+(?:partizansk\w*\s+)?odred', 148),
          (r'\b(?:4\.?|IV\.?)\s*pomorsk\w*(?:-|\s+)obaln\w*\s+sektor', 168), (r'\b(?:19\.?|XIX\.?)\s*(?:sjevernodalmatinsk\w*\s+)?divizij', 79),
          (r'\b9\.?\s*(?:dalmatinsk\w*\s+)?divizij', 145), (r'\b[12]\.?\s*prekomorsk', 144), (r'\b4\.?\s*prekomorsk', 166), (r'\b5\.?\s*prekomorsk', 143),
-         (r'\bproletersk\w*\s+bataljon\w*\s+Hrvatsk', 120)]
+         (r'\bproletersk\w*\s+bataljon\w*\s+Hrvatsk', 120), (r'\b3\.?\s*(?:proletersk\w*\s+)?krajišk', 10)]
 MON_NO = {'siječn': 1, 'veljač': 2, 'ožujk': 3, 'travnj': 4, 'svibnj': 5, 'lipnj': 6, 'srpnj': 7, 'kolovoz': 8, 'rujn': 9, 'listopad': 10,
           'studen': 11, 'prosin': 12}
 MONTH = rf'(?:{"|".join(MON_NO)})\w*'
@@ -544,6 +553,8 @@ def mended(text: str) -> str:
     text = text.replace('\xad', '-')
     for pat, good in BROKEN:
         text = re.sub(pat, good, text)
+    # a 9 the OCR read as an 8: "rujna 1843", "rođen 1820"; a woman "rođena 1834" keeps it, with no year of birth
+    text = re.sub(r'\b18(4[0-5]|[0-2]\d)\b', r'19\1', text)
     text = WORD.sub(one, text)
     text = re.sub(r'(\w)-\s+-(?=\w)', r'\1-', text)                                        # "NOP- -om" across two lines
     text = re.sub(r'\s+([.,;])(?=\s|$)', r'\1', text)                                      # "Hrvat ."
@@ -559,7 +570,8 @@ def born_of(bio: str) -> tuple[str, str]:
     rest = m.group('rest')
     y = re.search(r'\b(1[89]\d\d)\b', rest[:70])
     p = re.search(r"(?:^|[\s.~•])(?:[uUjJdüv]|na)\s+((?:zas\w*ku\s+|naselju\s+|selu\s+|otoku\s+|okolici\s+)?[A-ZČĆŽŠĐžščć](?:[^,.]|(?<=\bJ)\.)*?)(?=,|\.|\s1[89]\d\d|$)", rest[:110])
-    return (y.group(1) if y and int(y.group(1)) <= 1945 else ''), (p.group(1) if p else '')
+    # "rođen 1942. u Danilu Gornjem, zemljoradnik": the book's slip, the year of something else
+    return (y.group(1) if y and 1850 <= int(y.group(1)) <= 1940 else ''), (p.group(1) if p else '')
 
 
 def parse(e: dict, n: int) -> dict:
@@ -604,7 +616,7 @@ ACTIVE = re.compile(rf'\b(?:rad(?:i|io|ila|ili|u|om|a|ila|eći)?|radnik\w*|sudje
 BY_HAND = {
     'Barić Šime, Tome': 'activist',           # "Uslijed bolesti nije otišao u NOB"
     'Bilić Mirko, Ante': 'activist',          # tried to leave for NOV, was sent back
-    'Bilušić Matija, Mate': None, 'Huljev-Gačina Jerka, Paška': None, 'Šalamun Božo, Fsrde': None, 'Sladić Antica »Ženica«': None,   # their kin fought
+    'Bilušić Matija, Mate': None, 'Huljev-Gačina Jerka, Paška': None, 'Šalamun Božo, Ferde': None, 'Sladić Antica »Ženica«': None,   # their kin fought
     'Crvak Momčilo, Mladena': 'activist', 'Gojanović Blaž, Blaža': 'activist', 'Jurković Savinka »Milica«, Nike': 'activist',           # in the Party's work
     'Grubelić Roko, Paška': 'activist', 'Milin Šinka': 'activist', 'Kapov Marko, Nikole': 'activist', 'Perina Stipe, Jose': 'activist',
     'Mudronja Frane »Barakin«, Mihe': 'activist', 'Musić Ive, Roka': 'activist', 'Perna Franko, Nikole': 'activist', 'Pema Franko, Nikole': 'activist',
@@ -616,6 +628,9 @@ BY_HAND = {
     'Nadoveza Nikola, Save': '',              # "U vlastitoj zane je otišao 1942": the line's OCR
     'Rak Marko »Prka«, Jakova': '', 'Stipaničev Mlado »Marko«, Marka': '', 'Šuškov Frane, Ive': '',   # with the Istrian, the Lika, the Dilj partisans
     'Rak Toma, Nike': '',                     # "pripadnik radne jedinice Komande Šibenik"
+    # children of three and nine who went to the partisans with their mothers
+    'Grubišić Krste »Mišo«, Petra': 'participant', 'Konjevoda Vesela, Ante': 'participant', 'Milković Mirko, Stipe': 'participant',
+    'Samohod Branko, Ante': None,             # a boy of eight, killed by a mine
 }
 # the war's victims, whose entries the shelling puts among the words of an army
 SHELLED = re.compile(r'(?:artiljerij|minobacač|topovsk)\w*', re.I)
