@@ -2369,6 +2369,16 @@ export const sources: PdfSource[] = [
     description: 'Pali borci i žrtve fašističkog terora po selima Imotske krajine (str. 163–472), s rođenjem, putem u NOV i smrću. Uneti su pali borci iz dela koji knjiga za svako selo naslovljava »Poginuli borci«, a skojevci, komunisti i politički radnici koje knjiga tamo ubraja označeni su kao aktivisti; žrtve terora nisu unete. Knjiga nije vezana za jednu jedinicu. Gde je sigurno da je reč o borcu koji je već na sajtu, ono što knjiga piše o njemu dodali smo njegovom zapisu.'
   },
   {
+    // znaci.org 00003/683, the pages of the people entered; the scan has no title page, the title describes it
+    id: 'dotrscina-strijeljani',
+    title: 'Streljani u Dotršćini 1941–1945. Životopisi',
+    author: 'Autor nepoznat',
+    pdfPath: '/pdfs/dotrscina-strijeljani.pdf',
+    thumbnail: '/images/pdf-thumbs/dotrscina-strijeljani.jpg',
+    brigadeName: '',
+    description: 'Životopisi ljudi streljanih u Dotršćini, šumi kod Maksimira u Zagrebu, po abecednom redu, kucani na mašini oko 1980. Primerak sa kojeg smo radili nema naslovnu stranu ni ime autora, pa je naslov naš. Uneti su zarobljeni partizani i, označeni kao aktivisti, članovi KPJ i SKOJ-a, borci udarnih grupa i oni koje su streljali jer su pomagali partizane; taoci i drugi za koje u životopisu ne piše da su bili u NOP-u nisu uneti. Strane su blede i teško čitljive, zato uz svako ime stoji naš kratak izvod iz životopisa. Knjiga nije vezana za jednu jedinicu. Gde je sigurno da je reč o borcu koji je već na sajtu, ono što knjiga piše o njemu dodali smo njegovom zapisu. Ostali su među Borcima drugih jedinica.'
+  },
+  {
     // znaci.org 00003/679, the pages with names
     id: 'zagreb-spomenici-revolucije',
     title: 'Spomenici i spomen-obilježja radničkog pokreta i narodne revolucije u Zagrebu',

@@ -154,11 +154,11 @@ const PART: Partial<Record<Lang, Texts>> = {
 
 // Author lines that are not a person's name
 const AUTHOR: Partial<Record<Lang, [RegExp, string][]>> = {
-  sl: [[/^Grupa autora$/, 'Skupina avtorjev'], [/^Zbornik sjećanja$/, 'Zbornik spominov'], [/^Zbornik$/, 'Zbornik'],
+  sl: [[/^Grupa autora$/, 'Skupina avtorjev'], [/^Autor nepoznat$/, 'Avtor neznan'], [/^Zbornik sjećanja$/, 'Zbornik spominov'], [/^Zbornik$/, 'Zbornik'],
     [/^Vojnoistorijski institut$/, 'Vojnozgodovinski inštitut'], [/ i dr\./, ' idr.']],
-  mk: [[/^Grupa autora$/, 'Група автори'], [/^Zbornik sjećanja$/, 'Зборник спомени'], [/^Zbornik$/, 'Зборник'],
+  mk: [[/^Grupa autora$/, 'Група автори'], [/^Autor nepoznat$/, 'Непознат автор'], [/^Zbornik sjećanja$/, 'Зборник спомени'], [/^Zbornik$/, 'Зборник'],
     [/^Vojnoistorijski institut$/, 'Воено-историски институт'], [/ i dr\./, ' и др.'], [/\(ur\.\)/, '(ур.)']],
-  en: [[/^Grupa autora$/, 'Various authors'], [/^Zbornik sjećanja$/, 'Memoir collection'], [/^Zbornik$/, 'Collection'],
+  en: [[/^Grupa autora$/, 'Various authors'], [/^Autor nepoznat$/, 'Author unknown'], [/^Zbornik sjećanja$/, 'Memoir collection'], [/^Zbornik$/, 'Collection'],
     [/^Vojnoistorijski institut$/, 'Military History Institute'], [/ i dr\./, ' et al.'], [/\(ur\.\)/, '(ed.)']],
 }
 
