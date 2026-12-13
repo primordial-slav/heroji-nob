@@ -2369,6 +2369,16 @@ export const sources: PdfSource[] = [
     description: 'Pali borci i žrtve fašističkog terora po selima Imotske krajine (str. 163–472), s rođenjem, putem u NOV i smrću. Uneti su pali borci iz dela koji knjiga za svako selo naslovljava »Poginuli borci«, a skojevci, komunisti i politički radnici koje knjiga tamo ubraja označeni su kao aktivisti; žrtve terora nisu unete. Knjiga nije vezana za jednu jedinicu. Gde je sigurno da je reč o borcu koji je već na sajtu, ono što knjiga piše o njemu dodali smo njegovom zapisu.'
   },
   {
+    // znaci.org 00003/667, the whole booklet
+    id: 'krapina-uspomene-nob-u-kamenu',
+    title: 'Uspomene NOB uklesane u kamenu',
+    author: 'Antun Kozina',
+    pdfPath: '/pdfs/krapina-uspomene-nob-u-kamenu.pdf',
+    thumbnail: '/images/pdf-thumbs/krapina-uspomene-nob-u-kamenu.jpg',
+    brigadeName: '',
+    description: 'Šetnja po spomenicima krapinskog i pregradskog kraja sa tekstom svakog od njih (Krapina, 1966). Uneta su imena palih boraca sa spomenika i ploča u Krapini, Petrovskom, Žutnici, Putkovcu, Straži, Humu na Sutli, Pregradi, Marincima i Vinagori, a kao aktivisti prvi NOO opštine Hum na Sutli i oni koji su poginuli radeći za NOP; žrtve fašističkog terora nisu unete. Knjiga nije vezana za jednu jedinicu. Gde je sigurno da je reč o borcu koji je već na sajtu, ono što knjiga piše o njemu dodali smo njegovom zapisu. Ostali su među Borcima drugih jedinica.'
+  },
+  {
     // znaci.org 00003/506, the list alone (the book's pp. 10-358); the PDF there is the OCR's text set anew
     id: 'sibenik-zrtvama-do-pobjede-i-slobode',
     title: 'Žrtvama do pobjede i slobode',
