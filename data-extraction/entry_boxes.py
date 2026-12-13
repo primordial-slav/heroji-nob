@@ -124,7 +124,8 @@ INLINE_ENTRIES = {'druga-proleterska.pdf', '12-dalmatinska.pdf', '12-vojvodjansk
                   # books across units whose names run on (Gončin's and Tmušić's Srem): their records in unit 122
                   'u-rovovima-srema-poginuli.pdf', 'sremski-front-poginuli.pdf',
                   'sibenik-zrtvama-do-pobjede-i-slobode.pdf',   # Šibenik: two columns that stand anywhere, around the photographs
-                  'krapina-uspomene-nob-u-kamenu.pdf'}   # the Krapina memorials: names in two or three columns, some in a sentence
+                  'krapina-uspomene-nob-u-kamenu.pdf',   # the Krapina memorials: names in two or three columns, some in a sentence
+                  'zagreb-spomenici-revolucije.pdf'}   # Zagreb's: the same, the boxes of the names file
 
 
 # ─────────────────────────────────────────────

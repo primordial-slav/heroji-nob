@@ -2369,6 +2369,16 @@ export const sources: PdfSource[] = [
     description: 'Pali borci i žrtve fašističkog terora po selima Imotske krajine (str. 163–472), s rođenjem, putem u NOV i smrću. Uneti su pali borci iz dela koji knjiga za svako selo naslovljava »Poginuli borci«, a skojevci, komunisti i politički radnici koje knjiga tamo ubraja označeni su kao aktivisti; žrtve terora nisu unete. Knjiga nije vezana za jednu jedinicu. Gde je sigurno da je reč o borcu koji je već na sajtu, ono što knjiga piše o njemu dodali smo njegovom zapisu.'
   },
   {
+    // znaci.org 00003/679, the pages with names
+    id: 'zagreb-spomenici-revolucije',
+    title: 'Spomenici i spomen-obilježja radničkog pokreta i narodne revolucije u Zagrebu',
+    author: 'Regionalni zavod za zaštitu spomenika kulture u Zagrebu',
+    pdfPath: '/pdfs/zagreb-spomenici-revolucije.pdf',
+    thumbnail: '/images/pdf-thumbs/zagreb-spomenici-revolucije.jpg',
+    brigadeName: '',
+    description: 'Popis spomenika, bista i spomen-ploča u Zagrebu sa tekstom svake od njih, kucan na mašini 1981. Uneta su imena sa 110 spomenika i ploča: pali borci iz zagrebačkih fabrika, škola, fakulteta, društava i okolnih sela, a kao aktivisti ilegalci, štampari i novinari koji su radili za NOP. Na nekim pločama borci i žrtve fašističkog terora stoje zajedno, bez razlike: ime sa takve ploče dodali smo samo zapisu borca za kojeg znamo i iz druge knjige. Knjiga nije vezana za jednu jedinicu. Gde je sigurno da je reč o borcu koji je već na sajtu, ono što piše na ploči dodali smo njegovom zapisu. Ostali su među Borcima drugih jedinica.'
+  },
+  {
     // znaci.org 00003/667, the whole booklet
     id: 'krapina-uspomene-nob-u-kamenu',
     title: 'Uspomene NOB uklesane u kamenu',

@@ -536,6 +536,10 @@ TWO_MEN = [
                                  'his nephew wrote the site) is not the census\'s Kovačević (Pajo) Dušan of Brestica '
                                  '(Mojkovac), born 1922, dead of wounds in Zagreb'),
     ('9023003762', '9089000148', 'the same, against Revolucionarno Grahovo\'s entry of the Osječenica man'),
+    ('9002000669', '9025014316', 'the narodni heroj Marković Ivana Milan of Dubrava (Pazarište, Gospić), a Zagreb tram '
+                                 'worker, born on 14. 7. 1906, fallen at Petrova gora in 1942 (Zagreb\'s memorials), is '
+                                 'not the census\'s Marković (Ivan) Milan of Kragujevac, fallen at Korčula in 1944 (2026-12-13)'),
+    ('9001000604', '9025014316', 'the same, against the Zbornik of 1957'),
     # Crna Trava's lists give a father's initial, the year and his village; the rules joined them to namesakes of other
     # lands (2026-11-22, each read against the census, which names one man of the name in Crna Trava or none)
     ('9125000003', '9025000942', 'the narodni heroj Pavlović Ratko-Ćićko of Berilje (Prokuplje), fallen at Preslap in '
@@ -1528,7 +1532,10 @@ def main():
             book_given[e['_book']][e['first_name']] += 1
     # an entry its parser found to be one man with another book's entry (`same_as`), held as ONE_MAN: Sećanja učesnika's
     # list of Prijepolje's fallen against Mileševski kraj's, whose names the scan spoiled ("Stašššć", "Đaković")
-    SAME_AS = {frozenset((e['soldier_id'], e['same_as'])) for e in entries if e.get('same_as')}
+    # (several books' entries of one man: a list of them, as Zagreb's memorials name a man the census and the list of
+    # Hrvatsko zagorje hold too)
+    SAME_AS = {frozenset((e['soldier_id'], other)) for e in entries if e.get('same_as')
+               for other in ([e['same_as']] if isinstance(e['same_as'], str) else e['same_as'])}
     ONE_MAN_PAIRS.update(SAME_AS)
     by_name = defaultdict(list)
     for e in entries:
@@ -1734,8 +1741,8 @@ def main():
             rec.update({k: first[k] for k in SOURCE_FIELDS if first.get(k) not in (None, '')})
             # a names-only list of the fallen (Gončin's and Tmušić's Srem, Oborovo) holds no bio for the field
             # extractor: the death from its entries' fields, the village he fell at and the day where it gives them (not
-            # a names-only list of survivors: the Vis spomenica's holders)
-            listed = [m for m in g if m.get('pdf_file') in NAME_LISTS and not m.get('survived')]
+            # a names-only list of survivors: the Vis spomenica's holders), nor one whose fate it leaves open (`fate_unstated`)
+            listed = [m for m in g if m.get('pdf_file') in NAME_LISTS and not m.get('survived') and not m.get('fate_unstated')]
             if listed:
                 # (an entry may say how: the Vis plaques' died of wounds are "umro")
                 rec['death_type'] = next((m['death_type'] for m in listed if m.get('death_type')), 'poginuo')
@@ -1797,6 +1804,10 @@ def main():
                     if k not in rec and not (k == 'unit_detail' and len(columns) + len(census) < len(g)):
                         rec[k] = v                           # the Spomenica's columns
                         filled.append(k)
+            # the year a names-only list gives alone (a memorial's "poginuo 1944"), where neither the census nor a column
+            # book gave a date
+            if listed and not rec.get('death_date'):
+                rec.update({'death_date': y for y in [next((m['death_year'] for m in listed if m.get('death_year')), '')] if y})
             # a family's papers (Porodična arhiva), a visitor's message, a Wikipedia article: the fields its entry sets by
             # hand, what the prose tells that the field reader can't read ("u Prvoj krajiškoj brigadi ... prešao u Treću
             # krajišku", "komesar Fočansko-čelebićkog odreda"): every fact the text gives stands in its row on the card
