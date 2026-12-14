@@ -14485,7 +14485,6 @@
     "birth_place": "Lipa, Bihać",
     "death_type": "umro",
     "death_date": "04.1943",
-    "death_place": "Mišljenovac, D. Lapac, od pjegavog tifusa",
     "rank": "puškomitraljezac",
     "pdf_x_end": 343.4,
     "other_sources": [
@@ -14500,7 +14499,8 @@
         "pdf_y_end": 272.8,
         "pdf_x_end": 410.1
       }
-    ]
+    ],
+    "death_place": "Mišljenovac, D. Lapac"
   },
   {
     "last_name": "Karanović",
@@ -39389,8 +39389,8 @@
     "birth_place": "Bihać",
     "death_type": "umro",
     "death_date": "04.1943",
-    "death_place": "Kestenovac, D. Lapac, od pjegavog tifuša",
-    "pdf_x_end": 377.0
+    "pdf_x_end": 377.0,
+    "death_place": "Kestenovac, D. Lapac"
   },
   {
     "last_name": "Zjakić",
@@ -44464,7 +44464,6 @@
     "birth_place": "Bihać",
     "death_type": "umro",
     "death_date": "1943",
-    "death_place": "Majkić Japra, Bosanska Krupa od pjegavog tifusa",
     "rank": "vodnik",
     "pdf_x_end": 373.4,
     "other_sources": [
@@ -44479,7 +44478,8 @@
         "pdf_y_end": 514.0,
         "pdf_x_end": 402.3
       }
-    ]
+    ],
+    "death_place": "Majkić Japra, Bosanska Krupa"
   },
   {
     "last_name": "Žardin",
@@ -44668,7 +44668,6 @@
     "birth_place": "Račić, Bihać",
     "death_type": "umro",
     "death_date": "1944",
-    "death_place": "Račić od pjegavog tifusa",
     "pdf_x_end": 373.4,
     "other_sources": [
       {
@@ -44682,7 +44681,8 @@
         "pdf_y_end": 168.7,
         "pdf_x_end": 785.0
       }
-    ]
+    ],
+    "death_place": "Račić"
   },
   {
     "last_name": "Žigmund",
@@ -44954,6 +44954,7 @@
     "death_type": "poginuo",
     "death_date": "02.1943",
     "pdf_x_end": 782.6,
+    "death_place": "Grmeč, Bos. Krupa",
     "other_sources": [
       {
         "soldier_id": "9022001982",
@@ -44979,11 +44980,9 @@
     "ethnicity": "Musliman",
     "borrowed": [
       "birth_year",
-      "death_place",
       "ethnicity"
     ],
     "birth_year": "1923",
-    "death_place": "Grmeč",
     "variants": {
       "death": [
         {
@@ -46224,7 +46223,15 @@
       "0122030059"
     ],
     "occupation": "žandarm",
-    "rank": "borac"
+    "rank": "borac",
+    "variants": {
+      "death": [
+        {
+          "date": "ljeto 1943",
+          "place": "Velika Kladuša"
+        }
+      ]
+    }
   },
   {
     "soldier_id": "0014900007",
@@ -46280,7 +46287,8 @@
     "birth_place": "Tuzla",
     "death_type": "poginuo",
     "death_date": "krajem 1944",
-    "rank": "borac"
+    "rank": "borac",
+    "death_place": "Ravno, Busovača"
   },
   {
     "soldier_id": "0014900002",

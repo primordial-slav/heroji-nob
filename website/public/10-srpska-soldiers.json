@@ -6678,7 +6678,8 @@
     "death_date": "11.1944",
     "rank": "borac",
     "unit_detail": "2. četa, 1. bataljon",
-    "pdf_x_end": 466.4
+    "pdf_x_end": 466.4,
+    "death_place": "Pirot"
   },
   {
     "last_name": "Mišić",
@@ -6857,7 +6858,8 @@
     "occupation": "zemljoradnik",
     "death_date": "05.1944",
     "rank": "borac",
-    "pdf_x_end": 421.7
+    "pdf_x_end": 421.7,
+    "death_place": "Kukavica, Vranje"
   },
   {
     "last_name": "Mladenović",
@@ -8813,7 +8815,7 @@
     "rank": "borac",
     "unit_detail": "3. četa, 4. bataljon",
     "pdf_x_end": 465.2,
-    "death_place": "u Užicu",
+    "death_place": "Užice",
     "other_sources": [
       {
         "soldier_id": "0096000600",
@@ -9700,6 +9702,7 @@
     "rank": "borac",
     "unit_detail": "1. četa, 4. bataljon",
     "pdf_x_end": 419.2,
+    "death_place": "Užice",
     "other_sources": [
       {
         "soldier_id": "9025017504",
@@ -9712,11 +9715,17 @@
     ],
     "ethnicity": "Srbin",
     "borrowed": [
-      "death_place",
       "ethnicity"
     ],
-    "death_place": "Mali Zvornik",
-    "birth_date": "15.08.1920"
+    "birth_date": "15.08.1920",
+    "variants": {
+      "death": [
+        {
+          "date": "1945",
+          "place": "Mali Zvornik"
+        }
+      ]
+    }
   },
   {
     "last_name": "Savić",

@@ -1613,7 +1613,8 @@
     "birth_place": "Tome, Gardinovec, Čakovec",
     "death_type": "poginuo",
     "death_date": "jesen 1943",
-    "rank": "borac"
+    "rank": "borac",
+    "death_place": "Kalnik"
   },
   {
     "last_name": "Barbarić",
@@ -13299,6 +13300,7 @@
     "death_type": "poginuo",
     "rank": "bolničarka",
     "death_date": "07.1944",
+    "death_place": "Bilogora, Jakopovac",
     "other_sources": [
       {
         "soldier_id": "0035102238",
@@ -14357,7 +14359,8 @@
     "pdf_x_end": 289.9,
     "birth_place": "Hrženica, Ludbreg",
     "death_type": "poginuo",
-    "death_date": "proljeće 1944"
+    "death_date": "proljeće 1944",
+    "death_place": "Hrvatsko Zagorje"
   },
   {
     "last_name": "Frigo",
@@ -19280,7 +19283,8 @@
     "pdf_x_end": 281.6,
     "birth_place": "Vrtlinovec, Novi Marof",
     "death_type": "poginuo",
-    "death_date": "krajem listopada 1943"
+    "death_date": "krajem listopada 1943",
+    "death_place": "na Tonimiru kod Varaždinskih Toplica"
   },
   {
     "last_name": "Hajduk",
@@ -19875,7 +19879,8 @@
     "pdf_x_end": 458.7,
     "birth_place": "Đelekovec, Koprivnica",
     "death_type": "poginuo",
-    "death_date": "jesen 1944"
+    "death_date": "jesen 1944",
+    "death_place": "Kloštar Podravski"
   },
   {
     "last_name": "Hasan",
@@ -52269,6 +52274,7 @@
     "death_date": "proleće 1944",
     "rank": "borac",
     "party": "SKOJ",
+    "death_place": "Bilogora",
     "ethnicity": "Hrvat",
     "borrowed": [
       "ethnicity"
@@ -55533,10 +55539,15 @@
         "unit_file": "32-divizija-soldiers.json"
       }
     ],
-    "death_place": "Pakrac",
-    "borrowed": [
-      "death_place"
-    ]
+    "death_place": "Ludbreg",
+    "variants": {
+      "death": [
+        {
+          "date": "1944",
+          "place": "Pakrac"
+        }
+      ]
+    }
   },
   {
     "last_name": "Pavlinić",
@@ -87198,8 +87209,8 @@
     "birth_place": "Zbelava, Varaždin",
     "death_type": "poginuo",
     "death_date": "proleće 1944",
-    "death_place": "na Kalniku",
-    "party": "SKOJ"
+    "party": "SKOJ",
+    "death_place": "Kalnik"
   },
   {
     "last_name": "Željeznjak",

@@ -4212,12 +4212,11 @@
         "unit_file": "soldiers.json"
       }
     ],
+    "death_place": "Bosna",
     "ethnicity": "Srbin",
     "borrowed": [
-      "death_place",
       "ethnicity"
     ],
-    "death_place": "T. Korjenica",
     "variants": {
       "born": [
         "1924"
@@ -4400,6 +4399,7 @@
     "death_date": "06.1943",
     "rank": "borac",
     "pdf_x_end": 250.7,
+    "death_place": "Sutjeska",
     "other_sources": [
       {
         "soldier_id": "9031000096",
@@ -4424,13 +4424,17 @@
     ],
     "ethnicity": "Srbin",
     "borrowed": [
-      "death_place",
       "ethnicity"
     ],
-    "death_place": "Dunjak",
     "variants": {
       "born": [
         "1906"
+      ],
+      "death": [
+        {
+          "date": "1943",
+          "place": "Dunjak"
+        }
       ]
     }
   },
@@ -11032,7 +11036,8 @@
     "death_type": "poginuo",
     "death_date": "04.1946",
     "rank": "komandir čete",
-    "pdf_x_end": 271.5
+    "pdf_x_end": 271.5,
+    "death_place": "Tuzla"
   },
   {
     "last_name": "Bućan",
@@ -13538,12 +13543,11 @@
         "unit_file": "soldiers.json"
       }
     ],
+    "death_place": "Bosna",
     "ethnicity": "Srbin",
     "borrowed": [
-      "death_place",
       "ethnicity"
     ],
-    "death_place": "Bosna",
     "variants": {
       "born": [
         "1915"
@@ -23844,6 +23848,7 @@
     "death_date": "06.1943",
     "rank": "borac",
     "pdf_x_end": 434.0,
+    "death_place": "Bosna",
     "other_sources": [
       {
         "soldier_id": "9021051743",
@@ -23868,10 +23873,8 @@
     ],
     "ethnicity": "Srbin",
     "borrowed": [
-      "death_place",
       "ethnicity"
-    ],
-    "death_place": "Drvar"
+    ]
   },
   {
     "last_name": "Guberina",
@@ -29733,6 +29736,7 @@
     "death_date": "06.1943",
     "rank": "vodnik",
     "pdf_x_end": 267.0,
+    "death_place": "Sutjeska",
     "other_sources": [
       {
         "soldier_id": "9021009160",
@@ -29757,10 +29761,16 @@
     ],
     "ethnicity": "Srbin",
     "borrowed": [
-      "death_place",
       "ethnicity"
     ],
-    "death_place": "Ugljevik"
+    "variants": {
+      "death": [
+        {
+          "date": "1943",
+          "place": "Ugljevik"
+        }
+      ]
+    }
   },
   {
     "last_name": "Jelkovac",
@@ -55667,6 +55677,7 @@
     "death_date": "1943",
     "rank": "borac",
     "pdf_x_end": 258.0,
+    "death_place": "kod Teslića u Bosni",
     "other_sources": [
       {
         "soldier_id": "9021016871",
@@ -55679,10 +55690,8 @@
     ],
     "ethnicity": "Srbin",
     "borrowed": [
-      "death_place",
       "ethnicity"
-    ],
-    "death_place": "U tesliću"
+    ]
   },
   {
     "last_name": "Mirić",
@@ -66380,6 +66389,7 @@
     "death_date": "06.1943",
     "rank": "borac",
     "pdf_x_end": 268.8,
+    "death_place": "Bosna",
     "other_sources": [
       {
         "soldier_id": "9018000151",
@@ -66404,10 +66414,8 @@
     ],
     "ethnicity": "Srbin",
     "borrowed": [
-      "death_place",
       "ethnicity"
-    ],
-    "death_place": "Frkašić"
+    ]
   },
   {
     "last_name": "Peuraca",
@@ -96023,6 +96031,7 @@
     "death_date": "1943",
     "rank": "borac",
     "pdf_x_end": 255.9,
+    "death_place": "Sutjeska",
     "other_sources": [
       {
         "soldier_id": "9021017669",
@@ -96047,10 +96056,8 @@
     ],
     "ethnicity": "Srbin",
     "borrowed": [
-      "death_place",
       "ethnicity"
-    ],
-    "death_place": "Na sutjesci"
+    ]
   },
   {
     "last_name": "Zdralić",
@@ -102472,12 +102479,11 @@
         "unit_file": "soldiers.json"
       }
     ],
+    "death_place": "Sutjeska",
     "ethnicity": "Srbin",
     "borrowed": [
-      "death_place",
       "ethnicity"
-    ],
-    "death_place": "Sutjeska"
+    ]
   },
   {
     "last_name": "Štefanac",
@@ -113999,7 +114005,8 @@
     "occupation": "seljak",
     "death_type": "poginuo",
     "death_date": "22.06.1946",
-    "rank": "borac"
+    "rank": "borac",
+    "death_place": "Karlovac"
   },
   {
     "soldier_id": "0060900124",

@@ -1513,7 +1513,8 @@
     "death_type": "poginuo",
     "death_date": "1943",
     "rank": "borac",
-    "party": "SKOJ"
+    "party": "SKOJ",
+    "death_place": "Crna Gora"
   },
   {
     "last_name": "Aljinović-Bečić",
@@ -4746,7 +4747,8 @@
     "death_type": "poginuo",
     "death_date": "03.1943",
     "rank": "borac",
-    "party": "SKOJ"
+    "party": "SKOJ",
+    "death_place": "Rakitno"
   },
   {
     "last_name": "Balić",
@@ -6496,6 +6498,7 @@
     "death_date": "krajem veljače 1943",
     "rank": "komandir čete",
     "party": "KPJ",
+    "death_place": "Jablanica",
     "other_sources": [
       {
         "soldier_id": "9021045473",
@@ -7384,8 +7387,8 @@
     "death_type": "poginuo",
     "death_date": "06.1943",
     "rank": "borac",
-    "death_place": "na Sutjesci ()",
-    "party": "SKOJ"
+    "party": "SKOJ",
+    "death_place": "Sutjeska"
   },
   {
     "last_name": "Baučić",
@@ -8239,6 +8242,7 @@
     "rank": "borac",
     "unit_detail": "1. bataljon",
     "party": "SKOJ",
+    "death_place": "Zelengora",
     "other_sources": [
       {
         "soldier_id": "9021026554",
@@ -8248,10 +8252,6 @@
         "source_page": 1320,
         "ref_book": "zrtve-rata-1964-hrv"
       }
-    ],
-    "death_place": "Crna Gora",
-    "borrowed": [
-      "death_place"
     ]
   },
   {
@@ -11300,7 +11300,8 @@
     "death_type": "poginuo",
     "death_date": "1943",
     "rank": "borac",
-    "party": "SKOJ"
+    "party": "SKOJ",
+    "death_place": "na Makljenu"
   },
   {
     "last_name": "Bošnjak",
@@ -11510,9 +11511,6 @@
     "rank": "desetar",
     "party": "SKOJ 1941",
     "death_place": "Zelengora",
-    "borrowed": [
-      "death_place"
-    ],
     "other_sources": [
       {
         "soldier_id": "0007000639",
@@ -11818,6 +11816,7 @@
     "ethnicity": "Hrvat",
     "death_type": "poginuo",
     "death_date": "11.1943",
+    "death_place": "Mosor",
     "other_sources": [
       {
         "soldier_id": "9021045610",
@@ -11827,10 +11826,6 @@
         "source_page": 2204,
         "ref_book": "zrtve-rata-1964-hrv"
       }
-    ],
-    "death_place": "U splitu",
-    "borrowed": [
-      "death_place"
     ],
     "birth_date": "06.07.1927"
   },
@@ -13238,7 +13233,6 @@
     "death_type": "poginuo",
     "death_date": "06.1943",
     "rank": "vodnik",
-    "death_place": "na Sutjesci ()",
     "party": "KPJ 1943",
     "other_sources": [
       {
@@ -13263,9 +13257,16 @@
         "unit_file": "centralna-bolnica-soldiers.json"
       }
     ],
+    "death_place": "Sutjeska",
     "variants": {
       "born": [
         "1919"
+      ],
+      "death": [
+        {
+          "date": "1943",
+          "place": "Nevesinje"
+        }
       ]
     }
   },
@@ -19412,6 +19413,7 @@
     "rank": "desetar",
     "unit_detail": "3. četa, 3. bataljon",
     "death_date": "04.1943",
+    "death_place": "Nevesinje",
     "other_sources": [
       {
         "soldier_id": "0036000453",
@@ -29196,6 +29198,7 @@
     "rank": "borac",
     "party": "SKOJ",
     "death_date": "04.1943",
+    "death_place": "Nevesinje",
     "other_sources": [
       {
         "soldier_id": "9021046021",
@@ -29205,10 +29208,6 @@
         "source_page": 2214,
         "ref_book": "zrtve-rata-1964-hrv"
       }
-    ],
-    "death_place": "Nevesinja",
-    "borrowed": [
-      "death_place"
     ]
   },
   {
@@ -31430,6 +31429,7 @@
     "death_type": "poginuo",
     "death_date": "20.03.1943",
     "rank": "borac",
+    "death_place": "Zlopolje, Duvno",
     "birth_date": "03.01.1923"
   },
   {
@@ -32425,7 +32425,7 @@
     "death_type": "poginuo",
     "death_date": "05.1943",
     "rank": "borac",
-    "death_place": "u Sandžaku u drugoj polovini",
+    "death_place": "Sandžak",
     "other_sources": [
       {
         "soldier_id": "0046000450",
@@ -33045,6 +33045,7 @@
     "death_type": "poginuo",
     "death_date": "06.1943",
     "rank": "borac",
+    "death_place": "Zelengora",
     "other_sources": [
       {
         "soldier_id": "0145000150",
@@ -34274,6 +34275,7 @@
     "death_date": "krajem svibnja 1943",
     "rank": "borac",
     "unit_detail": "1. četa, 4. bataljon",
+    "death_place": "Šavnik, Žabljak",
     "other_sources": [
       {
         "soldier_id": "9021046093",
@@ -34284,11 +34286,15 @@
         "ref_book": "zrtve-rata-1964-hrv"
       }
     ],
-    "death_place": "Andrijevica",
-    "borrowed": [
-      "death_place"
-    ],
-    "birth_date": "24.12.1913"
+    "birth_date": "24.12.1913",
+    "variants": {
+      "death": [
+        {
+          "date": "1943",
+          "place": "Andrijevica"
+        }
+      ]
+    }
   },
   {
     "last_name": "Jurčić",
@@ -39340,7 +39346,8 @@
     "death_type": "poginuo",
     "death_date": "1943",
     "rank": "borac",
-    "party": "SKOJ"
+    "party": "SKOJ",
+    "death_place": "Nevesinje"
   },
   {
     "last_name": "Kokić",
@@ -42213,6 +42220,7 @@
     "death_date": "1944",
     "rank": "desetar",
     "unit_detail": "3. četa, 1. bataljon",
+    "death_place": "Vrdovo, Sinj",
     "other_sources": [
       {
         "soldier_id": "9021027053",
@@ -42223,11 +42231,15 @@
         "ref_book": "zrtve-rata-1964-hrv"
       }
     ],
-    "death_place": "Livno",
-    "borrowed": [
-      "death_place"
-    ],
-    "birth_date": "01.10.1919"
+    "birth_date": "01.10.1919",
+    "variants": {
+      "death": [
+        {
+          "date": "1944",
+          "place": "Livno"
+        }
+      ]
+    }
   },
   {
     "last_name": "Križan",
@@ -45718,9 +45730,6 @@
     "rank": "borac",
     "party": "SKOJ",
     "death_place": "Sutjeska",
-    "borrowed": [
-      "death_place"
-    ],
     "other_sources": [
       {
         "soldier_id": "0117000321",
@@ -46361,6 +46370,7 @@
     "death_type": "poginuo",
     "death_date": "06.1943",
     "rank": "borac",
+    "death_place": "Sutjeska",
     "other_sources": [
       {
         "soldier_id": "9021046280",
@@ -46370,10 +46380,6 @@
         "source_page": 2220,
         "ref_book": "zrtve-rata-1964-hrv"
       }
-    ],
-    "death_place": "Crna Gora",
-    "borrowed": [
-      "death_place"
     ],
     "variants": {
       "born": [
@@ -46921,7 +46927,8 @@
     "occupation": "zemljoradnik",
     "death_type": "poginuo",
     "death_date": "05.1943",
-    "rank": "borac"
+    "rank": "borac",
+    "death_place": "Sutjeska"
   },
   {
     "last_name": "Ljiljak",
@@ -46968,7 +46975,7 @@
         "unit_file": "centralna-bolnica-soldiers.json"
       }
     ],
-    "death_place": "na Sutjesci ()",
+    "death_place": "Sutjeska",
     "variants": {
       "born": [
         "1924"
@@ -47607,7 +47614,8 @@
     "death_date": "1943",
     "rank": "borac",
     "unit_detail": "3. četa, 2. bataljon",
-    "party": "SKOJ"
+    "party": "SKOJ",
+    "death_place": "Jablanica"
   },
   {
     "last_name": "Lolić",
@@ -50555,7 +50563,8 @@
     "occupation": "zemljoradnik",
     "death_type": "poginuo",
     "death_date": "1943",
-    "rank": "borac"
+    "rank": "borac",
+    "death_place": "Crna Gora"
   },
   {
     "last_name": "Marasović",
@@ -53804,7 +53813,8 @@
         ]
       }
     ],
-    "unit_detail": "5. vod, 1. četa, 4. bataljon"
+    "unit_detail": "5. vod, 1. četa, 4. bataljon",
+    "death_place": "Nikšić"
   },
   {
     "last_name": "Marušić",
@@ -56491,7 +56501,8 @@
     "occupation": "zemljoradnik",
     "death_type": "poginuo",
     "death_date": "1943",
-    "rank": "borac"
+    "rank": "borac",
+    "death_place": "Neretva"
   },
   {
     "last_name": "Mihanović",
@@ -58371,6 +58382,7 @@
     "death_date": "06.1943",
     "rank": "borac",
     "unit_detail": "3. bataljon",
+    "death_place": "Sutjeska",
     "birth_date": "13.08.1914"
   },
   {
@@ -59893,7 +59905,8 @@
     "death_type": "poginuo",
     "death_date": "1943",
     "rank": "borac",
-    "party": "KPJ"
+    "party": "KPJ",
+    "death_place": "Neretva"
   },
   {
     "last_name": "Mimica",
@@ -60058,7 +60071,8 @@
     "occupation": "mornar",
     "death_type": "poginuo",
     "death_date": "1943",
-    "rank": "borac"
+    "rank": "borac",
+    "death_place": "Neretva"
   },
   {
     "last_name": "Mimica",
@@ -61701,7 +61715,8 @@
     "death_date": "06.1943",
     "rank": "borac",
     "unit_detail": "2. četa",
-    "party": "SKOJ 1942"
+    "party": "SKOJ 1942",
+    "death_place": "kod Badnja, Miljevina"
   },
   {
     "last_name": "Mustapić",
@@ -62100,6 +62115,7 @@
     "rank": "vodnik",
     "unit_detail": "3. bataljon",
     "party": "KPJ",
+    "death_place": "na Plasa-grebenu kod Jablanice",
     "other_sources": [
       {
         "soldier_id": "9021046512",
@@ -62109,10 +62125,6 @@
         "source_page": 2225,
         "ref_book": "zrtve-rata-1964-hrv"
       }
-    ],
-    "death_place": "Jablanica",
-    "borrowed": [
-      "death_place"
     ]
   },
   {
@@ -62528,7 +62540,8 @@
     "death_type": "poginuo",
     "death_date": "1943",
     "rank": "borac",
-    "party": "SKOJ"
+    "party": "SKOJ",
+    "death_place": "Neretva"
   },
   {
     "last_name": "Nazor",
@@ -67972,6 +67985,7 @@
     "death_date": "02.03.1943",
     "rank": "borac",
     "unit_detail": "3. četa, 3. bataljon",
+    "death_place": "Prozor",
     "birth_date": "01.10.1922"
   },
   {
@@ -70846,9 +70860,6 @@
     "rank": "borac",
     "party": "SKOJ",
     "death_place": "Sutjeska",
-    "borrowed": [
-      "death_place"
-    ],
     "other_sources": [
       {
         "soldier_id": "0036100902",
@@ -78515,6 +78526,7 @@
     "death_date": "1943",
     "rank": "borac",
     "party": "SKOJ",
+    "death_place": "Crna Gora",
     "other_sources": [
       {
         "soldier_id": "9021026877",
@@ -81483,6 +81495,7 @@
     "death_date": "06.1943",
     "rank": "borac",
     "unit_detail": "3. četa, 2. bataljon",
+    "death_place": "Zelengora",
     "birth_date": "16.11.1918"
   },
   {
@@ -89888,10 +89901,7 @@
     ],
     "death_type": "poginuo",
     "death_date": "06.1943",
-    "death_place": "Sutjeska",
-    "borrowed": [
-      "death_place"
-    ],
+    "death_place": "Zelengora",
     "variants": {
       "born": [
         "1923"
@@ -92057,7 +92067,8 @@
     "death_type": "poginuo",
     "death_date": "1943",
     "rank": "borac",
-    "party": "SKOJ"
+    "party": "SKOJ",
+    "death_place": "Neretva"
   },
   {
     "last_name": "Velić",
@@ -92392,6 +92403,7 @@
     "rank": "borac",
     "unit_detail": "2. četa, 3. bataljon",
     "death_date": "03.1943",
+    "death_place": "Crni vrh, Gornji Vakuf",
     "other_sources": [
       {
         "soldier_id": "9021047053",
@@ -92401,10 +92413,6 @@
         "source_page": 2238,
         "ref_book": "zrtve-rata-1964-hrv"
       }
-    ],
-    "death_place": "Zelengora, Crna Gora",
-    "borrowed": [
-      "death_place"
     ]
   },
   {
@@ -102242,7 +102250,8 @@
     "death_type": "poginuo",
     "death_date": "24.03.1943",
     "rank": "borac",
-    "unit_detail": "3. četa, 3. bataljon"
+    "unit_detail": "3. četa, 3. bataljon",
+    "death_place": "na Nevesinjskom polju"
   },
   {
     "last_name": "Čović",
@@ -106305,6 +106314,7 @@
     "death_type": "poginuo",
     "death_date": "06.1943",
     "rank": "borac",
+    "death_place": "Sutjeska",
     "other_sources": [
       {
         "soldier_id": "9021046905",
@@ -111995,7 +112005,8 @@
     "pdf_x_left": 265.8,
     "rank": "politički komesar bataljona",
     "party": "KPJ",
-    "occupation": "inženjer agronomije"
+    "occupation": "inženjer agronomije",
+    "death_place": "Romanija"
   },
   {
     "last_name": "Čagalj",

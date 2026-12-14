@@ -10437,12 +10437,12 @@
         "unit_file": "8-kordunaska-divizija-soldiers.json"
       }
     ],
-    "ethnicity": "Srbin",
+    "death_place": "Bosna",
     "borrowed": [
       "death_place",
       "ethnicity"
     ],
-    "death_place": "T. Korjenica",
+    "ethnicity": "Srbin",
     "variants": {
       "born": [
         "1924"
@@ -13296,7 +13296,7 @@
     "rank": "puškomitraljezac",
     "unit_detail": "3. bataljon",
     "pdf_x_end": 465.2,
-    "death_place": "u dolini Une"
+    "death_place": "Una"
   },
   {
     "soldier_id": "0002000536",
@@ -14428,6 +14428,7 @@
     "death_type": "poginuo",
     "death_date": "1944",
     "unit_detail": "1. bataljon",
+    "death_place": "Drvar",
     "pdf_x_end": 462.1,
     "pdf_y_end": 353.3
   },
@@ -14993,9 +14994,9 @@
     "birth_place": "Osredci",
     "death_type": "poginuo",
     "death_date": "1943",
-    "death_place": "kod Popine u proljeće",
     "rank": "vodnik",
     "unit_detail": "1. bataljon",
+    "death_place": "Popina",
     "pdf_x_end": 458.6,
     "pdf_y_end": 304.9
   },
@@ -23371,12 +23372,12 @@
         "unit_file": "8-kordunaska-divizija-soldiers.json"
       }
     ],
-    "ethnicity": "Srbin",
+    "death_place": "Bosna",
     "borrowed": [
       "death_place",
       "ethnicity"
     ],
-    "death_place": "Bosna",
+    "ethnicity": "Srbin",
     "variants": {
       "born": [
         "1915"
@@ -25387,17 +25388,16 @@
         "unit_file": "druga-licka-soldiers.json"
       }
     ],
-    "death_place": "na Perušičkoj Kosi",
+    "death_place": "Pazarište",
+    "ethnicity": "Srpkinja",
     "borrowed": [
-      "death_place",
       "ethnicity"
     ],
-    "ethnicity": "Srpkinja",
     "variants": {
       "death": [
         {
           "date": "1944",
-          "place": "na Perušičkoj Kosi"
+          "place": "Perušić"
         }
       ]
     }
@@ -32576,7 +32576,8 @@
     "birth_place": "Ajderovac",
     "death_type": "poginuo",
     "pdf_x_end": 472.1,
-    "death_date": "proljeće 1943"
+    "death_date": "proljeće 1943",
+    "death_place": "na Vrištima"
   },
   {
     "soldier_id": "0002001330",
@@ -33234,6 +33235,7 @@
     "death_date": "1943",
     "unit_detail": "3. bataljon",
     "pdf_x_end": 463.3,
+    "death_place": "Pribudić",
     "other_sources": [
       {
         "soldier_id": "9009000697",
@@ -33258,10 +33260,8 @@
     ],
     "ethnicity": "Srbin",
     "borrowed": [
-      "death_place",
       "ethnicity"
-    ],
-    "death_place": "Tiškovac, Srb"
+    ]
   },
   {
     "soldier_id": "0002001360",
@@ -55934,11 +55934,11 @@
     "pdf_x": 128.8,
     "pdf_file": "prva-licka-proleterska.pdf",
     "death_date": "1942",
-    "death_place": "kod Kosinja u jesen",
     "birth_place": "Lipovo Polje, Perušić",
     "occupation": "zemljoradnik",
     "death_type": "poginuo",
     "unit_detail": "4. bataljon",
+    "death_place": "Kosinj",
     "pdf_x_end": 463.3,
     "pdf_y_end": 542.2,
     "other_sources": [
@@ -56047,6 +56047,7 @@
     "death_date": "1942",
     "unit_detail": "4. bataljon",
     "pdf_x_end": 463.8,
+    "death_place": "Kosinj",
     "birth_date": "10.10.1908"
   },
   {
@@ -67942,7 +67943,8 @@
     "death_date": "1942",
     "unit_detail": "1. bataljon",
     "birth_place": "Glogovac, Gračac",
-    "pdf_x_end": 462.7
+    "pdf_x_end": 462.7,
+    "death_place": "kod Dobrljina na Baniji"
   },
   {
     "soldier_id": "0002002788",
@@ -70351,6 +70353,7 @@
     "death_date": "1942",
     "unit_detail": "4. bataljon",
     "pdf_x_end": 453.9,
+    "death_place": "Kosinj",
     "other_sources": [
       {
         "soldier_id": "9007001141",
@@ -71733,6 +71736,7 @@
     "unit_detail": "3. bataljon",
     "birth_place": "Kijani, Gračac",
     "pdf_x_end": 464.1,
+    "death_place": "Stara Bingula",
     "other_sources": [
       {
         "soldier_id": "9010000350",
@@ -80213,6 +80217,7 @@
     "death_date": "19.02.1945",
     "unit_detail": "izviđačka četa",
     "pdf_x_end": 464.0,
+    "death_place": "Strošinci",
     "birth_date": "01.09.1920"
   },
   {
@@ -86241,6 +86246,7 @@
     "death_type": "poginuo",
     "death_date": "1942",
     "unit_detail": "4. bataljon",
+    "death_place": "Kosinj",
     "pdf_x_end": 466.0,
     "pdf_y_end": 244.5,
     "other_sources": [
@@ -86275,10 +86281,8 @@
     ],
     "ethnicity": "Srbin",
     "borrowed": [
-      "death_place",
       "ethnicity"
     ],
-    "death_place": "Krš",
     "birth_date": "20.10.1902"
   },
   {
@@ -98257,7 +98261,8 @@
     "death_type": "poginuo",
     "death_date": "1943",
     "unit_detail": "2. bataljon",
-    "pdf_x_end": 464.0
+    "pdf_x_end": 464.0,
+    "death_place": "Medak"
   },
   {
     "soldier_id": "0002004072",
@@ -139792,7 +139797,8 @@
     "death_date": "1943",
     "rank": "desetar",
     "unit_detail": "2. bataljon",
-    "pdf_x_end": 462.5
+    "pdf_x_end": 462.5,
+    "death_place": "Pavlovac"
   },
   {
     "soldier_id": "0002005799",
@@ -146560,6 +146566,7 @@
     "occupation": "zemljoradnik",
     "death_type": "poginuo",
     "death_date": "1942",
+    "death_place": "Kosinj",
     "pdf_x_end": 461.0,
     "pdf_y_end": 167.5,
     "birth_date": "24.07.1918"
@@ -146865,10 +146872,10 @@
     "pdf_x": 126.1,
     "pdf_file": "prva-licka-proleterska.pdf",
     "death_date": "1943",
-    "death_place": "na Vrebačkoj stazi u jesen",
     "birth_place": "Krš",
     "death_type": "poginuo",
     "unit_detail": "4. bataljon",
+    "death_place": "na Vrebačkoj stazi",
     "pdf_x_end": 460.9,
     "pdf_y_end": 480.9,
     "other_sources": [
@@ -147011,6 +147018,7 @@
     "death_date": "1942",
     "unit_detail": "4. bataljon",
     "pdf_x_end": 461.0,
+    "death_place": "Kosinj",
     "other_sources": [
       {
         "soldier_id": "9139000066",
@@ -149545,10 +149553,10 @@
     "birth_place": "Osredci, Donji Lapac",
     "death_type": "poginuo",
     "death_date": "1943",
-    "death_place": "u Srednjoj Gori u jesen",
     "rank": "delegat voda",
     "unit_detail": "1. bataljon",
-    "pdf_x_end": 453.1
+    "pdf_x_end": 453.1,
+    "death_place": "Srednja Gora"
   },
   {
     "soldier_id": "0002006180",
@@ -149842,10 +149850,10 @@
     "pdf_file": "prva-licka-proleterska.pdf",
     "death_type": "umro",
     "death_date": "1943",
-    "death_place": "Bijeli Potoci u proljeće",
     "unit_detail": "2. bataljon",
     "birth_place": "Počitelj",
-    "pdf_x_end": 452.3
+    "pdf_x_end": 452.3,
+    "death_place": "Bijeli Potoci"
   },
   {
     "soldier_id": "0002006192",
@@ -156573,6 +156581,7 @@
     "rank": "komesar čete",
     "unit_detail": "4. bataljon",
     "pdf_x_end": 466.4,
+    "death_place": "Kosinj",
     "other_sources": [
       {
         "soldier_id": "9007001295",
@@ -163312,6 +163321,7 @@
     "death_date": "1942",
     "unit_detail": "4. bataljon",
     "pdf_x_end": 471.1,
+    "death_place": "Kosinj",
     "other_sources": [
       {
         "soldier_id": "9007001123",
@@ -163342,11 +163352,15 @@
         "ref_book": "perusic"
       }
     ],
-    "death_place": "Karaula",
-    "borrowed": [
-      "death_place"
-    ],
-    "birth_date": "15.09.1920"
+    "birth_date": "15.09.1920",
+    "variants": {
+      "death": [
+        {
+          "date": "1942",
+          "place": "Karaula"
+        }
+      ]
+    }
   },
   {
     "soldier_id": "0002006756",
@@ -174895,6 +174909,7 @@
     "death_date": "1942",
     "unit_detail": "4. bataljon",
     "pdf_x_end": 462.0,
+    "death_place": "Kosinj",
     "birth_date": "23.07.1920"
   },
   {
@@ -192039,6 +192054,7 @@
     "death_date": "1942",
     "unit_detail": "4. bataljon",
     "pdf_x_end": 473.0,
+    "death_place": "Kosinj",
     "other_sources": [
       {
         "soldier_id": "9139000037",
@@ -206169,12 +206185,12 @@
         "unit_file": "8-kordunaska-divizija-soldiers.json"
       }
     ],
-    "ethnicity": "Srbin",
+    "death_place": "Sutjeska",
     "borrowed": [
       "death_place",
       "ethnicity"
     ],
-    "death_place": "Sutjeska"
+    "ethnicity": "Srbin"
   },
   {
     "soldier_id": "0002008565",
@@ -208525,6 +208541,7 @@
     "death_date": "1942",
     "unit_detail": "2. bataljon",
     "pdf_x_end": 464.4,
+    "death_place": "Kordun",
     "other_sources": [
       {
         "soldier_id": "9005000039",
@@ -215531,7 +215548,8 @@
     "pdf_file": "prva-licka-proleterska.pdf",
     "death_type": "poginuo",
     "death_date": "1944",
-    "pdf_x_end": 426.2
+    "pdf_x_end": 426.2,
+    "death_place": "Drvar"
   },
   {
     "soldier_id": "0002008950",
@@ -219823,6 +219841,7 @@
     "death_date": "1943",
     "unit_detail": "1. bataljon",
     "pdf_x_end": 471.1,
+    "death_place": "Zelengora",
     "other_sources": [
       {
         "soldier_id": "9009000731",
@@ -219847,10 +219866,8 @@
     ],
     "ethnicity": "Srbin",
     "borrowed": [
-      "death_place",
       "ethnicity"
     ],
-    "death_place": "Zelengora",
     "variants": {
       "born": [
         "1926"
@@ -225719,7 +225736,8 @@
     "birth_place": "Bjela Rijeka, T. Korenica",
     "death_type": "poginuo",
     "death_date": "1944",
-    "pdf_x_end": 473.4
+    "pdf_x_end": 473.4,
+    "death_place": "Drvar"
   },
   {
     "soldier_id": "0002009389",
@@ -239997,6 +240015,7 @@
     "rank": "komandir voda",
     "unit_detail": "2. bataljon",
     "birth_place": "Divoselo, Gospić",
+    "death_place": "Mazin",
     "birth_date": "02.1921"
   },
   {

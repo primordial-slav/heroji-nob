@@ -695,12 +695,11 @@
       }
     ],
     "party": "KPJ 1943",
+    "death_place": "Blace",
     "ethnicity": "Srbin",
     "borrowed": [
-      "death_place",
       "ethnicity"
     ],
-    "death_place": "Blace",
     "variants": {
       "born": [
         "1916"
@@ -2179,7 +2178,8 @@
     "death_type": "poginuo",
     "death_date": "07.1944",
     "rank": "borac",
-    "unit_detail": "2. četa, 2. bataljon"
+    "unit_detail": "2. četa, 2. bataljon",
+    "death_place": "Gajtan"
   },
   {
     "last_name": "Bojičić",
@@ -4146,7 +4146,8 @@
     "death_type": "poginuo",
     "death_date": "14.05.1944",
     "rank": "pomoćnik političkog komesara",
-    "unit_detail": "3. bataljon"
+    "unit_detail": "3. bataljon",
+    "death_place": "Veliki Šiljegovac"
   },
   {
     "last_name": "Erović",
@@ -5140,6 +5141,7 @@
     "death_type": "poginuo",
     "rank": "borac",
     "unit_detail": "2. bataljon",
+    "death_place": "na planini Radanu",
     "other_sources": [
       {
         "soldier_id": "9025000428",
@@ -5153,11 +5155,9 @@
     "ethnicity": "Srbin",
     "borrowed": [
       "death_date",
-      "death_place",
       "ethnicity"
     ],
     "death_date": "1945",
-    "death_place": "Lukovica",
     "variants": {
       "born": [
         "1921"
@@ -6013,6 +6013,7 @@
     "death_date": "05.05.1945",
     "rank": "borac",
     "unit_detail": "2. bataljon",
+    "death_place": "Gorica",
     "other_sources": [
       {
         "soldier_id": "9014009371",
@@ -6696,6 +6697,7 @@
     "death_date": "14.09.1944",
     "rank": "borac",
     "unit_detail": "2. bataljon",
+    "death_place": "Požega",
     "other_sources": [
       {
         "soldier_id": "9025000887",
@@ -6761,7 +6763,8 @@
     "death_type": "poginuo",
     "death_date": "07.1944",
     "rank": "borac",
-    "unit_detail": "2. bataljon"
+    "unit_detail": "2. bataljon",
+    "death_place": "Okruglica, Jablanica"
   },
   {
     "last_name": "Janković",
@@ -6785,7 +6788,8 @@
     "unit_detail": "prateća četa",
     "party": "SKOJ",
     "death_type": "poginuo",
-    "death_date": "10.1944"
+    "death_date": "10.1944",
+    "death_place": "Beograd"
   },
   {
     "last_name": "Janković",
@@ -7858,7 +7862,7 @@
     "death_type": "poginuo",
     "rank": "borac",
     "unit_detail": "2. bataljon",
-    "death_place": "na Prepolcu u blizini Podujeva"
+    "death_place": "Prepolac, Podujevo"
   },
   {
     "last_name": "Jovanović",
@@ -10405,6 +10409,7 @@
     "death_type": "poginuo",
     "rank": "borac",
     "unit_detail": "2. bataljon",
+    "death_place": "Gnjilane",
     "other_sources": [
       {
         "soldier_id": "9025000890",
@@ -10418,14 +10423,18 @@
     "ethnicity": "Srbin",
     "borrowed": [
       "death_date",
-      "death_place",
       "ethnicity"
     ],
     "death_date": "1944",
-    "death_place": "Kukavica, Leskovac",
     "variants": {
       "born": [
         "1912"
+      ],
+      "death": [
+        {
+          "date": "1944",
+          "place": "Kukavica, Leskovac"
+        }
       ]
     }
   },
@@ -17719,7 +17728,8 @@
     "death_type": "poginuo",
     "death_date": "19.10.1944",
     "rank": "borac",
-    "unit_detail": "2. bataljon"
+    "unit_detail": "2. bataljon",
+    "death_place": "kod Malog Mokrog Luka (Beograd)"
   },
   {
     "last_name": "Nikolić",
@@ -18387,7 +18397,7 @@
     "death_type": "poginuo",
     "rank": "borac",
     "unit_detail": "2. bataljon",
-    "death_place": "kod Belog Potoka za oslobođenje Beograda",
+    "death_place": "Beli Potok",
     "other_sources": [
       {
         "soldier_id": "9025011047",
@@ -19618,8 +19628,8 @@
     "pdf_x_end": 360.3,
     "death_type": "poginuo",
     "death_date": "03.05.1945",
-    "death_place": "kod Dubrave u blizini Zagreba",
-    "rank": "borac"
+    "rank": "borac",
+    "death_place": "Dubrava, Zagreb"
   },
   {
     "last_name": "Perić",
@@ -20463,7 +20473,8 @@
     "death_type": "poginuo",
     "death_date": "07.1944",
     "rank": "desetar",
-    "unit_detail": "2. bataljon"
+    "unit_detail": "2. bataljon",
+    "death_place": "Kosovo"
   },
   {
     "last_name": "Petrović",
@@ -22573,6 +22584,7 @@
     "rank": "puškomitraljezac",
     "unit_detail": "3. četa, 4. bataljon",
     "party": "SKOJ",
+    "death_place": "Otok, Sremski front",
     "other_sources": [
       {
         "soldier_id": "9014009605",
@@ -23774,7 +23786,8 @@
     "death_type": "poginuo",
     "death_date": "14.09.1944",
     "rank": "borac",
-    "unit_detail": "2. četa, 4. bataljon"
+    "unit_detail": "2. četa, 4. bataljon",
+    "death_place": "Užička Požega"
   },
   {
     "last_name": "Ropah",
@@ -23906,7 +23919,8 @@
     "death_type": "poginuo",
     "death_date": "18.10.1944",
     "rank": "borac",
-    "unit_detail": "4. bataljon"
+    "unit_detail": "4. bataljon",
+    "death_place": "Leštani"
   },
   {
     "last_name": "Saračević",
@@ -28999,6 +29013,7 @@
     "death_date": "10.1944",
     "rank": "borac",
     "unit_detail": "3. četa, 1. bataljon",
+    "death_place": "Zuce, Avala",
     "other_sources": [
       {
         "soldier_id": "9025011451",
@@ -29024,10 +29039,8 @@
     ],
     "ethnicity": "Srbin",
     "borrowed": [
-      "death_place",
       "ethnicity"
-    ],
-    "death_place": "Boleč"
+    ]
   },
   {
     "last_name": "Vlajković",
@@ -30472,7 +30485,8 @@
     "soldier_id": "0127000851",
     "pdf_x_end": 380.2,
     "death_type": "poginuo",
-    "rank": "borac"
+    "rank": "borac",
+    "death_place": "Srbija"
   },
   {
     "last_name": "Đorđević",
@@ -30823,7 +30837,8 @@
     "pdf_x_end": 356.0,
     "birth_place": "Merovac, Mala Plana (toplička)",
     "death_type": "poginuo",
-    "death_date": "1944"
+    "death_date": "1944",
+    "death_place": "Blace"
   },
   {
     "last_name": "Đorđević",

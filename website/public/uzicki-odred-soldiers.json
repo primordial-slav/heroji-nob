@@ -786,6 +786,7 @@
     "occupation": "zemljoradnik",
     "death_type": "streljan",
     "death_date": "proljeće 1942",
+    "death_place": "Šabac",
     "rank": "borac",
     "unit_detail": "1. užička četa"
   },
@@ -1005,6 +1006,7 @@
         "ref_book": "pozega-pali"
       }
     ],
+    "death_place": "Sjenica",
     "birth_date": "09.05.1920"
   },
   {
@@ -3288,7 +3290,8 @@
     "variants": {
       "death": [
         {
-          "date": "08.1944"
+          "date": "08.1944",
+          "place": "Zlatibor"
         }
       ]
     }
@@ -4993,7 +4996,7 @@
     "death_date": "07.1943",
     "rank": "borac",
     "pdf_x_end": 467.4,
-    "death_place": "Centralne bolnice NOVJ u Šekovićima, Vlasenica",
+    "death_place": "Šekovići, Vlasenica",
     "other_sources": [
       {
         "soldier_id": "9025012074",
@@ -8996,7 +8999,6 @@
     "fathers_name": "Fradela",
     "full_name": "Gutman Fradela Frida",
     "additional_info": "dr; ljekar Odreda, poginula u Maslovarima kod Bosanskog Petrovca 24. septembra 1944.",
-    "birth_year": "1893",
     "pdf_page": 14,
     "pdf_y": 628.1,
     "pdf_x": 122.4,
@@ -9050,6 +9052,7 @@
         "unit_file": "14-srednjobosanska-soldiers.json"
       }
     ],
+    "birth_year": "1893",
     "borrowed": [
       "birth_year",
       "ethnicity"
@@ -16124,6 +16127,7 @@
     "rank": "borac",
     "pdf_x_end": 484.1,
     "unit_detail": "2. zlatiborska četa",
+    "death_place": "Gračanica, Istočna Bosna",
     "other_sources": [
       {
         "soldier_id": "9025009355",
@@ -16136,10 +16140,8 @@
     ],
     "ethnicity": "Srbin",
     "borrowed": [
-      "death_place",
       "ethnicity"
-    ],
-    "death_place": "Gračanica"
+    ]
   },
   {
     "last_name": "Kovčić",
@@ -19299,7 +19301,7 @@
     "rank": "obavještajni oficir",
     "unit_detail": "4. bataljon",
     "occupation": "bravar",
-    "death_place": "Bugara i nedićevaca, Uzići",
+    "death_place": "Uzići",
     "birth_date": "09.02.1915"
   },
   {
@@ -20736,7 +20738,8 @@
     "variants": {
       "death": [
         {
-          "date": "18.08.1944"
+          "date": "18.08.1944",
+          "place": "Travnik"
         }
       ]
     }
@@ -26792,7 +26795,7 @@
     "rank": "borac",
     "unit_detail": "2. četa, 1. bataljon",
     "pdf_x_end": 486.4,
-    "death_place": "Kalinovik",
+    "death_place": "Zelengora, Kalinovik",
     "ethnicity": "Srbin",
     "borrowed": [
       "ethnicity"
@@ -27176,6 +27179,7 @@
     "death_date": "proljeće 1942",
     "rank": "borac",
     "pdf_x_end": 485.9,
+    "death_place": "Sasi, Srebrenica, Bosna",
     "other_sources": [
       {
         "soldier_id": "9025012070",
@@ -27859,7 +27863,8 @@
     "variants": {
       "death": [
         {
-          "date": "11.1944"
+          "date": "11.1944",
+          "place": "Štitkovo, Nova Varoš"
         }
       ]
     }
@@ -28306,6 +28311,7 @@
     "death_date": "10.05.1944",
     "rank": "borac",
     "unit_detail": "3. četa, 4. bataljon",
+    "death_place": "Tara",
     "other_sources": [
       {
         "soldier_id": "9027005718",
@@ -28318,10 +28324,16 @@
     ],
     "ethnicity": "Srbin",
     "borrowed": [
-      "death_place",
       "ethnicity"
     ],
-    "death_place": "Mačvanska Mitrovica"
+    "variants": {
+      "death": [
+        {
+          "date": "1944",
+          "place": "Mačvanska Mitrovica"
+        }
+      ]
+    }
   },
   {
     "last_name": "Ostojić",
@@ -47284,7 +47296,8 @@
     "variants": {
       "death": [
         {
-          "date": "početkom 1944"
+          "date": "početkom 1944",
+          "place": "Foča"
         }
       ]
     }

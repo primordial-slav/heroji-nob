@@ -2702,10 +2702,10 @@
     "occupation": "zemljoradnik",
     "death_type": "umro",
     "death_date": "05.1943",
-    "death_place": "u Sandžaku u drugoj polovini",
     "rank": "borac",
     "unit_detail": "3. bataljon",
     "party": "KPJ",
+    "death_place": "Sandžak",
     "other_sources": [
       {
         "soldier_id": "9021011950",
@@ -9747,8 +9747,8 @@
     "occupation": "zemljoradnik",
     "death_type": "poginuo",
     "death_date": "05.1943",
-    "death_place": "u Sandžaku u drugoj polovini",
     "rank": "borac",
+    "death_place": "Sandžak",
     "other_sources": [
       {
         "soldier_id": "9021020241",
@@ -20611,6 +20611,7 @@
     "rank": "komandir čete",
     "unit_detail": "3. bataljon",
     "party": "KPJ",
+    "death_place": "Neretva",
     "other_sources": [
       {
         "soldier_id": "9021040160",
@@ -20620,10 +20621,6 @@
         "source_page": 1904,
         "ref_book": "zrtve-rata-1964-hrv"
       }
-    ],
-    "death_place": "Crna Gora",
-    "borrowed": [
-      "death_place"
     ],
     "variants": {
       "born": [
@@ -21655,6 +21652,7 @@
     "death_type": "poginuo",
     "death_date": "02.1943",
     "rank": "borac",
+    "death_place": "Grmeč",
     "other_sources": [
       {
         "soldier_id": "9021009875",
@@ -21665,10 +21663,14 @@
         "ref_book": "zrtve-rata-1964-hrv"
       }
     ],
-    "death_place": "Sutjeska",
-    "borrowed": [
-      "death_place"
-    ]
+    "variants": {
+      "death": [
+        {
+          "date": "1943",
+          "place": "Sutjeska"
+        }
+      ]
+    }
   },
   {
     "last_name": "Ljubičić",
@@ -22731,7 +22733,8 @@
     "occupation": "zemljoradnik",
     "death_type": "poginuo",
     "death_date": "23.01.1943",
-    "rank": "borac"
+    "rank": "borac",
+    "death_place": "Brezovo Polje"
   },
   {
     "last_name": "Obradović",
@@ -25330,7 +25333,7 @@
       "death": [
         {
           "date": "05.1943",
-          "place": "u Sandžaku u drugoj polovini"
+          "place": "Sandžak"
         }
       ]
     }
@@ -26608,7 +26611,8 @@
     "occupation": "zemljoradnik",
     "death_type": "poginuo",
     "death_date": "23.01.1943",
-    "rank": "borac"
+    "rank": "borac",
+    "death_place": "Brezovo Polje"
   },
   {
     "last_name": "Žilić",

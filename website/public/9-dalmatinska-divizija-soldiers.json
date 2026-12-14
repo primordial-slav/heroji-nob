@@ -2751,6 +2751,7 @@
       "birth_place",
       "birth_year",
       "death_date",
+      "death_place",
       "death_type",
       "ethnicity",
       "occupation"
@@ -2760,6 +2761,7 @@
     "occupation": "radnik",
     "death_type": "poginuo",
     "death_date": "06.1943",
+    "death_place": "Zelengora",
     "other_sources": [
       {
         "soldier_id": "0148001046",
@@ -9342,7 +9344,8 @@
     "birth_place": "Šibenik, Mandolina",
     "ethnicity": "Hrvat",
     "occupation": "lučki radnik",
-    "death_type": "poginuo"
+    "death_type": "poginuo",
+    "death_place": "na Nevesinjskom polju"
   },
   {
     "soldier_id": "0145900059",
@@ -9368,7 +9371,8 @@
     "death_type": "poginuo",
     "death_date": "03.1943",
     "rank": "borac",
-    "unit_detail": "1. četa, 5. brigada"
+    "unit_detail": "1. četa, 5. brigada",
+    "death_place": "Jablanica"
   },
   {
     "soldier_id": "0145900060",
@@ -9408,6 +9412,7 @@
     "occupation": "zidarski radnik",
     "rank": "borac",
     "unit_detail": "1. bataljon, 5. dalmatinska brigada",
+    "death_place": "Nevesinje",
     "variants": {
       "death": [
         {
@@ -9801,7 +9806,15 @@
     "former_ids": [
       "0122971111"
     ],
-    "occupation": "zemljoradnik"
+    "occupation": "zemljoradnik",
+    "variants": {
+      "death": [
+        {
+          "date": "proljeće 1943",
+          "place": "Nevesinje"
+        }
+      ]
+    }
   },
   {
     "soldier_id": "0145900020",
@@ -9976,7 +9989,8 @@
     "death_type": "poginuo",
     "death_date": "12.02.1945",
     "rank": "borac",
-    "unit_detail": "1. četa, 13. brigada"
+    "unit_detail": "1. četa, 13. brigada",
+    "death_place": "Draževica"
   },
   {
     "soldier_id": "0145900015",
@@ -10600,6 +10614,10 @@
     "variants": {
       "death": [
         {
+          "date": "05.1944",
+          "place": "Livno"
+        },
+        {
           "date": "1943",
           "place": "Na sutjesci"
         }
@@ -11078,7 +11096,8 @@
     ],
     "ethnicity": "Srpkinja",
     "death_type": "poginuo",
-    "death_date": "06.1943"
+    "death_date": "06.1943",
+    "death_place": "Crna Gora"
   },
   {
     "soldier_id": "0145900079",

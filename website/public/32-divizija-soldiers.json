@@ -138497,6 +138497,10 @@
     "death_date": "1944",
     "pdf_x_end": 442.4,
     "birth_place": "Vojakovec, Križevci",
+    "death_place": "Bilogora, Jakopovac",
+    "borrowed": [
+      "death_place"
+    ],
     "other_sources": [
       {
         "soldier_id": "0058000500",
@@ -302412,6 +302416,10 @@
     "birth_place": "Varaždin",
     "party": "SKOJ",
     "ethnicity": "Hrvat",
+    "death_place": "Bilogora",
+    "borrowed": [
+      "death_place"
+    ],
     "other_sources": [
       {
         "soldier_id": "0058001951",
@@ -316941,10 +316949,18 @@
         "unit_file": "kalnicki-odred-soldiers.json"
       }
     ],
-    "death_place": "Pakrac",
+    "death_place": "Ludbreg",
     "borrowed": [
       "death_place"
-    ]
+    ],
+    "variants": {
+      "death": [
+        {
+          "date": "1944",
+          "place": "Pakrac"
+        }
+      ]
+    }
   },
   {
     "soldier_id": "0035113921",

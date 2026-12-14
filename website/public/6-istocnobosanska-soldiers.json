@@ -4520,8 +4520,8 @@
     "occupation": "zemljoradnik",
     "death_type": "poginuo",
     "death_date": "05.1943",
-    "death_place": "kod Foče u drugoj polovini",
-    "rank": "borac"
+    "rank": "borac",
+    "death_place": "Foča"
   },
   {
     "last_name": "Gavrilović",
@@ -15725,7 +15725,7 @@
     "occupation": "zemljoradnik",
     "death_type": "poginuo",
     "death_date": "1943",
-    "death_place": "u Istočnoj Bosni u drugoj polovini"
+    "death_place": "Istočna Bosna"
   },
   {
     "last_name": "Popović",
@@ -15877,8 +15877,8 @@
     "occupation": "radnik",
     "death_type": "poginuo",
     "death_date": "05.1943",
-    "death_place": "kod Foče u drugoj polovini",
-    "rank": "borac"
+    "rank": "borac",
+    "death_place": "Foča"
   },
   {
     "last_name": "Pređa",
@@ -17423,10 +17423,10 @@
     "occupation": "zemljoradnik",
     "death_type": "poginuo",
     "death_date": "05.1943",
-    "death_place": "kod Čelebića u drugoj polovini",
     "rank": "borac",
     "unit_detail": "3. četa, 2. bataljon",
-    "party": "SKOJ"
+    "party": "SKOJ",
+    "death_place": "Čelebić"
   },
   {
     "last_name": "Simić",
@@ -17448,9 +17448,9 @@
     "occupation": "zemljoradnik",
     "death_type": "poginuo",
     "death_date": "1943",
-    "death_place": "kod Amajlija, Bijeljina, u drugoj polovini",
     "rank": "borac",
     "unit_detail": "1. bataljon",
+    "death_place": "Amajlije, Bijeljina",
     "other_sources": [
       {
         "soldier_id": "9022002887",
@@ -22719,10 +22719,10 @@
     "occupation": "radnik",
     "death_type": "poginuo",
     "death_date": "1943",
-    "death_place": "kod Vlasenice u drugoj polovini",
     "rank": "komandir čete",
     "unit_detail": "2. bataljon",
-    "party": "KPJ"
+    "party": "KPJ",
+    "death_place": "Vlasenica"
   },
   {
     "last_name": "Đurić",
@@ -29748,7 +29748,8 @@
     "death_type": "poginuo",
     "death_date": "31.05.1943",
     "rank": "borac",
-    "party": "SKOJ"
+    "party": "SKOJ",
+    "death_place": "kod Čureva"
   },
   {
     "soldier_id": "0042900115",
@@ -30194,7 +30195,8 @@
     "death_type": "poginuo",
     "death_date": "13.06.1943",
     "rank": "borac",
-    "unit_detail": "2. proleterska brigada"
+    "unit_detail": "2. proleterska brigada",
+    "death_place": "Sutjeska"
   },
   {
     "soldier_id": "0042900006",
@@ -30240,7 +30242,8 @@
     ],
     "birth_place": "Gornja Tuzla",
     "death_type": "poginuo",
-    "death_date": "11.1943"
+    "death_date": "11.1943",
+    "death_place": "Romanija, u Šahbegovićima, kod Sokoca"
   },
   {
     "soldier_id": "0042900008",
@@ -30265,6 +30268,7 @@
     "death_type": "poginuo",
     "death_date": "25.12.1943",
     "rank": "borac",
+    "death_place": "u selu Tumare na planini Ozren",
     "birth_date": "02.02.1920"
   },
   {
@@ -30394,7 +30398,8 @@
     "birth_place": "Zagreb",
     "death_type": "poginuo",
     "death_date": "1943",
-    "rank": "bolničarka"
+    "rank": "bolničarka",
+    "death_place": "Šejkovići"
   },
   {
     "soldier_id": "0042900062",
@@ -30575,10 +30580,7 @@
     "birth_place": "Plane, Tuzla",
     "death_type": "poginuo",
     "death_date": "12.1944",
-    "death_place": "Romanija",
-    "borrowed": [
-      "death_place"
-    ],
+    "death_place": "Sokolovići, Sokolac",
     "other_sources": [
       {
         "soldier_id": "0029000850",
@@ -30786,7 +30788,15 @@
       "0122909127"
     ],
     "party": "SKOJ, KPJ",
-    "death_date": "11.1943"
+    "death_date": "11.1943",
+    "variants": {
+      "death": [
+        {
+          "date": "11.1943",
+          "place": "Ozren"
+        }
+      ]
+    }
   },
   {
     "soldier_id": "0042900127",
@@ -31448,6 +31458,7 @@
     "birth_place": "Tuzla",
     "death_type": "poginuo",
     "death_date": "05.1943",
+    "death_place": "Kupres",
     "birth_date": "29.04.1920"
   },
   {
@@ -31815,6 +31826,7 @@
     "death_type": "poginuo",
     "death_date": "krajem 1943",
     "rank": "borac",
+    "death_place": "Vareš",
     "other_sources": [
       {
         "soldier_id": "9022034041",
@@ -32396,7 +32408,8 @@
     ],
     "birth_place": "Vareš",
     "death_type": "poginuo",
-    "death_date": "04.1944"
+    "death_date": "04.1944",
+    "death_place": "Šekovići"
   },
   {
     "soldier_id": "0042900141",
@@ -32982,7 +32995,8 @@
     ],
     "death_type": "poginuo",
     "unit_detail": "1. četa, 1. bataljon",
-    "death_date": "07.1944"
+    "death_date": "07.1944",
+    "death_place": "na Čakoru, na planini Prokletiji"
   },
   {
     "soldier_id": "0042900163",
@@ -33342,7 +33356,8 @@
     "birth_place": "Tuzla",
     "death_type": "poginuo",
     "unit_detail": "3. bataljon",
-    "death_date": "10.1943"
+    "death_date": "10.1943",
+    "death_place": "Šekovići"
   },
   {
     "soldier_id": "0042900040",
@@ -33432,7 +33447,8 @@
     ],
     "birth_place": "Tuzla",
     "death_type": "poginuo",
-    "death_date": "05.1944"
+    "death_date": "05.1944",
+    "death_place": "Džimrije, Han-Pijesak"
   },
   {
     "soldier_id": "0042900043",
@@ -33456,7 +33472,8 @@
     "birth_place": "Tuzla",
     "occupation": "učenik",
     "death_type": "poginuo",
-    "death_date": "12.1943"
+    "death_date": "12.1943",
+    "death_place": "Ribnica, Zavidovići"
   },
   {
     "soldier_id": "0042900044",
@@ -33480,6 +33497,7 @@
     "birth_place": "Derventa",
     "death_type": "poginuo",
     "death_date": "krajem 1944",
+    "death_place": "na Crvenim stijenama, na planini Romaniji",
     "other_sources": [
       {
         "soldier_id": "9022034169",
@@ -33790,7 +33808,8 @@
     ],
     "birth_place": "Grabov Potok, Tuzla",
     "death_type": "poginuo",
-    "death_date": "07.1944"
+    "death_date": "07.1944",
+    "death_place": "na planini Čakor kod Plava, Republika Crna Gora"
   },
   {
     "soldier_id": "0042900161",
@@ -33900,6 +33919,7 @@
     "death_type": "poginuo",
     "unit_detail": "2. majevički bataljon; XV majevička brigada",
     "death_date": "05.1943",
+    "death_place": "na Popovom mostu",
     "birth_date": "30.03.1928"
   },
   {
@@ -33946,7 +33966,8 @@
     ],
     "birth_place": "Tuzla",
     "death_type": "poginuo",
-    "death_date": "11.1942"
+    "death_date": "11.1942",
+    "death_place": "Tupkovići, Živinice"
   },
   {
     "soldier_id": "0042900104",
@@ -34018,7 +34039,8 @@
     ],
     "birth_place": "Tuzla",
     "death_type": "poginuo",
-    "death_date": "30.10.1943"
+    "death_date": "30.10.1943",
+    "death_place": "Sokolac"
   },
   {
     "soldier_id": "0042900049",
@@ -34447,7 +34469,8 @@
     "birth_place": "Donja Obodnica, Tuzla",
     "occupation": "zemljoradnik",
     "death_type": "poginuo",
-    "death_date": "10.1943"
+    "death_date": "10.1943",
+    "death_place": "Ozren, Lukavac"
   },
   {
     "soldier_id": "0042900154",
@@ -34859,7 +34882,15 @@
       "0122909642"
     ],
     "party": "SKOJ",
-    "unit_detail": "Majevički NOP odred"
+    "unit_detail": "Majevički NOP odred",
+    "variants": {
+      "death": [
+        {
+          "date": "1943",
+          "place": "Miljevina"
+        }
+      ]
+    }
   },
   {
     "soldier_id": "0042900097",
@@ -35053,7 +35084,8 @@
     ],
     "birth_place": "Tuzla",
     "death_type": "poginuo",
-    "death_date": "početkom decembra 1943"
+    "death_date": "početkom decembra 1943",
+    "death_place": "Sokolac"
   },
   {
     "soldier_id": "0042900108",
@@ -35104,7 +35136,8 @@
     "death_type": "poginuo",
     "death_date": "31.10.1943",
     "unit_detail": "2. udarni bataljon; Majevički partizanski odred",
-    "party": "KPJ"
+    "party": "KPJ",
+    "death_place": "Baranja, Sokolac, Romanija"
   },
   {
     "soldier_id": "0042900059",
@@ -35242,7 +35275,8 @@
     "birth_place": "Čehoslovačka",
     "death_type": "poginuo",
     "death_date": "28.05.1944",
-    "unit_detail": "XVIII hrvatska brigada"
+    "unit_detail": "XVIII hrvatska brigada",
+    "death_place": "Johovac, Doboj"
   },
   {
     "soldier_id": "0042900060",
