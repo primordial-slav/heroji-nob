@@ -2142,6 +2142,13 @@ export const familyContributions: FamilyContribution[] = [
     from: 'iz porodične arhive',
     date: '2026-12',
   },
+  {
+    soldierId: '0047000297', // Nožinić Nikole Mićo of Pobrđani, 16. banijska (its books: Milan; the census's Mićo 0132040691 is he): his grandson's
+    // two forms of 2026-12-14 15:20 and 15:41 (text and name yes, no photo); his brother may be the census's Stevo 0132040692
+    text: 'Pravo ime mu je bilo Mićo; u knjige brigade upisan je kao Milan. Nadimak mu je bio Rus, a celu porodicu zovu Rusi, jer mu je majka Natalija, rođena Nikitin, bila Ruskinja. Bio je zamenik komesara 2. bataljona 7. banijske brigade. Umro je od tifusa u bici na Neretvi i sahranjen je u Bijelom Polju kod Mostara; na grob su mu stavljene žice violine, jer je svirao. Otac Nikola rođen je 5. maja 1896. Imao je braću Dragana, Čedomira i Stevana i sestru Draginju.',
+    from: 'S. Nožinić, unuk',
+    date: '2026-12',
+  },
 ]
 
 export function contributionsFor(soldierId: string, otherIds: (string | undefined)[] = []): FamilyContribution[] {

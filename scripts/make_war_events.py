@@ -74,6 +74,10 @@ EVENT_ORDER = ['igman', 'kozara', 'neretva', 'sutjeska', 'drvar', 'beograd', 'sr
 SENTENCE_NEEDS = {'drvar': (re.compile(r'desant|drvarsk', re.I), re.compile(r'1944'))}
 
 
+# a battle a book puts a man in and his family knows he wasn't: the family's report wins (the user's rule)
+NOT_THERE = {'0047000297': {'sutjeska'}}      # Nožinić Mićo died of typhus on the Neretva (his grandson, 2026-12-14)
+
+
 def at_event(s: dict, rx: re.Pattern, kind: str = '') -> bool:
     own, need = SENTENCE_NEEDS.get(kind, (None, None))
     for e in [s] + list(s.get('other_sources') or []):
@@ -119,6 +123,7 @@ def main():
             found = [k for k, rx in TEXT_EVENTS.items() if at_event(s, rx, k)]
             if at_sutjeska(s):
                 found.append('sutjeska')
+            found = [k for k in found if k not in NOT_THERE.get(s['soldier_id'], ())]
             for kind in sorted(found, key=EVENT_ORDER.index):
                 events.setdefault(s['soldier_id'], []).append({'e': kind, 'sure': True})
                 counts[kind] += 1
