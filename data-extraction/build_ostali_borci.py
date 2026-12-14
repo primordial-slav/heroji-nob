@@ -142,10 +142,13 @@ COLUMN_BOOKS = {'dotrscina-strijeljani',            # (a life a page, its facts 
                 # deaths"); only that list (COLUMN_LISTS)
                 'crna-trava',
                 'pohorski-partizani-1943',     # the Pohorje roster of 1943: "Arhar Tone-Notranjc, 1912-1944, Cerknica"
+                'boj-belokranjcev',            # a guard platoon's roster and Bela krajina's assembly members: village, no fate
+                'zagreb-zbornik-sjecanja-1982',  # the First Zagreb detachment, the saboteurs of 1941, the city committee: the fate where it says
+                'telmanovci',                  # the German company in Slavonia: our account of each man in the book's words
                 'kamnik-zbornik'}              # Kamnik's dead by village: birth, death, where, how, by whom, activity
 # a column book that lists the living with the dead and leaves many with no fate at all (the Pohorje roster's "Arh
 # Matevž, 1926, Prevalje"): no death where the entry gives none, rather than the lists of the fallen's "poginuo"
-FATE_UNSTATED = {'pohorski-partizani-1943'}
+FATE_UNSTATED = {'pohorski-partizani-1943', 'boj-belokranjcev', 'zagreb-zbornik-sjecanja-1982', 'telmanovci'}
 # a book of which one list only is a table: its other lists' entries are read as text (Crna Trava's heroes, whose
 # paragraphs give the birth and the death in words: "rođen 1924. u selu Mačkatici")
 COLUMN_LISTS = {'crna-trava': 'Oni koji su u naše danas i sutra ugradili svoje živote'}
@@ -162,6 +165,9 @@ DEATH_FROM_ARCHIVES = {'dotrscina-strijeljani'}
 # biste" for the sake of its scanned page), and its death, "poginuo" of the heading, yields to the census's, to a column
 # book's and to a biography's word (some 80 men shot at Dotršćina or hanged had shown "poginuo")
 PLAQUES = {'krapina-uspomene-nob-u-kamenu', 'zagreb-spomenici-revolucije'}
+# a story whose entries are our short accounts of the people it names (Telmanovci): beside a hero book's entry it doesn't
+# lead either, though it has a scanned page (Muker Ivan and Marinković Jovan, narodni heroji, keep their biographies)
+STORIES = {'telmanovci'}
 
 
 def is_column(book: str, e: dict) -> bool:
@@ -1693,8 +1699,9 @@ def main():
             # Ivana Ivan 0122020796 was led by Jasenica's longer text, not 9002000796); his record's ID is chosen in the
             # order of before, so no record changes its ID by this
             by_before = list(g)
-            g.sort(key=lambda m: (bool(m.get('reference_only')), m['_book'] in PLAQUES, not m.get('pdf_file'),
-                                  m['_book'] not in HERO_BOOKS, -len(m['additional_info']), m['soldier_id']))
+            hero = any(m['_book'] in HERO_BOOKS for m in g)
+            g.sort(key=lambda m: (bool(m.get('reference_only')), m['_book'] in PLAQUES or hero and m['_book'] in STORIES,
+                                  not m.get('pdf_file'), m['_book'] not in HERO_BOOKS, -len(m['additional_info']), m['soldier_id']))
             if g[0] is not by_before[0] and by_before[0]['_book'] not in PLAQUES:
                 hero_leads.append((by_before[0]['soldier_id'], g[0]['soldier_id']))
             first, rest = g[0], g[1:]

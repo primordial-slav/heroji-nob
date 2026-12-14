@@ -51,7 +51,7 @@ HAND ={'vis-spomenica-1941', 'vis-zrtve-nob', 'moste-polje-spomenica-1941', 'xxx
         'krizani-v-boju-za-svobodo', 'vinodolska-selca', 'zene-vi-korpus-poginule', 'pali-za-lepsa-svitanja',
         'moslavina-spomenica-1941', 'kremna', 'komani', 'binovce', 'gornja-jablanica', '2-korpus-stabovi',
         'klanjscek-komandni-sastav', 'krapina-uspomene-nob-u-kamenu',
-        'zagreb-spomenici-revolucije', 'dotrscina-strijeljani'}
+        'zagreb-spomenici-revolucije', 'dotrscina-strijeljani', 'boj-belokranjcev', 'zagreb-zbornik-sjecanja-1982', 'telmanovci'}
 STOP = {'kod', 'blizu', 'selu', 'selo', 'grad', 'gradu', 'kraj', 'pod', 'iznad', 'okolini', 'okolina', 'reke', 'reka',
         'planini', 'planina'}
 # the words a place's name shares with other places' ("Gornji Lapac" is not Gornji Vakuf, "Bosanski Novi" not
