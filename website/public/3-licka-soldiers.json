@@ -27346,7 +27346,21 @@
     "birth_place": "Mostar, Tijesno, Šibenik",
     "death_type": "poginuo",
     "death_date": "24.05.1944",
-    "death_place": "Strmica"
+    "death_place": "Strmica",
+    "other_sources": [
+      {
+        "soldier_id": "9206004160",
+        "name": "Turčinov Branko »Pupa«, Silvestra",
+        "additional_info": "rođen 1923. u Murteru, brodograditelj, Hrvat. Kao napredan omladinac za NOP je radio od 6. X 1942. godine, kada je uhapšen od Talijana i odveden u logor na Molctu. Kasnije je prebačen u Italiju također u logor. Poslije kapitulacije Italije dolazi u domovinu s 1. prekomorskom brigadom. Poslije toga stupio je u 6. ličku diviziju i poginuo u njenim redovima 1944. godine. Nije poznato mjesto pogibije.",
+        "pdf_file": "sibenik-zrtvama-do-pobjede-i-slobode.pdf",
+        "pdf_page": 316,
+        "pdf_x": 281.3,
+        "pdf_y": 290.0,
+        "pdf_x_end": 449.8,
+        "pdf_y_end": 393.5,
+        "ref_book": "sibenik-zrtvama-do-pobjede-i-slobode"
+      }
+    ]
   },
   {
     "last_name": "Ugarak",
@@ -35512,6 +35526,12 @@
     "variants": {
       "born": [
         "1925"
+      ],
+      "death": [
+        {
+          "date": "1943",
+          "place": "Na neretvi"
+        }
       ]
     }
   },
@@ -46154,6 +46174,46 @@
         "1922"
       ]
     }
+  },
+  {
+    "soldier_id": "0118900404",
+    "last_name": "Ugrica",
+    "middle_name": "Dušana",
+    "first_name": "Uroš",
+    "fathers_name": "Dušan",
+    "full_name": "Ugrica Dušana Uroš",
+    "additional_info": "rođen 1927. u Šibeniku, đak, Srbin. Kao član Skoja od 1941. godine aktivno radi za NOP. Sekretar je aktiva Skoja u gimnaziji. U NOV stupa 1. lipnja 1943. godine, u Šibensko-trogirski partizanski odred, a zatim ulazi u sastav 3. brigade 6. ličke divizije, u kojoj je i poginuo u lipnju 1944. godine u borbama kod Drvara, na dužnosti komesara čete za vezu.",
+    "birth_year": "1927",
+    "pdf_file": "sibenik-zrtvama-do-pobjede-i-slobode.pdf",
+    "pdf_page": 319,
+    "pdf_x": 314.4,
+    "pdf_y": 194.2,
+    "pdf_x_end": 481.9,
+    "pdf_y_end": 288.1,
+    "birth_place": "Šibenik",
+    "ethnicity": "Srbin",
+    "death_type": "poginuo",
+    "death_date": "1944",
+    "death_place": "Drvar",
+    "from_columns": [
+      "death_type",
+      "death_date",
+      "death_place"
+    ],
+    "other_sources": [
+      {
+        "soldier_id": "9021037923",
+        "name": "Ugrica (Dušan) Uroš",
+        "additional_info": "rođen 1927, Šibenik. Srbin, poginuo 1944. u NOBu, Drvar",
+        "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/Hrv.pdf#page=1826",
+        "source_page": 1826
+      }
+    ],
+    "former_ids": [
+      "0122972983"
+    ],
+    "occupation": "đak",
+    "unit_detail": "četa za vezu"
   },
   {
     "soldier_id": "0118900363",
