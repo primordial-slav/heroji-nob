@@ -663,14 +663,21 @@ def cut_pdf() -> None:
 # says no more, '' where it gives no date of death
 DEATHS = {
     '9206000085': '1941-10-29',  # Antulov Mate Ivan: was 1941-10-25
+    '9206000103': '1943',  # Aras Krste Krste: was 1942-10, when he joined (he fell in the 4th offensive)
     '9206000130': '1944',  # Badžim Krste Marko: was 1944-07
     '9206000149': '1942-07-02',  # Balin Ive Estera: was 1942-07-01
+    '9206000222': '1943-10',  # Bašić Luke Kreše: printed 14. 10. 1941, after Italy's capitulation; his comrades' entries: 10. 10. 1943
     '9206000250': '1942-08-11',  # Belamarić Ante Ante: was 1942-08-10
+    '9206000252': '1941-10-13',  # Belamarić Vlade Ante: was 1941-10-12, shot the day after he was taken
+    '9206000686': '1943',  # Čače Virgilija Ivanića: was 1943-11-05, the day she was wounded
     '9206000733': '',  # Čeko Ivana Jere: was 1943-09
+    '9206000744': '1943',  # Čelar Iva Vice: was 1942-10, when he joined (he fell on the Sutjeska)
     '9206000753': '1943',  # Čičmir Krste Krste: was 1943-03-29
     '9206000973': '',  # Džepina Mate Blaž: was 1943-06-12
     '9206001025': '1943-03',  # Erceg Marka Tome: was 1943-03-15
     '9206001330': '1943',  # Grgurev Mihovila Josip: was 1943-09
+    '9206001608': '1941-10-13',  # Junaković Stipe Drago: was 1941-10-12, as Belamarić
+    '9206001782': '1943-07-02',  # Juroš Mandalina: was 1943-07-01, shot the day after she was taken
     '9206001783': '1943',  # Juroš Nikole Vice: was 1942-11
     '9206001820': '1943-04-05',  # Kapov Marka Ljubo: was 1943-04-04
     '9206001847': '1944',  # Karadžole Jose Vinko: was 1944-07
@@ -688,6 +695,13 @@ DEATHS = {
     '9206003979': '1943',  # Šoda Ante Ante: was 1943-03-15
     '9206004106': '',  # Tomaš Grge Miho: was 1943-10
     '9206004317': '1941-10-13',  # Vrljević Miloša Duško: was 1941-10-12
+}
+
+# how he died, where "smrtno stradao" or "izgubio život" had read as poginuo (2026-12-14)
+KINDS = {
+    '9206000681': 'umro',  # Cvitan Mate Vica, of hunger
+    '9206002837': 'umro',  # Mrša Jakova Mate, of hunger on Molat
+    '9206003881': 'ubijen',  # Šikić Petra Fabijan, in the gas chamber of Dachau
 }
 
 
@@ -711,6 +725,8 @@ def main() -> None:
         if r['soldier_id'] in DEATHS:
             died = DEATHS[r['soldier_id']]
             r['death_year'], r['death_date'] = died[:4], died if len(died) > 4 else ''
+        if r['soldier_id'] in KINDS:
+            r['death_type'] = KINDS[r['soldier_id']]
     roles = Counter(r.get('role', 'borac') for r in recs)
     print(f'{len(every)} entries, {dict(roles)}, {len(every) - len(recs)} left out')
     if '--dropped' in sys.argv:

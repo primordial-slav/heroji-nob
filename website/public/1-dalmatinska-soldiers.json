@@ -3741,7 +3741,13 @@
         "pdf_y_end": 739.3,
         "ref_book": "sibenik-zrtvama-do-pobjede-i-slobode"
       }
-    ]
+    ],
+    "death_date": "02.1945",
+    "borrowed": [
+      "death_date",
+      "death_type"
+    ],
+    "death_type": "poginuo"
   },
   {
     "last_name": "Bandalo",
@@ -4745,7 +4751,6 @@
     "soldier_id": "0036000102",
     "birth_place": "Vodice, Šibenik",
     "death_type": "poginuo",
-    "death_date": "03.1945",
     "death_place": "Bihaća",
     "rank": "borac",
     "unit_detail": "3. bataljon",
@@ -4774,6 +4779,10 @@
         "pdf_y_end": 164.2,
         "ref_book": "sibenik-zrtvama-do-pobjede-i-slobode"
       }
+    ],
+    "death_date": "26.03.1945",
+    "borrowed": [
+      "death_date"
     ]
   },
   {
@@ -5995,7 +6004,11 @@
     ],
     "ethnicity": "Hrvat",
     "occupation": "zemljoradnik",
-    "death_place": "Sutjeska"
+    "death_place": "Sutjeska",
+    "death_date": "05.1943",
+    "borrowed": [
+      "death_date"
+    ]
   },
   {
     "last_name": "Bačkov",
@@ -7553,7 +7566,6 @@
     "soldier_id": "0036000161",
     "birth_place": "Tijesno, Šibenik",
     "death_type": "poginuo",
-    "death_date": "1944",
     "death_place": "kod Neuma",
     "other_sources": [
       {
@@ -7614,8 +7626,10 @@
         "unit_file": "2-dalmatinska-soldiers.json"
       }
     ],
+    "death_date": "18.10.1944",
     "ethnicity": "Hrvat",
     "borrowed": [
+      "death_date",
       "ethnicity",
       "occupation",
       "party"
@@ -7625,7 +7639,7 @@
     "variants": {
       "death": [
         {
-          "date": "10.1944",
+          "date": "1944",
           "place": "Dubrovnik"
         }
       ]
@@ -8955,7 +8969,6 @@
     "soldier_id": "0036000187",
     "birth_place": "Vodice, Šibenik",
     "death_type": "poginuo",
-    "death_date": "09.1943",
     "death_place": "Klisa",
     "other_sources": [
       {
@@ -9017,7 +9030,8 @@
     "occupation": "poštanski službenik",
     "rank": "komandir čete",
     "unit_detail": "2. bataljon",
-    "party": "KPJ 1941"
+    "party": "KPJ 1941",
+    "death_date": "14.09.1943"
   },
   {
     "last_name": "Bilić",
@@ -9249,7 +9263,7 @@
     "occupation": "zemljoradnik",
     "death_place": "Sutjeska",
     "party": "SKOJ 1940, KPJ",
-    "death_date": "1943",
+    "death_date": "05.1943",
     "borrowed": [
       "death_date"
     ]
@@ -11981,7 +11995,6 @@
     "soldier_id": "0036000256",
     "birth_place": "Vodice, Šibenik",
     "death_type": "poginuo",
-    "death_date": "04.1945",
     "death_place": "Klana",
     "rank": "borac",
     "unit_detail": "4. bataljon",
@@ -12010,6 +12023,10 @@
         "pdf_y_end": 425.8,
         "ref_book": "sibenik-zrtvama-do-pobjede-i-slobode"
       }
+    ],
+    "death_date": "24.04.1945",
+    "borrowed": [
+      "death_date"
     ]
   },
   {
@@ -15572,7 +15589,6 @@
     "soldier_id": "0036000341",
     "birth_place": "Betina, Šibenik",
     "death_type": "poginuo",
-    "death_date": "11.1944",
     "death_place": "Šibenik",
     "rank": "borac",
     "unit_detail": "1. bataljon",
@@ -15610,8 +15626,10 @@
         "ref_book": "sibenik-zrtvama-do-pobjede-i-slobode"
       }
     ],
+    "death_date": "07.11.1944",
     "ethnicity": "Hrvat",
     "borrowed": [
+      "death_date",
       "ethnicity"
     ]
   },
@@ -17838,7 +17856,6 @@
     "soldier_id": "0036000394",
     "birth_place": "Vodice, Šibenik",
     "death_type": "poginuo",
-    "death_date": "11.1944",
     "death_place": "Knin",
     "rank": "borac",
     "unit_detail": "1. bataljon",
@@ -17867,6 +17884,10 @@
         "pdf_y_end": 609.7,
         "ref_book": "sibenik-zrtvama-do-pobjede-i-slobode"
       }
+    ],
+    "death_date": "25.11.1944",
+    "borrowed": [
+      "death_date"
     ]
   },
   {
@@ -18685,7 +18706,6 @@
     "soldier_id": "0036000415",
     "birth_place": "Bribir, Šibenik",
     "death_type": "poginuo",
-    "death_date": "1943",
     "rank": "borac",
     "unit_detail": "4. bataljon",
     "other_sources": [
@@ -18722,8 +18742,10 @@
         "ref_book": "zrtve-rata-1964-hrv"
       }
     ],
+    "death_date": "04.1943",
     "ethnicity": "Srbin",
     "borrowed": [
+      "death_date",
       "ethnicity"
     ],
     "variants": {
@@ -19538,7 +19560,7 @@
       "ethnicity"
     ],
     "birth_year": "1878",
-    "death_date": "1943",
+    "death_date": "01.02.1943",
     "death_place": "Livno"
   },
   {
@@ -22406,7 +22428,6 @@
     "soldier_id": "0036000500",
     "birth_place": "S. Doca, Šibenik",
     "death_type": "umro",
-    "death_date": "1944",
     "rank": "borac",
     "unit_detail": "4. bataljon",
     "other_sources": [
@@ -22448,7 +22469,8 @@
     ],
     "ethnicity": "Hrvat",
     "occupation": "zemljoradnik",
-    "party": "SKOJ 1942"
+    "party": "SKOJ 1942",
+    "death_date": "03.06.1944"
   },
   {
     "last_name": "Ercegović",
@@ -22697,7 +22719,7 @@
     "rank": "borac",
     "death_place": "Sutjeska",
     "party": "SKOJ 1942",
-    "death_date": "1943",
+    "death_date": "05.1943",
     "borrowed": [
       "death_date"
     ],
@@ -23173,7 +23195,6 @@
     "soldier_id": "0036000513",
     "birth_place": "S. Doca, Šibenik",
     "death_type": "poginuo",
-    "death_date": "1944",
     "rank": "borac",
     "other_sources": [
       {
@@ -23200,6 +23221,10 @@
         "pdf_y_end": 615.3,
         "ref_book": "sibenik-zrtvama-do-pobjede-i-slobode"
       }
+    ],
+    "death_date": "03.1944",
+    "borrowed": [
+      "death_date"
     ]
   },
   {
@@ -23654,7 +23679,7 @@
     "ethnicity": "Hrvat",
     "occupation": "zemljoradnik",
     "death_place": "Sutjeska",
-    "death_date": "1943",
+    "death_date": "06.1943",
     "borrowed": [
       "death_date"
     ],
@@ -24286,7 +24311,6 @@
     "soldier_id": "0036000536",
     "birth_place": "Vodice, Šibenik",
     "death_type": "poginuo",
-    "death_date": "04.1945",
     "death_place": "kod FočajeKlana",
     "rank": "borac",
     "other_sources": [
@@ -24314,6 +24338,10 @@
         "pdf_y_end": 505.8,
         "ref_book": "sibenik-zrtvama-do-pobjede-i-slobode"
       }
+    ],
+    "death_date": "25.04.1945",
+    "borrowed": [
+      "death_date"
     ]
   },
   {
@@ -25077,7 +25105,7 @@
     "occupation": "zemljoradnik",
     "death_place": "Sutjeska",
     "party": "SKOJ",
-    "death_date": "1943",
+    "death_date": "06.1943",
     "borrowed": [
       "death_date"
     ]
@@ -25145,7 +25173,7 @@
     "occupation": "zemljoradnik",
     "death_place": "Sutjeska",
     "party": "SKOJ",
-    "death_date": "1943",
+    "death_date": "06.1943",
     "borrowed": [
       "death_date"
     ]
@@ -28722,7 +28750,6 @@
     "soldier_id": "0036000636",
     "birth_place": "Prvić, Šibenik",
     "death_type": "poginuo",
-    "death_date": "02.1945",
     "death_place": "na Širokom Brijeg . gođine",
     "rank": "borac",
     "other_sources": [
@@ -28759,8 +28786,10 @@
         "ref_book": "sibenik-zrtvama-do-pobjede-i-slobode"
       }
     ],
+    "death_date": "07.02.1945",
     "ethnicity": "Hrvat",
     "borrowed": [
+      "death_date",
       "ethnicity"
     ],
     "variants": {
@@ -30485,7 +30514,6 @@
     "soldier_id": "0036000673",
     "birth_place": "Šibenik",
     "death_type": "poginuo",
-    "death_date": "1943",
     "rank": "borac",
     "unit_detail": "4. bataljon",
     "other_sources": [
@@ -30513,6 +30541,10 @@
         "pdf_y_end": 610.4,
         "ref_book": "sibenik-zrtvama-do-pobjede-i-slobode"
       }
+    ],
+    "death_date": "09.03.1943",
+    "borrowed": [
+      "death_date"
     ]
   },
   {
@@ -33184,7 +33216,6 @@
     "soldier_id": "0036000737",
     "birth_place": "Šibenik",
     "death_type": "poginuo",
-    "death_date": "05.1944",
     "rank": "borac",
     "unit_detail": "1. bataljon",
     "other_sources": [
@@ -33212,6 +33243,10 @@
         "pdf_y_end": 612.7,
         "ref_book": "sibenik-zrtvama-do-pobjede-i-slobode"
       }
+    ],
+    "death_date": "11.05.1944",
+    "borrowed": [
+      "death_date"
     ]
   },
   {
@@ -33441,12 +33476,13 @@
       }
     ],
     "death_type": "poginuo",
-    "death_date": "1943",
     "birth_place": "Tribunj, Šibenik",
     "rank": "borac",
     "unit_detail": "2. bataljon",
+    "death_date": "05.03.1943",
     "ethnicity": "Hrvat",
     "borrowed": [
+      "death_date",
       "death_place",
       "ethnicity"
     ],
@@ -35356,7 +35392,6 @@
     "soldier_id": "0036000784",
     "birth_place": "Tribunj, Šibenik",
     "death_type": "poginuo",
-    "death_date": "02.1943",
     "death_place": "Prozor",
     "rank": "borac",
     "unit_detail": "4. bataljon",
@@ -35394,8 +35429,10 @@
         "ref_book": "sibenik-zrtvama-do-pobjede-i-slobode"
       }
     ],
+    "death_date": "16.02.1943",
     "ethnicity": "Hrvat",
     "borrowed": [
+      "death_date",
       "ethnicity"
     ]
   },
@@ -35747,7 +35784,11 @@
     "occupation": "radnik",
     "rank": "komandir čete",
     "death_place": "Sutjeska",
-    "party": "KPJ"
+    "party": "KPJ",
+    "death_date": "06.1943",
+    "borrowed": [
+      "death_date"
+    ]
   },
   {
     "last_name": "Juras",
@@ -35999,7 +36040,6 @@
     "soldier_id": "0036000798",
     "birth_place": "Jurasi, Šibenik",
     "death_type": "poginuo",
-    "death_date": "11.1944",
     "death_place": "Šibenik",
     "rank": "borac",
     "unit_detail": "1. bataljon",
@@ -36037,8 +36077,10 @@
         "ref_book": "sibenik-zrtvama-do-pobjede-i-slobode"
       }
     ],
+    "death_date": "02.11.1944",
     "ethnicity": "Hrvat",
     "borrowed": [
+      "death_date",
       "ethnicity"
     ]
   },
@@ -36812,6 +36854,10 @@
         "pdf_y_end": 614.6,
         "ref_book": "sibenik-zrtvama-do-pobjede-i-slobode"
       }
+    ],
+    "death_date": "13.06.1943",
+    "borrowed": [
+      "death_date"
     ]
   },
   {
@@ -37487,7 +37533,6 @@
     "soldier_id": "0036000831",
     "birth_place": "Tijesno, Šibenik",
     "death_type": "poginuo",
-    "death_date": "03.1945",
     "death_place": "Bihaća",
     "rank": "borac",
     "unit_detail": "3. bataljon",
@@ -37525,8 +37570,10 @@
         "ref_book": "sibenik-zrtvama-do-pobjede-i-slobode"
       }
     ],
+    "death_date": "28.03.1945",
     "ethnicity": "Hrvat",
     "borrowed": [
+      "death_date",
       "ethnicity"
     ]
   },
@@ -38225,7 +38272,7 @@
     "ethnicity": "Hrvat",
     "occupation": "zemljoradnik",
     "death_place": "Sutjeska",
-    "death_date": "1943",
+    "death_date": "06.1943",
     "borrowed": [
       "death_date"
     ]
@@ -39952,6 +39999,10 @@
         "pdf_y_end": 339.7,
         "ref_book": "sibenik-zrtvama-do-pobjede-i-slobode"
       }
+    ],
+    "death_date": "13.06.1943",
+    "borrowed": [
+      "death_date"
     ]
   },
   {
@@ -40211,6 +40262,10 @@
         "pdf_y_end": 178.2,
         "ref_book": "sibenik-zrtvama-do-pobjede-i-slobode"
       }
+    ],
+    "death_date": "08.06.1943",
+    "borrowed": [
+      "death_date"
     ]
   },
   {
@@ -46229,7 +46284,11 @@
     "ethnicity": "Hrvat",
     "occupation": "radnik",
     "death_place": "Sutjeska",
-    "party": "SKOJ 1941"
+    "party": "SKOJ 1941",
+    "death_date": "06.1943",
+    "borrowed": [
+      "death_date"
+    ]
   },
   {
     "last_name": "Lambaša",
@@ -49372,7 +49431,6 @@
     "soldier_id": "0036001084",
     "birth_place": "Rogoznica, Šibenik",
     "death_type": "poginuo",
-    "death_date": "02.1943",
     "death_place": "Gornji Vakuf",
     "rank": "borac",
     "unit_detail": "4. bataljon",
@@ -49410,8 +49468,10 @@
         "ref_book": "sibenik-zrtvama-do-pobjede-i-slobode"
       }
     ],
+    "death_date": "13.02.1943",
     "ethnicity": "Hrvat",
     "borrowed": [
+      "death_date",
       "ethnicity"
     ]
   },
@@ -53212,7 +53272,7 @@
     "occupation": "zemljoradnik",
     "death_place": "Sutjeska",
     "party": "SKOJ",
-    "death_date": "1943",
+    "death_date": "06.1943",
     "borrowed": [
       "death_date"
     ]
@@ -56835,7 +56895,11 @@
       }
     ],
     "ethnicity": "Hrvat",
-    "death_place": "Sutjeska"
+    "death_place": "Sutjeska",
+    "death_date": "05.1943",
+    "borrowed": [
+      "death_date"
+    ]
   },
   {
     "last_name": "Mijačika",
@@ -61306,7 +61370,6 @@
     "soldier_id": "0036001356",
     "birth_place": "Primošten, Šibenik",
     "death_type": "poginuo",
-    "death_date": "02.1945",
     "death_place": "Široki Brijeg",
     "rank": "borac",
     "unit_detail": "4. bataljon",
@@ -61335,6 +61398,10 @@
         "pdf_y_end": 283.2,
         "ref_book": "sibenik-zrtvama-do-pobjede-i-slobode"
       }
+    ],
+    "death_date": "07.02.1945",
+    "borrowed": [
+      "death_date"
     ]
   },
   {
@@ -63854,7 +63921,11 @@
     "ethnicity": "Hrvat",
     "occupation": "zemljoradnik",
     "death_place": "Sutjeska",
-    "party": "SKOJ 1940"
+    "party": "SKOJ 1940",
+    "death_date": "06.1943",
+    "borrowed": [
+      "death_date"
+    ]
   },
   {
     "last_name": "Pasarić",
@@ -65843,7 +65914,6 @@
     "soldier_id": "0036001466",
     "birth_place": "Tribunj, Šibenik",
     "death_type": "poginuo",
-    "death_date": "1943",
     "rank": "borac",
     "unit_detail": "4. bataljon",
     "other_sources": [
@@ -65871,6 +65941,10 @@
         "pdf_y_end": 447.4,
         "ref_book": "sibenik-zrtvama-do-pobjede-i-slobode"
       }
+    ],
+    "death_date": "12.08.1943",
+    "borrowed": [
+      "death_date"
     ]
   },
   {
@@ -66680,7 +66754,6 @@
     "soldier_id": "0036001485",
     "birth_place": "Vrpolje, Šibenik",
     "death_type": "poginuo",
-    "death_date": "11.1944",
     "death_place": "Šibenik",
     "rank": "borac",
     "unit_detail": "1. bataljon",
@@ -66709,6 +66782,10 @@
         "pdf_y_end": 274.2,
         "ref_book": "sibenik-zrtvama-do-pobjede-i-slobode"
       }
+    ],
+    "death_date": "02.11.1944",
+    "borrowed": [
+      "death_date"
     ]
   },
   {
@@ -68733,7 +68810,6 @@
     "soldier_id": "0036001529",
     "birth_place": "Vrpolje, Šibenik",
     "death_type": "poginuo",
-    "death_date": "05.1944",
     "death_place": "Šolta",
     "rank": "bolničarka",
     "other_sources": [
@@ -68771,8 +68847,10 @@
       }
     ],
     "unit_detail": "2. bataljon",
+    "death_date": "05.05.1944",
     "ethnicity": "Hrvatica",
     "borrowed": [
+      "death_date",
       "ethnicity"
     ],
     "variants": {
@@ -71039,7 +71117,6 @@
     "soldier_id": "0036001586",
     "birth_place": "Šibenik",
     "death_type": "poginuo",
-    "death_date": "12.1943",
     "rank": "borac",
     "unit_detail": "4. bataljon",
     "other_sources": [
@@ -71067,6 +71144,10 @@
         "pdf_y_end": 135.8,
         "ref_book": "sibenik-zrtvama-do-pobjede-i-slobode"
       }
+    ],
+    "death_date": "30.12.1943",
+    "borrowed": [
+      "death_date"
     ]
   },
   {
@@ -72364,7 +72445,11 @@
     ],
     "ethnicity": "Hrvat",
     "occupation": "zemljoradnik",
-    "death_place": "Sutjeska"
+    "death_place": "Sutjeska",
+    "death_date": "06.1943",
+    "borrowed": [
+      "death_date"
+    ]
   },
   {
     "last_name": "Radić",
@@ -72470,7 +72555,7 @@
     "ethnicity": "Hrvat",
     "occupation": "zemljoradnik",
     "death_place": "Sutjeska",
-    "death_date": "1943",
+    "death_date": "06.1943",
     "borrowed": [
       "death_date"
     ],
@@ -72542,7 +72627,6 @@
     "soldier_id": "0036001618",
     "birth_place": "Bilice, Šibenik",
     "death_type": "poginuo",
-    "death_date": "04.1945",
     "death_place": "Klana",
     "rank": "vodnik",
     "other_sources": [
@@ -72580,8 +72664,10 @@
       }
     ],
     "unit_detail": "2. bataljon",
+    "death_date": "27.04.1945",
     "ethnicity": "Hrvat",
     "borrowed": [
+      "death_date",
       "ethnicity"
     ],
     "variants": {
@@ -78043,7 +78129,6 @@
     "soldier_id": "0036001746",
     "birth_place": "Šibenik",
     "death_type": "poginuo",
-    "death_date": "08.1943",
     "death_place": "Vrlika",
     "rank": "borac",
     "unit_detail": "4. bataljon",
@@ -78094,7 +78179,8 @@
     ],
     "ethnicity": "Hrvat",
     "occupation": "radnik",
-    "party": "SKOJ 1942"
+    "party": "SKOJ 1942",
+    "death_date": "30.08.1943"
   },
   {
     "last_name": "Sekuljica",
@@ -80604,6 +80690,10 @@
         "pdf_y_end": 784.9,
         "ref_book": "sibenik-zrtvama-do-pobjede-i-slobode"
       }
+    ],
+    "death_date": "03.1943",
+    "borrowed": [
+      "death_date"
     ]
   },
   {
@@ -80920,7 +81010,11 @@
     "ethnicity": "Hrvat",
     "occupation": "zemljoradnik",
     "death_place": "Sutjeska",
-    "party": "KPJ"
+    "party": "KPJ",
+    "death_date": "06.1943",
+    "borrowed": [
+      "death_date"
+    ]
   },
   {
     "last_name": "Sladić",
@@ -81034,9 +81128,12 @@
     "occupation": "zemljoradnik",
     "rank": "kurir",
     "unit_detail": "2. bataljon",
-    "death_date": "1943",
     "death_place": "Sutjeska",
     "party": "KPJ",
+    "death_date": "05.1943",
+    "borrowed": [
+      "death_date"
+    ],
     "variants": {
       "death": [
         {
@@ -82015,7 +82112,11 @@
     "occupation": "radnik",
     "death_type": "poginuo",
     "death_place": "Sutjeska",
-    "party": "SKOJ 1941"
+    "party": "SKOJ 1941",
+    "death_date": "05.1943",
+    "borrowed": [
+      "death_date"
+    ]
   },
   {
     "soldier_id": "0036101387",
@@ -83032,7 +83133,6 @@
     "soldier_id": "0036001857",
     "birth_place": "Tribunj, Šibenik",
     "death_type": "poginuo",
-    "death_date": "12.1943",
     "death_place": "kod Prosike",
     "rank": "borac",
     "unit_detail": "4. bataljon",
@@ -83082,7 +83182,8 @@
       }
     ],
     "ethnicity": "Hrvat",
-    "occupation": "ribar"
+    "occupation": "ribar",
+    "death_date": "25.12.1943"
   },
   {
     "last_name": "Stipanović",
@@ -83749,7 +83850,7 @@
       "ethnicity"
     ],
     "death_type": "poginuo",
-    "death_date": "1945",
+    "death_date": "09.02.1945",
     "death_place": "Široki brijeg mostar"
   },
   {
@@ -84086,7 +84187,6 @@
     "soldier_id": "0036001878",
     "birth_place": "Prvić, Šibenik",
     "death_type": "poginuo",
-    "death_date": "10.1942",
     "death_place": "Livno",
     "rank": "borac",
     "unit_detail": "4. bataljon",
@@ -84115,6 +84215,10 @@
         "pdf_y_end": 144.7,
         "ref_book": "sibenik-zrtvama-do-pobjede-i-slobode"
       }
+    ],
+    "death_date": "31.10.1942",
+    "borrowed": [
+      "death_date"
     ]
   },
   {
@@ -84296,7 +84400,6 @@
     "soldier_id": "0036001882",
     "birth_place": "Krapanj, Šibenik",
     "death_type": "poginuo",
-    "death_date": "02.1945",
     "death_place": "Široki Brijeg",
     "rank": "borac",
     "other_sources": [
@@ -84333,8 +84436,10 @@
         "ref_book": "sibenik-zrtvama-do-pobjede-i-slobode"
       }
     ],
+    "death_date": "08.02.1945",
     "ethnicity": "Hrvat",
     "borrowed": [
+      "death_date",
       "ethnicity"
     ]
   },
@@ -84918,7 +85023,11 @@
     "ethnicity": "Hrvat",
     "occupation": "radnik",
     "death_place": "Sutjeska",
-    "party": "KPJ"
+    "party": "KPJ",
+    "death_date": "06.1943",
+    "borrowed": [
+      "death_date"
+    ]
   },
   {
     "last_name": "Svorinić",
@@ -88721,6 +88830,10 @@
     "occupation": "zemljoradnik",
     "death_place": "Sutjeska",
     "party": "SKOJ 1941",
+    "death_date": "06.1943",
+    "borrowed": [
+      "death_date"
+    ],
     "variants": {
       "born": [
         "1920"
@@ -89666,7 +89779,6 @@
     "soldier_id": "0036002003",
     "birth_place": "Vodice, Šibenik",
     "death_type": "poginuo",
-    "death_date": "02.1945",
     "death_place": "Široki Brijeg",
     "rank": "borac",
     "unit_detail": "1. bataljon",
@@ -89704,8 +89816,10 @@
         "ref_book": "sibenik-zrtvama-do-pobjede-i-slobode"
       }
     ],
+    "death_date": "05.02.1945",
     "ethnicity": "Hrvat",
     "borrowed": [
+      "death_date",
       "ethnicity"
     ]
   },
@@ -90952,7 +91066,6 @@
     "soldier_id": "0036002033",
     "birth_place": "Murter, Šibenik",
     "death_type": "poginuo",
-    "death_date": "1944",
     "death_place": "Lika",
     "rank": "borac",
     "unit_detail": "4. bataljon",
@@ -91003,7 +91116,8 @@
     ],
     "ethnicity": "Hrvat",
     "occupation": "zemljoradnik",
-    "party": "SKOJ 1941, KPJ 1942"
+    "party": "SKOJ 1941, KPJ 1942",
+    "death_date": "25.05.1944"
   },
   {
     "last_name": "Zubac",
@@ -92760,7 +92874,6 @@
     "soldier_id": "0036002070",
     "birth_place": "Vodice, Šibenik",
     "death_type": "poginuo",
-    "death_date": "03.1945",
     "death_place": "Bihaća",
     "rank": "borac",
     "unit_detail": "3. bataljon",
@@ -92789,6 +92902,10 @@
         "pdf_y_end": 794.2,
         "ref_book": "sibenik-zrtvama-do-pobjede-i-slobode"
       }
+    ],
+    "death_date": "23.03.1945",
+    "borrowed": [
+      "death_date"
     ]
   },
   {
@@ -92803,7 +92920,6 @@
     "soldier_id": "0036002071",
     "birth_place": "Vodice, Šibenik",
     "death_type": "poginuo",
-    "death_date": "02.1943",
     "death_place": "Prozor",
     "rank": "borac",
     "unit_detail": "4. bataljon",
@@ -92841,8 +92957,10 @@
         "ref_book": "zrtve-rata-1964-hrv"
       }
     ],
+    "death_date": "05.02.1943",
     "ethnicity": "Hrvat",
     "borrowed": [
+      "death_date",
       "ethnicity"
     ]
   },
@@ -114266,6 +114384,10 @@
         "pdf_y_end": 779.9,
         "ref_book": "sibenik-zrtvama-do-pobjede-i-slobode"
       }
+    ],
+    "death_date": "06.1943",
+    "borrowed": [
+      "death_date"
     ]
   },
   {
@@ -117562,7 +117684,7 @@
       "death_date",
       "death_type"
     ],
-    "death_date": "1945"
+    "death_date": "05.1945"
   },
   {
     "last_name": "Žužul",
@@ -124562,7 +124684,7 @@
     "ethnicity": "Hrvat",
     "occupation": "učenik",
     "death_type": "poginuo",
-    "death_date": "1944",
+    "death_date": "28.11.1944",
     "unit_detail": "1. bataljon"
   },
   {
@@ -124587,7 +124709,7 @@
     "ethnicity": "Hrvat",
     "occupation": "mesarski radnik",
     "death_type": "poginuo",
-    "death_date": "1943",
+    "death_date": "10.1943",
     "death_place": "Bosna",
     "rank": "borac",
     "party": "KPJ 1943"
@@ -125176,7 +125298,7 @@
     "ethnicity": "Hrvat",
     "occupation": "radnik",
     "death_type": "poginuo",
-    "death_date": "1944"
+    "death_date": "03.11.1944"
   },
   {
     "soldier_id": "0036900046",
@@ -125275,7 +125397,7 @@
     "ethnicity": "Hrvatica",
     "occupation": "domaćica",
     "death_type": "poginuo",
-    "death_date": "1944",
+    "death_date": "10.1944",
     "rank": "borac"
   },
   {
@@ -125410,7 +125532,8 @@
     "ethnicity": "Hrvat",
     "occupation": "đak",
     "death_type": "poginuo",
-    "death_place": "Klis"
+    "death_place": "Klis",
+    "death_date": "09.1943"
   },
   {
     "soldier_id": "0036900002",
@@ -125606,7 +125729,7 @@
     "birth_place": "Šibenik",
     "ethnicity": "Hrvat",
     "death_type": "poginuo",
-    "death_date": "1944",
+    "death_date": "04.1944",
     "death_place": "Na visu",
     "from_columns": [
       "death_type",

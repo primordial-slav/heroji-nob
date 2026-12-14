@@ -1791,6 +1791,13 @@ class Extractor:
             date = self.date_34_division(text.split(', ')[-1])
             if date:
                 out['death_date'] = date
+        if code == 79 and not out.get('death_date'):
+            # 19. sjevernodalmatinska: "iz Tetova, u borbi za Lužane, 5. V 1945.", a list of the fallen without a verb;
+            # its parser read the day, but not where the scan had cut the year, which the texts have had since (301 men
+            # whose cards had no date of death, 2026-12-14)
+            day = re.match(r'iz\s.*?\b(\d{1,2})[.,-]?\s?([IVX]{1,4})[.,]?\s?(194[1-5])\b', text)
+            if day:
+                out['death_date'] = f'{day[1]}. {day[2]} {day[3]}'
         rank_text = (head + ' ' if head else '') + text
         if code in DUTY_BEFORE_WAR_END or duty_first:
             rank_text = re.split(r'\bkrajem rata\b', rank_text)[0]

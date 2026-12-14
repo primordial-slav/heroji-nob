@@ -1186,7 +1186,7 @@
     "soldier_id": "0120000041",
     "birth_place": "Šibenik",
     "death_type": "poginuo",
-    "death_date": "1944",
+    "death_date": "12.1944",
     "death_place": "kod Lovinca u Lici",
     "other_sources": [
       {
@@ -2033,7 +2033,6 @@
     "soldier_id": "0120000063",
     "birth_place": "Betina, Šibenik",
     "death_type": "poginuo",
-    "death_date": "1942",
     "ethnicity": "Hrvat",
     "occupation": "ribar",
     "death_place": "Livno",
@@ -2064,6 +2063,10 @@
         "since": "1942-10-03",
         "unit_file": "2-dalmatinska-soldiers.json"
       }
+    ],
+    "death_date": "12.1942",
+    "borrowed": [
+      "death_date"
     ]
   },
   {
@@ -2684,7 +2687,7 @@
     "soldier_id": "0120000087",
     "birth_place": "Zlarin, Šibenik",
     "death_type": "poginuo",
-    "death_date": "1943",
+    "death_date": "09.1943",
     "other_sources": [
       {
         "soldier_id": "9206000891",
@@ -2709,6 +2712,7 @@
     ],
     "ethnicity": "Hrvat",
     "borrowed": [
+      "death_date",
       "ethnicity"
     ],
     "variants": {
@@ -3386,8 +3390,8 @@
     "soldier_id": "0120000114",
     "birth_place": "Šepurine, Šibenik",
     "death_type": "poginuo",
-    "death_date": "1943",
     "death_place": "Sutjeska",
+    "death_date": "06.1943",
     "other_sources": [
       {
         "soldier_id": "9206001359",
@@ -3401,6 +3405,9 @@
         "pdf_y_end": 320.5,
         "ref_book": "sibenik-zrtvama-do-pobjede-i-slobode"
       }
+    ],
+    "borrowed": [
+      "death_date"
     ]
   },
   {
@@ -4173,7 +4180,6 @@
     "soldier_id": "0120000135",
     "birth_place": "Vodice, Šibenik",
     "death_type": "poginuo",
-    "death_date": "1942",
     "death_place": "kod Krašića na Žumberku",
     "other_sources": [
       {
@@ -4222,8 +4228,10 @@
         "unit_file": "13-proleterska-soldiers.json"
       }
     ],
+    "death_date": "12.1942",
     "ethnicity": "Hrvat",
     "borrowed": [
+      "death_date",
       "ethnicity"
     ]
   },
@@ -7195,7 +7203,7 @@
     ],
     "birth_year": "1922",
     "death_type": "poginuo",
-    "death_date": "1942",
+    "death_date": "07.1942",
     "death_place": "Sela kod j.polj"
   },
   {
@@ -10002,7 +10010,6 @@
     "soldier_id": "0120000346",
     "birth_place": "Betina, Šibenik",
     "death_type": "poginuo",
-    "death_date": "1943",
     "death_place": "Sutjeska",
     "ethnicity": "Hrvat",
     "occupation": "zemljoradnik",
@@ -10062,6 +10069,10 @@
         "pdf_x_left": 25.6,
         "unit_file": "1-dalmatinska-soldiers.json"
       }
+    ],
+    "death_date": "05.1943",
+    "borrowed": [
+      "death_date"
     ],
     "variants": {
       "death": [

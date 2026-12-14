@@ -53353,7 +53353,7 @@
       "death_place",
       "ethnicity"
     ],
-    "death_date": "1943",
+    "death_date": "13.04.1943",
     "death_place": "Na sutjesci"
   },
   {
@@ -57193,7 +57193,7 @@
     "ethnicity": "Hrvat",
     "occupation": "zemljoradnik",
     "death_type": "poginuo",
-    "death_date": "1943",
+    "death_date": "03.06.1943",
     "rank": "borac",
     "unit_detail": "2. bataljon",
     "pdf_x_end": 370.9,
@@ -137790,7 +137790,6 @@
     "ethnicity": "Hrvat",
     "occupation": "zemljoradnik",
     "death_type": "poginuo",
-    "death_date": "12.1944",
     "death_place": "Šidski Banovci, Vinkovci",
     "rank": "politički delegat",
     "unit_detail": "1. bataljon",
@@ -137865,6 +137864,10 @@
       }
     ],
     "party": "KPJ 1944",
+    "death_date": "05.12.1944",
+    "borrowed": [
+      "death_date"
+    ],
     "variants": {
       "born": [
         "1910"
@@ -198973,7 +198976,6 @@
     "ethnicity": "Hrvat",
     "occupation": "zemljoradnik",
     "death_type": "poginuo",
-    "death_date": "1944",
     "death_place": "Hvar",
     "rank": "komandir čete",
     "unit_detail": "6. bataljon",
@@ -199039,6 +199041,7 @@
       }
     ],
     "party": "SKOJ 1943",
+    "death_date": "04.1944",
     "pdf_x_end": 370.5,
     "pdf_y_end": 476.8
   },
@@ -241683,7 +241686,7 @@
       },
       {
         "soldier_id": "0007003197",
-        "name": "Martinac Jure Mijo",
+        "name": "Martinac Mijo",
         "additional_info": "Vrgorac. Hrvat, službenik. Predratni član KPJ. U NOV od 1942. Poginuo 18. 3. 1943. kao zamjenik kom. bataljona kod Kalinovika.",
         "pdf_file": "2-dalmatinska-proleterska.pdf",
         "pdf_page": 108,
@@ -272016,7 +272019,13 @@
         "pdf_y_end": 541.9,
         "ref_book": "sibenik-zrtvama-do-pobjede-i-slobode"
       }
-    ]
+    ],
+    "death_date": "03.1945",
+    "borrowed": [
+      "death_date",
+      "death_type"
+    ],
+    "death_type": "poginuo"
   },
   {
     "soldier_id": "0001007689",
@@ -366460,7 +366469,6 @@
     "ethnicity": "Hrvat",
     "occupation": "radnik",
     "death_type": "poginuo",
-    "death_date": "12.1944",
     "death_place": "Padane, Knin",
     "rank": "komandir čete",
     "unit_detail": "3. bataljon",
@@ -366509,8 +366517,12 @@
       }
     ],
     "party": "SKOJ 1942, KPJ 1943",
+    "death_date": "04.12.1944",
     "pdf_x_end": 352.2,
-    "pdf_y_end": 151.6
+    "pdf_y_end": 151.6,
+    "borrowed": [
+      "death_date"
+    ]
   },
   {
     "soldier_id": "0001010362",
@@ -432154,7 +432166,6 @@
     "ethnicity": "Hrvat",
     "occupation": "zemljoradnik",
     "death_type": "poginuo",
-    "death_date": "09.1943",
     "death_place": "Klis, Sinj",
     "rank": "borac",
     "unit_detail": "6. bataljon",
@@ -432230,6 +432241,7 @@
       }
     ],
     "party": "SKOJ 1943",
+    "death_date": "24.09.1943",
     "variants": {
       "death": [
         {
@@ -458994,7 +459006,7 @@
       },
       {
         "soldier_id": "0007005445",
-        "name": "Veronika Ivana Božidar",
+        "name": "Veronika Božidar",
         "additional_info": "23. 12. 1923. Vodice, Šibenik. Hrvat, zemljoradnik. Član SKOJ-a od",
         "pdf_file": "2-dalmatinska-proleterska.pdf",
         "pdf_page": 182,
@@ -460045,7 +460057,7 @@
     "other_sources": [
       {
         "soldier_id": "0110009003",
-        "name": "Vlajković Milka",
+        "name": "Vlajković Petra Milka",
         "additional_info": "rođena 1924, Takovo, Ub, domaćica. Borac - kurir do 28. 2. 1942. Hapšena više puta. Po osloboćenju Uba stupa u 1. proletersku brigadu.",
         "pdf_file": "posavski-odred.pdf",
         "pdf_page": 105,
@@ -487760,7 +487772,7 @@
     "other_sources": [
       {
         "soldier_id": "0006008284",
-        "name": "Žiberna Antuna Alojz",
+        "name": "Žiberna Alojz",
         "additional_info": "1911. Prem, Ilirska Bistrica.",
         "pdf_file": "13-proleterska-spisak.pdf",
         "pdf_page": 107,

@@ -910,6 +910,9 @@ def main():
 
     # The day of birth from any entry, and the birth years and deaths the record's books give otherwise ("ili")
     by_id = {s['soldier_id']: (code, s) for code, soldiers in units.items() for s in soldiers}
+    dated = sum(record_sources.lend_dates(soldiers, by_id, SET_FIELDS, FAMILY_FIELDS)
+                for json_path, _, soldiers in results.values() if json_path.name in live_files)
+    print(f"\n  Months and days of death from the biographies' books (DATED_BOOKS): {dated}")
     told = {}
     for code, (json_path, _, soldiers) in results.items():
         if json_path.name in live_files:
