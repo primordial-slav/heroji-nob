@@ -3479,11 +3479,11 @@
     "pdf_x": 36.5,
     "pdf_y": 431.8,
     "birth_place": "Janjač",
-    "death_type": "poginuo",
-    "death_date": "1944",
     "rank": "borac",
     "pdf_x_end": 366.7,
     "pdf_y_end": 452.1,
+    "death_type": "poginuo",
+    "death_date": "06.04.1944",
     "death_place": "Klobuk",
     "other_sources": [
       {
@@ -5659,7 +5659,15 @@
         "rank": "zamenik komandanta bataljona",
         "unit_file": "10-hercegovacka-soldiers.json"
       }
-    ]
+    ],
+    "variants": {
+      "death": [
+        {
+          "date": "15.11.1943",
+          "place": "Krnji Kamen, Ljubinje"
+        }
+      ]
+    }
   },
   {
     "last_name": "Porobić",

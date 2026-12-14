@@ -1669,9 +1669,9 @@
     "pdf_file": "zagrebacki-odred.pdf",
     "soldier_id": "0147000069",
     "pdf_x_end": 851.0,
-    "death_date": "1944",
     "birth_place": "Dugo Selo",
     "death_type": "poginuo",
+    "death_date": "29.03.1944",
     "death_place": "Oborovo",
     "other_sources": [
       {
@@ -6272,11 +6272,8 @@
     "soldier_id": "0147000260",
     "pdf_x_end": 533.1,
     "birth_place": "Šalovec, Zelina",
-    "death_type": "poginuo",
-    "death_date": "1944",
     "rank": "komesar bataljona",
     "ethnicity": "Hrvat",
-    "death_place": "Turski breg",
     "other_sources": [
       {
         "soldier_id": "9021059699",
@@ -6324,7 +6321,10 @@
         "pdf_y_end": 82.4,
         "unit_file": "1-zagorska-soldiers.json"
       }
-    ]
+    ],
+    "death_type": "poginuo",
+    "death_date": "1944",
+    "death_place": "Bubnja"
   },
   {
     "last_name": "Golub",
@@ -14745,9 +14745,7 @@
     "soldier_id": "0147000630",
     "pdf_x_end": 846.5,
     "birth_place": "Donja Stubica",
-    "death_type": "poginuo",
     "ethnicity": "Hrvat",
-    "death_place": "Belec",
     "other_sources": [
       {
         "soldier_id": "9036000998",
@@ -14799,12 +14797,14 @@
         "unit_file": "1-zagorska-soldiers.json"
       }
     ],
+    "death_place": "Hraščina Trgovišće",
+    "death_type": "poginuo",
     "death_date": "03.1944",
     "variants": {
       "death": [
         {
           "date": "05.11.1944",
-          "place": "Belec"
+          "place": "Hraščina Trgovišće"
         }
       ]
     }
@@ -19551,7 +19551,7 @@
     "pdf_x_left": 324.9,
     "birth_place": "Šimunčevec",
     "death_type": "poginuo",
-    "death_date": "1944",
+    "death_date": "29.03.1944",
     "death_place": "Oborovo",
     "other_sources": [
       {
@@ -23662,9 +23662,6 @@
     "birth_place": "Zelina",
     "ethnicity": "Hrvat",
     "occupation": "poljoprivrednik",
-    "death_type": "poginuo",
-    "death_date": "1944",
-    "death_place": "u Kloštru Podravskom",
     "rank": "komandant bataljona",
     "other_sources": [
       {
@@ -23729,7 +23726,18 @@
         "unit_file": "kalnicki-odred-soldiers.json"
       }
     ],
-    "party": "KPJ"
+    "party": "KPJ",
+    "death_type": "poginuo",
+    "death_date": "15.12.1944",
+    "death_place": "Kloštar Podravski",
+    "variants": {
+      "death": [
+        {
+          "date": "21.12.1944",
+          "place": "Kloštar Podravski"
+        }
+      ]
+    }
   },
   {
     "last_name": "Trampuš",

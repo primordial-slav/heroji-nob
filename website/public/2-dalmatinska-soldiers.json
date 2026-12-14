@@ -314,8 +314,6 @@
     "birth_place": "Gravina Donja, Imotski",
     "ethnicity": "Srbin",
     "occupation": "zemljoradnik",
-    "death_type": "poginuo",
-    "death_date": "09.06.1943",
     "pdf_x_end": 453.9,
     "other_sources": [
       {
@@ -352,12 +350,18 @@
     ],
     "rank": "borac",
     "unit_detail": "1. četa, 3. bataljon",
-    "death_place": "Đurđevića Tara",
+    "death_place": "Hrčavka, Sutjeska",
+    "death_type": "poginuo",
+    "death_date": "09.06.1943",
     "variants": {
       "born": [
         "1922"
       ],
       "death": [
+        {
+          "date": "krajem maja 1943",
+          "place": "Đurđevića Tara"
+        },
         {
           "date": "1943",
           "place": "Nevesinje"
@@ -5275,7 +5279,15 @@
         "rank": "borac",
         "unit_file": "druga-proleterska-soldiers.json"
       }
-    ]
+    ],
+    "variants": {
+      "death": [
+        {
+          "date": "28.05.1943",
+          "place": "Vučevo"
+        }
+      ]
+    }
   },
   {
     "last_name": "Baica",
@@ -14412,7 +14424,15 @@
         "rank": "desetar",
         "unit_file": "druga-proleterska-soldiers.json"
       }
-    ]
+    ],
+    "variants": {
+      "death": [
+        {
+          "date": "16.01.1944",
+          "place": "Katići, Ivanjica"
+        }
+      ]
+    }
   },
   {
     "last_name": "Blaće",
@@ -15638,12 +15658,6 @@
     "pdf_x": 130.5,
     "pdf_y_end": 280.3,
     "pdf_file": "2-dalmatinska-proleterska.pdf",
-    "birth_place": "Šibenik",
-    "ethnicity": "Hrvat",
-    "occupation": "mehaničar",
-    "death_type": "poginuo",
-    "death_date": "07.06.1943",
-    "death_place": "na Gornjim Barama",
     "pdf_x_end": 450.7,
     "other_sources": [
       {
@@ -15676,23 +15690,14 @@
         "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/Hrv.pdf#page=1816",
         "source_page": 1816,
         "ref_book": "zrtve-rata-1964-hrv"
-      },
-      {
-        "soldier_id": "0123000150",
-        "name": "Bogdanović Joje Mirko",
-        "additional_info": "rođen 1920. u Malom Duboviku, Bosanska Krupa, Srbin, zemljoradnik, u NOB od 27. 7. 1941. u brigadi od 21. 5. 1942, 2. četa, 2. bataljon, borac, kao ranjenik poginuo februara 1943. od bombardovanja u Lastvama (Bosanski Petrovac), gdje je i sahranjen",
-        "pdf_file": "1-krajiska.pdf",
-        "pdf_page": 9,
-        "pdf_x": 110.9,
-        "pdf_y": 531.3,
-        "pdf_x_end": 469.4,
-        "pdf_y_end": 565.0,
-        "unit_detail": "2. četa, 2. bataljon",
-        "rank": "borac",
-        "since": "1942-05-21",
-        "unit_file": "1-krajiska-soldiers.json"
       }
     ],
+    "birth_place": "Šibenik",
+    "ethnicity": "Hrvat",
+    "occupation": "mehaničar",
+    "death_type": "poginuo",
+    "death_date": "07.06.1943",
+    "death_place": "na Gornjim Barama",
     "rank": "borac",
     "unit_detail": "2. četa, 2. bataljon",
     "variants": {
@@ -16165,7 +16170,7 @@
         },
         {
           "date": "05.07.1943",
-          "place": "Zelengora"
+          "place": "Zvornik"
         }
       ]
     }
@@ -18237,31 +18242,19 @@
         "pdf_x_left": 224.9,
         "rank": "borac",
         "unit_file": "mosorski-odred-soldiers.json"
-      },
-      {
-        "soldier_id": "0148010017",
-        "name": "Božić Ante Ivan",
-        "additional_info": "zvani Ikić; rođen 1924, Zvečanje, Omiš, zemljoradnik, Hrvat, član SKOJ-a 1944. Bio je borac u četi Komande mjesta Omiš od travnja 1944. Upućen 30. listopada u Komandu Vojnog područja Split. Umro.",
-        "pdf_file": "mosorski-odred-2.pdf",
-        "pdf_page": 10,
-        "pdf_x": 239.9,
-        "pdf_y": 376.2,
-        "pdf_y_end": 401.7,
-        "pdf_x_end": 580.2,
-        "pdf_x_left": 223.1,
-        "unit_file": "mosorski-odred-soldiers.json"
       }
     ],
     "rank": "borac",
     "party": "SKOJ 1943",
     "variants": {
-      "born": [
-        "1924"
-      ],
       "death": [
         {
           "date": "1943",
           "place": "Jablanica"
+        },
+        {
+          "date": "04.1943",
+          "place": "Kalinovik"
         }
       ]
     }
@@ -18477,7 +18470,14 @@
         "unit_file": "mosorski-odred-soldiers.json"
       }
     ],
-    "birth_date": "12.08.1908"
+    "birth_date": "12.08.1908",
+    "variants": {
+      "death": [
+        {
+          "date": "1980"
+        }
+      ]
+    }
   },
   {
     "last_name": "Božiković",
@@ -32731,7 +32731,15 @@
         "unit_file": "3-dalmatinska-soldiers.json"
       }
     ],
-    "party": "SKOJ 1942"
+    "party": "SKOJ 1942",
+    "variants": {
+      "death": [
+        {
+          "date": "krajem juna 1943",
+          "place": "Kladanj"
+        }
+      ]
+    }
   },
   {
     "last_name": "Ćoso-Dobrijević",
@@ -44622,12 +44630,6 @@
     "pdf_x": 117.5,
     "pdf_y_end": 606.3,
     "pdf_file": "2-dalmatinska-proleterska.pdf",
-    "ethnicity": "Hrvat",
-    "birth_place": "Ložnice Gornje, Šibenik",
-    "death_place": "Sutjeska",
-    "death_type": "poginuo",
-    "occupation": "zemljoradnik",
-    "death_date": "06.1943",
     "pdf_x_end": 441.8,
     "other_sources": [
       {
@@ -44660,22 +44662,14 @@
         "pdf_x_end": 250.3,
         "pdf_y_end": 392.1,
         "ref_book": "sibenik-zrtvama-do-pobjede-i-slobode"
-      },
-      {
-        "soldier_id": "0148000722",
-        "name": "Ercegović Ante Marin",
-        "additional_info": "borac Mosorskog PO. Rođen 1919, Krilo-Jesenice, Omiš. U Masonski PO stupio 1944. godine, a zatim upućen u 4. POS.",
-        "pdf_file": "mosorski-odred.pdf",
-        "pdf_page": 52,
-        "pdf_x": 247.8,
-        "pdf_y": 578.2,
-        "pdf_x_end": 587.9,
-        "pdf_y_end": 594.8,
-        "pdf_x_left": 231.0,
-        "rank": "borac",
-        "unit_file": "mosorski-odred-soldiers.json"
       }
     ],
+    "ethnicity": "Hrvat",
+    "birth_place": "Ložnice Gornje, Šibenik",
+    "death_place": "Sutjeska",
+    "death_type": "poginuo",
+    "occupation": "zemljoradnik",
+    "death_date": "06.1943",
     "rank": "borac",
     "party": "SKOJ 1942",
     "variants": {
@@ -68688,6 +68682,12 @@
     "variants": {
       "born": [
         "11.05.1923"
+      ],
+      "death": [
+        {
+          "date": "03.03.1943",
+          "place": "Mandino Selo, Prozor"
+        }
       ]
     }
   },
@@ -83794,7 +83794,15 @@
     "ethnicity": "Hrvat",
     "occupation": "zemljoradnik",
     "death_type": "poginuo",
-    "death_date": "08.06.1943"
+    "death_date": "08.06.1943",
+    "variants": {
+      "death": [
+        {
+          "date": "krajem juna 1943",
+          "place": "Romanija"
+        }
+      ]
+    }
   },
   {
     "soldier_id": "0007005885",
@@ -85857,7 +85865,7 @@
       "death": [
         {
           "date": "09.06.1943",
-          "place": "Sutjeska"
+          "place": "u kanjonu Pive, kod Čokove Luke"
         }
       ]
     }
@@ -89524,12 +89532,6 @@
     "pdf_x": 135.0,
     "pdf_y_end": 633.9,
     "pdf_file": "2-dalmatinska-proleterska.pdf",
-    "birth_place": "Čiovo, Trogir",
-    "ethnicity": "Hrvat",
-    "occupation": "zemljoradnik",
-    "death_type": "poginuo",
-    "death_date": "08.06.1943",
-    "death_place": "Bare, Sutjeska",
     "pdf_x_end": 459.8,
     "other_sources": [
       {
@@ -89550,99 +89552,17 @@
         "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/Hrv.pdf#page=2347",
         "source_page": 2347,
         "ref_book": "zrtve-rata-1964-hrv"
-      },
-      {
-        "soldier_id": "9021046374",
-        "name": "Marović (Marin) Ivan",
-        "additional_info": "rođen 1911, Split. Hrvat, poginuo 1943. u NOBu, Planina ostroža",
-        "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/Hrv.pdf#page=2222",
-        "source_page": 2222,
-        "ref_book": "zrtve-rata-1964-hrv"
-      },
-      {
-        "soldier_id": "0001006772",
-        "name": "Marović Marina Ivan",
-        "additional_info": "1911, Mravinci, Solin, Hrvatska, Hrvat, radnik, u NOB od septembra 1942, u brigadi od juna 1943, III bataljon, borac, poginuo 05. 07. 1943, kod Zvornika",
-        "pdf_file": "prva-proleterska-2.pdf",
-        "pdf_page": 211,
-        "pdf_x": 48.2,
-        "pdf_y": 174.2,
-        "pdf_x_end": 354.7,
-        "pdf_y_end": 204.4,
-        "unit_detail": "3. bataljon",
-        "rank": "borac",
-        "since": "1943-06",
-        "unit_file": "prva-proleterska-soldiers.json"
-      },
-      {
-        "soldier_id": "0001400518",
-        "name": "Marović Marina Ivan",
-        "additional_info": "rođen 1911, Mravinci, Split, radnik iz siromašne seljačke obitelji. Clan URS-vih sindikata. Za NOP radi od početka 1942. godine. Drugom polovinom 1942, stupa u Mosorski partizanski odred, a po formiranju 3. dalmatinske brigade studenog 1942, ulazi u njezin sastav i nastavlja borbu oko Knina, Vrlike, zatim kroz IV i V neprijateljsku ofanzivu u borbama oko Imotskog, Posušja, Plas-grebena, dolinom Neretve, učestvuje u prenošenju ranjenika preko Prenja prvom polovinom ožujka 1943, u borbama kod Nevesinja, u Sandžaku na r. Ćehotini, pl. Ljubišnji, Čelebiću, Tari, Pivi, Vučevu. Početkom lipnja 1943, preko Sutjeske i Zelengore dolazi u sastav 3. kragujevačkog bataljona 1. proleterske NOU brigade i nastavlja borbu preko Miljevine, r. Prače, Renovice, Vlasenice, Zvornika gdje je i poginuo 5. srpnja 1943. godine. Clan KPJ od travnja 1943. godine.",
-        "pdf_file": "dalmatinci-prva-proleterska.pdf",
-        "pdf_page": 143,
-        "pdf_x": 99.5,
-        "pdf_y": 350.2,
-        "pdf_x_end": 210.1,
-        "pdf_y_end": 681.0,
-        "pdf_rects": [
-          [
-            91.6,
-            349.2,
-            210.1,
-            681.0
-          ],
-          [
-            212.8,
-            141.8,
-            329.0,
-            189.9
-          ]
-        ],
-        "unit_file": "prva-proleterska-soldiers.json"
-      },
-      {
-        "soldier_id": "0046000639",
-        "name": "Marović Marina Ivan",
-        "additional_info": "zvani Šivanija; borac, rođen 1911, Mravinci, Split, radnik, FIrvat, u NOB od 1942, član KPJ od aprila 1943, poginuo kod Zvornika 5. jula 1943. godine u sastavu 1. proleterske brigade.",
-        "pdf_file": "borci-sutjeske-3-dalmatinska.pdf",
-        "pdf_page": 37,
-        "pdf_x": 36.8,
-        "pdf_y": 313.4,
-        "pdf_x_end": 207.4,
-        "pdf_y_end": 376.6,
-        "rank": "borac",
-        "unit_file": "3-dalmatinska-soldiers.json"
-      },
-      {
-        "soldier_id": "0148001659",
-        "name": "Marović Marina Ivan",
-        "additional_info": "borac Leteće mosorske čete. Rođen 1911, Mravince. Split, radnik, Hrvat, član KPJ od 1943. U Mosorsku četu došao 31. prosinca 1942, a zatim upućen u 3. dalmatinsku brigadu. Poginuo 8. srpnja 1943. kod Zvornika, kao borac 3. bataljona 1. proleterske brigade.",
-        "pdf_file": "mosorski-odred.pdf",
-        "pdf_page": 109,
-        "pdf_x": 268.4,
-        "pdf_y": 799.3,
-        "pdf_x_end": 608.4,
-        "pdf_y_end": 833.8,
-        "pdf_x_left": 251.6,
-        "unit_detail": "3. bataljon",
-        "rank": "borac",
-        "unit_file": "mosorski-odred-soldiers.json"
       }
     ],
-    "party": "KPJ",
+    "birth_place": "Čiovo, Trogir",
+    "ethnicity": "Hrvat",
+    "occupation": "zemljoradnik",
+    "death_type": "poginuo",
+    "death_date": "08.06.1943",
+    "death_place": "Bare, Sutjeska",
     "rank": "ekonom čete",
     "unit_detail": "4. bataljon",
-    "variants": {
-      "born": [
-        "1911"
-      ],
-      "death": [
-        {
-          "date": "05.07.1943",
-          "place": "Zvornik"
-        }
-      ]
-    }
+    "party": "KPJ"
   },
   {
     "last_name": "Marčetić",
@@ -91617,7 +91537,7 @@
     "death_type": "poginuo",
     "death_date": "18.06.1943",
     "pdf_x_end": 447.0,
-    "death_place": "Miljevina, Foča",
+    "death_place": "na pruzi Sarajevo–Višegrad",
     "other_sources": [
       {
         "soldier_id": "9021046343",
@@ -91699,12 +91619,12 @@
     "variants": {
       "death": [
         {
-          "date": "15.06.1943",
-          "place": "Romanija"
-        },
-        {
           "date": "14.06.1943",
           "place": "Miljevina, Foča"
+        },
+        {
+          "date": "15.06.1943",
+          "place": "Vlasenica"
         }
       ]
     }
@@ -91780,7 +91700,14 @@
         "unit_file": "mosorski-odred-soldiers.json"
       }
     ],
-    "birth_date": "04.01.1920"
+    "birth_date": "04.01.1920",
+    "variants": {
+      "death": [
+        {
+          "date": "1976"
+        }
+      ]
+    }
   },
   {
     "last_name": "Marin",
@@ -94376,7 +94303,7 @@
       "death": [
         {
           "date": "07.06.1943",
-          "place": "Zelengora"
+          "place": "Sutjeska"
         }
       ]
     }
@@ -99486,7 +99413,15 @@
         "unit_file": "mosorski-odred-soldiers.json"
       }
     ],
-    "death_place": "Vitez"
+    "death_place": "na pruzi Sarajevo–Višegrad",
+    "variants": {
+      "death": [
+        {
+          "date": "19.06.1943",
+          "place": "Vitez"
+        }
+      ]
+    }
   },
   {
     "last_name": "Mihèsk",
@@ -114021,7 +113956,14 @@
         "unit_file": "mosorski-odred-soldiers.json"
       }
     ],
-    "birth_date": "19.04.1920"
+    "birth_date": "19.04.1920",
+    "variants": {
+      "death": [
+        {
+          "date": "26.05.1944"
+        }
+      ]
+    }
   },
   {
     "last_name": "Palaversa",
@@ -117562,7 +117504,7 @@
       "death": [
         {
           "date": "09.06.1943",
-          "place": "Zelengora"
+          "place": "Sutjeska"
         }
       ]
     }
@@ -118154,7 +118096,15 @@
         "pdf_x_left": 59.9,
         "unit_file": "1-dalmatinska-soldiers.json"
       }
-    ]
+    ],
+    "variants": {
+      "death": [
+        {
+          "date": "03.1943",
+          "place": "Gornji Vakuf"
+        }
+      ]
+    }
   },
   {
     "last_name": "Perošević",
@@ -119230,12 +119180,12 @@
     "birth_place": "Split",
     "ethnicity": "Hrvat",
     "occupation": "radnik",
-    "death_type": "poginuo",
-    "death_date": "03.05.1945",
     "rank": "komandir čete",
     "pdf_x_end": 452.0,
-    "death_place": "Klana",
     "party": "KPJ",
+    "death_type": "poginuo",
+    "death_date": "03.05.1945",
+    "death_place": "Rukavac, Opatija",
     "other_sources": [
       {
         "soldier_id": "0036001492",
@@ -119277,7 +119227,7 @@
       "death": [
         {
           "date": "04.1945",
-          "place": "Klana"
+          "place": "Rukavac, Opatija"
         }
       ]
     }
@@ -146023,7 +145973,7 @@
         },
         {
           "date": "08.06.1943",
-          "place": "Zelengora"
+          "place": "Donje Bare, Sutjeska"
         }
       ]
     }
@@ -153730,7 +153680,6 @@
     "birth_place": "Krilo Jesenice, Omiš",
     "ethnicity": "Hrvat",
     "occupation": "zemljoradnik",
-    "death_type": "poginuo",
     "pdf_x_end": 448.8,
     "other_sources": [
       {
@@ -153768,8 +153717,9 @@
       }
     ],
     "rank": "borac",
-    "death_place": "Zelengora",
+    "death_type": "poginuo",
     "death_date": "06.1943",
+    "death_place": "Sutjeska",
     "variants": {
       "born": [
         "1924"
@@ -161167,8 +161117,6 @@
     "birth_place": "Podstrana, Split",
     "ethnicity": "Hrvat",
     "occupation": "zemljoradnik",
-    "death_type": "poginuo",
-    "death_date": "09.06.1943",
     "pdf_x_end": 456.6,
     "other_sources": [
       {
@@ -161194,19 +161142,6 @@
         "unit_file": "4-proleterska-soldiers.json"
       },
       {
-        "soldier_id": "0041001311",
-        "name": "Vlašić Petra Marin",
-        "additional_info": "zvani Zec; politički delegat voda, rođen 1923, Vela Luka, Korčula, mašinski tehničar, Hrvat, u NOB od juna 1942, član KPJ, poginuo u Pivi krajem maja 1943. godine.",
-        "pdf_file": "borci-sutjeske-5-proleterska.pdf",
-        "pdf_page": 76,
-        "pdf_x": 12.0,
-        "pdf_y": 152.2,
-        "pdf_x_end": 182.7,
-        "pdf_y_end": 203.7,
-        "rank": "politički delegat voda",
-        "unit_file": "5-proleterska-soldiers.json"
-      },
-      {
         "soldier_id": "0148002986",
         "name": "Vlašić Petra Marin",
         "additional_info": "borac Mosorskog bataljona. Rođen 9. 9. 1922, Podstrana, Split, zemljoradnik, Hrvat, član SKOJ-a 1942. U Mosorski bataljon došao 10. veljače 1943. a zatim upućen u 4. crnogorsku brigadu. Od svibnja 1943. u 2. dalmatinskoj brigadi. Poginuo 9. lipnja 1943. u Kanjonu r. Hrčavka, kao borac 3. bataljona 4. proleterske brigade.",
@@ -161222,14 +161157,11 @@
         "unit_file": "mosorski-odred-soldiers.json"
       }
     ],
-    "death_place": "Piva",
     "party": "SKOJ 1942",
-    "birth_date": "09.09.1922",
-    "variants": {
-      "born": [
-        "1923"
-      ]
-    }
+    "death_type": "poginuo",
+    "death_date": "09.06.1943",
+    "death_place": "Hrčavka, Sutjeska",
+    "birth_date": "09.09.1922"
   },
   {
     "last_name": "Vodanović",
@@ -169877,6 +169809,12 @@
     "variants": {
       "born": [
         "1922"
+      ],
+      "death": [
+        {
+          "date": "29.10.1943",
+          "place": "Priboj na Limu"
+        }
       ]
     }
   },

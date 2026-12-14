@@ -726,36 +726,7 @@
     "pdf_y_end": 629.4,
     "pdf_file": "13-proleterska-spisak.pdf",
     "pdf_x_end": 289.4,
-    "birth_place": "Brajko vac, Kruševac",
-    "death_type": "poginuo",
-    "borrowed": [
-      "death_date",
-      "death_place",
-      "death_type"
-    ],
-    "death_date": "19.04.1945",
-    "death_place": "Podcrkavlje",
-    "other_sources": [
-      {
-        "soldier_id": "0002000036",
-        "name": "Aleksić Radomira Aleksandar",
-        "additional_info": "1926, Goč, Vrnjačka Banja, komandir voda, 1. bataljon, poginuo 19. 4. 1945 u Podcrkavlju",
-        "pdf_file": "prva-licka-proleterska.pdf",
-        "pdf_page": 558,
-        "pdf_x": 132.6,
-        "pdf_y": 333.9,
-        "pdf_x_end": 467.4,
-        "pdf_y_end": 353.5,
-        "unit_detail": "1. bataljon",
-        "rank": "komandir voda",
-        "unit_file": "soldiers.json"
-      }
-    ],
-    "variants": {
-      "born": [
-        "1926"
-      ]
-    }
+    "birth_place": "Brajko vac, Kruševac"
   },
   {
     "last_name": "Aleksić",
@@ -2353,10 +2324,10 @@
     "pdf_y_end": 646.8,
     "pdf_file": "13-proleterska-spisak.pdf",
     "birth_place": "Prošek, Trst",
+    "pdf_x_end": 302.8,
     "death_type": "poginuo",
     "death_date": "15.12.1944",
-    "pdf_x_end": 302.8,
-    "death_place": "Drvar",
+    "death_place": "Grabovo, Vukovar",
     "other_sources": [
       {
         "soldier_id": "0144000008",
@@ -7896,52 +7867,12 @@
     "pdf_x": 291.0,
     "pdf_y_end": 473.4,
     "pdf_file": "13-proleterska-spisak.pdf",
+    "pdf_x_end": 463.4,
+    "birth_year": "",
     "birth_place": "Novi Vinodolski, Crikvenica",
     "death_type": "poginuo",
     "death_date": "02.07.1944",
-    "death_place": "kod Kalinovika u Bosni",
-    "pdf_x_end": 463.4,
-    "birth_year": "1923",
-    "borrowed": [
-      "birth_year",
-      "occupation"
-    ],
-    "occupation": "zemljoradnik",
-    "other_sources": [
-      {
-        "soldier_id": "0082004107",
-        "name": "Šarić Nikola",
-        "additional_info": "1923, Novi Slankamen, Stara Pazova, zemljoradnik, borac, poginuo 1944. u istočnoj Bosni.",
-        "pdf_file": "5-vojvodjanska.pdf",
-        "pdf_page": 135,
-        "pdf_x": 66.6,
-        "pdf_y": 281.9,
-        "pdf_x_end": 347.2,
-        "pdf_y_end": 300.8,
-        "rank": "borac",
-        "unit_file": "5-vojvodjanska-soldiers.json"
-      },
-      {
-        "soldier_id": "0103000017",
-        "name": "Barić Nikola",
-        "additional_info": "iz Novigrada, poginuo u borbi kod Ur~ kiča 31. VIII 1944. god.",
-        "pdf_file": "6-dalmatinska.pdf",
-        "pdf_page": 1,
-        "pdf_x": 226.2,
-        "pdf_y": 364.2,
-        "pdf_x_end": 353.2,
-        "pdf_y_end": 390.9,
-        "unit_file": "6-dalmatinska-soldiers.json"
-      }
-    ],
-    "variants": {
-      "death": [
-        {
-          "date": "31.08.1944",
-          "place": "kod Kalinovika u Bosni"
-        }
-      ]
-    }
+    "death_place": "kod Kalinovika u Bosni"
   },
   {
     "last_name": "Barić",
@@ -18035,60 +17966,8 @@
     "pdf_x": 292.0,
     "pdf_y_end": 238.3,
     "pdf_file": "13-proleterska-spisak.pdf",
-    "birth_place": "D. Kirin, Vrginmost",
     "pdf_x_end": 463.9,
-    "ethnicity": "Srbin",
-    "occupation": "zemljoradnik",
-    "death_type": "poginuo",
-    "death_date": "06.1943",
-    "other_sources": [
-      {
-        "soldier_id": "9021011740",
-        "name": "Bulat (Đuro) Dušan",
-        "additional_info": "rođen 1922, Dabrina (Glina). Srbin, poginuo 1943. u NOBu, Neretva",
-        "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/Hrv.pdf#page=490",
-        "source_page": 490,
-        "ref_book": "zrtve-rata-1964-hrv"
-      },
-      {
-        "soldier_id": "0044000112",
-        "name": "Bulat Đure Dušan",
-        "additional_info": "borac 1. bataljona, rođen 1922, Dabrina, Glina, zemljoradnik, Srbin, u NOB od 1942, poginuo u bici na Sutjesci juna 1943.",
-        "pdf_file": "borci-sutjeske-7-banijska.pdf",
-        "pdf_page": 6,
-        "pdf_x": 9.6,
-        "pdf_y": 466.1,
-        "pdf_x_end": 176.2,
-        "pdf_y_end": 508.4,
-        "unit_detail": "1. bataljon",
-        "rank": "borac",
-        "unit_file": "7-banijska-soldiers.json"
-      },
-      {
-        "soldier_id": "0044010126",
-        "name": "Bulat Đure Dušan",
-        "additional_info": "rođen 1922, Dabrna — Glina, Srbin, zemljoradnik, u NOVJ od 1942, borac. Poginuo 1943. u bici na Sutjesci.",
-        "pdf_file": "7-banijska-poginuli.pdf",
-        "pdf_page": 9,
-        "pdf_x": 64.0,
-        "pdf_y": 202.4,
-        "pdf_y_end": 228.6,
-        "pdf_x_end": 345.4,
-        "unit_file": "7-banijska-soldiers.json"
-      }
-    ],
-    "death_place": "Sutjeska",
-    "variants": {
-      "born": [
-        "1922"
-      ],
-      "death": [
-        {
-          "date": "1943",
-          "place": "Neretva"
-        }
-      ]
-    }
+    "birth_place": "D. Kirin, Vrginmost"
   },
   {
     "last_name": "Bulat",
@@ -28597,7 +28476,15 @@
         "rank": "borac",
         "unit_file": "34-divizija-soldiers.json"
       }
-    ]
+    ],
+    "variants": {
+      "death": [
+        {
+          "date": "1944",
+          "place": "Krašiću na Žumberku"
+        }
+      ]
+    }
   },
   {
     "last_name": "Drapnčić",
@@ -32979,37 +32866,11 @@
     "pdf_x": 314.0,
     "pdf_y_end": 605.6,
     "pdf_file": "13-proleterska-spisak.pdf",
+    "pdf_x_end": 486.1,
+    "mothers_name": "Ljubica",
     "birth_place": "Vreoci, Lazarevac",
     "death_type": "poginuo",
-    "death_date": "12.1944",
-    "pdf_x_end": 486.1,
-    "ethnicity": "Srbin",
-    "occupation": "zemljoradnik",
-    "death_place": "kod Velikih Zdenaca (Grubišno Polje)",
-    "mothers_name": "Ljubica",
-    "fathers_name": "Ljubomir",
-    "other_sources": [
-      {
-        "soldier_id": "0123002031",
-        "name": "Đurđević Ljubomira Milorad",
-        "additional_info": "rođen 1920. u Velikoj Krsni, Mladenovac, Srbin, zemljoradnik, u NOB od 10. 12. 1944, u brigadi od januara 1945, 1. četa, 2. bataljon, borac, poginuo 26. 4. 1945. kod Velikih Zdenaca (Grubišno Polje), nije sahranjen",
-        "pdf_file": "1-krajiska.pdf",
-        "pdf_page": 23,
-        "pdf_x": 110.4,
-        "pdf_y": 329.2,
-        "pdf_x_end": 469.2,
-        "pdf_y_end": 353.8,
-        "unit_detail": "1. četa, 2. bataljon",
-        "rank": "borac",
-        "since": "1945-01",
-        "unit_file": "1-krajiska-soldiers.json"
-      }
-    ],
-    "variants": {
-      "born": [
-        "1920"
-      ]
-    }
+    "death_date": "12.1944"
   },
   {
     "last_name": "Đurđević",
@@ -56342,61 +56203,8 @@
     "pdf_x": 314.0,
     "pdf_y_end": 541.2,
     "pdf_file": "13-proleterska-spisak.pdf",
-    "birth_place": "Ranilović, Aranđelovac",
     "pdf_x_end": 486.1,
-    "ethnicity": "Srbin",
-    "occupation": "zemljoradnik",
-    "death_type": "poginuo",
-    "death_date": "03.01.1945",
-    "death_place": "Nijemci-Vinkovci",
-    "other_sources": [
-      {
-        "soldier_id": "9025021710",
-        "name": "Jovanović (Svetozar) Milorad",
-        "additional_info": "rođen 1926, Gornja Vrežina (Niš). Srbin, poginuo 1945. u NOBu, Srem",
-        "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/Srb.pdf#page=856",
-        "source_page": 856,
-        "ref_book": "zrtve-rata-1964-srb"
-      },
-      {
-        "soldier_id": "0001004580",
-        "name": "Jovanović Svete Milorad",
-        "additional_info": "1925, Gornja Vrežina, Niš, Srbija, Srbin, zemljoradnik, u NOB od decembra 1944, u brigadi od decembra 1944, VI bataljon, borac, poginuo 03. 01. 1945, s. Nijemci-Vinkovci",
-        "pdf_file": "prva-proleterska-2.pdf",
-        "pdf_page": 44,
-        "pdf_x": 65.8,
-        "pdf_y": 511.0,
-        "pdf_x_end": 373.4,
-        "pdf_y_end": 552.7,
-        "unit_detail": "6. bataljon",
-        "rank": "borac",
-        "since": "1944-12",
-        "unit_file": "prva-proleterska-soldiers.json"
-      },
-      {
-        "soldier_id": "0001300604",
-        "name": "Jovanović Svete Milorad",
-        "additional_info": "Zemljoradnik, rođen 1925, Gornja Vrežina, Niš. U NOB od 23. decembra 1944. Poginuo 3. aprila 1945. na Sremskom frontu, Nijemci, Vinkovci.",
-        "pdf_file": "beogradski-bataljon.pdf",
-        "pdf_page": 46,
-        "pdf_x": 204.5,
-        "pdf_y": 619.3,
-        "pdf_y_end": 672.1,
-        "pdf_x_end": 358.6,
-        "unit_file": "prva-proleterska-soldiers.json"
-      }
-    ],
-    "variants": {
-      "born": [
-        "1925"
-      ],
-      "death": [
-        {
-          "date": "03.04.1945",
-          "place": "Nijemci-Vinkovci"
-        }
-      ]
-    }
+    "birth_place": "Ranilović, Aranđelovac"
   },
   {
     "last_name": "Jovanović",
@@ -56814,11 +56622,11 @@
     "pdf_x": 121.8,
     "pdf_y_end": 274.0,
     "pdf_file": "13-proleterska-spisak.pdf",
+    "pdf_x_end": 292.4,
     "birth_place": "Vrčin, Grocka",
     "death_date": "12.04.1945",
     "death_place": "Bapska",
     "death_type": "poginuo",
-    "pdf_x_end": 292.4,
     "other_sources": [
       {
         "soldier_id": "9013004178",
@@ -56851,27 +56659,14 @@
         "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/Srb.pdf#page=445",
         "source_page": 445,
         "ref_book": "zrtve-rata-1964-srb"
-      },
-      {
-        "soldier_id": "0049010420",
-        "name": "Jovanović Ljubomira Radomir",
-        "additional_info": "1925, Osipaonica, Smederevo, SRS, Srbin, zemljoradnik, u NOB od 5.12.1944, u brigadi od 6.1.1945, borac.",
-        "pdf_file": "15-majevicka-spisak.pdf",
-        "pdf_page": 19,
-        "pdf_x": 38.3,
-        "pdf_y": 240.6,
-        "pdf_x_end": 395.6,
-        "pdf_y_end": 257.7,
-        "rank": "borac",
-        "since": "1945-01-06",
-        "unit_file": "15-majevicka-soldiers.json"
       }
     ],
     "ethnicity": "Srbin",
-    "occupation": "zemljoradnik",
+    "borrowed": [
+      "ethnicity"
+    ],
     "variants": {
       "born": [
-        "1925",
         "1927"
       ]
     }
@@ -66176,7 +65971,15 @@
         "source_page": 268,
         "unit_file": "1-proleterski-bataljon-soldiers.json"
       }
-    ]
+    ],
+    "variants": {
+      "death": [
+        {
+          "date": "11.1942",
+          "place": "u selu Stojdraga na Žumberku"
+        }
+      ]
+    }
   },
   {
     "last_name": "Kotrman",
@@ -66691,6 +66494,11 @@
     "variants": {
       "born": [
         "1923"
+      ],
+      "death": [
+        {
+          "date": "09.1942"
+        }
       ]
     }
   },
@@ -97147,10 +96955,10 @@
     "pdf_y_end": 450.8,
     "pdf_file": "13-proleterska-spisak.pdf",
     "pdf_x_end": 289.4,
-    "death_type": "poginuo",
-    "death_date": "01.01.1943",
-    "death_place": "Krašić",
     "birth_place": "Zaton, Šibenik",
+    "death_type": "poginuo",
+    "death_date": "02.01.1943",
+    "death_place": "kod Krašića na Žumberku",
     "other_sources": [
       {
         "soldier_id": "0120000257",
@@ -97160,7 +96968,15 @@
         "source_page": 271,
         "unit_file": "1-proleterski-bataljon-soldiers.json"
       }
-    ]
+    ],
+    "variants": {
+      "death": [
+        {
+          "date": "01.01.1943",
+          "place": "kod Krašića na Žumberku"
+        }
+      ]
+    }
   },
   {
     "last_name": "Milošević",
@@ -100622,54 +100438,10 @@
     "pdf_x": 130.1,
     "pdf_y_end": 610.1,
     "pdf_file": "13-proleterska-spisak.pdf",
+    "pdf_x_end": 301.9,
     "birth_place": "Lukavica, Lazarevac",
     "death_type": "poginuo",
-    "death_date": "13.03.1945",
-    "pdf_x_end": 301.9,
-    "occupation": "zemljoradnik",
-    "death_place": "Grabovo",
-    "ethnicity": "Srbin",
-    "other_sources": [
-      {
-        "soldier_id": "0038000378",
-        "name": "Mitrović Milije Milan",
-        "additional_info": "iz Lukova, zemljoradnik, u brigadi od novembra 1944, poginuo 17. januara 1945. kod Grabova.",
-        "pdf_file": "8-crnogorska.pdf",
-        "pdf_page": 21,
-        "pdf_x": 103.0,
-        "pdf_y": 176.9,
-        "pdf_x_end": 459.6,
-        "pdf_y_end": 193.8,
-        "since": "1944-11",
-        "unit_file": "8-crnogorska-soldiers.json"
-      },
-      {
-        "soldier_id": "0123001152",
-        "name": "Mitrović Miloša Milan",
-        "additional_info": "rođen 1925. u Kupiniku, Plandište, Srbin, pekarski radnik, u NOB od 5. 9. 1944, u brigadi od 25. 10. 1944, 2. četa, 3. bataljon, borac, nestao u borbi 17. 1. 45. kod Sotina (Vukovar)",
-        "pdf_file": "1-krajiska.pdf",
-        "pdf_page": 65,
-        "pdf_x": 112.8,
-        "pdf_y": 401.5,
-        "pdf_x_end": 471.7,
-        "pdf_y_end": 426.3,
-        "unit_detail": "2. četa, 3. bataljon",
-        "rank": "borac",
-        "since": "1944-10-25",
-        "unit_file": "1-krajiska-soldiers.json"
-      }
-    ],
-    "variants": {
-      "born": [
-        "1925"
-      ],
-      "death": [
-        {
-          "date": "17.01.1945",
-          "place": "Grabovo"
-        }
-      ]
-    }
+    "death_date": "13.03.1945"
   },
   {
     "last_name": "Mitrović",
@@ -122918,56 +122690,8 @@
     "pdf_x": 106.4,
     "pdf_y_end": 492.1,
     "pdf_file": "13-proleterska-spisak.pdf",
-    "birth_place": "Brezovica, Krupanj",
     "pdf_x_end": 276.7,
-    "ethnicity": "Srbin",
-    "occupation": "zemljoradnik",
-    "other_sources": [
-      {
-        "soldier_id": "0001009833",
-        "name": "Popović Cvetka Živko",
-        "additional_info": "1922, Vranić, Barajevo - Beograd, Srbija, Srbin, zemljoradnik, u NOB od marta 1945, u brigadi od marta 1945, VI bataljon, borac",
-        "pdf_file": "prva-proleterska-3.pdf",
-        "pdf_page": 82,
-        "pdf_x": 64.4,
-        "pdf_y": 520.1,
-        "pdf_x_end": 371.7,
-        "pdf_y_end": 551.7,
-        "unit_detail": "6. bataljon",
-        "rank": "borac",
-        "since": "1945-03",
-        "unit_file": "prva-proleterska-soldiers.json"
-      },
-      {
-        "soldier_id": "0001301433",
-        "name": "Popović Cvetka Živko",
-        "additional_info": "Zemljoradnik, rođen 1922, Vranić, Barajevo. U NOB od 4. marta 1945. Danas zemljoradnik.",
-        "pdf_file": "beogradski-bataljon.pdf",
-        "pdf_page": 52,
-        "pdf_x": 213.8,
-        "pdf_y": 169.4,
-        "pdf_y_end": 206.3,
-        "pdf_x_end": 367.1,
-        "unit_file": "prva-proleterska-soldiers.json"
-      },
-      {
-        "soldier_id": "0001501866",
-        "name": "Popović Živko",
-        "additional_info": "u bataljon stupio 1944. godine; rođen 1922, Vranić, Beograd, SRS, zemljoradnik, u NOB od oktobra 1944. godine.",
-        "pdf_file": "crnogorski-bataljon.pdf",
-        "pdf_page": 52,
-        "pdf_x": 182.7,
-        "pdf_y": 662.7,
-        "pdf_y_end": 679.1,
-        "pdf_x_end": 541.8,
-        "unit_file": "prva-proleterska-soldiers.json"
-      }
-    ],
-    "variants": {
-      "born": [
-        "1922"
-      ]
-    }
+    "birth_place": "Brezovica, Krupanj"
   },
   {
     "last_name": "Popović",
@@ -156516,7 +156240,15 @@
         "since": "1944-10-07",
         "unit_file": "21-srpska-soldiers.json"
       }
-    ]
+    ],
+    "variants": {
+      "death": [
+        {
+          "date": "krajem decembra 1944",
+          "place": "Otok"
+        }
+      ]
+    }
   },
   {
     "last_name": "Todorović",
@@ -175957,11 +175689,11 @@
     "pdf_y_end": 523.9,
     "pdf_file": "13-proleterska-spisak.pdf",
     "birth_place": "Lajkovac",
-    "death_type": "poginuo",
     "pdf_x_end": 486.6,
     "ethnicity": "Srbin",
     "occupation": "radnik",
-    "death_date": "16.10.1944",
+    "death_type": "poginuo",
+    "death_date": "17.10.1944",
     "death_place": "Beograd",
     "other_sources": [
       {
@@ -175993,6 +175725,10 @@
     ],
     "variants": {
       "death": [
+        {
+          "date": "16.10.1944",
+          "place": "Beograd"
+        },
         {
           "date": "16.11.1944"
         }
@@ -176309,39 +176045,8 @@
     "pdf_x": 113.8,
     "pdf_y_end": 177.7,
     "pdf_file": "13-proleterska-spisak.pdf",
-    "birth_place": "Šabac",
     "pdf_x_end": 269.9,
-    "ethnicity": "Srbin",
-    "occupation": "opančar",
-    "other_sources": [
-      {
-        "soldier_id": "0001014013",
-        "name": "Živković Dušana Živorad",
-        "additional_info": "1922, Guberevac, Sopot, Srbija, Srbin, opančar, u NOB od novembra 1944, u brigadi od novembra 1944, VI bataljon, borac",
-        "pdf_file": "prva-proleterska-3.pdf",
-        "pdf_page": 395,
-        "pdf_x": 47.5,
-        "pdf_y": 523.9,
-        "pdf_x_end": 354.8,
-        "pdf_y_end": 555.0,
-        "unit_detail": "6. bataljon",
-        "rank": "borac",
-        "since": "1944-11",
-        "unit_file": "prva-proleterska-soldiers.json"
-      },
-      {
-        "soldier_id": "0001302156",
-        "name": "Živković Dušana Živorad",
-        "additional_info": "Opančar, rođen 1922, Guberevac, Sopot. U NOB od 10. novembra 1944. godine.",
-        "pdf_file": "beogradski-bataljon.pdf",
-        "pdf_page": 50,
-        "pdf_x": 377.0,
-        "pdf_y": 616.3,
-        "pdf_y_end": 652.4,
-        "pdf_x_end": 529.7,
-        "unit_file": "prva-proleterska-soldiers.json"
-      }
-    ]
+    "birth_place": "Šabac"
   },
   {
     "last_name": "Živojinović",

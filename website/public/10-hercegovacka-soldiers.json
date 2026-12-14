@@ -565,7 +565,7 @@
     "death_date": "28.05.1943",
     "rank": "borac",
     "unit_detail": "3. četa, 4. bataljon",
-    "death_place": "Nevesinje",
+    "death_place": "na brdu Ružica, kod izvora Pive",
     "other_sources": [
       {
         "soldier_id": "9021023581",
@@ -11342,15 +11342,15 @@
     "pdf_file": "borci-sutjeske-10-hercegovacka.pdf",
     "soldier_id": "0043000379",
     "pdf_x_end": 483.7,
-    "death_place": "Sutjeska",
     "party": "KPJ 1941",
     "birth_place": "Bratunac",
     "ethnicity": "Muslimanka",
     "occupation": "domaćica",
-    "death_type": "poginuo",
-    "death_date": "09.06.1943",
     "rank": "bolničarka",
     "unit_detail": "1. bataljon",
+    "death_type": "poginuo",
+    "death_date": "09.06.1943",
+    "death_place": "Hrčavka",
     "other_sources": [
       {
         "soldier_id": "0125000238",
@@ -18337,11 +18337,8 @@
     "birth_place": "Imotski",
     "ethnicity": "Hrvat",
     "occupation": "radnik",
-    "death_type": "poginuo",
-    "death_date": "krajem maja 1943",
     "rank": "komandir voda",
     "unit_detail": "4. bataljon",
-    "death_place": "Ustikolina, Foča",
     "other_sources": [
       {
         "soldier_id": "9037000151",
@@ -18431,6 +18428,9 @@
       }
     ],
     "party": "KPJ",
+    "death_type": "poginuo",
+    "death_date": "krajem maja 1943",
+    "death_place": "u kanjonu Pive, kod Pivskog manastira",
     "variants": {
       "death": [
         {
@@ -19470,7 +19470,7 @@
       "death": [
         {
           "date": "15.05.1943",
-          "place": "na Pivi kod brda Soko"
+          "place": "Bijelo Polje"
         }
       ]
     }
@@ -22477,7 +22477,7 @@
         "unit_file": "mostarski-bataljon-soldiers.json"
       }
     ],
-    "death_place": "Sutjeska",
+    "death_place": "u kanjonu Pive, kod Čokove Luke",
     "party": "SKOJ, KPJ 1941",
     "variants": {
       "born": [
@@ -28280,10 +28280,10 @@
     "ethnicity": "Srbin",
     "occupation": "radnik",
     "death_type": "poginuo",
-    "death_date": "11.1943",
+    "death_date": "15.11.1943",
     "rank": "zamenik komandanta bataljona",
     "unit_detail": "5. bataljon",
-    "death_place": "Doli, Sitnica",
+    "death_place": "Krnji Kamen, Ljubinje",
     "party": "KPJ",
     "other_sources": [
       {
@@ -28299,7 +28299,15 @@
         "rank": "zamjenik komandanta bataljona",
         "unit_file": "12-hercegovacka-soldiers.json"
       }
-    ]
+    ],
+    "variants": {
+      "death": [
+        {
+          "date": "16.11.1943",
+          "place": "Doli, Sitnica"
+        }
+      ]
+    }
   },
   {
     "last_name": "Popović",
@@ -41487,7 +41495,7 @@
         "unit_file": "mostarski-bataljon-soldiers.json"
       }
     ],
-    "death_place": "Sutjeska",
+    "death_place": "Zelengora, Rataj",
     "party": "KPJ 1942"
   },
   {
@@ -46881,12 +46889,12 @@
       "0122030118"
     ],
     "birth_place": "Grab, Zubci",
-    "death_type": "umro",
-    "death_place": "u Glamoču",
     "rank": "omladinski rukovodilac",
     "unit_detail": "3. četa, 1. bataljon",
     "party": "SKOJ",
-    "death_date": "11.1942"
+    "death_type": "umro",
+    "death_date": "11.1942",
+    "death_place": "Glamoč"
   },
   {
     "soldier_id": "0043900041",

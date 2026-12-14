@@ -1224,7 +1224,15 @@
         "unit_detail": "10. srpska brigada",
         "unit_file": "22-divizija-soldiers.json"
       }
-    ]
+    ],
+    "variants": {
+      "death": [
+        {
+          "date": "12.04.1945",
+          "place": "u šumi Narači, Vinkovci"
+        }
+      ]
+    }
   },
   {
     "last_name": "Anđelković",
@@ -2139,8 +2147,6 @@
     "additional_info": "rođen 1922. godine, Donje Stajevce, Trgovište; poginuo 18.11.1944, na reci Labu kod Vučitrna.",
     "birth_year": "1922",
     "birth_place": "Donje Stajevce, Trgovište",
-    "death_type": "poginuo",
-    "death_date": "18.11.1944",
     "pdf_page": 33,
     "pdf_y": 76.7,
     "pdf_x": 32.3,
@@ -2148,7 +2154,9 @@
     "pdf_file": "8-srpska.pdf",
     "soldier_id": "0087000062",
     "pdf_x_end": 337.7,
-    "death_place": "Oštro koplje",
+    "death_type": "poginuo",
+    "death_date": "18.11.1944",
+    "death_place": "Lab, Vučitrn",
     "other_sources": [
       {
         "soldier_id": "0096000102",
@@ -4461,7 +4469,7 @@
       "death": [
         {
           "date": "07.10.1944",
-          "place": "Jastrebac"
+          "place": "Ramni Del, Vlasotince"
         },
         {
           "date": "04.10.1944",
@@ -8118,10 +8126,6 @@
     "full_name": "Milenković Ilije Živojin",
     "additional_info": "rođen 1919. godine, Klisurica, Vranje; poginuo 12.04.1945, Batrovci na reci Bosutu.",
     "birth_year": "1919",
-    "birth_place": "Klisurica, Vranje",
-    "death_type": "poginuo",
-    "death_date": "12.04.1945",
-    "death_place": "Batrovci",
     "pdf_page": 16,
     "pdf_y": 232.7,
     "pdf_x": 51.0,
@@ -8129,6 +8133,10 @@
     "pdf_file": "8-srpska.pdf",
     "soldier_id": "0087000227",
     "pdf_x_end": 357.1,
+    "birth_place": "Klisurica, Vranje",
+    "death_type": "poginuo",
+    "death_date": "12.04.1945",
+    "death_place": "Batrovci na reci Bosutu",
     "other_sources": [
       {
         "soldier_id": "9014010488",
@@ -8141,70 +8149,8 @@
         "pdf_x_end": 403.5,
         "pdf_y_end": 477.4,
         "ref_book": "sremski-front-poginuli"
-      },
-      {
-        "soldier_id": "0019000382",
-        "name": "Milenković Ilije Živojin",
-        "additional_info": "borac 2. čete 1. bataljona 19. srpske brigade, rođen 1920. god. u selu Velikom Popovcu kod Petrovca na Mlavi, poginuo 20. marta 1945. god. kod sela Zelinja blizu Gradačca u borbi protiv četnika.",
-        "pdf_file": "25-srpska-divizija.pdf",
-        "pdf_page": 54,
-        "pdf_x": 83.6,
-        "pdf_y": 195.7,
-        "pdf_x_end": 342.9,
-        "pdf_y_end": 230.2,
-        "pdf_x_left": 62.4,
-        "unit_detail": "2. četa, 1. bataljon, 19. srpska brigada",
-        "rank": "borac",
-        "unit_file": "25-srpska-divizija-soldiers.json"
-      },
-      {
-        "soldier_id": "0073001505",
-        "name": "Milenković Ilije Živojin",
-        "additional_info": "borac 2. čete 1. bataljona, rođen 1920. u selu Veliki Popovac kod Petrovca na Mlavi, poginuo 20. marta 1945. kod sela Zelinja blizu Gradačca u borbi protiv četnika.",
-        "pdf_file": "19-srpska.pdf",
-        "pdf_page": 7,
-        "pdf_x": 50.0,
-        "pdf_y": 437.9,
-        "pdf_x_end": 355.3,
-        "pdf_y_end": 463.8,
-        "unit_detail": "2. četa, 1. bataljon",
-        "rank": "borac",
-        "unit_file": "19-srpska-soldiers.json"
-      },
-      {
-        "soldier_id": "0089000197",
-        "name": "Milenković Ilije Živojin",
-        "additional_info": "1920, Sibnica, Jagodina (Svetozarevo), zemljoradnik. U NOVJ od 10. novembra 1944, borac u 4. bataljonu. Poginuo 13. aprila 1945. kod sela Ševarlije, Doboj. Sahranjen na Kamilu.",
-        "pdf_file": "23-srpska.pdf",
-        "pdf_page": 18,
-        "pdf_x": 58.6,
-        "pdf_y": 428.7,
-        "pdf_x_end": 365.1,
-        "pdf_y_end": 455.0,
-        "unit_detail": "4. bataljon",
-        "rank": "borac",
-        "unit_file": "23-srpska-soldiers.json"
       }
-    ],
-    "occupation": "zemljoradnik",
-    "borrowed": [
-      "occupation"
-    ],
-    "variants": {
-      "born": [
-        "1920"
-      ],
-      "death": [
-        {
-          "date": "20.03.1945",
-          "place": "Zelinja, Gradačac"
-        },
-        {
-          "date": "13.04.1945",
-          "place": "Ševarlije, Doboj"
-        }
-      ]
-    }
+    ]
   },
   {
     "last_name": "Milijić",
@@ -10805,7 +10751,7 @@
     "variants": {
       "death": [
         {
-          "date": "1945",
+          "date": "12.04.1945",
           "place": "Vinkovci"
         }
       ]
@@ -11396,7 +11342,7 @@
       "death": [
         {
           "date": "09.1944",
-          "place": "Malošište"
+          "place": "Severno od Vlasotinca"
         },
         {
           "date": "24.08.1944",
@@ -12025,7 +11971,7 @@
       "death": [
         {
           "date": "30.11.1944",
-          "place": "Novi PAzar"
+          "place": "Varničko brdo, Sjenica"
         }
       ]
     }
@@ -14856,10 +14802,6 @@
     "full_name": "Stojanović Dragutina Aleksandar",
     "additional_info": "rođen 1922. godine, Batulovac, Vlasotince; poginuo 12.04.1945, Batrovci na reci Bosutu.",
     "birth_year": "1922",
-    "birth_place": "Batulovac, Vlasotince",
-    "death_type": "poginuo",
-    "death_date": "12.04.1945",
-    "death_place": "Batrovci",
     "pdf_page": 26,
     "pdf_y": 449.8,
     "pdf_x": 58.2,
@@ -14917,19 +14859,6 @@
         "unit_file": "12-srpska-soldiers.json"
       },
       {
-        "soldier_id": "0090000319",
-        "name": "Stojanović B Aleksandar",
-        "additional_info": "1921, Graovo, Leskovac. U NOVJ od oktobra 1944, borac. Poginuo 12. aprila 1945. godine kod Lipovca, Sremski front.",
-        "pdf_file": "12-srpska.pdf",
-        "pdf_page": 38,
-        "pdf_x": 41.5,
-        "pdf_y": 303.2,
-        "pdf_x_end": 348.0,
-        "pdf_y_end": 334.8,
-        "rank": "borac",
-        "unit_file": "12-srpska-soldiers.json"
-      },
-      {
         "soldier_id": "0096000750",
         "name": "Stojanović Dragutina Aleksandar",
         "additional_info": "Batulovce, 12. IV 1945, Bosut",
@@ -14954,21 +14883,12 @@
         "pdf_y_end": 241.8,
         "unit_detail": "12. srpska brigada",
         "unit_file": "22-divizija-soldiers.json"
-      },
-      {
-        "soldier_id": "0096000752",
-        "name": "Stojanović Đ Aleksandar",
-        "additional_info": "Graovo, 12. IV 1945, Lipovac (Srem)",
-        "pdf_file": "22-divizija.pdf",
-        "pdf_page": 31,
-        "pdf_x": 54.4,
-        "pdf_y": 245.34700000000004,
-        "pdf_x_end": 354.6,
-        "pdf_y_end": 263.4,
-        "unit_detail": "12. srpska brigada",
-        "unit_file": "22-divizija-soldiers.json"
       }
     ],
+    "birth_place": "Batulovac, Vlasotince",
+    "death_type": "poginuo",
+    "death_date": "12.04.1945",
+    "death_place": "Batrovci na reci Bosutu",
     "occupation": "zemljoradnik",
     "borrowed": [
       "ethnicity",
@@ -14977,7 +14897,6 @@
     "ethnicity": "Srbin",
     "variants": {
       "born": [
-        "1921",
         "1923"
       ]
     }
@@ -18903,7 +18822,7 @@
       "death": [
         {
           "date": "12.05.1944",
-          "place": "Strezimirovci"
+          "place": "Tumba, Crna Trava"
         }
       ]
     }

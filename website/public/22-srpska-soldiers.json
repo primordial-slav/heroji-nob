@@ -6298,7 +6298,15 @@
         "since": "1944-09-21",
         "unit_file": "1-krajiska-soldiers.json"
       }
-    ]
+    ],
+    "variants": {
+      "death": [
+        {
+          "date": "21.04.1945",
+          "place": "Slavonski Brod"
+        }
+      ]
+    }
   },
   {
     "last_name": "Ignjatović",
@@ -6644,12 +6652,12 @@
     "pdf_file": "22-srpska.pdf",
     "soldier_id": "0074000255",
     "birth_place": "Dubona, Mladenovac",
-    "death_type": "poginuo",
-    "death_date": "1944",
     "pdf_x_end": 419.0,
     "ethnicity": "Srbin",
     "occupation": "zemljoradnik",
-    "death_place": "Otok",
+    "death_type": "poginuo",
+    "death_date": "12.1944",
+    "death_place": "Sremski front",
     "other_sources": [
       {
         "soldier_id": "0080000244",
@@ -8569,7 +8577,7 @@
       "death": [
         {
           "date": "11.12.1944",
-          "place": "Sremski front"
+          "place": "kod sela Beletovaca, Vukovar"
         }
       ]
     }
@@ -12350,22 +12358,6 @@
     "pdf_file": "22-srpska.pdf",
     "soldier_id": "0074000487",
     "pdf_x_end": 452.2,
-    "birth_place": "Beli Potok, Beograd",
-    "other_sources": [
-      {
-        "soldier_id": "0003011795",
-        "name": "Marinković Ljubomira Vojislav",
-        "additional_info": "rođen 1919. u Belom Potoku - Beograd. U NOB-1944. Borac brigade.",
-        "pdf_file": "druga-licka-sjecanja-prezivjeli.pdf",
-        "pdf_page": 85,
-        "pdf_x": 202.2,
-        "pdf_y": 16.6,
-        "pdf_x_end": 364.2,
-        "pdf_y_end": 44.8,
-        "rank": "borac",
-        "unit_file": "druga-licka-soldiers.json"
-      }
-    ],
     "birth_date": "11.09.1919"
   },
   {
@@ -18012,80 +18004,8 @@
     "pdf_y_end": 328.1,
     "pdf_file": "22-srpska.pdf",
     "soldier_id": "0074000702",
-    "birth_place": "Dobašnica",
     "pdf_x_end": 367.1,
-    "other_sources": [
-      {
-        "soldier_id": "9009000579",
-        "name": "Obradović Stevana Mićo — Milan",
-        "additional_info": "Mišljenovac, općina Donji Lapac: 1918, radnik, Srbin. Stupio u NOB 27. 7. 1941, borac ustaničkog voda Mišljenovac, početkom 1943. komandant 4. bat. 2. brig. 6. div. Clan KPJ od 1942. Poginuo kao slušalac škole VS NOV i POJ u Drvaru 25. 5. 1944.",
-        "pdf_file": "hak-14-donji-lapac.pdf",
-        "pdf_page": 26,
-        "pdf_x": 410.4,
-        "pdf_y": 719.5,
-        "pdf_x_end": 583.0,
-        "pdf_y_end": 777.9,
-        "ref_book": "hak-14-donji-lapac"
-      },
-      {
-        "soldier_id": "0003030058",
-        "name": "Obradović Stevana Milan",
-        "additional_info": "zvani Miča; Starešinski sastav štaba Druge ličke brigade i štabova njenih bataljona. Komandant 4. bataljona: U februaru 1943. godine komandovanje bataljonom povereno je Milanu Stevana Obradoviću (Miči), rođenom u Mišljenovcu 1918. godine, zanatliji. Bataljonom je veoma uspešno komandovao sve do proleća 1944. godine, kada je upućen za slušaoca Više oficirske škole Vrhovnog štaba u Drvaru. Ovde je 25. maja, sa sovjetskim automatom u ruci, kojim ga je nagradio štab 1. proleterskog korpusa kao komandanta najboljeg bataljona, uzor - bataljona u 6. neprijateljskoj ofanzivi (borbe oko Šuice), junački pao u borbi sa nemačkim vazdušnim desantom u odbrani Vrhovnog štaba.",
-        "pdf_file": "druga-licka-staresine.pdf",
-        "pdf_page": 10,
-        "pdf_x": 141.8,
-        "pdf_y": 323.9,
-        "pdf_x_end": 481.0,
-        "pdf_y_end": 385.9,
-        "pdf_rects": [
-          [
-            141.8,
-            323.9,
-            480.9,
-            332.6
-          ],
-          [
-            121.7,
-            332.8,
-            480.5,
-            341.5
-          ],
-          [
-            121.7,
-            341.7,
-            481.0,
-            350.4
-          ],
-          [
-            121.4,
-            350.5,
-            480.8,
-            359.2
-          ],
-          [
-            121.7,
-            359.4,
-            480.8,
-            368.1
-          ],
-          [
-            121.7,
-            368.3,
-            480.8,
-            377.0
-          ],
-          [
-            121.9,
-            377.2,
-            371.4,
-            385.9
-          ]
-        ],
-        "unit_detail": "4. bataljon",
-        "rank": "komandant bataljona",
-        "unit_file": "druga-licka-soldiers.json"
-      }
-    ],
+    "birth_place": "Dobašnica",
     "birth_date": "12.07.1918"
   },
   {
@@ -20732,7 +20652,15 @@
     "ethnicity": "Srbin",
     "borrowed": [
       "ethnicity"
-    ]
+    ],
+    "variants": {
+      "death": [
+        {
+          "date": "13.04.1945",
+          "place": "Lipovac, Vinkovci"
+        }
+      ]
+    }
   },
   {
     "last_name": "Petrović",
@@ -22538,7 +22466,7 @@
       {
         "soldier_id": "0021004210",
         "name": "Radovanović Save Radoje",
-        "additional_info": "rođen 1926, Ršanj, Beograd, Rom. U Brigadi od 9. marta 1945. (iz Kosmajske brigade), PG vod 2. bataljona. Ranjen 15. aprida 1945. u Đakovu.",
+        "additional_info": "rođen 1926, Ršanj, Beograd, Rom. U Brigadi od 9. marta 1945. (iz Kosmajske brigade), PG vod 2. bataljona. Ranjen 15. aprila 1945. u Đakovu.",
         "pdf_file": "4-srpska.pdf",
         "pdf_page": 310,
         "pdf_x": 57.1,
@@ -30943,7 +30871,15 @@
     "ethnicity": "Srbin",
     "borrowed": [
       "ethnicity"
-    ]
+    ],
+    "variants": {
+      "death": [
+        {
+          "date": "14.04.1945",
+          "place": "Gradište"
+        }
+      ]
+    }
   },
   {
     "last_name": "Čakić",

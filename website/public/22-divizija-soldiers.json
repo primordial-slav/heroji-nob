@@ -4072,7 +4072,7 @@
       "death": [
         {
           "date": "18.11.1944",
-          "place": "Oštro koplje"
+          "place": "Lab, Vučitrn"
         }
       ]
     }
@@ -9032,7 +9032,7 @@
       "death": [
         {
           "date": "19.09.1944",
-          "place": "Karačevo"
+          "place": "Salaš, Bor"
         }
       ]
     }
@@ -9287,7 +9287,7 @@
         },
         {
           "date": "07.10.1944",
-          "place": "Jastrebac"
+          "place": "Ramni Del, Vlasotince"
         }
       ]
     }
@@ -9364,7 +9364,15 @@
     "ethnicity": "Srbin",
     "occupation": "radnik",
     "death_place": "Jastrebac",
-    "birth_date": "30.10.1924"
+    "birth_date": "30.10.1924",
+    "variants": {
+      "death": [
+        {
+          "date": "07.10.1944",
+          "place": "Ramni Del, Vlasotince"
+        }
+      ]
+    }
   },
   {
     "last_name": "Jasenović",
@@ -12835,7 +12843,7 @@
       "death": [
         {
           "date": "10.02.1945",
-          "place": "Sjenica"
+          "place": "Ilića brdo, Trešnjevica, Zvornik"
         }
       ]
     }
@@ -16416,12 +16424,8 @@
     "variants": {
       "death": [
         {
-          "date": "1945",
-          "place": "Vinkovci"
-        },
-        {
           "date": "12.04.1945",
-          "place": "Sakar"
+          "place": "Vinkovci"
         }
       ]
     }
@@ -22214,7 +22218,7 @@
       "death": [
         {
           "date": "25.02.1945",
-          "place": "Amulić"
+          "place": "Amajić, Mali Zvornik"
         }
       ]
     }
@@ -23869,6 +23873,10 @@
         {
           "date": "12.04.1945",
           "place": "Šid"
+        },
+        {
+          "date": "12.04.1945",
+          "place": "u šumi Narači, Vinkovci"
         }
       ]
     }
@@ -23934,6 +23942,10 @@
       "death": [
         {
           "date": "18.12.1944",
+          "place": "Novi Pazar"
+        },
+        {
+          "date": "30.11.1944",
           "place": "Novi Pazar"
         }
       ]
@@ -24197,7 +24209,7 @@
       "death": [
         {
           "date": "09.02.1945",
-          "place": "Lipovac (Srem)"
+          "place": "Gornji Erići, Trešnjevica, Zvornik"
         }
       ]
     }
@@ -25210,7 +25222,15 @@
         "rank": "borac",
         "unit_file": "12-srpska-soldiers.json"
       }
-    ]
+    ],
+    "variants": {
+      "death": [
+        {
+          "date": "28.06.1944",
+          "place": "kod sela Orutlice, Jablanica"
+        }
+      ]
+    }
   },
   {
     "last_name": "Petrović",
@@ -25434,7 +25454,7 @@
         },
         {
           "date": "09.1944",
-          "place": "Malošište"
+          "place": "Severno od Vlasotinca"
         }
       ]
     }
@@ -26510,7 +26530,7 @@
       "death": [
         {
           "date": "30.11.1944",
-          "place": "Novi Pazar"
+          "place": "Varničko brdo, Sjenica"
         }
       ]
     }
@@ -27390,7 +27410,14 @@
         "rank": "borac",
         "unit_file": "12-srpska-soldiers.json"
       }
-    ]
+    ],
+    "variants": {
+      "death": [
+        {
+          "date": "27.06.1944"
+        }
+      ]
+    }
   },
   {
     "last_name": "Spasić",
@@ -31900,19 +31927,6 @@
         "unit_file": "12-srpska-soldiers.json"
       },
       {
-        "soldier_id": "0090000319",
-        "name": "Stojanović B Aleksandar",
-        "additional_info": "1921, Graovo, Leskovac. U NOVJ od oktobra 1944, borac. Poginuo 12. aprila 1945. godine kod Lipovca, Sremski front.",
-        "pdf_file": "12-srpska.pdf",
-        "pdf_page": 38,
-        "pdf_x": 41.5,
-        "pdf_y": 303.2,
-        "pdf_x_end": 348.0,
-        "pdf_y_end": 334.8,
-        "rank": "borac",
-        "unit_file": "12-srpska-soldiers.json"
-      },
-      {
         "soldier_id": "0096000751",
         "name": "Stojanović D Aleksandar",
         "additional_info": "Batulovce, 12. IV 1945, Lipovac (Srem)",
@@ -31924,26 +31938,8 @@
         "pdf_y_end": 241.8,
         "unit_detail": "12. srpska brigada",
         "unit_file": "22-divizija-soldiers.json"
-      },
-      {
-        "soldier_id": "0096000752",
-        "name": "Stojanović Đ Aleksandar",
-        "additional_info": "Graovo, 12. IV 1945, Lipovac (Srem)",
-        "pdf_file": "22-divizija.pdf",
-        "pdf_page": 31,
-        "pdf_x": 54.4,
-        "pdf_y": 245.34700000000004,
-        "pdf_x_end": 354.6,
-        "pdf_y_end": 263.4,
-        "unit_detail": "12. srpska brigada",
-        "unit_file": "22-divizija-soldiers.json"
       }
-    ],
-    "variants": {
-      "born": [
-        "1921"
-      ]
-    }
+    ]
   },
   {
     "last_name": "Stojanović",
@@ -32028,19 +32024,6 @@
         "unit_file": "12-srpska-soldiers.json"
       },
       {
-        "soldier_id": "0090000319",
-        "name": "Stojanović B Aleksandar",
-        "additional_info": "1921, Graovo, Leskovac. U NOVJ od oktobra 1944, borac. Poginuo 12. aprila 1945. godine kod Lipovca, Sremski front.",
-        "pdf_file": "12-srpska.pdf",
-        "pdf_page": 38,
-        "pdf_x": 41.5,
-        "pdf_y": 303.2,
-        "pdf_x_end": 348.0,
-        "pdf_y_end": 334.8,
-        "rank": "borac",
-        "unit_file": "12-srpska-soldiers.json"
-      },
-      {
         "soldier_id": "0096000750",
         "name": "Stojanović Dragutina Aleksandar",
         "additional_info": "Batulovce, 12. IV 1945, Bosut",
@@ -32052,19 +32035,6 @@
         "pdf_y_end": 245.9,
         "unit_detail": "8. srpska brigada",
         "unit_file": "22-divizija-soldiers.json"
-      },
-      {
-        "soldier_id": "0096000752",
-        "name": "Stojanović Đ Aleksandar",
-        "additional_info": "Graovo, 12. IV 1945, Lipovac (Srem)",
-        "pdf_file": "22-divizija.pdf",
-        "pdf_page": 31,
-        "pdf_x": 54.4,
-        "pdf_y": 245.34700000000004,
-        "pdf_x_end": 354.6,
-        "pdf_y_end": 263.4,
-        "unit_detail": "12. srpska brigada",
-        "unit_file": "22-divizija-soldiers.json"
       }
     ],
     "ethnicity": "Srbin",
@@ -32073,13 +32043,12 @@
     ],
     "variants": {
       "born": [
-        "1921",
         "1923"
       ],
       "death": [
         {
           "date": "12.04.1945",
-          "place": "Batrovci"
+          "place": "Batrovci na reci Bosutu"
         }
       ]
     }
@@ -32092,11 +32061,6 @@
     "full_name": "Stojanović Đ Aleksandar",
     "additional_info": "Graovo, 12. IV 1945, Lipovac (Srem)",
     "birth_year": "1921",
-    "birth_place": "Graovo",
-    "death_date": "12.04.1945",
-    "death_type": "poginuo",
-    "death_place": "Lipovac (Srem)",
-    "unit_detail": "12. srpska brigada",
     "pdf_page": 31,
     "pdf_y": 245.34700000000004,
     "pdf_x": 54.4,
@@ -32130,31 +32094,6 @@
         "ref_book": "sremski-front-poginuli"
       },
       {
-        "soldier_id": "0087000410",
-        "name": "Stojanović Dragutina Aleksandar",
-        "additional_info": "rođen 1922. godine, Batulovac, Vlasotince; poginuo 12.04.1945, Batrovci na reci Bosutu.",
-        "pdf_file": "8-srpska.pdf",
-        "pdf_page": 26,
-        "pdf_x": 58.2,
-        "pdf_y": 449.8,
-        "pdf_x_end": 364.1,
-        "pdf_y_end": 470.1,
-        "unit_file": "8-srpska-soldiers.json"
-      },
-      {
-        "soldier_id": "0090000318",
-        "name": "Stojanović Dragutina Aleksandar",
-        "additional_info": "1922, Batulovce, Vlasotince, zemljoradnik. U NOVJ od oktobra 1944, borac. Poginuo 12. aprila 1945. godine kod Lipovca, Sremski front.",
-        "pdf_file": "12-srpska.pdf",
-        "pdf_page": 38,
-        "pdf_x": 42.2,
-        "pdf_y": 257.8,
-        "pdf_x_end": 348.2,
-        "pdf_y_end": 300.2,
-        "rank": "borac",
-        "unit_file": "12-srpska-soldiers.json"
-      },
-      {
         "soldier_id": "0090000319",
         "name": "Stojanović B Aleksandar",
         "additional_info": "1921, Graovo, Leskovac. U NOVJ od oktobra 1944, borac. Poginuo 12. aprila 1945. godine kod Lipovca, Sremski front.",
@@ -32166,49 +32105,13 @@
         "pdf_y_end": 334.8,
         "rank": "borac",
         "unit_file": "12-srpska-soldiers.json"
-      },
-      {
-        "soldier_id": "0096000750",
-        "name": "Stojanović Dragutina Aleksandar",
-        "additional_info": "Batulovce, 12. IV 1945, Bosut",
-        "pdf_file": "22-divizija.pdf",
-        "pdf_page": 11,
-        "pdf_x": 55.8,
-        "pdf_y": 238.90700000000004,
-        "pdf_x_end": 310.3,
-        "pdf_y_end": 245.9,
-        "unit_detail": "8. srpska brigada",
-        "unit_file": "22-divizija-soldiers.json"
-      },
-      {
-        "soldier_id": "0096000751",
-        "name": "Stojanović D Aleksandar",
-        "additional_info": "Batulovce, 12. IV 1945, Lipovac (Srem)",
-        "pdf_file": "22-divizija.pdf",
-        "pdf_page": 31,
-        "pdf_x": 54.9,
-        "pdf_y": 223.747,
-        "pdf_x_end": 354.3,
-        "pdf_y_end": 241.8,
-        "unit_detail": "12. srpska brigada",
-        "unit_file": "22-divizija-soldiers.json"
       }
     ],
-    "occupation": "zemljoradnik",
-    "borrowed": [
-      "occupation"
-    ],
-    "variants": {
-      "born": [
-        "1922"
-      ],
-      "death": [
-        {
-          "date": "12.04.1945",
-          "place": "Batrovci"
-        }
-      ]
-    }
+    "death_type": "poginuo",
+    "birth_place": "Graovo",
+    "death_date": "12.04.1945",
+    "death_place": "Lipovac (Srem)",
+    "unit_detail": "12. srpska brigada"
   },
   {
     "last_name": "Stojanović",
@@ -33212,7 +33115,15 @@
         "rank": "borac",
         "unit_file": "12-srpska-soldiers.json"
       }
-    ]
+    ],
+    "variants": {
+      "death": [
+        {
+          "date": "16.12.1944",
+          "place": "Sjenica"
+        }
+      ]
+    }
   },
   {
     "last_name": "Stojanović",
@@ -37989,6 +37900,12 @@
     "variants": {
       "born": [
         "1920"
+      ],
+      "death": [
+        {
+          "date": "03.05.1945",
+          "place": "kod Nove Ploščice (Garešnica)"
+        }
       ]
     }
   },
@@ -39946,7 +39863,7 @@
       "death": [
         {
           "date": "12.05.1944",
-          "place": "Strezimirovac"
+          "place": "Tumba, Crna Trava"
         }
       ]
     }
@@ -41419,7 +41336,15 @@
         "rank": "borac",
         "unit_file": "12-srpska-soldiers.json"
       }
-    ]
+    ],
+    "variants": {
+      "death": [
+        {
+          "date": "22.11.1944",
+          "place": "Novi Pazar"
+        }
+      ]
+    }
   },
   {
     "last_name": "Đorđević",

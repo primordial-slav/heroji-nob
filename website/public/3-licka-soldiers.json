@@ -24337,7 +24337,7 @@
         "unit_file": "druga-licka-soldiers.json"
       }
     ],
-    "death_place": "Šid, Srem",
+    "death_place": "Soljani",
     "ethnicity": "Srbin",
     "borrowed": [
       "ethnicity"
@@ -24349,7 +24349,7 @@
       "death": [
         {
           "date": "19.01.1945",
-          "place": "Šid, Srem"
+          "place": "Soljani"
         }
       ]
     }
@@ -36543,7 +36543,15 @@
     "occupation": "policajac",
     "rank": "komandir voda",
     "unit_detail": "2. bataljon",
-    "party": "KPJ 1944"
+    "party": "KPJ 1944",
+    "variants": {
+      "death": [
+        {
+          "date": "02.04.1943",
+          "place": "Ilinci"
+        }
+      ]
+    }
   },
   {
     "soldier_id": "0118900115",
@@ -45214,9 +45222,6 @@
     "pdf_y_end": 508.8,
     "birth_place": "Velika Popina, Gračac",
     "ethnicity": "Srbin",
-    "death_type": "poginuo",
-    "death_date": "1944",
-    "death_place": "Donji Lapac",
     "from_columns": [
       "death_type",
       "death_date",
@@ -45237,12 +45242,11 @@
     "occupation": "seljak",
     "rank": "kurir, vezista",
     "unit_detail": "2. bataljon",
+    "death_type": "poginuo",
+    "death_date": "08.09.1944",
+    "death_place": "Jelova gora, Užice",
     "variants": {
       "death": [
-        {
-          "date": "08.09.1944",
-          "place": "Jelova gora, Užice"
-        },
         {
           "date": "1945",
           "place": "Donji Lapac"
@@ -46423,19 +46427,6 @@
         "additional_info": "1922, seljak, Srbin. Stupio u NOV 1942, borac Omladinske čete 2. bat. 3. brig. 6. div. Poginuo kod Glamoča u Bosni 1943.",
         "source_url": "https://biblioteka.poreklo.rs/ResCarta/jsp/RcWebImageViewer.jsp?doc_id=0fa57049-5775-4da5-a8e6-fb3d1a4ecdad/00000001/00000001/00000261&pg_seq=451",
         "source_page": 441
-      },
-      {
-        "soldier_id": "0035111239",
-        "name": "Uzelac Mile Nikola",
-        "additional_info": "r. 1922, s. kod Otočca, Gospić, Srbin, radnik, NOV 1944.",
-        "pdf_file": "32-divizija-borci.pdf",
-        "pdf_page": 82,
-        "pdf_x": 110.2,
-        "pdf_y": 209.5,
-        "pdf_x_end": 261.9,
-        "pdf_y_end": 225.9,
-        "unit_detail": "udarna brigada Braća Radić",
-        "unit_file": "32-divizija-soldiers.json"
       }
     ],
     "former_ids": [

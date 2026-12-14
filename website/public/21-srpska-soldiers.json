@@ -426,7 +426,6 @@
     "full_name": "Aleksić Milovana Vitomir",
     "additional_info": "majka Desanka; borac, rođen 1923. u Velikoj Ivanči, Mladenovac, zemljoradnik, Srbin, u brigadi od 26. 9. 1944. do 13. 1. 1945, poginuo u 21. diviziji 22. 4. 1945. ispred Pleternice.",
     "birth_year": "1923",
-    "death_type": "poginuo",
     "pdf_page": 3,
     "pdf_y": 406.8,
     "pdf_x": 60.1,
@@ -436,11 +435,9 @@
     "birth_place": "Velika Ivanča, Mladenovac",
     "ethnicity": "Srbin",
     "occupation": "zemljoradnik",
-    "death_date": "22.04.1945",
     "rank": "borac",
     "pdf_x_end": 395.5,
     "pdf_x_left": 39.0,
-    "death_place": "Ilača, Sid",
     "other_sources": [
       {
         "soldier_id": "9025020693",
@@ -477,12 +474,11 @@
         "unit_file": "3-krajiska-proleterska-soldiers.json"
       }
     ],
+    "death_type": "poginuo",
+    "death_date": "22.04.1945",
+    "death_place": "Pleternica",
     "variants": {
       "death": [
-        {
-          "date": "1945",
-          "place": "Dragovci, Pleternica"
-        },
         {
           "date": "03.01.1945",
           "place": "Ilača, Sid"
@@ -1832,7 +1828,15 @@
         "rank": "borac",
         "unit_file": "5-srpska-soldiers.json"
       }
-    ]
+    ],
+    "variants": {
+      "death": [
+        {
+          "date": "22.01.1945",
+          "place": "Komletinci"
+        }
+      ]
+    }
   },
   {
     "last_name": "Banković",
@@ -2672,30 +2676,22 @@
     "full_name": "Bogdanović Radomira Milorad",
     "additional_info": "majka Milosava; borac, rođen 1924. u Velikoj Ivanči, Mladenovac, zemljoradnik, Srbin, u brigadi od 28. 9. 1944. do 13. 1. 1945, poginuo u 21. diviziji maja 1945. u s. Kozje, Slovenija.",
     "birth_year": "1924",
-    "death_type": "poginuo",
     "pdf_page": 5,
     "pdf_y": 97.5,
     "pdf_x": 58.8,
     "pdf_y_end": 122.8,
     "pdf_file": "21-srpska.pdf",
     "soldier_id": "0080000090",
+    "pdf_x_end": 394.2,
+    "pdf_x_left": 37.2,
     "birth_place": "Velika Ivanča, Mladenovac",
     "ethnicity": "Srbin",
     "occupation": "zemljoradnik",
+    "death_type": "poginuo",
     "death_date": "05.1945",
+    "death_place": "Kozje, Slovenija",
     "rank": "borac",
-    "pdf_x_end": 394.2,
-    "pdf_x_left": 37.2,
-    "death_place": "u Donjim Magnojevićima (Bijeljina)",
     "other_sources": [
-      {
-        "soldier_id": "9025014060",
-        "name": "Bogdanović (Radomir) Milorad",
-        "additional_info": "rođen 1924, Cerovac (Kragujevac). Srbin, poginuo 1945. u NOBu, Bijeljina",
-        "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/Srb.pdf#page=507",
-        "source_page": 507,
-        "ref_book": "zrtve-rata-1964-srb"
-      },
       {
         "soldier_id": "9025020697",
         "name": "Bogdanović (Radomir) Milorad",
@@ -2703,35 +2699,8 @@
         "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/Srb.pdf#page=821",
         "source_page": 821,
         "ref_book": "zrtve-rata-1964-srb"
-      },
-      {
-        "soldier_id": "0024000117",
-        "name": "Bogdanović Radomira Milorad",
-        "additional_info": "rođen 1924., u Cerovcu, Kragujevac, Srbin, zemljoradnik, u NOB od novembra 1944., u brigadi od 14. 11. 1944, 3. četa, 3. bataljon, borac, poginuo 25. 01. 1945. u Donjim Magnojevićima (Bijeljina);",
-        "pdf_file": "2-krajiska.pdf",
-        "pdf_page": 7,
-        "pdf_x": 31.7,
-        "pdf_y": 93.0,
-        "pdf_x_end": 391.1,
-        "pdf_y_end": 115.3,
-        "unit_detail": "3. četa, 3. bataljon",
-        "rank": "borac",
-        "since": "1944-11-14",
-        "unit_file": "2-krajiska-soldiers.json"
       }
-    ],
-    "variants": {
-      "death": [
-        {
-          "date": "1945",
-          "place": "Kozje, Zida. Most"
-        },
-        {
-          "date": "25.01.1945",
-          "place": "u Donjim Magnojevićima (Bijeljina)"
-        }
-      ]
-    }
+    ]
   },
   {
     "last_name": "Bogdanović",
@@ -16166,7 +16135,15 @@
         "unit_file": "5-srpska-soldiers.json"
       }
     ],
-    "birth_date": "19.08.1924"
+    "birth_date": "19.08.1924",
+    "variants": {
+      "death": [
+        {
+          "date": "21.01.1945",
+          "place": "Komletinci"
+        }
+      ]
+    }
   },
   {
     "last_name": "Matić",
@@ -16716,10 +16693,10 @@
     "birth_place": "Pinosava, Voždovac",
     "ethnicity": "Srbin",
     "occupation": "zemljoradnik",
+    "rank": "borac",
     "death_type": "poginuo",
     "death_date": "22.12.1944",
-    "rank": "borac",
-    "death_place": "Fruška gora",
+    "death_place": "Otok",
     "other_sources": [
       {
         "soldier_id": "0010001067",
@@ -17506,22 +17483,22 @@
     "first_name": "Milan",
     "fathers_name": "Ljubisav",
     "full_name": "Milanović Ljubisava Milan",
-    "additional_info": "majka Draginja; borac, rođen 14. 10. 1920. u Velikoj Ivanči, Mladenovac, zeml»oradnik, Srbin, u brigadi od septembra 1944, poginuo 3. 1. 1945. u Komletincima.",
+    "additional_info": "majka Draginja; borac, rođen 14. 10. 1920. u Velikoj Ivanči, Mladenovac, zemljoradnik, Srbin, u brigadi od septembra 1944, poginuo 3. 1. 1945. u Komletincima.",
     "birth_year": "1920",
-    "death_type": "poginuo",
     "pdf_page": 15,
     "pdf_y": 219.3,
     "pdf_x": 44.9,
     "pdf_y_end": 244.9,
     "pdf_file": "21-srpska.pdf",
     "soldier_id": "0080000616",
+    "pdf_x_end": 380.9,
+    "pdf_x_left": 23.8,
     "birth_place": "Velika Ivanča, Mladenovac",
     "ethnicity": "Srbin",
+    "death_type": "poginuo",
     "death_date": "03.01.1945",
     "death_place": "Komletinci",
     "rank": "borac",
-    "pdf_x_end": 380.9,
-    "pdf_x_left": 23.8,
     "occupation": "zemljoradnik",
     "other_sources": [
       {
@@ -17531,28 +17508,9 @@
         "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/Srb.pdf#page=821",
         "source_page": 821,
         "ref_book": "zrtve-rata-1964-srb"
-      },
-      {
-        "soldier_id": "0010202988",
-        "name": "Milanović Ljubomira Milan",
-        "additional_info": "rođ. 1921, Koraćica, Mladenovac, zemljoradnik, Srbin, u NOB i brigadi od 12. 10. 1944, borac.",
-        "pdf_file": "3-krajiska-spisak-boraca.pdf",
-        "pdf_page": 253,
-        "pdf_x": 54.2,
-        "pdf_y": 97.9,
-        "pdf_x_end": 318.0,
-        "pdf_y_end": 125.1,
-        "pdf_x_left": 36.7,
-        "rank": "borac",
-        "unit_file": "3-krajiska-proleterska-soldiers.json"
       }
     ],
-    "birth_date": "14.10.1920",
-    "variants": {
-      "born": [
-        "1921"
-      ]
-    }
+    "birth_date": "14.10.1920"
   },
   {
     "last_name": "Milanović",
@@ -21007,7 +20965,15 @@
         "unit_file": "5-srpska-soldiers.json"
       }
     ],
-    "birth_date": "14.12.1921"
+    "birth_date": "14.12.1921",
+    "variants": {
+      "death": [
+        {
+          "date": "12.1944",
+          "place": "Beograd"
+        }
+      ]
+    }
   },
   {
     "last_name": "Mladenović",
@@ -24143,7 +24109,7 @@
       ],
       "death": [
         {
-          "date": "1945",
+          "date": "06.04.1945",
           "place": "Brezovo Polje"
         }
       ]
@@ -25951,6 +25917,12 @@
     "variants": {
       "born": [
         "1920"
+      ],
+      "death": [
+        {
+          "date": "22.01.1945",
+          "place": "kod Šarengrada na Sremskom frontu"
+        }
       ]
     }
   },
@@ -30738,7 +30710,6 @@
     "full_name": "Simić Milovana Milivoje",
     "additional_info": "borac, rođen 14. 6. 1923. u Kusatku, Smederevska Palanka, zemljoradnik, Srbin, u brigadi od 10. 10. 1944. do 13. 1. 1945, poginuo 26. 4. 1945. u 21. diviziji u Banovoj Jaruzi, ispred Zagreba.",
     "birth_year": "1923",
-    "death_type": "poginuo",
     "pdf_page": 24,
     "pdf_y": 56.3,
     "pdf_x": 35.1,
@@ -30748,11 +30719,12 @@
     "birth_place": "Kusadak, Smederevska Palanka",
     "ethnicity": "Srbin",
     "occupation": "zemljoradnik",
-    "death_date": "26.04.1945",
     "rank": "borac",
     "pdf_x_end": 370.9,
     "pdf_x_left": 13.5,
-    "death_place": "kod Velikih Zdenaca (Grubišno Polje)",
+    "death_type": "poginuo",
+    "death_date": "26.04.1945",
+    "death_place": "Banova Jaruga, Zagreb",
     "other_sources": [
       {
         "soldier_id": "0123001534",
@@ -30773,6 +30745,12 @@
     "variants": {
       "born": [
         "1926"
+      ],
+      "death": [
+        {
+          "date": "26.04.1945",
+          "place": "kod Velikih Zdenaca (Grubišno Polje)"
+        }
       ]
     }
   },
@@ -34498,7 +34476,6 @@
     "full_name": "Todorović Stanimira Branko",
     "additional_info": "majka Zorka; borac, rođen 1925. u Bosuti, Aranđelovac, zemljoradnik, Srbin. u brigadi od 7. 10. 1944, poginuo krajem decembra 1944. ispred Otoka.",
     "birth_year": "1925",
-    "death_type": "poginuo",
     "pdf_page": 26,
     "pdf_y": 387.1,
     "pdf_x": 33.8,
@@ -34508,11 +34485,12 @@
     "birth_place": "Bosuta, Aranđelovac",
     "ethnicity": "Srbin",
     "occupation": "zemljoradnik",
-    "death_date": "krajem decembra 1944",
     "rank": "borac",
     "pdf_x_end": 369.1,
     "pdf_x_left": 12.2,
-    "death_place": "Zemun",
+    "death_type": "poginuo",
+    "death_date": "krajem decembra 1944",
+    "death_place": "Otok",
     "other_sources": [
       {
         "soldier_id": "0006007009",
@@ -34526,7 +34504,15 @@
         "pdf_y_end": 558.7,
         "unit_file": "13-proleterska-soldiers.json"
       }
-    ]
+    ],
+    "variants": {
+      "death": [
+        {
+          "date": "24.10.1944",
+          "place": "Zemun"
+        }
+      ]
+    }
   },
   {
     "last_name": "Todorović",

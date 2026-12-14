@@ -2250,7 +2250,6 @@
     "rank": "zamjenik komandanta",
     "ethnicity": "Hrvat",
     "occupation": "radnik",
-    "death_date": "1944",
     "other_sources": [
       {
         "soldier_id": "9036000043",
@@ -2305,8 +2304,9 @@
     ],
     "party": "KPJ",
     "birth_place": "Zlatar, Zlatar- Bistrica",
+    "unit_detail": "2. bataljon",
     "death_type": "poginuo",
-    "unit_detail": "2. bataljon"
+    "death_date": "17.05.1944"
   },
   {
     "last_name": "Bartolić",
@@ -3644,7 +3644,6 @@
     "pdf_x_end": 458.6,
     "ethnicity": "Hrvat",
     "occupation": "poljoprivrednik",
-    "death_date": "1944",
     "other_sources": [
       {
         "soldier_id": "0058010007",
@@ -3693,9 +3692,10 @@
     ],
     "unit_detail": "Zagorska udarna četa",
     "birth_place": "Đurmanec, Krapina",
-    "death_type": "poginuo",
-    "death_place": "Bjelovar",
     "rank": "vodnik",
+    "death_type": "poginuo",
+    "death_date": "16.07.1944",
+    "death_place": "Bjelovar",
     "birth_date": "01.05.1925"
   },
   {
@@ -30153,7 +30153,7 @@
     "first_name": "Viktor",
     "fathers_name": "August",
     "full_name": "Katalenić Augusta Viktor",
-    "additional_info": "r. 1924; Gornje Jesenje, Krapina; u KPO od 1942; poginuo na Kalniku u Iipnju 1943.",
+    "additional_info": "r. 1924; Gornje Jesenje, Krapina; u KPO od 1942; poginuo na Kalniku u lipnju 1943.",
     "birth_year": "1924",
     "pdf_page": 34,
     "pdf_y": 384.2,
@@ -30162,9 +30162,6 @@
     "pdf_file": "kalnicki-odred.pdf",
     "soldier_id": "0058001132",
     "pdf_x_end": 290.5,
-    "ethnicity": "Hrvat",
-    "occupation": "poljoprivrednik",
-    "death_date": "1944",
     "other_sources": [
       {
         "soldier_id": "9021021199",
@@ -30200,10 +30197,18 @@
         "unit_file": "32-divizija-soldiers.json"
       }
     ],
-    "party": "SKOJ",
     "birth_place": "Gornje Jesenje, Krapina",
     "death_type": "poginuo",
-    "death_place": "na Kalniku u Iipnju",
+    "death_date": "06.1943",
+    "death_place": "Kalnik",
+    "ethnicity": "Hrvat",
+    "borrowed": [
+      "ethnicity",
+      "occupation",
+      "party"
+    ],
+    "occupation": "poljoprivrednik",
+    "party": "SKOJ",
     "variants": {
       "death": [
         {
@@ -35522,12 +35527,12 @@
     "pdf_x_end": 290.2,
     "ethnicity": "Hrvat",
     "occupation": "poljoprivrednik",
-    "death_date": "1944",
     "party": "SKOJ",
     "birth_place": "Dubovica, Ludbreg",
-    "death_type": "poginuo",
-    "death_place": "Golubovac, Zlatar-Bistrica",
     "rank": "desetar",
+    "death_type": "poginuo",
+    "death_date": "13.05.1944",
+    "death_place": "Golubovac, Zlatar-Bistrica",
     "other_sources": [
       {
         "soldier_id": "0035105398",
@@ -45780,11 +45785,11 @@
     "pdf_x_end": 289.7,
     "ethnicity": "Hrvat",
     "occupation": "poljoprivrednik",
-    "death_date": "1944",
     "birth_place": "Đurđevac",
-    "death_type": "poginuo",
-    "death_place": "Ivanec, Varaždin",
     "rank": "borac",
+    "death_type": "poginuo",
+    "death_date": "05.1945",
+    "death_place": "Ivanec, Varaždin",
     "other_sources": [
       {
         "soldier_id": "0035107101",
@@ -45799,7 +45804,14 @@
         "unit_detail": "brigada Matija Gubec",
         "unit_file": "32-divizija-soldiers.json"
       }
-    ]
+    ],
+    "variants": {
+      "death": [
+        {
+          "date": "1944"
+        }
+      ]
+    }
   },
   {
     "last_name": "Matotek",
@@ -71169,11 +71181,8 @@
     "rank": "vodnik, zamjenik komandanta",
     "ethnicity": "Hrvat",
     "occupation": "poljoprivrednik",
-    "death_type": "poginuo",
-    "death_date": "1944",
     "party": "KPJ",
     "birth_place": "Bušin, Pregrada",
-    "death_place": "Klanjec",
     "unit_detail": "1. bataljon",
     "other_sources": [
       {
@@ -71222,11 +71231,13 @@
         "unit_file": "32-divizija-soldiers.json"
       }
     ],
+    "death_type": "poginuo",
+    "death_date": "1943",
+    "death_place": "Klanjec",
     "variants": {
       "death": [
         {
-          "date": "1943",
-          "place": "Klanjec"
+          "date": "1944"
         }
       ]
     }
@@ -71788,7 +71799,6 @@
     "pdf_x_end": 290.2,
     "ethnicity": "Hrvat",
     "occupation": "poljoprivrednik",
-    "death_date": "1944",
     "other_sources": [
       {
         "soldier_id": "9021059711",
@@ -71850,12 +71860,21 @@
         "unit_file": "zagrebacki-odred-soldiers.json"
       }
     ],
-    "death_place": "u Kloštru Podravskom",
     "party": "KPJ",
     "birth_place": "Sveti Ivan Zelina",
-    "death_type": "poginuo",
     "rank": "komandant bataljona",
-    "unit_detail": "1. bataljon"
+    "unit_detail": "1. bataljon",
+    "death_type": "poginuo",
+    "death_date": "21.12.1944",
+    "death_place": "Kalinovac, Đurđevac",
+    "variants": {
+      "death": [
+        {
+          "date": "15.12.1944",
+          "place": "Kalinovac, Đurđevac"
+        }
+      ]
+    }
   },
   {
     "last_name": "Totović",
@@ -72653,11 +72672,11 @@
     "pdf_x_end": 280.5,
     "ethnicity": "Hrvat",
     "occupation": "poljoprivrednik",
-    "death_date": "1945",
     "birth_place": "Gornja Velika, Vrbovec",
-    "death_type": "poginuo",
-    "death_place": "Preseka",
     "rank": "borac",
+    "death_type": "poginuo",
+    "death_date": "07.05.1945",
+    "death_place": "Preseka",
     "other_sources": [
       {
         "soldier_id": "0035111079",
@@ -82744,9 +82763,9 @@
     "rank": "zamjenik komesara",
     "party": "KPJ",
     "birth_place": "Čirila",
-    "death_type": "poginuo",
-    "death_date": "1945",
     "unit_detail": "1. bataljon",
+    "death_type": "poginuo",
+    "death_date": "15.01.1945",
     "death_place": "Velika Barna"
   },
   {

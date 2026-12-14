@@ -1643,8 +1643,6 @@
     "birth_place": "Prusci, Bosanski Novi",
     "ethnicity": "Srbin",
     "occupation": "rudarski radnik",
-    "death_type": "poginuo",
-    "death_date": "1943",
     "rank": "puškomitraljezac, komandir voda",
     "other_sources": [
       {
@@ -1671,11 +1669,19 @@
         "unit_file": "1-krajiska-soldiers.json"
       }
     ],
-    "death_place": "kod Brvanaca (Jajce)",
     "party": "SKOJ",
+    "death_type": "poginuo",
+    "death_date": "1943",
+    "death_place": "Travnik",
     "variants": {
       "born": [
         "1919"
+      ],
+      "death": [
+        {
+          "date": "12.06.1943",
+          "place": "kod Brvanaca (Jajce)"
+        }
       ]
     }
   },
@@ -2331,8 +2337,6 @@
     "soldier_id": "0163000074",
     "ethnicity": "Srbin",
     "occupation": "radnik",
-    "death_type": "poginuo",
-    "death_date": "04.1943",
     "rank": "desetar, komesar čete",
     "other_sources": [
       {
@@ -2372,8 +2376,10 @@
       }
     ],
     "birth_place": "Pokoj, Bihać, BiH",
-    "death_place": "Sutjeska",
     "party": "KPJ",
+    "death_type": "poginuo",
+    "death_date": "04.1943",
+    "death_place": "u Jablanici na Neretvi",
     "variants": {
       "born": [
         "1921"
@@ -2633,10 +2639,10 @@
     "birth_place": "Smoljana, Bosanski Petrovac",
     "ethnicity": "Srbin",
     "occupation": "šumarski radnik",
+    "rank": "puškomitraljezac, zamjenik komandira čete",
+    "death_place": "Vrhpolje, Sanski Most",
     "death_type": "poginuo",
     "death_date": "02.1943",
-    "rank": "puškomitraljezac, zamjenik komandira čete",
-    "death_place": "Peć (Ključ)",
     "other_sources": [
       {
         "soldier_id": "0123000492",
@@ -3468,21 +3474,21 @@
         "unit_file": "7-krajiska-soldiers.json"
       }
     ],
-    "death_place": "Devetak, Istočna Bosna",
     "party": "SKOJ",
     "birth_place": "Bukovača, Bosanski Petrovac",
     "ethnicity": "Srbin",
     "occupation": "vojni pitomac",
-    "death_type": "poginuo",
-    "death_date": "1943",
     "rank": "puškomitraljezac",
     "unit_detail": "prateća četa",
+    "death_type": "poginuo",
+    "death_date": "1943",
+    "death_place": "Zelengora",
     "birth_date": "02.08.1921",
     "variants": {
       "death": [
         {
-          "date": "1943",
-          "place": "Miljevina"
+          "date": "09.07.1943",
+          "place": "Devetak, Istočna Bosna"
         }
       ]
     }
@@ -6903,8 +6909,6 @@
     "birth_place": "Bukovača, Bosanski Petrovac",
     "ethnicity": "Srbin",
     "occupation": "radnik",
-    "death_type": "poginuo",
-    "death_date": "06.05.1942",
     "other_sources": [
       {
         "soldier_id": "9022009903",
@@ -6930,8 +6934,10 @@
         "unit_file": "1-krajiska-soldiers.json"
       }
     ],
-    "death_place": "Ključ",
     "party": "KPJ",
+    "death_type": "poginuo",
+    "death_date": "06.05.1942",
+    "death_place": "u Ljeskovim vodama",
     "variants": {
       "born": [
         "1916",
@@ -7369,12 +7375,12 @@
     "soldier_id": "0163000222",
     "birth_place": "Bastasi, Drvar",
     "ethnicity": "Srbin",
-    "death_type": "poginuo",
-    "death_date": "06.1943",
     "rank": "komandir voda",
     "occupation": "radnik",
-    "death_place": "Zelengora",
     "party": "KPJ 1943",
+    "death_place": "Miljevina",
+    "death_type": "poginuo",
+    "death_date": "06.1943",
     "other_sources": [
       {
         "soldier_id": "0010002215",
@@ -7547,6 +7553,20 @@
         "ref_book": "zrtve-rata-1964-bih"
       },
       {
+        "soldier_id": "0013001835",
+        "name": "Srećo Mile Dušan",
+        "additional_info": "borac, rođen 1921. godine u Rašnovcu, Bosanski Petrovac. Poginuo 12. decembra 1942. godine u Sanskom Mostu.",
+        "pdf_file": "6-krajiska.pdf",
+        "pdf_page": 50,
+        "pdf_x": 47.1,
+        "pdf_y": 508.5,
+        "pdf_x_end": 347.9,
+        "pdf_y_end": 525.7,
+        "pdf_x_left": 39.3,
+        "rank": "borac",
+        "unit_file": "6-krajiska-soldiers.json"
+      },
+      {
         "soldier_id": "0123001570",
         "name": "Srećo Mile Dušan",
         "additional_info": "rođen 1922. u Rašinovcu, Bosanski Petrovac, Srbin, zemljoradnik, u NOB od 27. 7. 1941, u brigadi od oktobra 1942, borac, poginuo 12. 12. 1942. pri napadu na Sanski Most, gdje je i sahranjen",
@@ -7565,6 +7585,7 @@
     "party": "SKOJ",
     "variants": {
       "born": [
+        "1921",
         "1923"
       ]
     }
@@ -8188,10 +8209,7 @@
     "birth_place": "Kamenica, Drvar",
     "ethnicity": "Srbin",
     "occupation": "radnik",
-    "death_type": "poginuo",
-    "death_date": "08.1943",
     "rank": "komesar čete",
-    "death_place": "Šujica",
     "party": "KPJ",
     "other_sources": [
       {
@@ -8250,6 +8268,9 @@
         "unit_file": "3-krajiska-proleterska-soldiers.json"
       }
     ],
+    "death_type": "poginuo",
+    "death_date": "08.1943",
+    "death_place": "Bugojno",
     "variants": {
       "born": [
         "1923"
@@ -8257,7 +8278,7 @@
       "death": [
         {
           "date": "1944",
-          "place": "Šujica"
+          "place": "Šuica"
         },
         {
           "date": "08.12.1943",
@@ -9253,11 +9274,11 @@
     "birth_place": "Praščijak-Hrgari-Bihać",
     "ethnicity": "Srbin",
     "occupation": "zemljoradnik",
-    "death_type": "poginuo",
-    "death_date": "1945",
     "rank": "komandir čete",
-    "death_place": "Slavonija",
     "party": "SKOJ",
+    "death_type": "poginuo",
+    "death_date": "05.1945",
+    "death_place": "Slovenija",
     "other_sources": [
       {
         "soldier_id": "0013001645",
@@ -9325,7 +9346,7 @@
     "death_type": "poginuo",
     "death_date": "09.1943",
     "rank": "puškomitraljezac, komandant bataljona",
-    "death_place": "na Karaulskoj Gori, kod Travnika",
+    "death_place": "Kupres",
     "party": "KPJ 1942",
     "other_sources": [
       {

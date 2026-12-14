@@ -1827,8 +1827,6 @@
     "birth_place": "Brubanj, Glina",
     "ethnicity": "Srbin",
     "occupation": "zemljoradnik",
-    "death_type": "poginuo",
-    "death_date": "06.1943",
     "rank": "borac",
     "other_sources": [
       {
@@ -1852,8 +1850,10 @@
         "unit_file": "7-banijska-soldiers.json"
       }
     ],
-    "death_place": "Bosna",
-    "party": "KPJ"
+    "party": "KPJ",
+    "death_type": "poginuo",
+    "death_date": "06.1943",
+    "death_place": "Sutjeska"
   },
   {
     "last_name": "Birač",
@@ -2212,8 +2212,6 @@
     "birth_place": "Majske Poljane, Glina",
     "ethnicity": "Srbin",
     "occupation": "učitelj",
-    "death_type": "poginuo",
-    "death_date": "06.06.1943",
     "other_sources": [
       {
         "soldier_id": "0045010071",
@@ -2241,8 +2239,10 @@
       }
     ],
     "rank": "politički delegat voda",
-    "death_place": "Bosna",
     "party": "KPJ",
+    "death_type": "poginuo",
+    "death_date": "06.06.1943",
+    "death_place": "u kanjonu Pive, kod Čokove Luke",
     "variants": {
       "born": [
         "1924"
@@ -6350,11 +6350,11 @@
       }
     ],
     "occupation": "zemljoradnik",
-    "death_place": "Bosna",
     "ethnicity": "Srbin",
+    "rank": "borac",
     "death_type": "poginuo",
-    "death_date": "1943",
-    "rank": "borac"
+    "death_date": "06.1943",
+    "death_place": "Sutjeska"
   },
   {
     "last_name": "Ćelap",
@@ -11274,8 +11274,6 @@
     "birth_place": "Buhača, Slunj",
     "ethnicity": "Srbin",
     "occupation": "zemljoradnik",
-    "death_type": "poginuo",
-    "death_date": "1943",
     "rank": "borac",
     "other_sources": [
       {
@@ -11302,7 +11300,17 @@
         "ref_book": "hak-18-slunj-veljun"
       }
     ],
-    "death_place": "Drina"
+    "death_type": "poginuo",
+    "death_date": "05.1943",
+    "death_place": "Sutjeska",
+    "variants": {
+      "death": [
+        {
+          "date": "05.1943",
+          "place": "Drina"
+        }
+      ]
+    }
   },
   {
     "last_name": "Krstinić",
@@ -12139,14 +12147,14 @@
         "ref_book": "zrtve-rata-1964-hrv"
       }
     ],
-    "death_place": "na Raduši u bici za ranjenike na Neretvi",
     "birth_place": "Veliki Šušnjar, Petrinja",
     "ethnicity": "Srbin",
     "occupation": "zemljoradnik",
-    "death_type": "poginuo",
-    "death_date": "06.06.1943",
     "rank": "borac",
     "party": "KPJ",
+    "death_type": "poginuo",
+    "death_date": "06.06.1943",
+    "death_place": "u kanjonu Pive, kod Čokove Luke",
     "variants": {
       "born": [
         "1910"
@@ -12154,7 +12162,7 @@
       "death": [
         {
           "date": "03.1943",
-          "place": "na Raduši u bici za ranjenike na Neretvi"
+          "place": "na Raduši na Neretvi"
         }
       ]
     }
@@ -12951,8 +12959,6 @@
     "birth_place": "Martinovići, Glina",
     "ethnicity": "Srbin",
     "occupation": "zemljoradnik",
-    "death_type": "poginuo",
-    "death_date": "07.06.1943",
     "rank": "borac",
     "other_sources": [
       {
@@ -12988,7 +12994,9 @@
         "unit_file": "7-banijska-soldiers.json"
       }
     ],
-    "death_place": "na Raduši u bici za ranjenike na Neretvi",
+    "death_type": "poginuo",
+    "death_date": "07.06.1943",
+    "death_place": "u kanjonu Pive, kod Čokove Luke",
     "variants": {
       "born": [
         "1915"
@@ -12996,7 +13004,7 @@
       "death": [
         {
           "date": "02.1943",
-          "place": "na Raduši u bici za ranjenike na Neretvi"
+          "place": "na Raduši na Neretvi"
         }
       ]
     }
@@ -16723,11 +16731,11 @@
     "birth_place": "Vlahović, Glina",
     "ethnicity": "Srbin",
     "occupation": "zemljoradnik",
-    "death_type": "poginuo",
-    "death_date": "01.08.1943",
     "rank": "borac",
     "unit_detail": "3. bataljon",
-    "death_place": "Hercegovina",
+    "death_type": "poginuo",
+    "death_date": "01.08.1943",
+    "death_place": "na reci Bosni, kod Begovog Hana",
     "other_sources": [
       {
         "soldier_id": "0044010684",
@@ -17082,8 +17090,6 @@
     "birth_place": "Luščani, Petrinja",
     "ethnicity": "Srbin",
     "occupation": "zemljoradnik",
-    "death_type": "poginuo",
-    "death_date": "1943",
     "rank": "borac",
     "unit_detail": "prištapske jedinice",
     "other_sources": [
@@ -17112,7 +17118,9 @@
         "unit_file": "7-banijska-soldiers.json"
       }
     ],
-    "death_place": "Bosna",
+    "death_type": "poginuo",
+    "death_date": "05.1943",
+    "death_place": "Sutjeska",
     "variants": {
       "born": [
         "1913"
@@ -21975,8 +21983,6 @@
     "birth_place": "Šibine, Glina",
     "ethnicity": "Srbin",
     "occupation": "zemljoradnik",
-    "death_type": "poginuo",
-    "death_date": "1943",
     "rank": "borac",
     "pdf_x_end": 170.4,
     "pdf_y_end": 468.8,
@@ -22006,8 +22012,10 @@
         "unit_file": "7-banijska-soldiers.json"
       }
     ],
-    "death_place": "Bosna",
-    "party": "SKOJ"
+    "party": "SKOJ",
+    "death_type": "poginuo",
+    "death_date": "06.1943",
+    "death_place": "Sutjeska"
   },
   {
     "last_name": "Samac",
@@ -24920,8 +24928,6 @@
     "birth_place": "Brnjeuška, Glina",
     "ethnicity": "Srbin",
     "occupation": "radnik",
-    "death_type": "poginuo",
-    "death_date": "početkom juna 1943",
     "rank": "borac",
     "unit_detail": "3. bataljon",
     "other_sources": [
@@ -24945,8 +24951,18 @@
         "ref_book": "zrtve-rata-1964-hrv"
       }
     ],
-    "death_place": "u selu Zabrdani u Hercegovini",
-    "party": "KPJ"
+    "party": "KPJ",
+    "death_type": "poginuo",
+    "death_date": "početkom juna 1943",
+    "death_place": "Tara, Šćepan Polje",
+    "variants": {
+      "death": [
+        {
+          "date": "1943",
+          "place": "Bosna, Livno"
+        }
+      ]
+    }
   },
   {
     "last_name": "Višnjić",
@@ -25701,8 +25717,6 @@
     "birth_place": "Luščani, Petrinja",
     "ethnicity": "Srbin",
     "occupation": "zemljoradnik",
-    "death_type": "poginuo",
-    "death_date": "početkom juna 1943",
     "rank": "borac",
     "other_sources": [
       {
@@ -25738,7 +25752,9 @@
         "unit_file": "7-banijska-soldiers.json"
       }
     ],
-    "death_place": "Bosna",
+    "death_type": "poginuo",
+    "death_date": "početkom juna 1943",
+    "death_place": "Tara, Šćepan Polje",
     "variants": {
       "born": [
         "1908"
@@ -29855,8 +29871,6 @@
     "soldier_id": "0045010007",
     "ethnicity": "Srbin",
     "occupation": "zemljoradnik",
-    "death_type": "poginuo",
-    "death_date": "02.1943",
     "rank": "borac",
     "pdf_x_end": 446.1,
     "other_sources": [
@@ -29882,7 +29896,17 @@
         "unit_file": "7-banijska-soldiers.json"
       }
     ],
-    "death_place": "Prozor"
+    "death_type": "poginuo",
+    "death_date": "02.1943",
+    "death_place": "Neretva",
+    "variants": {
+      "death": [
+        {
+          "date": "1943",
+          "place": "Prozor"
+        }
+      ]
+    }
   },
   {
     "last_name": "Arbutina",
@@ -32532,12 +32556,12 @@
     "soldier_id": "0045010176",
     "ethnicity": "Srbin",
     "occupation": "zemljoradnik",
-    "death_type": "poginuo",
-    "death_date": "03.1943",
     "rank": "borac",
     "pdf_x_end": 455.3,
-    "death_place": "Sutjeska",
     "party": "SKOJ",
+    "death_type": "poginuo",
+    "death_date": "03.1943",
+    "death_place": "Neretva",
     "other_sources": [
       {
         "soldier_id": "0044000163",
@@ -32565,7 +32589,15 @@
         "pdf_x_end": 338.4,
         "unit_file": "7-banijska-soldiers.json"
       }
-    ]
+    ],
+    "variants": {
+      "death": [
+        {
+          "date": "1943",
+          "place": "Sutjeska"
+        }
+      ]
+    }
   },
   {
     "last_name": "Dobrić",
@@ -34356,8 +34388,6 @@
     "soldier_id": "0045010270",
     "ethnicity": "Srbin",
     "occupation": "zemljoradnik",
-    "death_type": "poginuo",
-    "death_date": "07.06.1943",
     "rank": "borac",
     "pdf_x_end": 275.6,
     "other_sources": [
@@ -34407,9 +34437,11 @@
         "unit_file": "8-banijska-soldiers.json"
       }
     ],
-    "death_place": "Zelengora",
     "party": "KPJ",
     "unit_detail": "2. bataljon",
+    "death_type": "poginuo",
+    "death_date": "07.06.1943",
+    "death_place": "u kanjonu Pive, kod Čokove Luke, na Sutjesci",
     "variants": {
       "born": [
         "1912"
@@ -34417,7 +34449,7 @@
       "death": [
         {
           "date": "05.1943",
-          "place": "Zelengora"
+          "place": "u kanjonu Pive, kod Čokove Luke, na Sutjesci"
         }
       ]
     }
@@ -34439,8 +34471,6 @@
     "soldier_id": "0045010271",
     "ethnicity": "Srbin",
     "occupation": "zemljoradnik",
-    "death_type": "poginuo",
-    "death_date": "05.1943",
     "rank": "borac",
     "pdf_x_end": 448.6,
     "other_sources": [
@@ -34492,8 +34522,10 @@
         "unit_file": "8-banijska-soldiers.json"
       }
     ],
-    "death_place": "Zelengora",
     "party": "KPJ",
+    "death_type": "poginuo",
+    "death_date": "05.1943",
+    "death_place": "u kanjonu rijeke Tare na Sutjesci",
     "variants": {
       "born": [
         "1912"
@@ -34501,7 +34533,7 @@
       "death": [
         {
           "date": "07.06.1943",
-          "place": "Zelengora"
+          "place": "u kanjonu rijeke Tare na Sutjesci"
         }
       ]
     }
@@ -38647,8 +38679,6 @@
     "soldier_id": "0045010501",
     "ethnicity": "Srbin",
     "occupation": "zemljoradnik",
-    "death_type": "poginuo",
-    "death_date": "06.1943",
     "rank": "borac",
     "pdf_x_end": 269.5,
     "other_sources": [
@@ -38687,7 +38717,9 @@
         "unit_file": "druga-proleterska-soldiers.json"
       }
     ],
-    "death_place": "Crna Gora",
+    "death_type": "poginuo",
+    "death_date": "06.1943",
+    "death_place": "Sutjeska",
     "variants": {
       "death": [
         {
@@ -38719,7 +38751,7 @@
     "rank": "vodnik",
     "unit_detail": "2. bataljon",
     "pdf_x_end": 269.4,
-    "death_place": "Sutjeska",
+    "death_place": "Raduša",
     "other_sources": [
       {
         "soldier_id": "9021010768",
@@ -41336,13 +41368,13 @@
     "soldier_id": "0045010672",
     "ethnicity": "Srbin",
     "occupation": "zemljoradnik",
-    "death_type": "poginuo",
-    "death_date": "18.01.1943",
     "rank": "komandir čete",
     "unit_detail": "3. bataljon",
     "pdf_x_end": 453.8,
-    "death_place": "Bosna",
     "party": "KPJ",
+    "death_type": "poginuo",
+    "death_date": "18.01.1943",
+    "death_place": "Dejanovići, Petrinja",
     "other_sources": [
       {
         "soldier_id": "0044010760",
@@ -42281,7 +42313,7 @@
       "death": [
         {
           "date": "13.06.1943",
-          "place": "na Raduši u bici za ranjenike na Neretvi"
+          "place": "Zelengora, Rataj"
         }
       ]
     }
@@ -42687,12 +42719,9 @@
     "soldier_id": "0045010772",
     "ethnicity": "Srbin",
     "occupation": "zemljoradnik",
-    "death_type": "poginuo",
-    "death_date": "06.1943",
     "rank": "bolničar",
     "unit_detail": "1. bataljon",
     "pdf_x_end": 448.8,
-    "death_place": "Zelengora",
     "other_sources": [
       {
         "soldier_id": "9021012579",
@@ -42717,6 +42746,9 @@
       }
     ],
     "party": "SKOJ",
+    "death_type": "poginuo",
+    "death_date": "06.1943",
+    "death_place": "Sutjeska",
     "variants": {
       "born": [
         "1923"
@@ -43468,12 +43500,12 @@
     "soldier_id": "0045010814",
     "ethnicity": "Srbin",
     "occupation": "zemljoradnik",
-    "death_type": "poginuo",
-    "death_date": "05.1943",
     "rank": "borac",
     "pdf_x_end": 290.8,
-    "death_place": "na Durmitoru kod Crnog Jezera",
     "party": "SKOJ",
+    "death_type": "poginuo",
+    "death_date": "05.1943",
+    "death_place": "Drina",
     "other_sources": [
       {
         "soldier_id": "0047000438",
@@ -43496,7 +43528,15 @@
         "source_page": 238,
         "unit_file": "16-banijska-soldiers.json"
       }
-    ]
+    ],
+    "variants": {
+      "death": [
+        {
+          "date": "31.05.1943",
+          "place": "na Sutjesci kod Crnog Jezera na Durmitoru planini"
+        }
+      ]
+    }
   },
   {
     "last_name": "Svilokos",
@@ -47067,8 +47107,6 @@
     "soldier_id": "0045010982",
     "ethnicity": "Srbin",
     "occupation": "zemljoradnik",
-    "death_type": "poginuo",
-    "death_date": "29.06.1943",
     "rank": "borac",
     "pdf_x_end": 463.6,
     "other_sources": [
@@ -47107,13 +47145,15 @@
         "unit_file": "16-banijska-soldiers.json"
       }
     ],
-    "death_place": "u Istočnoj Bosni — Kladanj",
     "party": "KPJ",
+    "death_type": "poginuo",
+    "death_date": "29.06.1943",
+    "death_place": "u dolini Spreče kod Živinica, Tuzla",
     "variants": {
       "death": [
         {
           "date": "29.07.1943",
-          "place": "u dolini Spreče kod Tuzle"
+          "place": "Sutjeska"
         }
       ]
     }
@@ -48922,7 +48962,7 @@
     "death_date": "02.1943",
     "rank": "borac",
     "pdf_x_end": 459.1,
-    "death_place": "Sutjeska",
+    "death_place": "Mala Kobila, Raduša",
     "party": "KPJ",
     "other_sources": [
       {

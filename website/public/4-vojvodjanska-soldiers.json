@@ -6360,7 +6360,6 @@
     "full_name": "Ignjatović Sime Jovan",
     "additional_info": "ratar, rođen 1925, Brestač — Srem, pogiginuo 28. IX 1944. u s. Čokešina",
     "birth_year": "1925",
-    "death_type": "poginuo",
     "pdf_page": 37,
     "pdf_y": 346.4,
     "pdf_x": 77.6,
@@ -6371,8 +6370,6 @@
     "pdf_x_end": 356.8,
     "ethnicity": "Srbin",
     "occupation": "zemljoradnik",
-    "death_date": "1944",
-    "death_place": "Drina",
     "other_sources": [
       {
         "soldier_id": "9027004769",
@@ -6396,7 +6393,10 @@
         "rank": "vodnik",
         "unit_file": "2-vojvodjanska-soldiers.json"
       }
-    ]
+    ],
+    "death_type": "poginuo",
+    "death_date": "28.09.1944",
+    "death_place": "Čokešina"
   },
   {
     "last_name": "Ignjatović",
@@ -23857,7 +23857,15 @@
         "rank": "borac",
         "unit_file": "3-vojvodjanska-soldiers.json"
       }
-    ]
+    ],
+    "variants": {
+      "death": [
+        {
+          "date": "1943",
+          "place": "Istočna Bosna"
+        }
+      ]
+    }
   },
   {
     "last_name": "Stojković",

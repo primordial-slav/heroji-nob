@@ -23763,14 +23763,7 @@
     "pdf_y_end": 175.7,
     "pdf_file": "8-krajiska.pdf",
     "soldier_id": "0014000620",
-    "death_type": "poginuo",
-    "death_date": "04.1944",
-    "rank": "komandant bataljona",
     "pdf_x_end": 346.6,
-    "birth_place": "Ahmatovići, Bosanski Novi",
-    "ethnicity": "Srbin",
-    "occupation": "zemljoradnik",
-    "death_place": "Dragotinja",
     "other_sources": [
       {
         "soldier_id": "0014010589",
@@ -23782,29 +23775,12 @@
         "pdf_y": 225.7,
         "pdf_y_end": 251.1,
         "pdf_x_end": 391.8
-      },
-      {
-        "soldier_id": "0107000345",
-        "name": "Mijić N Dušan",
-        "additional_info": "rođ. u s. Ahmatovići, Srbin, zemlj. Stupio u NOV 1941. Poginuo 13. VII. 1944. u s. Dragotinja.",
-        "pdf_file": "11-krajiska-poginuli.pdf",
-        "pdf_page": 9,
-        "pdf_x": 92.1,
-        "pdf_y": 405.4,
-        "pdf_x_end": 351.3,
-        "pdf_y_end": 423.1,
-        "pdf_x_left": 70.5,
-        "unit_file": "11-krajiska-soldiers.json"
       }
     ],
-    "variants": {
-      "death": [
-        {
-          "date": "13.07.1944",
-          "place": "Dragotinja"
-        }
-      ]
-    }
+    "death_type": "poginuo",
+    "death_date": "04.1944",
+    "rank": "komandant bataljona",
+    "birth_place": "Podgomila, Cazin"
   },
   {
     "last_name": "Mikulić",
@@ -38715,11 +38691,19 @@
         "ref_book": "cazinska-krajina-pali-borci"
       }
     ],
-    "death_place": "Pećigrad, Kladuša",
+    "death_place": "Nadarevići, Cazin",
     "ethnicity": "Musliman",
     "borrowed": [
       "ethnicity"
-    ]
+    ],
+    "variants": {
+      "death": [
+        {
+          "date": "1943",
+          "place": "Pecigrad, Kladuša"
+        }
+      ]
+    }
   },
   {
     "last_name": "Vuković",
@@ -43681,12 +43665,9 @@
     "pdf_file": "8-krajiska.pdf",
     "soldier_id": "0014001146",
     "birth_place": "Vranjska, Bosanska Krupa",
-    "death_type": "poginuo",
-    "death_date": "20.04.1944",
     "pdf_x_end": 346.8,
     "ethnicity": "Srbin",
     "occupation": "zemljoradnik",
-    "death_place": "Lisina, Mrkonjić Grad",
     "other_sources": [
       {
         "soldier_id": "0014011078",
@@ -43727,12 +43708,11 @@
         "unit_file": "6-krajiska-soldiers.json"
       }
     ],
+    "death_type": "poginuo",
+    "death_date": "20.04.1944",
+    "death_place": "Prijedor",
     "variants": {
       "death": [
-        {
-          "date": "20.04.1944",
-          "place": "Prijedor"
-        },
         {
           "date": "28.05.1944",
           "place": "Lisina, Mrkonjić Grad"
@@ -43838,7 +43818,7 @@
     "death_type": "poginuo",
     "death_date": "04.11.1942",
     "pdf_x_end": 347.2,
-    "death_place": "Cazin",
+    "death_place": "Bihać",
     "other_sources": [
       {
         "soldier_id": "0014011081",
@@ -43869,7 +43849,7 @@
       "death": [
         {
           "date": "03.11.1942",
-          "place": "Cazin"
+          "place": "Bihać"
         }
       ]
     }
@@ -44082,7 +44062,7 @@
       "death": [
         {
           "date": "08.09.1943",
-          "place": "Šator planina"
+          "place": "Teslić"
         }
       ]
     }

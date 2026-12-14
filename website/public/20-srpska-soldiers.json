@@ -2981,7 +2981,6 @@
     "additional_info": "1925, Crna Bara, Aleksinac, domaćica. U NOVJ od septembra 1944, četna bolničarka. Poginula marta 1945. godine kod mesta Miričina, Tuzla, u borbi protiv Nemaca i ustaša.",
     "birth_year": "1925",
     "birth_place": "Crna Bara, Aleksinac",
-    "death_type": "poginuo",
     "pdf_page": 14,
     "pdf_y": 381.8,
     "pdf_x": 83.1,
@@ -2989,11 +2988,9 @@
     "pdf_file": "20-srpska.pdf",
     "soldier_id": "0091000097",
     "occupation": "domaćica",
-    "death_date": "03.1945",
     "rank": "bolničarka",
     "pdf_x_end": 347.7,
     "pdf_x_left": 65.5,
-    "death_place": "Kakmuži",
     "other_sources": [
       {
         "soldier_id": "9025000312",
@@ -3018,6 +3015,9 @@
         "unit_file": "23-srpska-soldiers.json"
       }
     ],
+    "death_type": "poginuo",
+    "death_date": "03.1945",
+    "death_place": "Miričina, Tuzla",
     "ethnicity": "Srpkinja",
     "borrowed": [
       "ethnicity"
@@ -3027,10 +3027,6 @@
         "1926"
       ],
       "death": [
-        {
-          "date": "1945",
-          "place": "Doboj"
-        },
         {
           "date": "01.02.1945",
           "place": "Kakmuži"

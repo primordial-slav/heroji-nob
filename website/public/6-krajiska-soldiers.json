@@ -376,12 +376,8 @@
     "variants": {
       "death": [
         {
-          "date": "1944",
-          "place": "Zelengora"
-        },
-        {
           "date": "10.01.1944",
-          "place": "na Breševu, Sanski Most"
+          "place": "Zelengora"
         }
       ]
     }
@@ -2186,45 +2182,12 @@
     "pdf_y_end": 92.0,
     "pdf_file": "6-krajiska.pdf",
     "soldier_id": "0013000072",
+    "pdf_x_end": 348.6,
+    "pdf_x_left": 14.1,
     "birth_place": "Veliki Radić, Bosanska Krupa",
     "death_type": "poginuo",
     "death_date": "05.12.1943",
-    "death_place": "Ćela, Prijedor",
-    "pdf_x_end": 348.6,
-    "pdf_x_left": 14.1,
-    "ethnicity": "Srbin",
-    "borrowed": [
-      "ethnicity",
-      "occupation",
-      "party"
-    ],
-    "occupation": "sezonski radnik",
-    "party": "KPJ",
-    "other_sources": [
-      {
-        "soldier_id": "0011000065",
-        "name": "Bajić Đure Milan",
-        "additional_info": "pol. kom. čete, rođen 1921, Resanovci, Bos. Grahovo, Srbin, sez. radnik, u NOB od 27. VII 1941, član KPJ, poginuo 17. XI 1943. kod sela Kačeva, Prijepolje.",
-        "pdf_file": "4-krajiska.pdf",
-        "pdf_page": 6,
-        "pdf_x": 64.8,
-        "pdf_y": 284.7,
-        "pdf_x_end": 347.6,
-        "pdf_y_end": 311.5,
-        "unit_file": "4-krajiska-soldiers.json"
-      }
-    ],
-    "variants": {
-      "born": [
-        "1921"
-      ],
-      "death": [
-        {
-          "date": "17.11.1943",
-          "place": "kod sela Kačeva, Prijepolje"
-        }
-      ]
-    }
+    "death_place": "Ćela, Prijedor"
   },
   {
     "last_name": "Bajić",
@@ -3577,6 +3540,12 @@
     "variants": {
       "born": [
         "1922"
+      ],
+      "death": [
+        {
+          "date": "27.11.1942",
+          "place": "Bosanski Novi"
+        }
       ]
     }
   },
@@ -9535,7 +9504,15 @@
         "rank": "borac",
         "unit_file": "4-proleterska-soldiers.json"
       }
-    ]
+    ],
+    "variants": {
+      "death": [
+        {
+          "date": "10.1943",
+          "place": "na brdu Velji Ivan kod Lijeve Rijeke, Kolašin"
+        }
+      ]
+    }
   },
   {
     "last_name": "Došenović",
@@ -16149,7 +16126,15 @@
         "since": "1942-06",
         "unit_file": "1-krajiska-soldiers.json"
       }
-    ]
+    ],
+    "variants": {
+      "death": [
+        {
+          "date": "11.12.1942",
+          "place": "Novska planina, Bosanski Novi"
+        }
+      ]
+    }
   },
   {
     "last_name": "Jelićić",
@@ -22648,6 +22633,12 @@
     "variants": {
       "born": [
         "1919"
+      ],
+      "death": [
+        {
+          "date": "25.03.1943",
+          "place": "Podgrmeč"
+        }
       ]
     }
   },
@@ -25975,8 +25966,6 @@
     "pdf_file": "6-krajiska.pdf",
     "soldier_id": "0013000787",
     "birth_place": "Majkić-Japra",
-    "death_type": "poginuo",
-    "death_date": "krajem 1944",
     "rank": "politički komesar bataljona",
     "pdf_x_end": 409.6,
     "other_sources": [
@@ -26006,15 +25995,17 @@
     ],
     "ethnicity": "Srbin",
     "occupation": "trgovački pomoćnik",
-    "death_place": "u Ferizovićima (Rogatica)",
+    "death_type": "poginuo",
+    "death_date": "krajem 1944",
+    "death_place": "Travnik",
     "variants": {
       "born": [
         "1917"
       ],
       "death": [
         {
-          "date": "1944",
-          "place": "Travnik"
+          "date": "06.03.1944",
+          "place": "u Ferizovićima (Rogatica)"
         }
       ]
     }
@@ -28382,7 +28373,15 @@
         "since": "1942-12",
         "unit_file": "1-krajiska-soldiers.json"
       }
-    ]
+    ],
+    "variants": {
+      "death": [
+        {
+          "date": "20.01.1943",
+          "place": "Vrhpolje, Sanski Most"
+        }
+      ]
+    }
   },
   {
     "last_name": "Marjanović",
@@ -33576,8 +33575,6 @@
     "pdf_file": "6-krajiska.pdf",
     "soldier_id": "0013001013",
     "birth_place": "Smoljana, Bosanski Petrovac",
-    "death_type": "poginuo",
-    "death_date": "04.1943",
     "rank": "borac",
     "pdf_x_end": 350.8,
     "other_sources": [
@@ -33607,7 +33604,9 @@
     ],
     "ethnicity": "Srbin",
     "occupation": "šumski radnik",
-    "death_place": "Kiseljak",
+    "death_type": "poginuo",
+    "death_date": "04.1943",
+    "death_place": "Prijedor",
     "variants": {
       "born": [
         "1923",
@@ -33710,13 +33709,13 @@
     "pdf_file": "6-krajiska.pdf",
     "soldier_id": "0013001016",
     "birth_place": "Krnja Jela, Bosanski Petrovac",
-    "death_type": "poginuo",
-    "death_date": "05.1943",
     "rank": "komandir voda",
     "pdf_x_end": 350.8,
     "ethnicity": "Srbin",
     "occupation": "šumski radnik",
-    "death_place": "kod Kolovrata (Prijepolje)",
+    "death_type": "poginuo",
+    "death_date": "05.1943",
+    "death_place": "Sanski Most",
     "other_sources": [
       {
         "soldier_id": "0123001169",
@@ -33736,6 +33735,12 @@
     "variants": {
       "born": [
         "1912"
+      ],
+      "death": [
+        {
+          "date": "29.06.1944",
+          "place": "Kolovrat, Prijepolje"
+        }
       ]
     }
   },
@@ -44511,19 +44516,19 @@
     "first_name": "Marko",
     "fathers_name": "Petar",
     "full_name": "Srdić Petra Marko",
-    "additional_info": "borac, rođen 1900. godine u Jelašinovcima, Sanski Most. Poginuo novembra 1942. godine na Djedovači kod Sanskog Mosta. DUŠAN, borac, rođen 1921. godine u Rašnovcu, Bosanski Petrovac. Poginuo 12. decembra 1942. godine u Sanskom Mostu.",
+    "additional_info": "borac, rođen 1900. godine u Jelašinovcima, Sanski Most. Poginuo novembra 1942. godine na Djedovači kod Sanskog Mosta.",
     "birth_year": "1900",
     "pdf_page": 50,
     "pdf_y": 491.5,
     "pdf_x": 13.5,
-    "pdf_y_end": 525.7,
+    "pdf_y_end": 524.5,
     "pdf_file": "6-krajiska.pdf",
     "soldier_id": "0013001344",
-    "death_type": "poginuo",
-    "death_date": "12.12.1942",
-    "death_place": "Sanski Most",
-    "pdf_x_end": 347.9,
+    "pdf_x_end": 346.9,
     "birth_place": "Jelašinovci, Sanski Most",
+    "death_type": "poginuo",
+    "death_date": "11.1942",
+    "death_place": "Djedovača, Sanski Most",
     "rank": "borac",
     "other_sources": [
       {
@@ -44539,6 +44544,70 @@
         "ref_book": "sanski-most-borci"
       }
     ]
+  },
+  {
+    "soldier_id": "0013001835",
+    "last_name": "Srećo",
+    "middle_name": "Mile",
+    "first_name": "Dušan",
+    "fathers_name": "Mile",
+    "full_name": "Srećo Mile Dušan",
+    "additional_info": "borac, rođen 1921. godine u Rašnovcu, Bosanski Petrovac. Poginuo 12. decembra 1942. godine u Sanskom Mostu.",
+    "birth_year": "1921",
+    "pdf_file": "6-krajiska.pdf",
+    "pdf_page": 50,
+    "pdf_y": 508.5,
+    "pdf_x": 47.1,
+    "birth_place": "Rašnovac, Bosanski Petrovac",
+    "death_type": "poginuo",
+    "death_date": "12.12.1942",
+    "death_place": "Sanski Most",
+    "rank": "borac",
+    "pdf_x_end": 347.9,
+    "pdf_y_end": 525.7,
+    "pdf_x_left": 39.3,
+    "ethnicity": "Srbin",
+    "borrowed": [
+      "ethnicity",
+      "occupation",
+      "party"
+    ],
+    "occupation": "zemljoradnik",
+    "party": "SKOJ",
+    "other_sources": [
+      {
+        "soldier_id": "0123001570",
+        "name": "Srećo Mile Dušan",
+        "additional_info": "rođen 1922. u Rašinovcu, Bosanski Petrovac, Srbin, zemljoradnik, u NOB od 27. 7. 1941, u brigadi od oktobra 1942, borac, poginuo 12. 12. 1942. pri napadu na Sanski Most, gdje je i sahranjen",
+        "pdf_file": "1-krajiska.pdf",
+        "pdf_page": 86,
+        "pdf_x": 92.4,
+        "pdf_y": 489.1,
+        "pdf_x_end": 452.2,
+        "pdf_y_end": 514.8,
+        "rank": "borac",
+        "since": "1942-10",
+        "unit_file": "1-krajiska-soldiers.json"
+      },
+      {
+        "soldier_id": "0163000226",
+        "name": "Srečo Mile Dušan",
+        "additional_info": "rođen 1922. g. Rašnovac, Bosanski Petrovac, Srbin, radnik, u NOB-u 1941. g. U Grmečku proletersku četu stupio 27. 2. 1942. g. Član SKOJ-a. Poginuo decembra 1942. g. na Sanskom Mostu kao komandir voda u 1. krajiškoj brigadi.",
+        "pdf_file": "proleterski-bataljon-bk.pdf",
+        "pdf_page": 80,
+        "pdf_x": 136.5,
+        "pdf_y": 385.5,
+        "pdf_x_end": 266.3,
+        "pdf_y_end": 465.4,
+        "rank": "komandir voda",
+        "unit_file": "proleterski-bataljon-bk-soldiers.json"
+      }
+    ],
+    "variants": {
+      "born": [
+        "1922"
+      ]
+    }
   },
   {
     "last_name": "Srdić",
@@ -44577,8 +44646,6 @@
     "soldier_id": "0013001346",
     "pdf_x_end": 347.9,
     "birth_place": "Johovica, Bosanski Novi",
-    "death_type": "poginuo",
-    "death_date": "1943",
     "rank": "borac",
     "other_sources": [
       {
@@ -44606,7 +44673,9 @@
     ],
     "ethnicity": "Srbin",
     "occupation": "zemljoradnik",
-    "death_place": "kod Bradine (Konjic)",
+    "death_type": "poginuo",
+    "death_date": "1943",
+    "death_place": "Busovača",
     "variants": {
       "born": [
         "1925",
@@ -44614,8 +44683,8 @@
       ],
       "death": [
         {
-          "date": "1943",
-          "place": "Zenica"
+          "date": "03.08.1943",
+          "place": "kod Bradine (Konjic)"
         }
       ]
     }
@@ -45642,7 +45711,15 @@
         "since": "1942-07",
         "unit_file": "1-krajiska-soldiers.json"
       }
-    ]
+    ],
+    "variants": {
+      "death": [
+        {
+          "date": "11.12.1942",
+          "place": "Eminovci, Sanski Most"
+        }
+      ]
+    }
   },
   {
     "last_name": "Stojanović",
@@ -50151,6 +50228,12 @@
     "variants": {
       "born": [
         "1919"
+      ],
+      "death": [
+        {
+          "date": "11.01.1944",
+          "place": "Bare, Foča"
+        }
       ]
     }
   },
@@ -52252,13 +52335,10 @@
     "pdf_file": "6-krajiska.pdf",
     "soldier_id": "0013001581",
     "birth_place": "Podluga, Sanski Most",
-    "death_type": "poginuo",
-    "death_date": "1944",
     "rank": "politički delegat voda",
     "pdf_x_end": 402.6,
     "ethnicity": "Srbin",
     "occupation": "đak",
-    "death_place": "Mlinište",
     "other_sources": [
       {
         "soldier_id": "9022029163",
@@ -52325,6 +52405,9 @@
       }
     ],
     "party": "KPJ",
+    "death_type": "poginuo",
+    "death_date": "1944",
+    "death_place": "Drvar",
     "variants": {
       "born": [
         "1928"
@@ -52335,8 +52418,8 @@
           "place": "Borova Glava"
         },
         {
-          "date": "1944",
-          "place": "Drvar"
+          "date": "06.1944",
+          "place": "Mlinište"
         }
       ]
     }
@@ -53710,6 +53793,12 @@
     "variants": {
       "born": [
         "1919"
+      ],
+      "death": [
+        {
+          "date": "29.06.1944",
+          "place": "Prijepolje"
+        }
       ]
     }
   },
@@ -57024,13 +57113,13 @@
     "pdf_file": "6-krajiska.pdf",
     "soldier_id": "0013001711",
     "birth_place": "Prkosi, Bosanski Petrovac",
-    "death_type": "poginuo",
-    "death_date": "12.1943",
     "rank": "borac",
     "pdf_x_end": 408.3,
     "ethnicity": "Srbin",
     "occupation": "zemljoradnik",
-    "death_place": "kod Topića brda (Prijedor)",
+    "death_type": "poginuo",
+    "death_date": "12.1943",
+    "death_place": "Sanski Most",
     "other_sources": [
       {
         "soldier_id": "0123001989",
@@ -57051,6 +57140,12 @@
     "variants": {
       "born": [
         "1924"
+      ],
+      "death": [
+        {
+          "date": "18.12.1942",
+          "place": "Sanski Most"
+        }
       ]
     }
   },
@@ -59031,10 +59126,6 @@
       "death": [
         {
           "date": "28.05.1944",
-          "place": "Lisina, Mrkonjić Grad"
-        },
-        {
-          "date": "20.04.1944",
           "place": "Lisina, Mrkonjić Grad"
         }
       ]

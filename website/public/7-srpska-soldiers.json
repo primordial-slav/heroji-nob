@@ -41,7 +41,6 @@
     "full_name": "Adamović D Dragutin",
     "additional_info": "(1923. s. Krivelj kod Bora), zemljoradnik, borac od 28. 9. 1944, poginuo 15. 1. 1945. na Drini u borbi protivu Nemaca",
     "birth_year": "1923",
-    "death_type": "poginuo",
     "pdf_page": 12,
     "pdf_y": 182.4,
     "pdf_x": 80.9,
@@ -51,9 +50,10 @@
     "pdf_x_end": 360.5,
     "soldier_id": "0085000003",
     "occupation": "zemljoradnik",
-    "death_date": "15.01.1945",
-    "death_place": "na Drini protivu Nemaca",
     "rank": "borac",
+    "death_type": "poginuo",
+    "death_date": "15.01.1945",
+    "death_place": "Drina",
     "other_sources": [
       {
         "soldier_id": "9025008047",
@@ -673,7 +673,6 @@
     "fathers_name": "",
     "full_name": "Arizanović Nikola",
     "additional_info": "iz s. Preslapa, borac od 1943, poginuo 23. 4. 1944. godine u borbi na Rnjosu protivu bugarskih fašista.",
-    "death_type": "poginuo",
     "pdf_page": 12,
     "pdf_y": 318.5,
     "pdf_x": 80.6,
@@ -711,9 +710,10 @@
         "ref_book": "crna-trava"
       }
     ],
-    "death_date": "23.04.1944",
-    "death_place": "na Rnjosu protivu bugarskih fašista",
     "rank": "borac",
+    "death_type": "poginuo",
+    "death_date": "23.04.1944",
+    "death_place": "na Rnjosu",
     "ethnicity": "Srbin",
     "borrowed": [
       "birth_year",
@@ -761,7 +761,7 @@
     "soldier_id": "0085000037",
     "death_type": "poginuo",
     "death_date": "15.02.1945",
-    "death_place": "kod Žabara protivu četnika i ustaša"
+    "death_place": "Žabari"
   },
   {
     "last_name": "Arsić",
@@ -1303,7 +1303,6 @@
     "fathers_name": "M",
     "full_name": "Bogdanović M Božidar",
     "additional_info": "(s. Zatonje, ramski), borac od 3. 11. 1944. u 1/3. bataljonu, poginuo 20. 4. 45. u borbi za oslobođenje Bosanskog Brodz",
-    "death_type": "poginuo",
     "pdf_page": 14,
     "pdf_y": 71.7,
     "pdf_x": 67.3,
@@ -1314,6 +1313,9 @@
     "soldier_id": "0085000061",
     "rank": "borac",
     "unit_detail": "3. bataljon",
+    "death_place": "Bosanski Brod",
+    "death_type": "poginuo",
+    "death_date": "20.04.1945",
     "other_sources": [
       {
         "soldier_id": "9025036500",
@@ -1327,13 +1329,9 @@
     "ethnicity": "Srbin",
     "borrowed": [
       "birth_year",
-      "death_date",
-      "death_place",
       "ethnicity"
     ],
-    "birth_year": "1923",
-    "death_date": "1945",
-    "death_place": "Bosanski Brod"
+    "birth_year": "1923"
   },
   {
     "last_name": "Bogdanović",
@@ -1659,7 +1657,6 @@
     "full_name": "Bogdanović M Vladimir",
     "additional_info": "(1924, s. Krivelj kod Bora), zemljoradnik, borac od 8. 9. 1944. godine, poginuo 7. 10. 1944. kod s. Luke u širem rejonu Bora u borbi protiv Nemaca.",
     "birth_year": "1924",
-    "death_type": "poginuo",
     "pdf_page": 14,
     "pdf_y": 98.9,
     "pdf_x": 67.3,
@@ -1669,9 +1666,10 @@
     "pdf_x_end": 342.9,
     "soldier_id": "0085000075",
     "occupation": "zemljoradnik",
-    "death_date": "07.10.1944",
-    "death_place": "kod s. Luke u širem rejonu Bora",
     "rank": "borac",
+    "death_type": "poginuo",
+    "death_date": "07.10.1944",
+    "death_place": "Luka, Bor",
     "other_sources": [
       {
         "soldier_id": "9025008054",
@@ -3184,7 +3182,6 @@
     "full_name": "Dimić N Dragomir",
     "additional_info": "(1909. Požarevac) poginuo 20. 4. 45. god.",
     "birth_year": "1909",
-    "death_type": "poginuo",
     "pdf_page": 17,
     "pdf_y": 444.5,
     "pdf_x": 30.7,
@@ -3192,7 +3189,9 @@
     "pdf_file": "7-srpska.pdf",
     "birth_place": "Požarevac",
     "pdf_x_end": 309.1,
-    "soldier_id": "0085000145"
+    "soldier_id": "0085000145",
+    "death_type": "poginuo",
+    "death_date": "20.04.1945"
   },
   {
     "last_name": "Dimić",
@@ -4908,7 +4907,6 @@
     "full_name": "Grubor N Dušan",
     "additional_info": "(iz Ridare, Bosanski Novi) umro 28. 2. 45. od tifusa u tuzlanskoj bolnici.",
     "birth_year": "",
-    "death_type": "umro",
     "pdf_page": 17,
     "pdf_y": 242.4,
     "pdf_x": 35.0,
@@ -4916,7 +4914,10 @@
     "pdf_file": "7-srpska.pdf",
     "birth_place": "Ridare, Bosanski Novi",
     "pdf_x_end": 310.5,
-    "soldier_id": "0085000220"
+    "soldier_id": "0085000220",
+    "death_place": "Tuzla",
+    "death_type": "umro",
+    "death_date": "28.02.1945"
   },
   {
     "last_name": "Grujić",
@@ -5318,7 +5319,6 @@
     "full_name": "Ignjatović D Živojin",
     "additional_info": "(1919, s. Zorkovac kod Zaječara), borac od 1. 9. 1944. u 2/2. bataljonu, poginuo 23. 3. 45. kod s. Omerbašićašnri rejon Gračanice, u borbi protiv Nemaca i belogardejaca.",
     "birth_year": "1919",
-    "death_type": "poginuo",
     "pdf_page": 22,
     "pdf_y": 196.8,
     "pdf_x": 81.4,
@@ -5329,6 +5329,9 @@
     "soldier_id": "0085000241",
     "rank": "borac",
     "unit_detail": "2. bataljon",
+    "death_place": "Omerbašići, Gračanica",
+    "death_type": "poginuo",
+    "death_date": "23.03.1945",
     "other_sources": [
       {
         "soldier_id": "9038000709",
@@ -6326,7 +6329,7 @@
     ],
     "death_date": "19.09.1944",
     "rank": "borac",
-    "death_place": "Karačevo",
+    "death_place": "Salaš, Bor",
     "ethnicity": "Srpkinja",
     "borrowed": [
       "ethnicity"
@@ -6338,7 +6341,7 @@
       "death": [
         {
           "date": "28.06.1944",
-          "place": "Karačevo"
+          "place": "Soko Banja"
         }
       ]
     }
@@ -6722,7 +6725,6 @@
     "full_name": "Jevtić Ž Mladen",
     "additional_info": "(1925, s. Vasilj kod Knjaževca), borac od 11. 11. 1944, podlegao ranama 1. 4. 45. u s. Muratu kod Gračanice.",
     "birth_year": "1925",
-    "death_type": "poginuo",
     "pdf_page": 23,
     "pdf_y": 324.5,
     "pdf_x": 38.4,
@@ -6732,6 +6734,9 @@
     "pdf_x_end": 318.5,
     "soldier_id": "0085000306",
     "rank": "borac",
+    "death_place": "Murat, Gračanica",
+    "death_type": "umro",
+    "death_date": "01.04.1945",
     "other_sources": [
       {
         "soldier_id": "9038000310",
@@ -7130,7 +7135,15 @@
         "rank": "borac",
         "unit_file": "14-srpska-soldiers.json"
       }
-    ]
+    ],
+    "variants": {
+      "death": [
+        {
+          "date": "10.02.1945",
+          "place": "Rašljeva, Gračanica"
+        }
+      ]
+    }
   },
   {
     "last_name": "Jovanović",
@@ -7303,7 +7316,6 @@
     "full_name": "Kadić S Radoslav",
     "additional_info": "(1922, Prizren), borac 3/3. bat. od 15.9. 1944. poginuo 7. 5. 45. kod Štorjaka, u rejonu Samobora, u borbi protiv ustaša i Nemaca.",
     "birth_year": "1922",
-    "death_type": "poginuo",
     "pdf_page": 24,
     "pdf_y": 310.8,
     "pdf_x": 69.6,
@@ -7313,7 +7325,10 @@
     "pdf_x_end": 350.3,
     "soldier_id": "0085000332",
     "rank": "borac",
-    "unit_detail": "3. bataljon"
+    "unit_detail": "3. bataljon",
+    "death_place": "Štorjak, Samobor",
+    "death_type": "poginuo",
+    "death_date": "07.05.1945"
   },
   {
     "last_name": "Karić",
@@ -7554,7 +7569,6 @@
     "full_name": "Kocić V Miloje",
     "additional_info": "(1924, s. Brešane kod Svetozareva), borac od 20. 11. 1944. u 3/2. bataljonu, poginuo 15. 4. 45. na Ciganištu u prodoru prema Doboju.",
     "birth_year": "1924",
-    "death_type": "poginuo",
     "pdf_page": 25,
     "pdf_y": 196.3,
     "pdf_x": 29.8,
@@ -7564,7 +7578,10 @@
     "pdf_x_end": 309.9,
     "soldier_id": "0085000345",
     "rank": "borac",
-    "unit_detail": "2. bataljon"
+    "unit_detail": "2. bataljon",
+    "death_place": "Ciganište, Doboj",
+    "death_type": "poginuo",
+    "death_date": "15.04.1945"
   },
   {
     "last_name": "Kocić",
@@ -8204,7 +8221,6 @@
     "full_name": "Krstić K Vukadin",
     "additional_info": "(1918, s. Kaluđerovo, Lužnica), borac od 1944, poginuo 22. 6. 1944. na Bukoviku-u borbi protivu četnika.",
     "birth_year": "1918",
-    "death_type": "poginuo",
     "pdf_page": 24,
     "pdf_y": 435.9,
     "pdf_x": 69.9,
@@ -8213,9 +8229,10 @@
     "birth_place": "Kaluđerovo, Lužnica",
     "pdf_x_end": 349.8,
     "soldier_id": "0085000376",
+    "rank": "borac",
+    "death_type": "poginuo",
     "death_date": "22.06.1944",
-    "death_place": "na Bukoviku-protivu četnika",
-    "rank": "borac"
+    "death_place": "Bukovik"
   },
   {
     "last_name": "Krstić",
@@ -10277,7 +10294,6 @@
     "full_name": "Miladinović M Boško",
     "additional_info": "(1920, s. Medoševac kod Valjeva), borac od 14. 11. 1944. u 1/3. bataljonu, poginuo 7. 5. 45. kod Starjakarejon Samobora-u borbama protivu ustaša i Nemaca.",
     "birth_year": "1920",
-    "death_type": "poginuo",
     "pdf_page": 27,
     "pdf_y": 323.5,
     "pdf_x": 48.0,
@@ -10288,6 +10304,9 @@
     "soldier_id": "0085000462",
     "rank": "borac",
     "unit_detail": "3. bataljon",
+    "death_place": "Štorjak, Samobor",
+    "death_type": "poginuo",
+    "death_date": "07.05.1945",
     "other_sources": [
       {
         "soldier_id": "9025017020",
@@ -10300,15 +10319,17 @@
     ],
     "ethnicity": "Srbin",
     "borrowed": [
-      "death_date",
-      "death_place",
       "ethnicity"
     ],
-    "death_date": "1944",
-    "death_place": "Bosna",
     "variants": {
       "born": [
         "1921"
+      ],
+      "death": [
+        {
+          "date": "1944",
+          "place": "Bosna"
+        }
       ]
     }
   },
@@ -10779,7 +10800,6 @@
     "full_name": "Milanović Đ Vojislav",
     "additional_info": "(1920, s. Krivelj -Bor), zemljoradnik, borac od 28. 9. 1944, kao desetar poginuo 20. 2. 45. u s. Puračićurejon Gračanice.",
     "birth_year": "1920",
-    "death_type": "poginuo",
     "pdf_page": 27,
     "pdf_y": 496.5,
     "pdf_x": 48.9,
@@ -10790,6 +10810,9 @@
     "soldier_id": "0085000483",
     "occupation": "zemljoradnik",
     "rank": "desetar",
+    "death_place": "Puračić, Gračanica",
+    "death_type": "poginuo",
+    "death_date": "20.02.1945",
     "other_sources": [
       {
         "soldier_id": "9025008073",
@@ -10802,12 +10825,8 @@
     ],
     "ethnicity": "Srbin",
     "borrowed": [
-      "death_date",
-      "death_place",
       "ethnicity"
-    ],
-    "death_date": "1945",
-    "death_place": "Petrovo Selo"
+    ]
   },
   {
     "last_name": "Milanović",
@@ -11247,7 +11266,6 @@
     "full_name": "Miljković D Miodrag",
     "additional_info": "(1925, s. Ćirikovac kod Požarevca), borac od 21. 12. 1944. u 1/1. bataljonu, poginuo 30. 4. 45. kod s. Unčana u borbi protiv Nemaca i ustaša na reci Uni.",
     "birth_year": "1925",
-    "death_type": "poginuo",
     "pdf_page": 28,
     "pdf_y": 208.4,
     "pdf_x": 65.2,
@@ -11258,6 +11276,9 @@
     "soldier_id": "0085000507",
     "rank": "borac",
     "unit_detail": "1. bataljon",
+    "death_place": "Unčani na Uni",
+    "death_type": "poginuo",
+    "death_date": "30.04.1945",
     "other_sources": [
       {
         "soldier_id": "9025025245",
@@ -11270,12 +11291,8 @@
     ],
     "ethnicity": "Srbin",
     "borrowed": [
-      "death_date",
-      "death_place",
       "ethnicity"
-    ],
-    "death_date": "1945",
-    "death_place": "Dvor na Uni"
+    ]
   },
   {
     "last_name": "Miljković",
@@ -11763,7 +11780,7 @@
       "death": [
         {
           "date": "28.06.1944",
-          "place": "na Javorskim padinama kod Krivog Vira"
+          "place": "Ogošte, Kosovo"
         }
       ]
     }
@@ -11776,7 +11793,6 @@
     "full_name": "Milovanović G Braca",
     "additional_info": "(s. Brod, Crna Trava) poginuo 28. 5. 44. na Oruglici - Jablanica u borbi protiv četnika.",
     "birth_year": "",
-    "death_type": "poginuo",
     "pdf_page": 27,
     "pdf_y": 478.8,
     "pdf_x": 48.9,
@@ -11797,7 +11813,10 @@
         "pdf_x_end": 112.5,
         "pdf_y_end": 290.7
       }
-    ]
+    ],
+    "death_type": "poginuo",
+    "death_date": "28.05.1944",
+    "death_place": "Oruglica, Jablanica"
   },
   {
     "last_name": "Milovanović",
@@ -11971,7 +11990,6 @@
     "full_name": "Milošević B Stanoje",
     "additional_info": "(1920, s. Oreškovića kod Požarevca), borac od 29. 11. 1944. u 3/1. bataljonu, poginuo 22. 1. 45. kod Biberovog Polja.",
     "birth_year": "1920",
-    "death_type": "poginuo",
     "pdf_page": 29,
     "pdf_y": 65.5,
     "pdf_x": 36.1,
@@ -11981,7 +11999,10 @@
     "pdf_x_end": 316.5,
     "soldier_id": "0085000539",
     "rank": "borac",
-    "unit_detail": "1. bataljon"
+    "unit_detail": "1. bataljon",
+    "death_type": "poginuo",
+    "death_date": "22.01.1945",
+    "death_place": "Biberovo Polje"
   },
   {
     "last_name": "Milošević",
@@ -12258,7 +12279,6 @@
     "full_name": "Milutinović Živan",
     "additional_info": "borac 1/4. bataljona, poginuo 10. 4. 45. na mestu Hrkoje-u prodoru prema reci Bosni.",
     "birth_year": "",
-    "death_type": "poginuo",
     "pdf_page": 29,
     "pdf_y": 164.3,
     "pdf_x": 36.3,
@@ -12267,7 +12287,10 @@
     "pdf_x_end": 316.6,
     "soldier_id": "0085000555",
     "rank": "borac",
-    "unit_detail": "4. bataljon"
+    "unit_detail": "4. bataljon",
+    "death_place": "Hrkoje",
+    "death_type": "poginuo",
+    "death_date": "10.04.1945"
   },
   {
     "last_name": "Milutinović",
@@ -12467,7 +12490,6 @@
     "full_name": "Mirković M Radoslav",
     "additional_info": "(s. Čirkovac kod Požarevca), borac od 1. 11. 1944. u 3/2 bataljonu, poginuo 6. 2. 1945. kod s. Žabara, u širem rejonu Brčkog, u borbi protiv četnika.",
     "birth_year": "",
-    "death_type": "poginuo",
     "pdf_page": 29,
     "pdf_y": 426.4,
     "pdf_x": 37.0,
@@ -12476,10 +12498,11 @@
     "birth_place": "Čirkovac, Požarevac",
     "pdf_x_end": 317.3,
     "soldier_id": "0085000565",
-    "death_date": "06.02.1945",
-    "death_place": "kod s. Žabara, u širem rejonu Brčkog",
     "rank": "borac",
-    "unit_detail": "2. bataljon"
+    "unit_detail": "2. bataljon",
+    "death_type": "poginuo",
+    "death_date": "06.02.1945",
+    "death_place": "Žabari, Brčko"
   },
   {
     "last_name": "Mitić",
@@ -12620,13 +12643,11 @@
     "full_name": "Mitrović S Aleksandar",
     "additional_info": "(1923. s. Brod, Crna Trava), borac od 3. 11. 1944. u 2/3. bataljona, podlegao ranama 15. 3. 1945. godine u s. Cekaniću.",
     "birth_year": "1923",
-    "death_type": "poginuo",
     "pdf_page": 30,
     "pdf_y": 94.3,
     "pdf_x": 71.0,
     "pdf_y_end": 120.3,
     "pdf_file": "7-srpska.pdf",
-    "birth_place": "Brod, Crna Trava",
     "pdf_x_end": 351.5,
     "soldier_id": "0085000573",
     "other_sources": [
@@ -12656,26 +12677,14 @@
         "source_url": "https://biblioteka.poreklo.rs/ResCarta/jsp/RcWebImageViewer.jsp?doc_id=16413af8-faa0-473d-b37a-f6c31262ee55/00000001/00000001/00006272&pg_seq=501",
         "source_page": 529,
         "ref_book": "crna-trava"
-      },
-      {
-        "soldier_id": "0127000449",
-        "name": "Mitrović S Aleksandar",
-        "additional_info": "1924, Globoder, Kruševac, borac 3. bataljona. Poginuo 22. aprila 1945. godine kod Nove Kapele. Sahranjen na groblju u ovom mestu.",
-        "pdf_file": "5-srpska.pdf",
-        "pdf_page": 54,
-        "pdf_x": 85.2,
-        "pdf_y": 36.1,
-        "pdf_x_end": 390.3,
-        "pdf_y_end": 61.8,
-        "unit_detail": "3. bataljon",
-        "rank": "borac",
-        "unit_file": "5-srpska-soldiers.json"
       }
     ],
+    "death_type": "umro",
     "death_date": "15.03.1945",
+    "death_place": "u s. Cekaniću",
     "rank": "borac",
     "unit_detail": "3. bataljon",
-    "death_place": "Nova Kapela",
+    "birth_place": "Brod, Crna Trava",
     "ethnicity": "Srbin",
     "borrowed": [
       "ethnicity"
@@ -12683,12 +12692,6 @@
     "variants": {
       "born": [
         "1924"
-      ],
-      "death": [
-        {
-          "date": "1945",
-          "place": "Niš"
-        }
       ]
     }
   },
@@ -13770,7 +13773,6 @@
     "full_name": "Nedeljković J Dragi",
     "additional_info": "borac 2/2. bataljona, poginuo 10. 4. 45. na Hrkoje-u prodoru prema reci Bosni i Doboju.",
     "birth_year": "",
-    "death_type": "poginuo",
     "pdf_page": 32,
     "pdf_y": 233.9,
     "pdf_x": 68.8,
@@ -13779,7 +13781,10 @@
     "pdf_x_end": 348.6,
     "soldier_id": "0085000621",
     "rank": "borac",
-    "unit_detail": "2. bataljon"
+    "unit_detail": "2. bataljon",
+    "death_place": "Hrkoje, Doboj",
+    "death_type": "poginuo",
+    "death_date": "10.04.1945"
   },
   {
     "last_name": "Nedeljković",
@@ -13864,7 +13869,6 @@
     "full_name": "Nedeljković Đ Nikola",
     "additional_info": "(1922, s. Šljivar-Zaječar), borac od 29. 9. 1944. u 2/1. bataljonu, nestao 18. 2. 45. u borbama oko Sokola kod Gračanice.",
     "birth_year": "1922",
-    "death_type": "nestao",
     "pdf_page": 32,
     "pdf_y": 279.1,
     "pdf_x": 68.8,
@@ -13874,7 +13878,10 @@
     "pdf_x_end": 348.9,
     "soldier_id": "0085000625",
     "rank": "borac",
-    "unit_detail": "1. bataljon"
+    "unit_detail": "1. bataljon",
+    "death_type": "nestao",
+    "death_date": "18.02.1945",
+    "death_place": "Sokol, Gračanica"
   },
   {
     "last_name": "Nedeljković",
@@ -14195,7 +14202,6 @@
     "full_name": "Nikolić A Desimir",
     "additional_info": "(1924, s. Tatrašnica, timočki), borac od 6. 11. 1944. u 1/3. bataljonu, poginuo 20. 4. 45. u borbama za Bosanski Brod.",
     "birth_year": "1924",
-    "death_type": "poginuo",
     "pdf_page": 31,
     "pdf_y": 504.6,
     "pdf_x": 25.2,
@@ -14206,6 +14212,9 @@
     "soldier_id": "0085000639",
     "rank": "borac",
     "unit_detail": "3. bataljon",
+    "death_type": "poginuo",
+    "death_date": "20.04.1945",
+    "death_place": "Bosanski Brod",
     "other_sources": [
       {
         "soldier_id": "9025012331",
@@ -14226,12 +14235,8 @@
     ],
     "ethnicity": "Srbin",
     "borrowed": [
-      "death_date",
-      "death_place",
       "ethnicity"
     ],
-    "death_date": "1945",
-    "death_place": "Otočac, Bosna",
     "variants": {
       "born": [
         "1925"
@@ -14304,7 +14309,6 @@
     "full_name": "Nikolić S Dragutin",
     "additional_info": "(1921, s. Vranovo kod Beograda), borac od 1. 11. 1944. u 2/2. bataljonu, poginuo 27. 2. 45. kod s. Topalovića, severno od Gračanice u borbi protiv četnika.",
     "birth_year": "1921",
-    "death_type": "poginuo",
     "pdf_page": 32,
     "pdf_y": 63.1,
     "pdf_x": 68.6,
@@ -14315,6 +14319,9 @@
     "soldier_id": "0085000642",
     "rank": "borac",
     "unit_detail": "2. bataljon",
+    "death_place": "Topalovići, Gračanica",
+    "death_type": "poginuo",
+    "death_date": "27.02.1945",
     "other_sources": [
       {
         "soldier_id": "9025019226",
@@ -14327,12 +14334,8 @@
     ],
     "ethnicity": "Srbin",
     "borrowed": [
-      "death_date",
-      "death_place",
       "ethnicity"
-    ],
-    "death_date": "1945",
-    "death_place": "Topolović"
+    ]
   },
   {
     "last_name": "Nikolić",
@@ -14486,7 +14489,6 @@
     "full_name": "Nikolić J Milosav",
     "additional_info": "(1922. s. Lukač kod Svetozareva), borac od 1. 11. 1944. u 2/3. bataljonu, poginuo 11. 8. 45. u s. Guštanju u Sloveniji stoji zapisano u A VII, RPK -32, red. br. 55. (Poginuo nesrećnim slučajem).",
     "birth_year": "1922",
-    "death_type": "poginuo",
     "pdf_page": 32,
     "pdf_y": 198.2,
     "pdf_x": 68.8,
@@ -14496,7 +14498,10 @@
     "pdf_x_end": 349.2,
     "soldier_id": "0085000650",
     "rank": "borac",
-    "unit_detail": "3. bataljon"
+    "unit_detail": "3. bataljon",
+    "death_place": "Guštanj, Slovenija",
+    "death_type": "poginuo",
+    "death_date": "11.08.1945"
   },
   {
     "last_name": "Nikolić",
@@ -14506,7 +14511,6 @@
     "full_name": "Nikolić B Milutin",
     "additional_info": "(1923, s. Vranovo kod Iožarevca), borac od 22. 11. 1944, u 3/2. bataljonu, poginuo 24. 4. 45. kod Dervente u pokretu prema Uni.",
     "birth_year": "1923",
-    "death_type": "poginuo",
     "pdf_page": 32,
     "pdf_y": 171.3,
     "pdf_x": 68.6,
@@ -14516,7 +14520,10 @@
     "pdf_x_end": 348.8,
     "soldier_id": "0085000651",
     "rank": "borac",
-    "unit_detail": "2. bataljon"
+    "unit_detail": "2. bataljon",
+    "death_place": "Derventa",
+    "death_type": "poginuo",
+    "death_date": "24.04.1945"
   },
   {
     "last_name": "Nikolić",
@@ -14526,7 +14533,6 @@
     "full_name": "Nikolić B Miodrag",
     "additional_info": "(1925, s. Ribare kod Svetozareva), borac od 17. 12. 1944. u 3/2. bataljonu, poginuo 3. 2. 45. kod Brčkog u borbi protiv Nemaca.",
     "birth_year": "1925",
-    "death_type": "poginuo",
     "pdf_page": 32,
     "pdf_y": 144.2,
     "pdf_x": 68.6,
@@ -14537,6 +14543,9 @@
     "soldier_id": "0085000652",
     "rank": "borac",
     "unit_detail": "2. bataljon",
+    "death_type": "poginuo",
+    "death_date": "03.02.1945",
+    "death_place": "Brčko",
     "other_sources": [
       {
         "soldier_id": "9025031325",
@@ -14549,12 +14558,8 @@
     ],
     "ethnicity": "Srbin",
     "borrowed": [
-      "death_date",
-      "death_place",
       "ethnicity"
-    ],
-    "death_date": "1945",
-    "death_place": "Brčko"
+    ]
   },
   {
     "last_name": "Nikolić",
@@ -14763,7 +14768,6 @@
     "full_name": "Novaković T Đorđe",
     "additional_info": "(1913, s. Krivelj kod Bora), borac od 21. 11. 1944. u 3/2. bataljonu, poginuo 30. 11. 44. na Kablaru u borbi protiv Nemaca.",
     "birth_year": "1913",
-    "death_type": "poginuo",
     "pdf_page": 32,
     "pdf_y": 413.2,
     "pdf_x": 68.8,
@@ -14773,7 +14777,10 @@
     "pdf_x_end": 349.2,
     "soldier_id": "0085000662",
     "rank": "borac",
-    "unit_detail": "2. bataljon"
+    "unit_detail": "2. bataljon",
+    "death_type": "poginuo",
+    "death_date": "30.11.1944",
+    "death_place": "Kablar"
   },
   {
     "last_name": "Novković",
@@ -14941,7 +14948,6 @@
     "full_name": "Pajković M Milivoje",
     "additional_info": "(1924. s. Mojsinje kod Čačka), borac od 10. 10. 1944. u 3/2. bataljonu, poginuo 16. 4.45. na Ciganištu u prodoru prema reci Bosni i Doboju-u borbi protiv Nemaca i ustaša.",
     "birth_year": "1924",
-    "death_type": "poginuo",
     "pdf_page": 33,
     "pdf_y": 495.9,
     "pdf_x": 18.7,
@@ -14951,7 +14957,10 @@
     "pdf_x_end": 298.9,
     "soldier_id": "0085000669",
     "rank": "borac",
-    "unit_detail": "2. bataljon"
+    "unit_detail": "2. bataljon",
+    "death_place": "Ciganište, Doboj",
+    "death_type": "poginuo",
+    "death_date": "16.04.1945"
   },
   {
     "soldier_id": "0085009002",
@@ -15041,7 +15050,6 @@
     "full_name": "Pavić N Ilija",
     "additional_info": "(1912, s. Borovice kod Sarajeva), borac minobacačke čete Prvog bataljona, poginuo 22. 4. 45.",
     "birth_year": "1912",
-    "death_type": "poginuo",
     "pdf_page": 33,
     "pdf_y": 468.8,
     "pdf_x": 18.7,
@@ -15050,7 +15058,9 @@
     "birth_place": "Borovice, Sarajevo",
     "pdf_x_end": 298.8,
     "soldier_id": "0085000673",
-    "rank": "borac"
+    "rank": "borac",
+    "death_type": "poginuo",
+    "death_date": "22.04.1945"
   },
   {
     "last_name": "Pavić",
@@ -15176,7 +15186,6 @@
     "full_name": "Pavlović S Dragutin",
     "additional_info": "ili Prvulović; (1921. s. Boljetin kod D. Milanovca), borac od 25. 9. 1944. u 2/2. bataljonu, nestao 30. 4. 45. u borbi protiv Nemaca i ustaša na reci Uni.",
     "birth_year": "1921",
-    "death_type": "poginuo",
     "pdf_page": 33,
     "pdf_y": 199.8,
     "pdf_x": 19.0,
@@ -15186,7 +15195,10 @@
     "pdf_x_end": 299.0,
     "soldier_id": "0085000678",
     "rank": "borac",
-    "unit_detail": "2. bataljon"
+    "unit_detail": "2. bataljon",
+    "death_type": "nestao",
+    "death_date": "30.04.1945",
+    "death_place": "Una"
   },
   {
     "soldier_id": "0085009001",
@@ -15239,7 +15251,6 @@
     "full_name": "Pavlović D Jaroslav",
     "additional_info": "(1922, s. Trepča kod Čačka), borac od 2. 11. 1944. u 2/3. bataljonu, poginuo 20. 4. 45. u borbi za oslobođenje Bosanskog Broda.",
     "birth_year": "1922",
-    "death_type": "poginuo",
     "pdf_page": 33,
     "pdf_y": 280.4,
     "pdf_x": 19.0,
@@ -15249,7 +15260,10 @@
     "pdf_x_end": 299.3,
     "soldier_id": "0085000680",
     "rank": "borac",
-    "unit_detail": "3. bataljon"
+    "unit_detail": "3. bataljon",
+    "death_place": "Bosanski Brod",
+    "death_type": "poginuo",
+    "death_date": "20.04.1945"
   },
   {
     "last_name": "Pavlović",
@@ -15259,7 +15273,6 @@
     "full_name": "Pavlović A Ljubiša",
     "additional_info": "(1911. s. Trepča kod Čačka), borac od 27. 10. 1944. u 2/3. bataljonu, poginuo 4. 4. 45. - u rejonu Bandre kod Gračanice.",
     "birth_year": "1911",
-    "death_type": "poginuo",
     "pdf_page": 33,
     "pdf_y": 307.3,
     "pdf_x": 19.0,
@@ -15269,7 +15282,10 @@
     "pdf_x_end": 299.2,
     "soldier_id": "0085000681",
     "rank": "borac",
-    "unit_detail": "3. bataljon"
+    "unit_detail": "3. bataljon",
+    "death_place": "Bandra, Gračanica",
+    "death_type": "poginuo",
+    "death_date": "04.04.1945"
   },
   {
     "last_name": "Pavlović",
@@ -15372,7 +15388,6 @@
     "full_name": "Pavlović Ć Radiša",
     "additional_info": "borac 3/2 bataljona, poginuo 29. 4. 45. V s. Ravnice u borbi protiv ustaša i Nemaca na reci Uni.",
     "birth_year": "",
-    "death_type": "poginuo",
     "pdf_page": 33,
     "pdf_y": 396.8,
     "pdf_x": 18.7,
@@ -15382,7 +15397,9 @@
     "soldier_id": "0085000686",
     "rank": "borac",
     "unit_detail": "2. bataljon",
-    "death_place": "Ravnice na Uni"
+    "death_place": "Ravnice na Uni",
+    "death_type": "poginuo",
+    "death_date": "29.04.1945"
   },
   {
     "last_name": "Pavlović",
@@ -15793,7 +15810,6 @@
     "full_name": "Petković S Milivoje",
     "additional_info": "(1922. s. Strelac, lužnički), borac od 30. 10. 1944. u 2/3. bataljonu, poginuo 7. 11. 44. u s. Rakovu kod Čačka u borbi protiv Nemaca.",
     "birth_year": "1922",
-    "death_type": "poginuo",
     "pdf_page": 34,
     "pdf_y": 407.3,
     "pdf_x": 84.4,
@@ -15803,7 +15819,10 @@
     "pdf_x_end": 364.9,
     "soldier_id": "0085000704",
     "rank": "borac",
-    "unit_detail": "3. bataljon"
+    "unit_detail": "3. bataljon",
+    "death_type": "poginuo",
+    "death_date": "07.11.1944",
+    "death_place": "Rakova, Čačak"
   },
   {
     "last_name": "Petrović",
@@ -15830,7 +15849,6 @@
     "full_name": "Petrović T Bogoljub",
     "additional_info": "(1926. s. Duboko kod Svetozareva), borac od 20. 11. 1944. u 1/2. bataljonu, poginuo 10. 4. 45. na Hrkojeu prodoru prema reci Bosni i Doboju u borbi protivu Nemaca.",
     "birth_year": "1926",
-    "death_type": "poginuo",
     "pdf_page": 34,
     "pdf_y": 150.2,
     "pdf_x": 87.0,
@@ -15841,6 +15859,9 @@
     "soldier_id": "0085000706",
     "rank": "borac",
     "unit_detail": "2. bataljon",
+    "death_place": "Hrkoje, Doboj",
+    "death_type": "poginuo",
+    "death_date": "10.04.1945",
     "other_sources": [
       {
         "soldier_id": "9025031169",
@@ -15853,12 +15874,8 @@
     ],
     "ethnicity": "Srbin",
     "borrowed": [
-      "death_date",
-      "death_place",
       "ethnicity"
     ],
-    "death_date": "1945",
-    "death_place": "Doboj",
     "variants": {
       "born": [
         "1927"
@@ -15997,7 +16014,6 @@
     "full_name": "Petrović S Jovo-Milovan",
     "additional_info": "(1923, s. Crvena Jabuka, lužnički), građevinski radnik, borac od početka 1943, u brigadi zamenik političkog komesara Drugog bataljona. Poginuo 24. 7. 1944. na Bukoviku, u širem rejonu Sokobanje, u borbi protiv četnika.",
     "birth_year": "1923",
-    "death_type": "poginuo",
     "pdf_page": 34,
     "pdf_y": 362.4,
     "pdf_x": 84.4,
@@ -16007,9 +16023,10 @@
     "pdf_x_end": 364.9,
     "soldier_id": "0085000711",
     "occupation": "građevinski radnik",
+    "rank": "zamenik političkog komesara",
+    "death_type": "poginuo",
     "death_date": "24.07.1944",
-    "death_place": "na Bukoviku, u širem rejonu Sokobanje",
-    "rank": "zamenik političkog komesara"
+    "death_place": "Bukovik, Sokobanja"
   },
   {
     "last_name": "Petrović",
@@ -16458,7 +16475,7 @@
       "death": [
         {
           "date": "12.04.1945",
-          "place": "u rejonu Stražbe kod Gračanice-protiv Nemaca"
+          "place": "Lipovac, Sremski front"
         }
       ]
     }
@@ -16649,11 +16666,13 @@
     "pdf_page": 35,
     "pdf_x": 50.9,
     "pdf_y": 368.6,
-    "death_type": "poginuo",
     "rank": "borac",
     "unit_detail": "3. bataljon",
     "pdf_x_end": 198.9,
-    "pdf_y_end": 376.4
+    "pdf_y_end": 376.4,
+    "death_place": "Ciganište, Doboj",
+    "death_type": "poginuo",
+    "death_date": "16.04.1945"
   },
   {
     "last_name": "Popović",
@@ -16746,7 +16765,6 @@
     "full_name": "Predić S Milan",
     "additional_info": "(1908, s. M.Jasikovo u širem rejonu Bora), borac od 12. 10. 1944. u 3/2. bataljonu, poginuo 28. 3. 1945. kod s. Omerbašića, u širem rejonu Gračanice-u borbi protiv Nemaca.",
     "birth_year": "1908",
-    "death_type": "poginuo",
     "pdf_page": 35,
     "pdf_y": 305.7,
     "pdf_x": 50.9,
@@ -16755,10 +16773,11 @@
     "birth_place": "M.Jasikovo u širem rejonu Bora",
     "pdf_x_end": 331.4,
     "soldier_id": "0085000745",
-    "death_date": "28.03.1945",
-    "death_place": "kod s. Omerbašića, u širem rejonu Gračanice-protiv Nemaca",
     "rank": "borac",
-    "unit_detail": "2. bataljon"
+    "unit_detail": "2. bataljon",
+    "death_type": "poginuo",
+    "death_date": "28.03.1945",
+    "death_place": "Omerbašići, Gračanica"
   },
   {
     "last_name": "Predić",
@@ -17719,7 +17738,6 @@
     "full_name": "Radulović S Danilo",
     "additional_info": "(1924, s. Milićevci kod Čačka), borac od 20. 11. 1944. u 2/2 bataljonu, poginuo 15. 4. 45. na Ciganištu-u prodoru prema reci Bosni i Doboju u borbi protiv Nemaca i ustaša.",
     "birth_year": "1924",
-    "death_type": "poginuo",
     "pdf_page": 36,
     "pdf_y": 289.0,
     "pdf_x": 82.0,
@@ -17730,6 +17748,9 @@
     "soldier_id": "0085000795",
     "rank": "borac",
     "unit_detail": "2. bataljon",
+    "death_place": "Ciganište, Doboj",
+    "death_type": "poginuo",
+    "death_date": "15.04.1945",
     "other_sources": [
       {
         "soldier_id": "9016001562",
@@ -17755,12 +17776,8 @@
     ],
     "ethnicity": "Srbin",
     "borrowed": [
-      "death_date",
-      "death_place",
       "ethnicity"
     ],
-    "death_date": "1945",
-    "death_place": "Doboj, Bosna",
     "variants": {
       "born": [
         "1923"
@@ -17792,7 +17809,6 @@
     "full_name": "Radulović J Ilija",
     "additional_info": "(1905, s. Krivelj kod Bora), borac od 21. 9. 1944. u 1/1 bataljonu, poginuo 16. 4. 45. na Ciganištu u prodoru prema reci Bosni i Doboju u borbi protiv Nemaca i ustaša.",
     "birth_year": "1905",
-    "death_type": "poginuo",
     "pdf_page": 36,
     "pdf_y": 253.0,
     "pdf_x": 82.0,
@@ -17802,7 +17818,10 @@
     "pdf_x_end": 361.4,
     "soldier_id": "0085000797",
     "rank": "borac",
-    "unit_detail": "1. bataljon"
+    "unit_detail": "1. bataljon",
+    "death_place": "Ciganište, Doboj",
+    "death_type": "poginuo",
+    "death_date": "16.04.1945"
   },
   {
     "last_name": "Rajić",
@@ -23698,9 +23717,9 @@
     "birth_place": "Vel.Crniče, Požarevac",
     "pdf_x_end": 306.6,
     "soldier_id": "0085001086",
+    "death_place": "na Ciganištu, u rejonu Doboja",
     "death_type": "poginuo",
     "death_date": "16.04.1945",
-    "death_place": "na Ciganištu, u rejonu Doboja",
     "rank": "borac",
     "unit_detail": "2. bataljon"
   },
@@ -24237,7 +24256,6 @@
     "full_name": "Videnović D Čedomir",
     "additional_info": "(1923, u s. Dobrom Polju, Vlasotinački), građevinski radnik, borac od 25. 1. 1944. u Drugom bataljonu, poginuo 24. 7. 1944. na Bukoviku protivu četnika.",
     "birth_year": "1923",
-    "death_type": "poginuo",
     "pdf_page": 15,
     "pdf_y": 255.3,
     "pdf_x": 30.8,
@@ -24247,9 +24265,10 @@
     "pdf_x_end": 307.3,
     "soldier_id": "0085001114",
     "occupation": "građevinski radnik",
+    "rank": "borac",
+    "death_type": "poginuo",
     "death_date": "24.07.1944",
-    "death_place": "na Bukoviku protivu četnika",
-    "rank": "borac"
+    "death_place": "Bukovik"
   },
   {
     "last_name": "Vidić",
@@ -24320,7 +24339,6 @@
     "full_name": "Vlatković M Branko",
     "additional_info": "(1920, s. Jaša - Petrinja), borac od 7. 12. 1944. u 3/1. bataljonu, poginuo 30. 4. 45. kod Bosanskog Novog u borbi protiv ustaša i Nemaca na reci Uni.",
     "birth_year": "1920",
-    "death_type": "poginuo",
     "pdf_page": 15,
     "pdf_y": 438.4,
     "pdf_x": 30.0,
@@ -24330,7 +24348,10 @@
     "pdf_x_end": 305.9,
     "soldier_id": "0085001118",
     "rank": "borac",
-    "unit_detail": "1. bataljon"
+    "unit_detail": "1. bataljon",
+    "death_place": "Bosanski Novi",
+    "death_type": "poginuo",
+    "death_date": "30.04.1945"
   },
   {
     "last_name": "Vasiljević",
@@ -24860,7 +24881,6 @@
     "full_name": "Zdravković V Milorad",
     "additional_info": "(1920, s. Ribare kod Svetozareva), borac od 6. 11. 1944. u 2/3. bataljonu, poginuo 6. 4. 45. kod Gračanice.",
     "birth_year": "1920",
-    "death_type": "poginuo",
     "pdf_page": 21,
     "pdf_y": 341.5,
     "pdf_x": 47.9,
@@ -24870,7 +24890,10 @@
     "pdf_x_end": 326.2,
     "soldier_id": "0085001143",
     "rank": "borac",
-    "unit_detail": "3. bataljon"
+    "unit_detail": "3. bataljon",
+    "death_type": "poginuo",
+    "death_date": "06.04.1945",
+    "death_place": "Gračanica"
   },
   {
     "last_name": "Zdravković",
@@ -27272,7 +27295,6 @@
     "full_name": "Živanović R Živojin",
     "additional_info": "(1923, s. Smoljinac kod Požarevca), borac od 2. 11. 1944. u 3/1. bataljonu, poginuo 29. 4. 45. u s. Ravnici u borbi protiv Nemaca i ustaša na reci Uni.",
     "birth_year": "1923",
-    "death_type": "poginuo",
     "pdf_page": 21,
     "pdf_y": 75.1,
     "pdf_x": 47.9,
@@ -27282,7 +27304,10 @@
     "pdf_x_end": 326.2,
     "soldier_id": "0085001258",
     "rank": "borac",
-    "unit_detail": "1. bataljon"
+    "unit_detail": "1. bataljon",
+    "death_type": "poginuo",
+    "death_date": "29.04.1945",
+    "death_place": "Ravnice na Uni"
   },
   {
     "last_name": "Živković",
@@ -27309,7 +27334,6 @@
     "full_name": "Živković Č Branislav",
     "additional_info": "(1924, s. B-atunac kod Požarevca), borac od 1. 11. 1944, u 3/3. bataljonu, poginuo 23. 3. 45. na Bandri kod Gračanice u borbi protiv Nemaca i belogardejaca.",
     "birth_year": "1924",
-    "death_type": "poginuo",
     "pdf_page": 20,
     "pdf_y": 421.9,
     "pdf_x": 70.9,
@@ -27319,7 +27343,10 @@
     "pdf_x_end": 348.9,
     "soldier_id": "0085001260",
     "rank": "borac",
-    "unit_detail": "3. bataljon"
+    "unit_detail": "3. bataljon",
+    "death_place": "Bandra, Gračanica",
+    "death_type": "poginuo",
+    "death_date": "23.03.1945"
   },
   {
     "last_name": "Živković",
@@ -27488,7 +27515,6 @@
     "full_name": "Živković M Slavko",
     "additional_info": "(1926, s. Prisaonica kod Ljubovije), boracod 14. 12. 1944. u 3/2. bataljonu, umro 28. 1.45. u bolnici.",
     "birth_year": "1926",
-    "death_type": "umro",
     "pdf_page": 21,
     "pdf_y": 151.9,
     "pdf_x": 47.2,
@@ -27497,7 +27523,9 @@
     "birth_place": "Prisaonica, Ljubovija",
     "pdf_x_end": 325.6,
     "soldier_id": "0085001269",
-    "unit_detail": "2. bataljon"
+    "unit_detail": "2. bataljon",
+    "death_type": "umro",
+    "death_date": "28.01.1945"
   },
   {
     "last_name": "Živković",
@@ -27570,7 +27598,6 @@
     "full_name": "Žurkić I Bogdan",
     "additional_info": "(1922, s. G.Boljatin kod Zaječara), borac od 1. 11. 1944. u minobacačkoj četi, poginuo 8. 5. 45. kod Svete Nedeljerejon Samobora.",
     "birth_year": "1922",
-    "death_type": "poginuo",
     "pdf_page": 21,
     "pdf_y": 278.4,
     "pdf_x": 47.6,
@@ -27579,7 +27606,10 @@
     "birth_place": "G.Boljatin, Zaječar",
     "pdf_x_end": 326.4,
     "soldier_id": "0085001272",
-    "rank": "borac"
+    "rank": "borac",
+    "death_place": "Sveta Nedelja, Samobor",
+    "death_type": "poginuo",
+    "death_date": "08.05.1945"
   },
   {
     "last_name": "Žurkić",
@@ -27589,7 +27619,6 @@
     "full_name": "Žurkić M Živojin",
     "additional_info": "(1922. s. Boljotin) poginuo 8. 5. 45. kod Samobora.",
     "birth_year": "1922",
-    "death_type": "poginuo",
     "pdf_page": 21,
     "pdf_y": 305.5,
     "pdf_x": 47.9,
@@ -27597,7 +27626,10 @@
     "pdf_file": "7-srpska.pdf",
     "birth_place": "Boljotin",
     "pdf_x_end": 326.1,
-    "soldier_id": "0085001273"
+    "soldier_id": "0085001273",
+    "death_type": "poginuo",
+    "death_date": "08.05.1945",
+    "death_place": "Samobor"
   },
   {
     "soldier_id": "0085900045",

@@ -1087,7 +1087,6 @@
     "additional_info": "borac, borac, UKB, 1924. Banja Luka, u NOB 1944, poginuo Primišlje, 14.04.45",
     "birth_year": "1924",
     "birth_place": "Banja Luka",
-    "death_place": "Primišlje",
     "unit_detail": "Karlovačka udarna brigada",
     "pdf_page": 2,
     "pdf_y": 264.40799999999973,
@@ -1122,6 +1121,7 @@
     ],
     "death_type": "poginuo",
     "death_date": "14.04.1945",
+    "death_place": "Primišlje",
     "rank": "borac",
     "ethnicity": "Musliman",
     "borrowed": [
@@ -5742,6 +5742,7 @@
     "pdf_file": "34-divizija.pdf",
     "soldier_id": "0097000161",
     "pdf_x_end": 347.4,
+    "death_place": "Pritišće, Karlovac",
     "other_sources": [
       {
         "soldier_id": "9021049894",
@@ -5757,7 +5758,6 @@
       "death_place",
       "ethnicity"
     ],
-    "death_place": "Pritišće, Karlovac",
     "variants": {
       "born": [
         "1927"
@@ -6681,6 +6681,7 @@
     "pdf_file": "34-divizija.pdf",
     "soldier_id": "0097000191",
     "pdf_x_end": 347.2,
+    "death_place": "Kod ozlja",
     "other_sources": [
       {
         "soldier_id": "9021050059",
@@ -6695,8 +6696,7 @@
     "borrowed": [
       "death_place",
       "ethnicity"
-    ],
-    "death_place": "Kod ozlja"
+    ]
   },
   {
     "last_name": "Cvetković",
@@ -7504,8 +7504,6 @@
     "additional_info": "borac, ŽB, 1925 Liješće, Ozalj, poginuo Krašić, 1944",
     "birth_year": "1925",
     "birth_place": "Liješće, Ozalj",
-    "death_type": "poginuo",
-    "death_place": "Krašić",
     "unit_detail": "Žumberačka brigada",
     "rank": "borac",
     "pdf_page": 6,
@@ -7515,7 +7513,9 @@
     "pdf_file": "34-divizija.pdf",
     "soldier_id": "0097000221",
     "pdf_x_end": 347.8,
-    "death_date": "1943",
+    "death_type": "poginuo",
+    "death_date": "1944",
+    "death_place": "Krašić",
     "other_sources": [
       {
         "soldier_id": "0006001283",
@@ -7529,7 +7529,15 @@
         "pdf_y_end": 439.2,
         "unit_file": "13-proleterska-soldiers.json"
       }
-    ]
+    ],
+    "variants": {
+      "death": [
+        {
+          "date": "1943",
+          "place": "Krašić"
+        }
+      ]
+    }
   },
   {
     "last_name": "Draženović",
@@ -9785,8 +9793,7 @@
     "variants": {
       "death": [
         {
-          "date": "02.10.1944",
-          "place": "D. Kupčina"
+          "date": "02.10.1944"
         }
       ]
     }
@@ -15302,8 +15309,6 @@
     "additional_info": "borac, OBJV, 1913. Stupovača, Garešnica, poginuo Oštre, 04.44",
     "birth_year": "1913",
     "birth_place": "Stupovača, Garešnica",
-    "death_type": "poginuo",
-    "death_place": "Oštre",
     "unit_detail": "omladinska brigada „Joža Vlahović“",
     "rank": "borac",
     "pdf_page": 10,
@@ -15313,7 +15318,12 @@
     "pdf_file": "34-divizija.pdf",
     "soldier_id": "0097000440",
     "pdf_x_end": 345.6,
-    "death_date": "1944",
+    "death_type": "poginuo",
+    "death_date": "04.1944",
+    "death_place": "Oštre",
+    "borrowed": [
+      "death_place"
+    ],
     "other_sources": [
       {
         "soldier_id": "0037000401",
@@ -15668,6 +15678,7 @@
     "pdf_file": "34-divizija.pdf",
     "soldier_id": "0097000449",
     "pdf_x_end": 345.7,
+    "death_place": "Krašić",
     "other_sources": [
       {
         "soldier_id": "9021050161",
@@ -15682,8 +15693,7 @@
     "borrowed": [
       "death_place",
       "ethnicity"
-    ],
-    "death_place": "Krašić"
+    ]
   },
   {
     "last_name": "Janković",
@@ -19555,8 +19565,6 @@
     "additional_info": "borac, ŽB, 1923. Tisovac, Samobor, poginuo Kalja, rujan 42",
     "birth_year": "1923",
     "birth_place": "Tisovac, Samobor",
-    "death_type": "poginuo",
-    "death_place": "Kalja",
     "unit_detail": "Žumberačka brigada",
     "rank": "borac",
     "pdf_page": 13,
@@ -19566,7 +19574,12 @@
     "pdf_file": "34-divizija.pdf",
     "soldier_id": "0097000559",
     "pdf_x_end": 369.1,
-    "death_date": "12.1942",
+    "death_type": "poginuo",
+    "death_date": "09.1942",
+    "death_place": "kod Kalja u Žumberku",
+    "borrowed": [
+      "death_place"
+    ],
     "other_sources": [
       {
         "soldier_id": "0006003056",
@@ -19584,6 +19597,12 @@
     "variants": {
       "born": [
         "1924"
+      ],
+      "death": [
+        {
+          "date": "12.1942",
+          "place": "kod Kalja u Žumberku"
+        }
       ]
     }
   },
@@ -20609,8 +20628,6 @@
     "additional_info": "borac, KB, 1915. Goršćaki, Ozalj, u NOB 1944, poginuo D. Kupčina, 12.44",
     "birth_year": "1915",
     "birth_place": "Goršćaki, Ozalj",
-    "death_type": "poginuo",
-    "death_place": "D. Kupčina",
     "unit_detail": "Karlovačka brigada",
     "rank": "borac",
     "pdf_page": 13,
@@ -20620,7 +20637,12 @@
     "pdf_file": "34-divizija.pdf",
     "soldier_id": "0097000589",
     "pdf_x_end": 369.6,
-    "death_date": "krajem prosinca 1944",
+    "death_type": "poginuo",
+    "death_date": "12.1944",
+    "death_place": "Donja Kupčina",
+    "borrowed": [
+      "death_place"
+    ],
     "other_sources": [
       {
         "soldier_id": "0094000394",
@@ -27602,7 +27624,15 @@
         "rank": "borac",
         "unit_file": "karlovacka-soldiers.json"
       }
-    ]
+    ],
+    "variants": {
+      "death": [
+        {
+          "date": "27.12.1944",
+          "place": "Donja Kupčina"
+        }
+      ]
+    }
   },
   {
     "last_name": "Molek",
@@ -28925,6 +28955,7 @@
     "pdf_file": "34-divizija.pdf",
     "soldier_id": "0097000821",
     "pdf_x_end": 350.8,
+    "death_place": "Draganić",
     "other_sources": [
       {
         "soldier_id": "9021050240",
@@ -28939,8 +28970,7 @@
     "borrowed": [
       "death_place",
       "ethnicity"
-    ],
-    "death_place": "Draganić"
+    ]
   },
   {
     "last_name": "Noršić",
@@ -31771,7 +31801,6 @@
     "additional_info": "k-dir č, OBJV, 1921. Čečavac Slav. Požega, svib. 44",
     "birth_year": "1921",
     "birth_place": "Čečavac Slav. Požega",
-    "death_type": "poginuo",
     "unit_detail": "omladinska brigada „Joža Vlahović“",
     "pdf_page": 19,
     "pdf_y": 148.90399999999988,
@@ -31780,7 +31809,11 @@
     "pdf_file": "34-divizija.pdf",
     "soldier_id": "0097000903",
     "pdf_x_end": 376.0,
-    "death_date": "1944",
+    "death_date": "05.1944",
+    "death_type": "poginuo",
+    "borrowed": [
+      "death_type"
+    ],
     "other_sources": [
       {
         "soldier_id": "0037000710",
@@ -48022,6 +48055,7 @@
     "pdf_file": "34-divizija.pdf",
     "soldier_id": "0097001398",
     "pdf_x_end": 359.4,
+    "death_place": "Draganić",
     "other_sources": [
       {
         "soldier_id": "9021050006",
@@ -48036,8 +48070,7 @@
     "borrowed": [
       "death_place",
       "ethnicity"
-    ],
-    "death_place": "Draganić"
+    ]
   },
   {
     "last_name": "Žilec",
@@ -48059,6 +48092,7 @@
     "pdf_file": "34-divizija.pdf",
     "soldier_id": "0097001399",
     "pdf_x_end": 359.4,
+    "death_place": "Draganić",
     "other_sources": [
       {
         "soldier_id": "9021050006",
@@ -48073,8 +48107,7 @@
     "borrowed": [
       "death_place",
       "ethnicity"
-    ],
-    "death_place": "Draganić"
+    ]
   },
   {
     "last_name": "Živičnjak",

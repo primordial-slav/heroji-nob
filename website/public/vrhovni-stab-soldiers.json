@@ -3425,13 +3425,13 @@
     "birth_place": "Makarska",
     "ethnicity": "Hrvat",
     "occupation": "radnik",
-    "death_type": "poginuo",
-    "death_date": "14.06.1943",
     "rank": "borac",
     "unit_detail": "prištapske jedinice",
     "pdf_x_end": 214.3,
-    "death_place": "Šekovići, Vlasenica",
     "party": "KPH, KPJ 1934",
+    "death_type": "poginuo",
+    "death_date": "14.06.1943",
+    "death_place": "Miljevina",
     "other_sources": [
       {
         "soldier_id": "0001003276",
@@ -14215,10 +14215,10 @@
     "birth_place": "Šabac",
     "ethnicity": "Srbin",
     "occupation": "radnik",
+    "rank": "desetar",
     "death_type": "poginuo",
     "death_date": "12.1943",
-    "death_place": "u Jajcu od avionske bombe",
-    "rank": "desetar"
+    "death_place": "Jajce"
   },
   {
     "last_name": "Vujaklija",
@@ -14407,11 +14407,8 @@
     "birth_place": "Donji Ljubotin, Cetinje",
     "ethnicity": "Crnogorac",
     "occupation": "rudar",
-    "death_type": "poginuo",
-    "death_date": "09.06.1943",
     "pdf_x_end": 209.9,
     "rank": "borac",
-    "death_place": "Zelengora",
     "other_sources": [
       {
         "soldier_id": "9084000311",
@@ -14455,7 +14452,18 @@
         "unit_file": "prva-proleterska-soldiers.json"
       }
     ],
-    "party": "KPJ 1929"
+    "party": "KPJ 1929",
+    "death_type": "poginuo",
+    "death_date": "09.06.1943",
+    "death_place": "Ozren, Tjentište",
+    "variants": {
+      "death": [
+        {
+          "date": "09.06.1943",
+          "place": "Zelengora"
+        }
+      ]
+    }
   },
   {
     "last_name": "Vujčić",
@@ -14601,7 +14609,7 @@
       "death": [
         {
           "date": "08.1943",
-          "place": "Sutjeska"
+          "place": "Bosna"
         }
       ]
     }
@@ -15719,7 +15727,15 @@
     "ethnicity": "Srbin",
     "death_type": "poginuo",
     "death_date": "13.06.1943",
-    "death_place": "Sutjeska, Tjentište"
+    "death_place": "Sutjeska, Tjentište",
+    "variants": {
+      "death": [
+        {
+          "date": "12.07.1943",
+          "place": "Sutjeska, Tjentište"
+        }
+      ]
+    }
   },
   {
     "last_name": "Đoković",

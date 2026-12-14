@@ -33370,11 +33370,8 @@
     "pdf_file": "posavski-odred.pdf",
     "soldier_id": "0110001204",
     "occupation": "zemljoradnik",
-    "death_type": "poginuo",
-    "death_date": "10.1944",
     "pdf_x_end": 341.7,
     "ethnicity": "Srbin",
-    "death_place": "Bjeloševac, Bijeljina",
     "other_sources": [
       {
         "soldier_id": "9025023191",
@@ -33399,6 +33396,9 @@
         "unit_file": "21-slavonska-soldiers.json"
       }
     ],
+    "death_type": "poginuo",
+    "death_date": "10.1944",
+    "death_place": "Grabovac, Obrenovac",
     "variants": {
       "death": [
         {
@@ -44012,8 +44012,6 @@
     "soldier_id": "0110001607",
     "pdf_x_end": 382.6,
     "ethnicity": "Srbin",
-    "death_date": "06.12.1944",
-    "death_place": "Tovarnik, Vukovar",
     "other_sources": [
       {
         "soldier_id": "9025034236",
@@ -44041,13 +44039,22 @@
     ],
     "birth_place": "Takovo, Ub",
     "occupation": "zemljoradnik",
-    "death_type": "umro",
     "rank": "borac",
+    "death_type": "umro",
+    "death_date": "03.1945",
+    "death_place": "Tovarnik, Vukovar",
+    "borrowed": [
+      "death_place"
+    ],
     "variants": {
       "death": [
         {
           "date": "1945",
           "place": "Niš"
+        },
+        {
+          "date": "06.12.1944",
+          "place": "Tovarnik, Vukovar"
         }
       ]
     }

@@ -26083,10 +26083,10 @@
     "pdf_file": "8-kordunaska-divizija.pdf",
     "soldier_id": "0060000666",
     "birth_place": "Ivanković Selo",
-    "death_type": "poginuo",
-    "death_date": "1945",
     "rank": "borac",
     "pdf_x_end": 465.8,
+    "death_type": "poginuo",
+    "death_date": "26.03.1945",
     "death_place": "Bihać",
     "other_sources": [
       {
@@ -38137,7 +38137,6 @@
     "full_name": "Kovačević Marka Petar",
     "additional_info": "1920, Latin, stupio u NOV 20. 6. 1942. borac 3. brig. 8. div, umro od tifusa 24. 3. 1944.",
     "birth_year": "1920",
-    "unit_detail": "3. brigada",
     "pdf_page": 42,
     "pdf_y": 499.4,
     "pdf_x": 287.1,
@@ -38145,6 +38144,11 @@
     "pdf_file": "8-kordunaska-divizija.pdf",
     "soldier_id": "0060000968",
     "pdf_x_end": 439.9,
+    "birth_place": "Latin",
+    "death_type": "umro",
+    "death_date": "24.03.1944",
+    "rank": "borac",
+    "unit_detail": "3. brigada",
     "other_sources": [
       {
         "soldier_id": "9011000175",
@@ -38165,31 +38169,13 @@
         "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/Hrv.pdf#page=1288",
         "source_page": 1288,
         "ref_book": "zrtve-rata-1964-hrv"
-      },
-      {
-        "soldier_id": "0049010522",
-        "name": "Kovačević Mirka Petar",
-        "additional_info": "zvani Perica; 1919, Miločani, Nikšić, SRCG, radnik, Crnogorac, u NOB i brigadi od 20.10.1944, obavještajni oficir komande mjesta Srbica.",
-        "pdf_file": "15-majevicka-spisak.pdf",
-        "pdf_page": 23,
-        "pdf_x": 38.0,
-        "pdf_y": 179.1,
-        "pdf_x_end": 394.9,
-        "pdf_y_end": 204.4,
-        "rank": "obavještajni oficir",
-        "unit_file": "15-majevicka-soldiers.json"
       }
     ],
-    "ethnicity": "Crnogorac",
-    "occupation": "radnik",
-    "birth_place": "Latin",
-    "death_type": "umro",
-    "death_date": "24.03.1944",
-    "rank": "borac",
+    "ethnicity": "Srbin",
+    "borrowed": [
+      "ethnicity"
+    ],
     "variants": {
-      "born": [
-        "1919"
-      ],
       "death": [
         {
           "date": "1943"
@@ -46072,19 +46058,19 @@
     "full_name": "Mandić Mane Dušan",
     "additional_info": "1925, Furjan, stupio u NOV 20. 11. 1942, borac 2. brig. 8. div, umro 16. 3. 1943. u VPB Zbjeg",
     "birth_year": "1925",
-    "unit_detail": "2. brigada",
     "pdf_page": 51,
     "pdf_y": 513.1,
     "pdf_x": 128.8,
     "pdf_y_end": 538.4,
     "pdf_file": "8-kordunaska-divizija.pdf",
     "soldier_id": "0060001169",
+    "pdf_x_end": 289.4,
     "birth_place": "Furjan",
     "death_type": "umro",
     "death_date": "16.03.1943",
-    "death_place": "u VPB Zbjeg",
+    "death_place": "Zbjeg",
     "rank": "borac",
-    "pdf_x_end": 289.4,
+    "unit_detail": "2. brigada",
     "other_sources": [
       {
         "soldier_id": "9021043296",
@@ -46105,42 +46091,15 @@
         "pdf_x_end": 269.5,
         "pdf_y_end": 214.7,
         "ref_book": "hak-18-slunj-veljun"
-      },
-      {
-        "soldier_id": "9022009586",
-        "name": "Mandić (Mane) Dušan",
-        "additional_info": "rođen 1925, Vitasovci (Bosanski Novi). Srbin, poginuo 1942. u NOBu, Suhača",
-        "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/BiH.pdf#page=962",
-        "source_page": 962,
-        "ref_book": "zrtve-rata-1964-bih"
-      },
-      {
-        "soldier_id": "0123000959",
-        "name": "Mandić Mane Dušan",
-        "additional_info": "rođen 1924. u Vitasovcima, Bosanski Novi, Srbin, zemljoradnik, u brigadi od 7.7.1942, l.četa, 2. bataljon, desetar, poginuo 12.6. 1943. kod Brvanaca (Jajce), nije sahranjen",
-        "pdf_file": "1-krajiska.pdf",
-        "pdf_page": 55,
-        "pdf_x": 115.0,
-        "pdf_y": 474.5,
-        "pdf_x_end": 473.7,
-        "pdf_y_end": 499.2,
-        "unit_detail": "2. bataljon",
-        "rank": "borac",
-        "since": "1942-07-07",
-        "unit_file": "1-krajiska-soldiers.json"
       }
     ],
     "ethnicity": "Srbin",
-    "occupation": "zemljoradnik",
+    "borrowed": [
+      "ethnicity"
+    ],
     "variants": {
       "born": [
         "1924"
-      ],
-      "death": [
-        {
-          "date": "1942",
-          "place": "Suhača"
-        }
       ]
     }
   },
@@ -89513,12 +89472,8 @@
       ],
       "death": [
         {
-          "date": "1945",
-          "place": "Prijedor"
-        },
-        {
           "date": "04.1945",
-          "place": "Plavča Draga"
+          "place": "Prijedor"
         }
       ]
     }
@@ -104283,18 +104238,19 @@
     "full_name": "Živković Save Nikola",
     "additional_info": "1922, Široka Rijeka, stupio u NOV 23. 3. 1942, kom. voda 2. brig. 8. div, poginuo 6. 1. 1943. kod Saborskog",
     "birth_year": "1922",
-    "unit_detail": "2. brigada",
     "pdf_page": 107,
     "pdf_y": 517.1,
     "pdf_x": 299.6,
     "pdf_y_end": 551.0,
     "pdf_file": "8-kordunaska-divizija.pdf",
     "soldier_id": "0060002660",
+    "pdf_x_end": 444.5,
     "birth_place": "Široka Rijeka",
     "death_type": "poginuo",
     "death_date": "06.01.1943",
     "death_place": "Saborski",
-    "pdf_x_end": 444.5,
+    "unit_detail": "2. brigada",
+    "rank": "komandir voda",
     "other_sources": [
       {
         "soldier_id": "9018000732",
@@ -104307,25 +104263,8 @@
         "pdf_x_end": 373.6,
         "pdf_y_end": 540.0,
         "ref_book": "hak-19-vojnic"
-      },
-      {
-        "soldier_id": "0049011935",
-        "name": "Živković Save Nikola",
-        "additional_info": "1922, Bukvik, Brčko, SRS, Srbin, zemljoradnik, u brigadi od 15. 7.1943, borac.",
-        "pdf_file": "15-majevicka-spisak.pdf",
-        "pdf_page": 70,
-        "pdf_x": 13.8,
-        "pdf_y": 432.6,
-        "pdf_x_end": 370.6,
-        "pdf_y_end": 449.5,
-        "rank": "borac",
-        "since": "1943-07-15",
-        "unit_file": "15-majevicka-soldiers.json"
       }
-    ],
-    "ethnicity": "Srbin",
-    "occupation": "zemljoradnik",
-    "rank": "borac"
+    ]
   },
   {
     "last_name": "Živković",
@@ -111566,13 +111505,12 @@
     "rank": "obavještajni oficir",
     "unit_detail": "omladinska četa; Zumberački partizanski odred",
     "death_type": "poginuo",
-    "death_date": "1942",
+    "death_date": "06.06.1943",
     "death_place": "kod Tounja",
     "variants": {
       "death": [
         {
-          "date": "06.06.1943",
-          "place": "kod Tounja"
+          "date": "1942"
         }
       ]
     }

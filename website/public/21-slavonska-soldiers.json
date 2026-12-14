@@ -15867,7 +15867,7 @@
       "death": [
         {
           "date": "10.1944",
-          "place": "Bjeloševac, Bijeljina"
+          "place": "Grabovac, Obrenovac"
         }
       ]
     }
@@ -19972,14 +19972,6 @@
     "pdf_y_end": 288.8,
     "pdf_file": "21-slavonska.pdf",
     "soldier_id": "0034000735",
-    "birth_place": "Družetić, Šabac",
-    "ethnicity": "Srbin",
-    "occupation": "zemljoradnik",
-    "death_type": "poginuo",
-    "death_date": "02.02.1945",
-    "death_place": "Pučila, Bijeljina",
-    "rank": "borac",
-    "unit_detail": "3. bataljon",
     "pdf_x_end": 313.4,
     "other_sources": [
       {
@@ -19999,20 +19991,6 @@
         "ref_book": "koceljeva"
       },
       {
-        "soldier_id": "0027000654",
-        "name": "Petrović B Živorad",
-        "additional_info": "(1925, Mladenovac). U NOVJ od 19. XII 1944, poginuo 28. III 1945. kod Špionice, Gradačac, kao borac 2. bataljona.",
-        "pdf_file": "14-srpska.pdf",
-        "pdf_page": 60,
-        "pdf_x": 62.2,
-        "pdf_y": 295.8,
-        "pdf_x_end": 342.6,
-        "pdf_y_end": 322.7,
-        "unit_detail": "2. bataljon",
-        "rank": "borac",
-        "unit_file": "14-srpska-soldiers.json"
-      },
-      {
         "soldier_id": "0030000595",
         "name": "Petrović B Živorad",
         "additional_info": "rođen 1925, Družetić, 3. četa 2. bataljon, poginuo 1945.",
@@ -20026,15 +20004,17 @@
         "unit_file": "25-brodska-soldiers.json"
       }
     ],
+    "birth_place": "Družetić, Šabac",
+    "ethnicity": "Srbin",
+    "occupation": "zemljoradnik",
+    "death_type": "poginuo",
+    "death_date": "02.02.1945",
+    "death_place": "Pučila, Bijeljina",
+    "rank": "borac",
+    "unit_detail": "3. bataljon",
     "variants": {
       "born": [
         "1924"
-      ],
-      "death": [
-        {
-          "date": "28.03.1945",
-          "place": "Špionici, Gradačac"
-        }
       ]
     }
   },
@@ -26031,20 +26011,63 @@
     "first_name": "Marko",
     "fathers_name": "I",
     "full_name": "Veledinović I Marko",
-    "additional_info": "borac, rođen u Čovcu, Nova Gradiška, pogi4 nuo 1944. u Slavoniji, I Veledinović Milka, borac, rođena u Čovcu, Nova Gradiška, Srpkinja, ranjena kod Bijeljine, umrla u vojnoj bolnici 17. 2. 1945, sahranjena na vojnom groblju u Bukoviku, Šabac. i Velimirović Vaso, borac, rođen 1924. u Ledincirna, Karlovac, Srbin, poginuo 2. 10. 1944, Glogovac, Bijeljina.",
+    "additional_info": "borac, rođen u Čovcu, Nova Gradiška, poginuo 1944. u Slavoniji.",
     "birth_year": "",
     "pdf_page": 50,
     "pdf_y": 177.5,
     "pdf_x": 77.1,
-    "pdf_y_end": 237.6,
+    "pdf_y_end": 194.9,
     "pdf_file": "21-slavonska.pdf",
     "soldier_id": "0034000961",
-    "pdf_x_end": 359.4,
-    "ethnicity": "Srbin",
+    "pdf_x_end": 358.3,
+    "birth_place": "Čovac, Nova Gradiška",
+    "death_type": "poginuo",
+    "death_date": "1944",
+    "death_place": "Slavonija",
+    "rank": "borac"
+  },
+  {
+    "soldier_id": "0034009020",
+    "last_name": "Veledinović",
+    "middle_name": "",
+    "first_name": "Milka",
+    "fathers_name": "",
+    "full_name": "Veledinović Milka",
+    "additional_info": "borac, rođena u Čovcu, Nova Gradiška, Srpkinja, ranjena kod Bijeljine, umrla u vojnoj bolnici 17. 2. 1945, sahranjena na vojnom groblju u Bukoviku, Šabac.",
+    "birth_year": "",
+    "pdf_file": "21-slavonska.pdf",
+    "pdf_page": 50,
+    "pdf_y": 194.3,
+    "pdf_x": 77.1,
+    "birth_place": "Čovac, Nova Gradiška",
+    "ethnicity": "Srpkinja",
     "death_type": "umro",
     "death_date": "17.02.1945",
-    "birth_place": "Čovac, Nova Gradiška",
-    "rank": "borac"
+    "rank": "borac",
+    "pdf_x_end": 359.4,
+    "pdf_y_end": 220.1
+  },
+  {
+    "soldier_id": "0034009021",
+    "last_name": "Velimirović",
+    "middle_name": "",
+    "first_name": "Vaso",
+    "fathers_name": "",
+    "full_name": "Velimirović Vaso",
+    "additional_info": "borac, rođen 1924. u Ledincima, Karlovac, Srbin, poginuo 2. 10. 1944, Glogovac, Bijeljina.",
+    "birth_year": "1924",
+    "pdf_file": "21-slavonska.pdf",
+    "pdf_page": 50,
+    "pdf_y": 220.2,
+    "pdf_x": 76.8,
+    "birth_place": "Ledinci, Karlovac",
+    "ethnicity": "Srbin",
+    "death_type": "poginuo",
+    "death_date": "02.10.1944",
+    "death_place": "Glogovac, Bijeljina",
+    "rank": "borac",
+    "pdf_x_end": 357.6,
+    "pdf_y_end": 237.6
   },
   {
     "last_name": "Velimirović",

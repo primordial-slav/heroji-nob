@@ -546,8 +546,6 @@
     "birth_place": "Drenovac, Glina",
     "ethnicity": "Srbin",
     "occupation": "zemljoradnik",
-    "death_type": "poginuo",
-    "death_date": "06.1943",
     "rank": "borac",
     "other_sources": [
       {
@@ -584,7 +582,9 @@
         "unit_file": "8-banijska-soldiers.json"
       }
     ],
-    "death_place": "kod Kladnja",
+    "death_type": "poginuo",
+    "death_date": "06.1943",
+    "death_place": "Sutjeska",
     "variants": {
       "born": [
         "1923",
@@ -3658,13 +3658,6 @@
     "pdf_file": "borci-sutjeske-7-banijska.pdf",
     "soldier_id": "0044000112",
     "pdf_x_end": 176.2,
-    "birth_place": "Dabrina, Glina",
-    "ethnicity": "Srbin",
-    "occupation": "zemljoradnik",
-    "death_type": "poginuo",
-    "death_date": "06.1943",
-    "rank": "borac",
-    "unit_detail": "1. bataljon",
     "other_sources": [
       {
         "soldier_id": "0044010126",
@@ -3692,24 +3685,18 @@
         "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/Hrv.pdf#page=490",
         "source_page": 490,
         "ref_book": "zrtve-rata-1964-hrv"
-      },
-      {
-        "soldier_id": "0006000805",
-        "name": "Bulat Đure Dušan",
-        "additional_info": "1923. D. Kirin, Vrginmost.",
-        "pdf_file": "13-proleterska-spisak.pdf",
-        "pdf_page": 14,
-        "pdf_x": 292.0,
-        "pdf_y": 229.8,
-        "pdf_x_end": 463.9,
-        "pdf_y_end": 238.3,
-        "unit_file": "13-proleterska-soldiers.json"
       }
     ],
+    "birth_place": "Dabrina, Glina",
+    "ethnicity": "Srbin",
+    "occupation": "zemljoradnik",
+    "death_type": "poginuo",
+    "death_date": "06.1943",
     "death_place": "Sutjeska",
+    "rank": "borac",
+    "unit_detail": "1. bataljon",
     "variants": {
       "born": [
-        "1923",
         "1921"
       ],
       "death": [
@@ -5400,7 +5387,15 @@
         "unit_file": "8-banijska-soldiers.json"
       }
     ],
-    "party": "SKOJ"
+    "party": "SKOJ",
+    "variants": {
+      "death": [
+        {
+          "date": "03.1943",
+          "place": "Neretva"
+        }
+      ]
+    }
   },
   {
     "last_name": "Dobrić",
@@ -5775,8 +5770,6 @@
     "birth_place": "Donja Mlinoga, Petrinja",
     "ethnicity": "Srbin",
     "occupation": "zemljoradnik",
-    "death_type": "poginuo",
-    "death_date": "07.06.1943",
     "rank": "borac",
     "unit_detail": "1. bataljon",
     "other_sources": [
@@ -5792,7 +5785,9 @@
         "pdf_x_end": 340.4
       }
     ],
-    "death_place": "Hercegovina"
+    "death_type": "poginuo",
+    "death_date": "07.06.1943",
+    "death_place": "u kanjonu Piva, kod Čokove Luke"
   },
   {
     "last_name": "Drageljević",
@@ -15418,8 +15413,6 @@
     "birth_place": "Majske Poljane, Glina",
     "ethnicity": "Srbin",
     "occupation": "zemljoradnik",
-    "death_type": "poginuo",
-    "death_date": "06.1943",
     "rank": "borac",
     "unit_detail": "1. bataljon",
     "other_sources": [
@@ -15446,7 +15439,9 @@
         "pdf_x_end": 343.9
       }
     ],
-    "death_place": "Bosna"
+    "death_type": "poginuo",
+    "death_date": "06.1943",
+    "death_place": "Sutjeska"
   },
   {
     "last_name": "Medić",
@@ -18195,7 +18190,15 @@
         "unit_file": "16-banijska-soldiers.json"
       }
     ],
-    "party": "SKOJ 1942"
+    "party": "SKOJ 1942",
+    "variants": {
+      "death": [
+        {
+          "date": "1943",
+          "place": "Neretva"
+        }
+      ]
+    }
   },
   {
     "last_name": "Kolar",
@@ -21213,10 +21216,7 @@
     "birth_place": "Donja Bačuga, Petrinja",
     "ethnicity": "Srbin",
     "occupation": "zemljoradnik",
-    "death_type": "poginuo",
-    "death_date": "13.06.1943",
     "rank": "borac",
-    "death_place": "na Raduši u bici za ranjenike na Neretvi",
     "other_sources": [
       {
         "soldier_id": "0044010823",
@@ -21252,12 +21252,11 @@
       }
     ],
     "party": "SKOJ",
+    "death_type": "poginuo",
+    "death_date": "13.06.1943",
+    "death_place": "Zelengora, Rataj",
     "variants": {
       "death": [
-        {
-          "date": "1943",
-          "place": "Zelengora, Rataj"
-        },
         {
           "date": "02.1943",
           "place": "na Raduši u bici za ranjenike na Neretvi"
@@ -23037,8 +23036,6 @@
     "birth_place": "Donje Selište, Glina",
     "ethnicity": "Srbin",
     "occupation": "zemljoradnik",
-    "death_type": "poginuo",
-    "death_date": "1943",
     "rank": "borac",
     "other_sources": [
       {
@@ -23072,7 +23069,9 @@
         "ref_book": "zrtve-rata-1964-hrv"
       }
     ],
-    "death_place": "Bosna",
+    "death_type": "poginuo",
+    "death_date": "1943",
+    "death_place": "Sutjeska",
     "variants": {
       "born": [
         "1907"
@@ -26888,7 +26887,7 @@
       "death": [
         {
           "date": "03.1943",
-          "place": "Istočna Bosna"
+          "place": "Neretva"
         }
       ]
     }
@@ -29850,7 +29849,15 @@
         "rank": "borac",
         "unit_file": "8-banijska-soldiers.json"
       }
-    ]
+    ],
+    "variants": {
+      "death": [
+        {
+          "date": "02.1943",
+          "place": "Neretva"
+        }
+      ]
+    }
   },
   {
     "last_name": "Arbutina",
@@ -35495,35 +35502,14 @@
     "pdf_y_end": 527.5,
     "pdf_file": "7-banijska-poginuli.pdf",
     "soldier_id": "0044010349",
+    "pdf_x_end": 340.9,
     "birth_place": "M. Poljane, Glina",
     "ethnicity": "Srbin",
     "occupation": "zemljoradnik",
     "death_type": "poginuo",
     "death_date": "1944",
     "death_place": "V. Kladuša",
-    "rank": "borac",
-    "pdf_x_end": 340.9,
-    "other_sources": [
-      {
-        "soldier_id": "0010201830",
-        "name": "Jović M Dušan",
-        "additional_info": "rođ. 1919, Dragnić Podovi, Jajce, zemljoradnik, Srbin, u NOB i brigadi od aprila 1943, borac.",
-        "pdf_file": "3-krajiska-spisak-boraca.pdf",
-        "pdf_page": 158,
-        "pdf_x": 87.4,
-        "pdf_y": 353.7,
-        "pdf_x_end": 351.7,
-        "pdf_y_end": 371.1,
-        "pdf_x_left": 70.9,
-        "rank": "borac",
-        "unit_file": "3-krajiska-proleterska-soldiers.json"
-      }
-    ],
-    "variants": {
-      "born": [
-        "1919"
-      ]
-    }
+    "rank": "borac"
   },
   {
     "last_name": "Jović",
@@ -40050,12 +40036,6 @@
     "variants": {
       "born": [
         "1915"
-      ],
-      "death": [
-        {
-          "date": "07.06.1943",
-          "place": "na Raduši u bici za ranjenike na Neretvi"
-        }
       ]
     }
   },
@@ -41126,12 +41106,12 @@
     "birth_place": "D. Selište, Glina",
     "ethnicity": "Srbin",
     "occupation": "učitelj",
-    "death_type": "poginuo",
-    "death_date": "1943",
-    "death_place": "u D. Žirovcu od avionske bombe",
     "rank": "komesar bataljona",
     "pdf_x_end": 338.6,
     "party": "KPJ",
+    "death_type": "poginuo",
+    "death_date": "1943",
+    "death_place": "D. Žirovac",
     "other_sources": [
       {
         "soldier_id": "9077000147",
@@ -41958,6 +41938,7 @@
     "pdf_y_end": 333.6,
     "pdf_file": "7-banijska-poginuli.pdf",
     "soldier_id": "0044010691",
+    "pdf_x_end": 340.9,
     "birth_place": "G. Bačuga, Petrinja",
     "ethnicity": "Srbin",
     "occupation": "zemljoradnik",
@@ -41965,7 +41946,6 @@
     "death_date": "1943",
     "death_place": "Bosna",
     "rank": "borac",
-    "pdf_x_end": 340.9,
     "other_sources": [
       {
         "soldier_id": "9021030853",
@@ -41974,20 +41954,10 @@
         "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/Hrv.pdf#page=1566",
         "source_page": 1566,
         "ref_book": "zrtve-rata-1964-hrv"
-      },
-      {
-        "soldier_id": "0119000741",
-        "name": "Obradović Đure Stevan",
-        "additional_info": "zvani Čelik; krojački radnik, iz Požarevca, rođen 1921. U odredu od septembra 1941. Streljan na Banjici 1943. godine.",
-        "source_url": "https://biblioteka.poreklo.rs/ResCarta/jsp/RcWebImageViewer.jsp?doc_id=b6ed63f4-83a8-458b-80d7-1d3dff4a056f/00000001/00000001/00006203&pg_seq=294",
-        "source_page": 282,
-        "since": "1941-09",
-        "unit_file": "pozarevacki-odred-soldiers.json"
       }
     ],
     "variants": {
       "born": [
-        "1921",
         "1919"
       ]
     }
@@ -45976,11 +45946,11 @@
     "birth_place": "G. Žirovac, Dvor",
     "ethnicity": "Srbin",
     "occupation": "zemljoradnik",
-    "death_type": "umro",
-    "death_date": "1943",
     "rank": "borac",
     "pdf_x_end": 341.1,
-    "death_place": "na Plješevici u Lici",
+    "death_type": "umro",
+    "death_date": "1943",
+    "death_place": "Pelješac",
     "other_sources": [
       {
         "soldier_id": "0045010901",

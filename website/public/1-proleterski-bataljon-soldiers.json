@@ -5261,8 +5261,8 @@
     "soldier_id": "0120000175",
     "birth_place": "Savar, Zadar",
     "death_type": "poginuo",
-    "death_date": "1942",
-    "death_place": "u selu Stojdraga na Žumberku",
+    "death_date": "11.1942",
+    "death_place": "kod Stojdrage u Žumberku",
     "other_sources": [
       {
         "soldier_id": "0006003034",
@@ -5276,7 +5276,15 @@
         "pdf_y_end": 598.5,
         "unit_file": "13-proleterska-soldiers.json"
       }
-    ]
+    ],
+    "variants": {
+      "death": [
+        {
+          "date": "12.1942",
+          "place": "kod Stojdrage u Žumberku"
+        }
+      ]
+    }
   },
   {
     "last_name": "Kovačević",
@@ -7522,7 +7530,15 @@
         "pdf_y_end": 450.8,
         "unit_file": "13-proleterska-soldiers.json"
       }
-    ]
+    ],
+    "variants": {
+      "death": [
+        {
+          "date": "02.01.1943",
+          "place": "Krašić"
+        }
+      ]
+    }
   },
   {
     "last_name": "Milošević",

@@ -428,6 +428,8 @@ def scan_slips(text: str) -> str:
     t = re.sub(rf'\bu\s+({_LOC_MONTHS})\s+(?=(?:18|19)\d\d)', lambda m: _GENITIVE_MONTH[m.group(1).lower()] + ' ', t, flags=re.I)
     t = re.sub(r'(?<![\d./-])(\d{1,2})(?:[.,]\s?|\s)(0?[1-9]|1[0-2]|[IVX]{1,4})[.,]\s?(?=19\d\d)', r'\1. \2. ', t)
     t = re.sub(r'(?<![\d./-])(\d{1,2})\s([IVX]{1,4})\s(?=19\d\d)', r'\1. \2 ', t)
+    # (board 95) the year in two digits: "poginuo 25. 9. 42. pri napadu na Jajce", "poginuo 20. 4. 45. god."
+    t = re.sub(r'(?<![\d./-])(\d{1,2}\.\s?(?:0?[1-9]|1[0-2]|[IVX]{1,4})\.\s?)(4[1-5])\.?(?=[\s,;]|$)(?!\s?\d)', r'\g<1>19\2.', t)
     # the day the scan made letters: "poginuo I. veljače 1945", "umro u Moroviću U. 04. 1945" (the 11th: his second entry prints
     # "11. 04. 1945"), "II. 07. 1944"; a month with its capital ("Juna 1943"), which the date's pattern doesn't know
     t = re.sub(rf'\b(U|II|I)\.\s?(?=(?:[IVX]{{1,4}}\.?|(?:0?[1-9]|1[0-2])\.|{MONTHS})\s?194[1-5])',
@@ -450,6 +452,8 @@ def scan_slips(text: str) -> str:
         if word in MONTH_SET:
             return m.group(0)
         near = difflib.get_close_matches(word, MONTH_WORDS, n=1, cutoff=0.72)
+        if near == ['marta'] and word[0] == 'a':   # (board 95) "15. aprpta 1945", "13. apršta": April, not March
+            near = ['aprila']
         return f'{m.group(1)}{near[0]}{m.group(3)}' if near else m.group(0)
     return re.sub(r'(\b\d{1,2}\.\s*)([a-zčćžšđ]{4,10})(\s+(?:18|19)\d\d)', month, t)
 # the kind of place before its name: "kod sela Ravanaca", "kod mesta Đurđevac", "na planini Ozren", "na brdu Mlađevcu";
@@ -562,6 +566,10 @@ def tidy_death_place(value: str) -> str:
     """A place of death without what the bio ran on with after it (DEATH_TAIL_RE, TAIL_ANYWHERE_RE): each part from the
     first that is no place is cut, the place itself stays; a value that is nothing but a unit or a sentence of the bio
     is no place at all (''); one that is nothing but the other words is left as it is"""
+    # the 34. divizija's and the census's "Zavr. oper.", "Zavr.oper.trst": the war's last operations, then the place
+    value = re.sub(r'^Zavr\.\s?(?:oper|borbe)\b[\s.,]*', '', value)
+    if not value:
+        return ''
     parts = [p.strip() for p in value.split(',')]
     if CENSUS_UNIT_RE.match(value.strip()):
         return value                    # the census's column holding a unit ("21.brigada,3.korpus"): no place to keep
@@ -2372,6 +2380,8 @@ def read_all(ex: Extractor, s: dict, code: int, told: dict | None = None) -> dic
     if got.get('death_place'):
         # cut first too: "u Prijepolju u jurišu na most" is read as Prijepolje only without what follows it
         got['death_place'] = tidy_death_place(fix_place(tidy_death_place(got['death_place']) or got['death_place']))
+        if not got['death_place']:
+            del got['death_place']
     if got.get('birth_place'):
         got['birth_place'] = clean_birthplace(got['birth_place'])
         if not got['birth_place']:

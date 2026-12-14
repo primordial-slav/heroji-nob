@@ -13896,10 +13896,13 @@
     "pdf_file": "16-slavonska-omladinska.pdf",
     "soldier_id": "0037000592",
     "pdf_x_end": 439.1,
-    "death_date": "21.03.1945",
-    "death_place": "Stražeman",
     "birth_place": "Obrež, Pakrac",
     "death_type": "poginuo",
+    "death_date": "20.03.1945",
+    "death_place": "Stražeman",
+    "borrowed": [
+      "death_place"
+    ],
     "other_sources": [
       {
         "soldier_id": "0017000617",
@@ -13914,7 +13917,15 @@
         "unit_file": "18-slavonska-soldiers.json"
       }
     ],
-    "birth_date": "24.06.1899"
+    "birth_date": "24.06.1899",
+    "variants": {
+      "death": [
+        {
+          "date": "21.03.1945",
+          "place": "Stražeman"
+        }
+      ]
+    }
   },
   {
     "last_name": "Lukič",
@@ -21440,7 +21451,7 @@
     "death_type": "poginuo",
     "death_date": "17.11.1944",
     "rank": "komandir voda",
-    "death_place": "Sirač",
+    "death_place": "Našice",
     "other_sources": [
       {
         "soldier_id": "9021029712",
@@ -21454,7 +21465,15 @@
     "ethnicity": "Srbin",
     "borrowed": [
       "ethnicity"
-    ]
+    ],
+    "variants": {
+      "death": [
+        {
+          "date": "1944",
+          "place": "Sirac"
+        }
+      ]
+    }
   },
   {
     "last_name": "Vukadinovič",

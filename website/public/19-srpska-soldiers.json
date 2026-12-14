@@ -3068,8 +3068,6 @@
     "pdf_file": "19-srpska.pdf",
     "soldier_id": "0073000125",
     "pdf_x_end": 384.2,
-    "death_type": "poginuo",
-    "death_date": "22.04.1945",
     "rank": "borac",
     "birth_place": "Kamenovo",
     "other_sources": [
@@ -3094,7 +3092,9 @@
         "unit_file": "18-srpska-soldiers.json"
       }
     ],
-    "death_place": "u rejonu Odžaka",
+    "death_type": "poginuo",
+    "death_date": "22.04.1945",
+    "death_place": "Vlaška Mala",
     "ethnicity": "Srbin",
     "borrowed": [
       "ethnicity"
@@ -35964,10 +35964,6 @@
     "rank": "borac",
     "unit_detail": "2. četa, 1. bataljon",
     "death_place": "Zelinja, Gradačac",
-    "occupation": "zemljoradnik",
-    "borrowed": [
-      "occupation"
-    ],
     "other_sources": [
       {
         "soldier_id": "0019000382",
@@ -35983,49 +35979,8 @@
         "unit_detail": "2. četa, 1. bataljon, 19. srpska brigada",
         "rank": "borac",
         "unit_file": "25-srpska-divizija-soldiers.json"
-      },
-      {
-        "soldier_id": "0087000227",
-        "name": "Milenković Ilije Živojin",
-        "additional_info": "rođen 1919. godine, Klisurica, Vranje; poginuo 12.04.1945, Batrovci na reci Bosutu.",
-        "pdf_file": "8-srpska.pdf",
-        "pdf_page": 16,
-        "pdf_x": 51.0,
-        "pdf_y": 232.7,
-        "pdf_x_end": 357.1,
-        "pdf_y_end": 252.8,
-        "unit_file": "8-srpska-soldiers.json"
-      },
-      {
-        "soldier_id": "0089000197",
-        "name": "Milenković Ilije Živojin",
-        "additional_info": "1920, Sibnica, Jagodina (Svetozarevo), zemljoradnik. U NOVJ od 10. novembra 1944, borac u 4. bataljonu. Poginuo 13. aprila 1945. kod sela Ševarlije, Doboj. Sahranjen na Kamilu.",
-        "pdf_file": "23-srpska.pdf",
-        "pdf_page": 18,
-        "pdf_x": 58.6,
-        "pdf_y": 428.7,
-        "pdf_x_end": 365.1,
-        "pdf_y_end": 455.0,
-        "unit_detail": "4. bataljon",
-        "rank": "borac",
-        "unit_file": "23-srpska-soldiers.json"
       }
-    ],
-    "variants": {
-      "born": [
-        "1919"
-      ],
-      "death": [
-        {
-          "date": "12.04.1945",
-          "place": "Batrovci"
-        },
-        {
-          "date": "13.04.1945",
-          "place": "Ševarlije, Doboj"
-        }
-      ]
-    }
+    ]
   },
   {
     "last_name": "Milenković",
@@ -39282,30 +39237,11 @@
     "pdf_x": 74.7,
     "pdf_y_end": 433.7,
     "pdf_file": "19-srpska.pdf",
-    "birth_place": "Manastirica, Petrovac na Mlavi",
     "soldier_id": "0073001652",
     "pdf_x_end": 381.2,
+    "birth_place": "Manastirica, Petrovac na Mlavi",
     "rank": "borac",
-    "unit_detail": "1. četa, 1. bataljon",
-    "death_type": "poginuo",
-    "death_date": "16.04.1945",
-    "death_place": "kod Bakova",
-    "other_sources": [
-      {
-        "soldier_id": "0127000421",
-        "name": "Milovanović M Miodrag",
-        "additional_info": "1921, Aopaš, Trstenik, borac 3. bataljona. Poginuo 16. aprila 1945. godine kod Bakova i sahranjen u zajedničkoj grobnici u ovom mestu.",
-        "pdf_file": "5-srpska.pdf",
-        "pdf_page": 52,
-        "pdf_x": 87.8,
-        "pdf_y": 246.3,
-        "pdf_x_end": 392.8,
-        "pdf_y_end": 272.6,
-        "unit_detail": "3. bataljon",
-        "rank": "borac",
-        "unit_file": "5-srpska-soldiers.json"
-      }
-    ]
+    "unit_detail": "1. četa, 1. bataljon"
   },
   {
     "last_name": "Milovanović",
@@ -39344,11 +39280,14 @@
     "birth_place": "Velika Drenova, Trstenik",
     "soldier_id": "0073001654",
     "pdf_x_end": 394.4,
-    "death_type": "umro",
     "rank": "borac",
     "unit_detail": "3. bataljon",
-    "death_date": "09.1944",
+    "death_type": "umro",
+    "death_date": "20.09.1944",
     "death_place": "na Deli-Jovanu",
+    "borrowed": [
+      "death_place"
+    ],
     "other_sources": [
       {
         "soldier_id": "0019000411",
@@ -45517,8 +45456,6 @@
     "birth_place": "Neresnica, Kučevo",
     "soldier_id": "0073001915",
     "pdf_x_end": 359.6,
-    "death_type": "poginuo",
-    "death_date": "17.03.1945",
     "rank": "borac",
     "unit_detail": "3. četa, 2. bataljon",
     "other_sources": [
@@ -45571,7 +45508,9 @@
         "unit_file": "18-srpska-soldiers.json"
       }
     ],
-    "death_place": "Bosna",
+    "death_place": "Katoličke Ledenice, Modriča",
+    "death_type": "poginuo",
+    "death_date": "17.03.1945",
     "ethnicity": "Srbin",
     "borrowed": [
       "ethnicity"
@@ -45584,7 +45523,7 @@
       "death": [
         {
           "date": "04.1945",
-          "place": "u rejonu Modriče"
+          "place": "Katoličke Ledenice, Modriča"
         }
       ]
     }
@@ -54835,7 +54774,7 @@
     "death_date": "18.02.1945",
     "rank": "izviđač",
     "unit_detail": "1. bataljon",
-    "death_place": "Vlasenica",
+    "death_place": "Majevica",
     "other_sources": [
       {
         "soldier_id": "0019000551",
@@ -54869,6 +54808,12 @@
     "variants": {
       "born": [
         "1923"
+      ],
+      "death": [
+        {
+          "date": "1945",
+          "place": "Vlasenica"
+        }
       ]
     }
   },
@@ -54942,7 +54887,7 @@
       ],
       "death": [
         {
-          "date": "1945",
+          "date": "18.02.1945",
           "place": "Majevica"
         }
       ]
@@ -59304,7 +59249,7 @@
       {
         "soldier_id": "0128003522",
         "name": "Radosavljević B Sava",
-        "additional_info": "1920, Petrovac. Poginuo aprida 1945. kod Odžaka",
+        "additional_info": "1920, Petrovac. Poginuo aprila 1945. kod Odžaka",
         "pdf_file": "18-srpska.pdf",
         "pdf_page": 88,
         "pdf_x": 214.0,
@@ -61533,8 +61478,6 @@
     "pdf_file": "19-srpska.pdf",
     "soldier_id": "0073002556",
     "pdf_x_end": 362.2,
-    "death_type": "poginuo",
-    "death_date": "19.03.1945",
     "rank": "borac",
     "unit_detail": "4. bataljon",
     "birth_place": "Šetonje",
@@ -61564,12 +61507,18 @@
     ],
     "ethnicity": "Srbin",
     "occupation": "zemljoradnik",
-    "death_place": "Brčko",
+    "death_type": "poginuo",
+    "death_date": "19.03.1945",
+    "death_place": "Garevac",
     "variants": {
       "death": [
         {
           "date": "1945",
           "place": "Zvornik"
+        },
+        {
+          "date": "03.1945",
+          "place": "Brčko"
         }
       ]
     }
@@ -62270,8 +62219,6 @@
     "pdf_file": "19-srpska.pdf",
     "soldier_id": "0073002585",
     "pdf_x_end": 357.4,
-    "death_type": "poginuo",
-    "death_date": "25.04.1945",
     "rank": "borac",
     "birth_place": "Knežica",
     "other_sources": [
@@ -62296,7 +62243,9 @@
         "unit_file": "18-srpska-soldiers.json"
       }
     ],
-    "death_place": "Gradačac",
+    "death_type": "poginuo",
+    "death_date": "25.04.1945",
+    "death_place": "Vlaška Mala",
     "ethnicity": "Srbin",
     "borrowed": [
       "ethnicity"
@@ -62305,7 +62254,7 @@
       "death": [
         {
           "date": "03.1945",
-          "place": "Gradačac"
+          "place": "Vlaška Mala"
         }
       ]
     }
@@ -76940,7 +76889,7 @@
       {
         "soldier_id": "0128004579",
         "name": "Vermešanović Mita",
-        "additional_info": "1922, Neresnica. Poginuo aprida 1945. u rejonu Modriče",
+        "additional_info": "1922, Neresnica. Poginuo aprila 1945. u rejonu Modriče",
         "pdf_file": "18-srpska.pdf",
         "pdf_page": 13,
         "pdf_x": 233.9,
@@ -77637,8 +77586,6 @@
     "pdf_file": "19-srpska.pdf",
     "soldier_id": "0073003226",
     "pdf_x_end": 385.1,
-    "death_type": "poginuo",
-    "death_date": "05.04.1945",
     "rank": "borac",
     "unit_detail": "2. bataljon",
     "birth_place": "Kamenovo",
@@ -77664,7 +77611,9 @@
         "unit_file": "18-srpska-soldiers.json"
       }
     ],
-    "death_place": "Vlasenica",
+    "death_type": "poginuo",
+    "death_date": "05.04.1945",
+    "death_place": "kod mesta Hajdučko brdo",
     "ethnicity": "Srbin",
     "borrowed": [
       "ethnicity"
@@ -77674,10 +77623,6 @@
         "1926"
       ],
       "death": [
-        {
-          "date": "1945",
-          "place": "Banja Luka"
-        },
         {
           "date": "01.1945",
           "place": "Vlasenica"
@@ -81340,11 +81285,11 @@
     "pdf_file": "19-srpska.pdf",
     "soldier_id": "0073003383",
     "pdf_x_end": 360.5,
-    "death_date": "1945",
-    "death_type": "poginuo",
-    "death_place": "Sokolina, Zvornik",
     "rank": "borac",
     "unit_detail": "2. četa, 2. bataljon",
+    "death_type": "poginuo",
+    "death_date": "02.02.1945",
+    "death_place": "Sokolina, Zvornik",
     "other_sources": [
       {
         "soldier_id": "0019000828",
@@ -83520,12 +83465,12 @@
     "pdf_file": "19-srpska.pdf",
     "soldier_id": "0073003473",
     "pdf_x_end": 355.5,
-    "death_date": "1945",
     "birth_place": "Petrovac na Mlavi",
-    "death_type": "poginuo",
-    "death_place": "Zvornik",
     "rank": "borac",
     "unit_detail": "1. četa, 3. bataljon",
+    "death_type": "poginuo",
+    "death_date": "09.02.1945",
+    "death_place": "Zvornik",
     "other_sources": [
       {
         "soldier_id": "0128004922",
@@ -84643,8 +84588,6 @@
     "pdf_file": "19-srpska.pdf",
     "soldier_id": "0073003519",
     "pdf_x_end": 358.1,
-    "death_type": "poginuo",
-    "death_date": "19.03.1945",
     "rank": "borac",
     "birth_place": "Kamenovo",
     "other_sources": [
@@ -84669,7 +84612,9 @@
         "unit_file": "18-srpska-soldiers.json"
       }
     ],
-    "death_place": "u rejonu Oca",
+    "death_type": "poginuo",
+    "death_date": "19.03.1945",
+    "death_place": "Gradačac",
     "ethnicity": "Srbin",
     "borrowed": [
       "ethnicity"
@@ -84678,7 +84623,7 @@
       "death": [
         {
           "date": "04.1945",
-          "place": "u rejonu Oca"
+          "place": "u rejonu Ocaka"
         }
       ]
     }

@@ -10712,11 +10712,11 @@
     "birth_place": "Mali Iž, Zadar",
     "ethnicity": "Hrvatica",
     "occupation": "domaćica",
-    "death_type": "poginuo",
-    "death_date": "09.06.1943",
     "rank": "bolničarka",
     "pdf_x_end": 192.1,
-    "death_place": "u Centralnoj bolnici na Sutjesci",
+    "death_place": "u kanjonu Pive, kod Čokove Luke",
+    "death_type": "poginuo",
+    "death_date": "09.06.1943",
     "other_sources": [
       {
         "soldier_id": "0007002943",
@@ -10738,7 +10738,7 @@
       "death": [
         {
           "date": "10.06.1943",
-          "place": "u Centralnoj bolnici na Sutjesci"
+          "place": "Sutjeska"
         }
       ]
     }
@@ -14333,12 +14333,12 @@
     "birth_place": "Kaštel Štafelić, Split",
     "ethnicity": "Hrvat",
     "occupation": "student",
-    "death_type": "ubijen",
-    "death_date": "sredinom juna 1943",
     "pdf_x_end": 184.8,
     "rank": "borac",
-    "death_place": "Teslić",
     "party": "KPJ 1940",
+    "death_type": "ubijen",
+    "death_date": "sredinom juna 1943",
+    "death_place": "Drina, Bastasi",
     "other_sources": [
       {
         "soldier_id": "0001009171",
@@ -14367,7 +14367,15 @@
         "pdf_y_end": 544.1,
         "unit_file": "prva-proleterska-soldiers.json"
       }
-    ]
+    ],
+    "variants": {
+      "death": [
+        {
+          "date": "02.01.1943",
+          "place": "Teslić"
+        }
+      ]
+    }
   },
   {
     "last_name": "Perko",
@@ -18599,12 +18607,12 @@
     "soldier_id": "0117000572",
     "birth_place": "Kaštel Kambelovac, Split",
     "occupation": "domaćica",
-    "death_type": "poginuo",
-    "death_date": "20.05.1943",
-    "death_place": "u Zabljaku od avionske bombe",
     "rank": "borac",
     "unit_detail": "intendantura",
-    "pdf_x_end": 214.6
+    "pdf_x_end": 214.6,
+    "death_type": "poginuo",
+    "death_date": "20.05.1943",
+    "death_place": "u Zabljaku"
   },
   {
     "last_name": "Topić-Toijagić",

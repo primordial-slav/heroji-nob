@@ -3411,10 +3411,10 @@
     "pdf_file": "5-kozaracka.pdf",
     "soldier_id": "0012000102",
     "birth_place": "Slabinja, Bosanska Dubica",
-    "death_type": "poginuo",
-    "death_date": "1944",
     "rank": "komandir voda",
-    "pdf_x_end": 368.1
+    "pdf_x_end": 368.1,
+    "death_type": "poginuo",
+    "death_date": "31.07.1944"
   },
   {
     "last_name": "Borojević",
@@ -9518,7 +9518,7 @@
         },
         {
           "date": "31.08.1943",
-          "place": "Grmeč"
+          "place": "Vitez"
         }
       ]
     }
@@ -22023,8 +22023,12 @@
     "pdf_y_end": 368.6,
     "pdf_file": "5-kozaracka.pdf",
     "soldier_id": "0012000647",
-    "birth_place": "Mesarci, Šabac",
     "pdf_x_end": 349.1,
+    "birth_place": "Mesarci, Šabac",
+    "death_type": "poginuo",
+    "death_date": "05.04.1945",
+    "death_place": "Soljani, Srem",
+    "rank": "borac",
     "other_sources": [
       {
         "soldier_id": "9014008289",
@@ -22072,26 +22076,8 @@
         "pdf_x_end": 377.0,
         "pdf_y_end": 346.5,
         "ref_book": "u-rovovima-srema-poginuli"
-      },
-      {
-        "soldier_id": "0027000652",
-        "name": "Petrović Živan",
-        "additional_info": "(1923, Jabuče, srez kačerski, Kragujevac). U NOVJ od 27. X 1944, poginuo 28. III 1945. kod Špionice, Gradačac, kao borac 2. bataljona.",
-        "pdf_file": "14-srpska.pdf",
-        "pdf_page": 60,
-        "pdf_x": 62.3,
-        "pdf_y": 227.9,
-        "pdf_x_end": 343.0,
-        "pdf_y_end": 254.4,
-        "unit_detail": "2. bataljon",
-        "rank": "borac",
-        "unit_file": "14-srpska-soldiers.json"
       }
     ],
-    "death_type": "poginuo",
-    "death_date": "05.04.1945",
-    "death_place": "Soljani, Srem",
-    "rank": "borac",
     "ethnicity": "Srbin",
     "borrowed": [
       "ethnicity"
@@ -22104,10 +22090,6 @@
         {
           "date": "1945",
           "place": "Čađavica"
-        },
-        {
-          "date": "28.03.1945",
-          "place": "Špionici, Gradačac"
         }
       ]
     }
