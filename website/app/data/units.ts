@@ -1531,6 +1531,16 @@ export const units: Unit[] = [
     pdfFiles: ['/pdfs/viski-bataljon.pdf']
   },
   {
+    id: 'ernst-telman',
+    name: 'Njemačka partizanska četa „Ernest Telman“',
+    nameEn: 'German Partisan Company "Ernst Thälmann"',
+    description: 'Formirana 15. avgusta 1943. u Slatinskom Drenovcu, od Nemaca iz Slavonije i vojnika koji su prebegli iz Vermahta, rasformirana 14. novembra 1944. Borci čete koje pominje priča o njoj.',
+    image: '/images/pdf-thumbs/telmanovci.jpg',
+    soldierCount: 61,
+    dataFile: '/ernst-telman-soldiers.json',
+    pdfFiles: ['/pdfs/telmanovci.pdf']
+  },
+  {
     // not a unit: the soldiers of the books across units who have no record of a unit (build_ostali_borci.py)
     id: 'ostali-borci',
     name: 'Borci drugih jedinica',

@@ -161,6 +161,7 @@ BRIGADE_CODES = {
     170: 'Cankarjev bataljon',
     171: 'Kokrški odred',
     172: 'Viški dobrovoljački bataljon',
+    173: 'Njemačka partizanska četa „Ernest Telman“',
     # Add new brigades here with next available code
 }
 

@@ -68,11 +68,12 @@ FIELDS = ['birth_place', 'ethnicity', 'occupation', 'rank', 'unit_detail', 'deat
 # Units whose parser sets the fields itself and whose text is written from them, not printed: Druga proleterska's
 # list gives only names under a place and date ("poginuo 1. juna 1943, Tjentište (Sutjeska); ..."), and read again
 # its campaign's period would be a death date, "poginuo ili nestao" a death
-PARSER_FIELDS = {39, 121, 150, 170, 171, 172}   # Druga proleterska; the pioneer company (its 1990s deaths are no
+PARSER_FIELDS = {39, 121, 150, 170, 171, 172, 173}   # Druga proleterska; the pioneer company (its 1990s deaths are no
                                            # falls); the protection battalion (its bases are the unit detail, its
                                            # birth dates read as deaths); the Cankarjev bataljon (its deserters and
                                            # men who fell on the other side); the Kokrški odred (its section
-                                           # headings in each entry read as places)
+                                           # headings in each entry read as places); the company „Ernest
+                                           # Telman“ (accounts of ours from its story, the fields typed with them)
 # the books of those units that print a bio all the same, read as any other: the Druga proleterska's Borci Sutjeske
 # chapter and its Požega company's dead (2026-10-24: 1,234 records, and the 195 of its own list that merged a Borci
 # Sutjeske entry, had gone unread with the unit)

@@ -2385,8 +2385,8 @@ export const sources: PdfSource[] = [
     author: 'Nail Redžić',
     pdfPath: '/pdfs/telmanovci.pdf',
     thumbnail: '/images/pdf-thumbs/telmanovci.jpg',
-    brigadeName: '',
-    description: 'Priča o četi u kojoj su se protiv fašizma borili Nemci iz Slavonije i prebezi iz Vermahta (Narodna armija, Beograd 1984). Osnovana je 15. avgusta 1943. u Slatinskom Drenovcu i borila se uz Podravski odred, 18. slavonsku i 25. brodsku brigadu do novembra 1944. Kroz nju je prošlo više od stotinu boraca, a rat je preživeo tek svaki deseti. Knjiga nema spisak, pa smo iz priče izdvojili 86 ljudi: borce čete, njihove porodice i saborce iz drugih jedinica. Uz svakog stoji kratak prikaz onoga što knjiga piše o njemu. Ko je već na sajtu, tome smo to dodali uz zapis. Ostali su među Borcima drugih jedinica.',
+    brigadeName: 'Njemačka partizanska četa „Ernest Telman“',
+    description: 'Priča o četi u kojoj su se protiv fašizma borili Nemci iz Slavonije i prebezi iz Vermahta (Narodna armija, Beograd 1984). Osnovana je 15. avgusta 1943. u Slatinskom Drenovcu i borila se uz Podravski odred, 18. slavonsku i 25. brodsku brigadu do novembra 1944. Kroz nju je prošlo više od stotinu boraca, a rat je preživeo tek svaki deseti. Knjiga nema spisak, pa smo iz priče izdvojili 86 ljudi: 61 iz čete i 25 oko nje, porodice boraca i saborce iz drugih jedinica. Uz svakog stoji kratak prikaz onoga što knjiga piše o njemu. Saborci i porodice koji nisu bili u četi nalaze se u svojim jedinicama ili među Borcima drugih jedinica.',
   },
   {
     // znaci.org 00003/2866-2868 (one book in three files): the title page, the colophon and the four pages of names
@@ -3453,7 +3453,7 @@ export const sources: PdfSource[] = [
     pdfPath: 'poreklo:grabovica',
     thumbnail: '/images/pdf-thumbs/grabovica.jpg',
     brigadeName: '',
-    description: 'U poglavlju „Grabovica u NOR-u 1941–1945” (str. 123–131) ljudi sela Grabovice kod Šavnika koji su učestvovali u NOB-u, po porodicama Janjić i Janković, sa kratkom biografijom: učešćem u Trinaestojulskom ustanku, jedinicama, dužnostima i pogibijom. Uneti su borci i, označeni kao aktivisti, odbornici i oni koji su pomagali NOP. Knjiga nije vezana za jednu jedinicu. Gde je sigurno da je reč o borcu koji je već na sajtu, ono što knjiga piše o njemu dodali smo njegovom zapisu. Ostali su među Borcima drugih jedinica.'
+    description: 'U poglavlju „Grabovica u NOR-u 1941–1945” (str. 123–133) ljudi sela Grabovice kod Šavnika koji su učestvovali u NOB-u, po porodicama Janjić, Janković i Lasica, sa kratkom biografijom: učešćem u Trinaestojulskom ustanku, jedinicama, dužnostima i pogibijom. Uneti su borci i, označeni kao aktivisti, odbornici i oni koji su pomagali NOP. Knjiga nije vezana za jednu jedinicu. Gde je sigurno da je reč o borcu koji je već na sajtu, ono što knjiga piše o njemu dodali smo njegovom zapisu. Ostali su među Borcima drugih jedinica.'
   },
   {
     id: 'velika-mostanica',

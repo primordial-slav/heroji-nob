@@ -623,6 +623,10 @@ const sl: Record<string, UnitText> = {
     name: 'IV. pomorski obalni sektor',
     description: 'Ustanovljen 30. oktobra 1943 na Hvaru, sektor mornarice NOVJ za srednjo Dalmacijo in otoke. Vsi borci sektorja s krajem, od koder je kdo, pri padlih in umrlih tudi s krajem smrti, ter štab sektorja.',
   },
+  'ernst-telman': {
+    name: 'Nemška partizanska četa »Ernst Thälmann«',
+    description: 'Ustanovljena 15. avgusta 1943 v Slatinskem Drenovcu, iz Nemcev iz Slavonije in vojakov, ki so prebežali iz Wehrmachta, razpuščena 14. novembra 1944. Borci čete, ki jih omenja zgodba o njej.',
+  },
   'viski-bataljon': {
     name: 'Viški prostovoljni bataljon',
     description: 'Ustanovljen januarja 1944 na Visu za obrambo otoka, razpuščen konec aprila 1944. Borci bataljona po četah in vodih, konec januarja 1944.',
@@ -1379,6 +1383,10 @@ const mk: Record<string, UnitText> = {
   '4-pomorski-sektor': {
     name: 'IV поморски крајбрежен сектор',
     description: 'Формиран на 30 октомври 1943 во Хвар, сектор на морнарицата на НОВЈ за средна Далмација и островите. Сите борци на секторот со местото од каде е секој, за загинатите и починатите и местото на смртта, и штабот на секторот.',
+  },
+  'ernst-telman': {
+    name: 'Германска партизанска чета „Ернст Телман“',
+    description: 'Формирана на 15 август 1943 во Слатински Дреновац, од Германци од Славонија и војници пребегани од Вермахтот, расформирана на 14 ноември 1944. Борците на четата што ги спомнува приказната за неа.',
   },
   'viski-bataljon': {
     name: 'Вишки доброволен баталјон',
@@ -2138,6 +2146,10 @@ const en: Record<string, UnitText> = {
   '4-pomorski-sektor': {
     name: '4th Naval Coastal Sector',
     description: 'Formed on 30 October 1943 at Hvar, the Partisan Navy’s sector for central Dalmatia and its islands. Every fighter of the sector and where each came from, and for the fallen and dead where they fell, and the sector’s staff.',
+  },
+  'ernst-telman': {
+    name: 'German Partisan Company “Ernst Thälmann”',
+    description: 'Formed on 15 August 1943 in Slatinski Drenovac from Germans of Slavonia and soldiers who had deserted from the Wehrmacht, and disbanded on 14 November 1944. The fighters named in the company’s story.',
   },
   'viski-bataljon': {
     name: 'Vis Volunteer Battalion',

@@ -261,8 +261,10 @@ def apply_edit(soldiers, correction):
     if sid in MERGED_IDS:
         # merged into another record: its entry's text lives in that record's other_sources (an edit that came
         # before the merge set it already; one that came after, such as trimming a glued entry, sets it there), and
-        # so does its place and box where the list's parser draws the boxes (entry_boxes.INLINE_ENTRIES: the Dalmatinci list)
-        kept = {k: v for k, v in fields.items() if k in ('additional_info', 'pdf_x', 'pdf_y') or k in entry_boxes.BOX_FIELDS}
+        # so does its place and box where the list's parser draws the boxes (entry_boxes.INLINE_ENTRIES: the Dalmatinci list),
+        # and `name`, the name the card prints over the entry (2026-12-14: 44 of Borci Sutjeske's cut surnames had been
+        # merged with the cut name, "Uković" over Vuković's entry)
+        kept = {k: v for k, v in fields.items() if k in ('name', 'additional_info', 'pdf_x', 'pdf_y') or k in entry_boxes.BOX_FIELDS}
         if kept:
             for s in soldiers:
                 if id(s) in _GONE:

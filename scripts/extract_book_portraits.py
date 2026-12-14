@@ -148,8 +148,7 @@ GALLERY = [
     ('0112000286', 12169, (0, 0, 1, 1), 'Dr Simo Milošević, member of the AVNOJ executive committee, wounded at the Sutjeska, killed by chetniks in Vrbnica (the museum card and the record)'),
     ('0148000114', 14868, (0.68, 0.05, 0.95, 0.42), 'the staff of the IV operativna zona, Livno, September 1942, "s leva na desno": Terzić, Krstulović, Kukoč, Maks Baće (the right one); the record: operativni oficir of that staff from April 1942'),
     ('0002009699', 12072, (0.3, 0.06, 0.58, 0.66), "Milan Žeželj, komandant 13. proleterske, 1944: the Prva lička's narodni heroj of its 1. bataljon, the same man as 0006008279 (the user's answer of 2026-10-27 on the review page)"),
-    ('0040001367', 8590, (0.05, 0.0, 0.95, 0.73), "Stana Tomašević: the museum card names her alone (an instructor of the CK SKJ later) (the user's answer of 2026-10-27 on the review page)"),
-    ('0040030207', 8590, (0.05, 0.0, 0.95, 0.73), "Stana Tomašević, of the brigade's Politodjel in 1942: the same woman as 0040001367 (the user's answer of 2026-10-27 on the review page)"),
+    ('0040030207', 8590, (0.05, 0.0, 0.95, 0.73), "Stana Tomašević, of the brigade's Politodjel in 1942: (the user's answer of 2026-10-27 on the review page)"),
     ('0112000381', 5829, (0.33, 0.415, 0.6, 0.91), "Dr Ivan Ribar, the speaker at the lectern (the user's answer of 2026-10-27 on the review page)"),
     ('0112000440', 14868, (0.06, 0.03, 0.29, 0.46), 'the staff of the IV operativna zona, Livno 1942, "s leva na desno": Terzić (the left one), Krstulović, Kukoč, Baće (the user\'s answer of 2026-10-27 on the review page)'),
     ('0117000221', 16663, (0.065, 0.13, 0.43, 0.86), "Lidija Jovanović's identity card of 2 August 1944 (Podgorica), its photo (the user's answer of 2026-10-27 on the review page)"),
@@ -809,7 +808,7 @@ PAGE_BOOKS = [
     # a group where the caption says which man: "(desno)", "s desna", "prvi sa desna"), the caption printed with it.
     ('0093000210', '00001/280_12.pdf', 34, (240.8, 36.6, 357.4, 197.9), 'DRAGOLJUB RADOSAVLJEVIĆ TO- PJ1ICA, rođen 1919. godine u Prokup- lju, metalski radnik. Pripadao je na- prednom…'),
     ('0093000015', '00001/280_12.pdf', 35, (95.9, 341.8, 213.6, 504.2), 'JELISAVETA ANDREJEVIĆ ANE- TA-MILENA, rođena 1923. godine u Beogradu, radnica. U SKOJ-u od 1940. godine. Stupi…'),
-    ('0040001272', '00001/148_11.pdf', 19, (200.4, 61.3, 353.2, 230.0), 'Simo Simonović, komandir Prateće čete brigade, poginuo avgusta 1944. prilikom prelaska Ibra.'),
+    ('0040030193', '00001/148_11.pdf', 19, (200.4, 61.3, 353.2, 230.0), 'Simo Simonović, komandir Prateće čete brigade, poginuo avgusta 1944. prilikom prelaska Ibra.'),
     ('0106000190', '00003/537.pdf', 852, (134.3, 151.7, 291.2, 350.4), 'Milutin Vasović, komesar čete naših ranjenika u Italiji, poginuo od podmetnute bomba 1945. u jednom bioskopu u…'),
     ('0094010004', '00003/546.pdf', 82, (346.0, 392.0, 436.0, 512.0), 'Boris Balaš, komandant Karlovačke udarne brigade od 8. 7. 1944. do 10. 4. 1945. i od 26. 4. 1945. do oslobođen…'),
     ('0094000921', '00003/546.pdf', 276, (308.9, 156.8, 501.4, 437.2), 'lelno s cestom na udaljenju 150—200 metara, sa zadatkom da izbije što bliže s. Luka, a potom s prostorije Zavi…'),
@@ -877,7 +876,7 @@ PAGE_BOOKS = [
     ('0040030220', '00001/292_11.pdf', 7, (14.4, 92.4, 165.6, 275.2), '"Komandni kadar IV crnogorske proleterske brigade u vreme oslobođenja Kruševca" (October 1944): "Milo Vukašević, komandant" (1. bataljon); the record: komandant of the 1. bataljon from 17 September 1944'),
     ('0040001028', '00001/292_11.pdf', 7, (228.0, 91.2, 376.8, 272.3), '"Komandni kadar IV crnogorske proleterske brigade u vreme oslobođenja Kruševca" (October 1944): "Veljko Pejaković, zamenik komandanta" (1. bataljon); the record: the same, September-December 1944'),
     ('0040030076', '00001/292_11.pdf', 7, (24.0, 349.2, 178.8, 525.5), '"Komandni kadar IV crnogorske proleterske brigade u vreme oslobođenja Kruševca" (October 1944): "Radovan Krivokapić, komesar" (1. bataljon); the record: politički komesar of the 1. bataljon from June 1944'),
-    ('0040001598', '00001/292_11.pdf', 7, (229.2, 344.4, 380.4, 531.6), '"Komandni kadar IV crnogorske proleterske brigade u vreme oslobođenja Kruševca" (October 1944): "Radisav Đuranović, zamenik komesara" (1. bataljon); the record: the same, from 17 September 1944'),
+    ('0040030238', '00001/292_11.pdf', 7, (229.2, 344.4, 380.4, 531.6), '"Komandni kadar IV crnogorske proleterske brigade u vreme oslobođenja Kruševca" (October 1944): "Radisav Đuranović, zamenik komesara" (1. bataljon); the record: the same, from 17 September 1944'),
     ('0040001253', '00001/292_11.pdf', 7, (396.0, 85.2, 548.4, 268.7), '"Komandni kadar IV crnogorske proleterske brigade u vreme oslobođenja Kruševca" (October 1944): "Jovo Samardžić, komandant" (2. bataljon); the record: komandant of the 2. bataljon, June-December 1944'),
     ('0040001518', '00001/292_11.pdf', 7, (602.4, 86.4, 753.6, 267.6), '"Komandni kadar IV crnogorske proleterske brigade u vreme oslobođenja Kruševca" (October 1944): "Marko Ćalović, zamenik komandanta" (2. bataljon); the record: the same, from 17 September 1944'),
     ('0040000791', '00001/292_11.pdf', 7, (604.8, 338.4, 753.6, 521.7), '"Komandni kadar IV crnogorske proleterske brigade u vreme oslobođenja Kruševca" (October 1944): "Velimir Martinović Veliša, zamenik komesara" (2. bataljon); the record: zvani Veliša'),
@@ -2218,17 +2217,18 @@ CUPRIJA_CREDIT = 'Dimitrije Đulić, Miodrag Milačić, Hronika Ćuprije (Ćupri
 TELMANOVCI = [
     # Redžić, Telmanovci (site: telmanovci.pdf, znaci 00001/127): the photographs of the story, each over its caption, in
     # the scan black and white only. Left out: Fridrih Jung (p. 24) and Helena Kaucman (p. 30), whose faces the scan lost,
-    # and the dark full figures of pp. 34, 44 and 46. Keyed by the book's entry: the records that hold it (holders()),
-    # 2026-12-14. Entry, page, the portrait's box, why
-    ('9212001001', 11, (82, 55.1, 318, 351), 'the photograph over the caption Johan Muker, prvi komesar čete'),
-    ('9212001023', 14, (94.7, 55.1, 333.4, 368), 'the photograph over the caption Antun Šulc je imao šesnaest godina kada je stupio u četu'),
+    # and the dark full figures of pp. 34, 44 and 46. Keyed by the company's record (unit 173) or, for the people
+    # around it, the book's entry: the records linked to it or that hold it (holders()), 2026-12-14. Key, page, the
+    # portrait's box, why
+    ('0173000001', 11, (82, 55.1, 318, 351), 'the photograph over the caption Johan Muker, prvi komesar čete'),
+    ('0173000023', 14, (94.7, 55.1, 333.4, 368), 'the photograph over the caption Antun Šulc je imao šesnaest godina kada je stupio u četu'),
     ('9212002006', 20, (84.5, 50.8, 327.5, 368.7), 'the photograph over the caption Lujza Pihler (danas Borka Demić), kao major JNA'),
-    ('9212001011', 30, (200, 50, 330, 223), 'the son in the photograph over the caption Helena Kaucman sa sinom Otom'),
-    ('9212001017', 41, (84, 65.5, 318, 368.6), 'the photograph over the caption Hans Pihler, komandir čete'),
-    ('9212001014', 65, (108, 190, 192, 302), 'on the left over the caption Hilda (lijevo) i Emilija Majer'),
-    ('9212001013', 65, (180, 190, 281, 325), 'on the right over the caption Hilda (lijevo) i Emilija Majer'),
+    ('0173000011', 30, (200, 50, 330, 223), 'the son in the photograph over the caption Helena Kaucman sa sinom Otom'),
+    ('0173000017', 41, (84, 65.5, 318, 368.6), 'the photograph over the caption Hans Pihler, komandir čete'),
+    ('0173000014', 65, (108, 190, 192, 302), 'on the left over the caption Hilda (lijevo) i Emilija Majer'),
+    ('0173000013', 65, (180, 190, 281, 325), 'on the right over the caption Hilda (lijevo) i Emilija Majer'),
     ('9212002002', 67, (153, 95, 210, 171), 'seated in the photograph over the caption Adela Majer sa kćerkama'),
-    ('9212001019', 70, (91.4, 43.6, 334.4, 368), 'the photograph over the caption Berlinac Klaus Leve, potporučnik JA'),
+    ('0173000019', 70, (91.4, 43.6, 334.4, 368), 'the photograph over the caption Berlinac Klaus Leve, potporučnik JA'),
 ]
 TELMANOVCI_CREDIT = 'Nail Redžić, Telmanovci (Beograd, 1984)'
 
@@ -2702,7 +2702,6 @@ HEROES_1982 = [
     ('0079010025', '9002000840', '978', 49, (108.4, 144.0, 191.0, 252.5), 'by hand: Opačić Gliše Stevo, born 1923; the father, the birth year, the birthplace agree'),
     ('0007003819', '9002000840', '978', 49, (108.4, 144.0, 191.0, 252.5), 'by hand: Opačić Gliše Stevo, born 1923; the father, the birth year, the birthplace agree'),
     ('0145000282', '9002000841', '978', 50, (24.9, 141.1, 108.4, 247.6), 'by hand: Opačić Stevana Stevo, born 1923; the father, the birth year, the birthplace agree'),
-    ('0007101026', '9002000839', '978', 48, (115.2, 143.9, 197.7, 249.5), 'by hand: Opačić Jandrije Stevo, born 1921; the father, the birth year agree'),
     ('0007002986', '9002000632', '977', 481, (119.0, 121.9, 194.8, 235.1), 'by hand: Macura Milana Slobodan (Bondo), born 1918; the father, the birth year agree'),
     ('0024000814', '9002000757', '977', 562, (27.8, 315.8, 112.3, 424.2), 'by hand: Miljević Mileta Veljko, born 1916; the father, the birth year, the birthplace agree'),
     ('0024001510', '9002000298', '977', 234, (215.0, 30.7, 298.5, 142.0), 'by hand: Đurić Đurđa Mihailo, born 1917; the father, the birth year, the birthplace agree'),
@@ -2764,7 +2763,6 @@ HEROES_1982 = [
     # 2026-10-28: hero records whose names the OCR or the record spells otherwise (Lađević for Radević, Elić for Jelić, Vožović
     # for Božović, Majić for Matić, Albapiari for Albahari, Kubić for Ćubić), paired by hand on what the row names; the photo by
     # the two rules or, where they decided nothing, read from the page (the photo inside the entry's own text)
-    ('0036100630', '9002000965', '978', 146, (205.4, 159.3, 286.9, 264.9), 'by hand: Radević Radovana Petar, born 1918; the father, the birth year agree; the photo by the rules'),
     ('0015000028', '9002000141', '977', 118, (121.9, 116.1, 208.3, 227.5), 'by hand: Breulj Ivana Tomo (Vuja), born 1916; the father, the birth year, the nickname agree; the photo by the rules'),
     ('0124000302', '9002000395', '977', 307, (112.3, 141.1, 197.7, 251.4), 'by hand: Ivić Đure Antonije, born 1919; the birth year, the birthplace agree; the photo by the rules'),
     ('0048011115', '9002000395', '977', 307, (112.3, 141.1, 197.7, 251.4), 'by hand: Ivić Đure Antonije, born 1919; the birth year, the birthplace agree; the photo by the rules'),
@@ -3243,10 +3241,11 @@ def commons_file(name: str) -> Path:
 def holders(entry_ids) -> dict:
     """Each book entry's records: every unit record that holds it among its references, else the Borci drugih jedinica
     record that data-extraction/ostali_borci_ids.json gives it (while that record exists), else the unit record its
-    man was moved to from there, which data-extraction/unit_record_ids.json gives (while that record exists)."""
+    man was moved to from there, which data-extraction/unit_record_ids.json gives (while that record exists). A unit's
+    record (a key that is no 9... id) gives itself and the records of other units linked to it."""
     import re
     want = set(entry_ids)
-    out: dict = {}
+    out: dict = {e: [e] for e in want if not e.startswith('9')}     # a unit's own record, and those linked to it
     units_ts = (ROOT / 'website' / 'app' / 'data' / 'units.ts').read_text(encoding='utf-8')
     registry = json.loads((ROOT / 'data-extraction' / 'ostali_borci_ids.json').read_text(encoding='utf-8'))
     moved = json.loads((ROOT / 'data-extraction' / 'unit_record_ids.json').read_text(encoding='utf-8'))
@@ -3263,7 +3262,7 @@ def holders(entry_ids) -> dict:
             if s['soldier_id'] in moved_to:
                 present.add(s['soldier_id'])
             for o in s.get('other_sources', []):
-                if o.get('soldier_id') in want and o.get('ref_book'):
+                if o.get('soldier_id') in want and (o.get('ref_book') or not o['soldier_id'].startswith('9')):
                     out.setdefault(o['soldier_id'], []).append(s['soldier_id'])
     for e in want:
         if e not in out and registry.get(e) in ostali:
