@@ -142,7 +142,8 @@ MIXED = {'jevreji-jugoslavije-ucesnici-nor-entries.json': lambda e: True,
          'sanski-most-borci-entries.json': lambda e: 'maja 1945' in e.get('additional_info', '')[:60]}
 # these keep the fighters and mark the movement's other people; a victim of terror or a civilian is cut out and goes
 FIGHTERS_AND_ACTIVISTS = {'hrvatsko-zagorje-1981-entries.json', 'imotska-krajina-pali-borci-entries.json', 'knjazevac-pomenik-entries.json',
-                          'cacanski-kraj-pali-entries.json', 'pozega-pali-entries.json', 'revolucionarno-grahovo-entries.json', 'bijelo-polje-entries.json'}
+                          'cacanski-kraj-pali-entries.json', 'pozega-pali-entries.json', 'revolucionarno-grahovo-entries.json', 'bijelo-polje-entries.json',
+                          'sibenik-zrtvama-do-pobjede-i-slobode-entries.json'}
 # these count everyone in the war: what no word tells apart is a participant
 FIGHTERS_AND_OTHERS = {'kolasin-entries.json', 'milesevski-entries.json', 'kotor-varos-entries.json', 'mosorski-odred-2-aktivisti-entries.json'}
 READ_AS_ACTIVIST = {'IVF.KOVIĆ (Stjepana) KRSTO', 'DINKA PAUT'}      # the head of a district's intelligence centre; a member of the AFŽ's board the OCR spells AF2

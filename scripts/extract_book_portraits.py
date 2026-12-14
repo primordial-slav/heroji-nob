@@ -2215,6 +2215,23 @@ CUPRIJA = [
 ]
 CUPRIJA_CREDIT = 'Dimitrije Đulić, Miodrag Milačić, Hronika Ćuprije (Ćuprija, 1977)'
 
+TELMANOVCI = [
+    # Redžić, Telmanovci (site: telmanovci.pdf, znaci 00001/127): the photographs of the story, each over its caption, in
+    # the scan black and white only. Left out: Fridrih Jung (p. 24) and Helena Kaucman (p. 30), whose faces the scan lost,
+    # and the dark full figures of pp. 34, 44 and 46. Keyed by the book's entry: the records that hold it (holders()),
+    # 2026-12-14. Entry, page, the portrait's box, why
+    ('9212001001', 11, (82, 55.1, 318, 351), 'the photograph over the caption Johan Muker, prvi komesar čete'),
+    ('9212001023', 14, (94.7, 55.1, 333.4, 368), 'the photograph over the caption Antun Šulc je imao šesnaest godina kada je stupio u četu'),
+    ('9212002006', 20, (84.5, 50.8, 327.5, 368.7), 'the photograph over the caption Lujza Pihler (danas Borka Demić), kao major JNA'),
+    ('9212001011', 30, (200, 50, 330, 223), 'the son in the photograph over the caption Helena Kaucman sa sinom Otom'),
+    ('9212001017', 41, (84, 65.5, 318, 368.6), 'the photograph over the caption Hans Pihler, komandir čete'),
+    ('9212001014', 65, (108, 190, 192, 302), 'on the left over the caption Hilda (lijevo) i Emilija Majer'),
+    ('9212001013', 65, (180, 190, 281, 325), 'on the right over the caption Hilda (lijevo) i Emilija Majer'),
+    ('9212002002', 67, (153, 95, 210, 171), 'seated in the photograph over the caption Adela Majer sa kćerkama'),
+    ('9212001019', 70, (91.4, 43.6, 334.4, 368), 'the photograph over the caption Berlinac Klaus Leve, potporučnik JA'),
+]
+TELMANOVCI_CREDIT = 'Nail Redžić, Telmanovci (Beograd, 1984)'
+
 PRIJEVOR = [
     # Jovo N. Vlahović, Prijevor kod Herceg-Novog (Beograd 1997; the Poreklo library's doc 00000127, a book the site names
     # and never links, so no `h`): Prilog br. 2 a), "Pali borci NOR-a 1941-1945. godine", scan pages 399-405, one
@@ -3368,7 +3385,7 @@ def main():
     print(f'gallery: {len(GALLERY)} portraits')
     # a row keyed by a book's entry (a 9... id: a man of Borci drugih jedinica) goes to the records that hold it
     held_books = holders([r[0] for r in UNIT_BOOKS if r[0].startswith('9')] + [r[0] for r in CUPRIJA]
-                         + [r[0] for r in PRIJEVOR])
+                         + [r[0] for r in PRIJEVOR] + [r[0] for r in TELMANOVCI])
     for key, path, page, xref, crop, _why in UNIT_BOOKS:
         for sid in (held_books.get(key, []) if key.startswith('9') else [key]):
             im = F.book_image(path, xref).convert('L')
@@ -3399,7 +3416,9 @@ def main():
             ('prva-licka-proleterska.pdf', PRVA_LICKA_CREDIT, '/pdfs/prva-licka-proleterska.pdf#page={}', [(r[0], r[1], r[1], r[2]) for r in PRVA_LICKA]),
             ('proleterski-bataljon-bk.pdf', BK_CREDIT, '/pdfs/proleterski-bataljon-bk.pdf#page={}', [(r[0], r[1], r[1], r[2]) for r in BK]),
             ('na-moravi-cuprija.pdf', CUPRIJA_CREDIT, '/pdfs/na-moravi-cuprija.pdf#page={}',
-             [(sid, r[1], r[1], r[2]) for r in CUPRIJA for sid in held_books.get(r[0], [])])):
+             [(sid, r[1], r[1], r[2]) for r in CUPRIJA for sid in held_books.get(r[0], [])]),
+            ('telmanovci.pdf', TELMANOVCI_CREDIT, '/pdfs/telmanovci.pdf#page={}',
+             [(sid, r[1], r[1], r[2]) for r in TELMANOVCI for sid in held_books.get(r[0], [])])):
         doc = fitz.open(PUBLIC / 'pdfs' / pdf)
         n = 0
         for sid, book_page, page, box in rows:
@@ -3430,7 +3449,7 @@ def main():
     # its unit came to the site; the families' photos) stay as they are: an entry whose credit is none of this
     # script's sources. Taken here, before Kačavenda's book and Commons, so that a record that comes to hold a hero's
     # entry later keeps the photo of its unit's own book or of its family (2026-12-04: 0163000291 Šerić Fadil)
-    own = {credit for *_, credit in BOOKS} | set(BOOK_TITLES.values()) | {MEMORIAL_CREDIT, DALMATINCI_CREDIT, VIROVITICA_CREDIT, KRIZANI_CREDIT, VINODOLSKA_CREDIT, LJUBLJANSKA_CREDIT, IMOTSKA_CREDIT, PRVA_LICKA_CREDIT, HEROES_1982_CREDIT, CUPRIJA_CREDIT}
+    own = {credit for *_, credit in BOOKS} | set(BOOK_TITLES.values()) | {MEMORIAL_CREDIT, DALMATINCI_CREDIT, VIROVITICA_CREDIT, KRIZANI_CREDIT, VINODOLSKA_CREDIT, LJUBLJANSKA_CREDIT, IMOTSKA_CREDIT, PRVA_LICKA_CREDIT, HEROES_1982_CREDIT, CUPRIJA_CREDIT, TELMANOVCI_CREDIT}
     own |= {PRIJEVOR_CREDIT} if POREKLO_IMAGES.exists() else set()     # without the scans, their prints stay as made
     old = json.loads(INDEX.read_text(encoding='utf-8')) if INDEX.exists() else {}
     kept = {sid: e for sid, e in old.items() if sid not in index and e['c'] not in own

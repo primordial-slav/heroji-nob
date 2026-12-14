@@ -130,7 +130,8 @@ REFERENCE_ONLY: set = set()
 # Spomenica counts as a partisan who fell (the user's decision), so his death is "poginuo"; and lists of the fallen
 # whose entries give only the years ("1905/44" in the Cazin region's, "1920-1942" in Iskra in plamen's) or a name, a
 # birth year and a village under the battle they fell in (Ludbreg's)
-COLUMN_BOOKS = {'spomenica-crnogorskim-antifasistima', 'cazinska-krajina-pali-borci', 'iskra-in-plamen-padli',
+COLUMN_BOOKS = {'dotrscina-strijeljani',            # (a life a page, its facts typed by hand: parse_dotrscina.py)
+                'spomenica-crnogorskim-antifasistima', 'cazinska-krajina-pali-borci', 'iskra-in-plamen-padli',
                 'ludbreg-poginuli', 'xxxi-divizija-stabi', '15-brigada-stabi',   # (those two: the officers who fell)
                 'licko-petrovo-selo',                  # (Ličko Petrovo Selo's table of the fallen)
                 'niksicki-odred-pali-borci',   # the Nikšić region's fallen: a table of birthplace and year, death place and year
@@ -141,13 +142,32 @@ COLUMN_BOOKS = {'spomenica-crnogorskim-antifasistima', 'cazinska-krajina-pali-bo
                 # deaths"); only that list (COLUMN_LISTS)
                 'crna-trava',
                 'pohorski-partizani-1943',     # the Pohorje roster of 1943: "Arhar Tone-Notranjc, 1912-1944, Cerknica"
+                'boj-belokranjcev',            # a guard platoon's roster and Bela krajina's assembly members: village, no fate
+                'zagreb-zbornik-sjecanja-1982',  # the First Zagreb detachment, the saboteurs of 1941, the city committee: the fate where it says
+                'telmanovci',                  # the German company in Slavonia: our account of each man in the book's words
                 'kamnik-zbornik'}              # Kamnik's dead by village: birth, death, where, how, by whom, activity
 # a column book that lists the living with the dead and leaves many with no fate at all (the Pohorje roster's "Arh
 # Matevž, 1926, Prevalje"): no death where the entry gives none, rather than the lists of the fallen's "poginuo"
-FATE_UNSTATED = {'pohorski-partizani-1943'}
+FATE_UNSTATED = {'pohorski-partizani-1943', 'boj-belokranjcev', 'zagreb-zbornik-sjecanja-1982', 'telmanovci'}
 # a book of which one list only is a table: its other lists' entries are read as text (Crna Trava's heroes, whose
 # paragraphs give the birth and the death in words: "rođen 1924. u selu Mačkatici")
 COLUMN_LISTS = {'crna-trava': 'Oni koji su u naše danas i sutra ugradili svoje živote'}
+
+
+# a column book whose deaths are told from the archives, a life a page (Dotršćina's: the court's papers and the posters that
+# named the shot): the death it gives stands whole, before the census's and before another book's word (First Artura Zvonko
+# was shot on 22. 11. 1941; Jevreji Jugoslavije says he fell in Žumberak at the beginning of 1942, and the row had read
+# "poginuo 22. 11. 1941."); the other account shows after "ili". His birthplace too: Karlić Ivan is of Krnica (Pula), not of
+# the census's Donja Šemnica (Krapina), and its "Zagreb Dio (Črnomerec)" is often where a man lived
+DEATH_FROM_ARCHIVES = {'dotrscina-strijeljani'}
+# memorials that give a name under the plaque's heading and little more (Krapina's, Zagreb's, 2026-12-13): beside another
+# book's entry such a one never leads the record (Baković Rajka, a narodni heroj, had opened with "Prolaz sestara Baković,
+# biste" for the sake of its scanned page), and its death, "poginuo" of the heading, yields to the census's, to a column
+# book's and to a biography's word (some 80 men shot at Dotršćina or hanged had shown "poginuo")
+PLAQUES = {'krapina-uspomene-nob-u-kamenu', 'zagreb-spomenici-revolucije'}
+# a story whose entries are our short accounts of the people it names (Telmanovci): beside a hero book's entry it doesn't
+# lead either, though it has a scanned page (Muker Ivan and Marinković Jovan, narodni heroji, keep their biographies)
+STORIES = {'telmanovci'}
 
 
 def is_column(book: str, e: dict) -> bool:
@@ -166,6 +186,7 @@ PRINTS_TWICE = {'spomenica-crnogorskim-antifasistima'}
 # was shot as a deserter or traitor), whose unit record was deleted: no record of their own here either
 LEFT_OUT = {
     '9019000982',   # Vukas Pere Đuro of Močila, "Strijeljan kao dezerter kod Močila 11. 4. 1945." (0060002337, 2026-10-30)
+    '9036000261',   # Debeljak Josip, one of the seven secretaries of the SKOJ, killed in Zagreb on 15. 10. 1931: not this war (2026-12-13)
 }
 
 
@@ -535,6 +556,10 @@ TWO_MEN = [
                                  'his nephew wrote the site) is not the census\'s Kovačević (Pajo) Dušan of Brestica '
                                  '(Mojkovac), born 1922, dead of wounds in Zagreb'),
     ('9023003762', '9089000148', 'the same, against Revolucionarno Grahovo\'s entry of the Osječenica man'),
+    ('9002000669', '9025014316', 'the narodni heroj Marković Ivana Milan of Dubrava (Pazarište, Gospić), a Zagreb tram '
+                                 'worker, born on 14. 7. 1906, fallen at Petrova gora in 1942 (Zagreb\'s memorials), is '
+                                 'not the census\'s Marković (Ivan) Milan of Kragujevac, fallen at Korčula in 1944 (2026-12-13)'),
+    ('9001000604', '9025014316', 'the same, against the Zbornik of 1957'),
     # Crna Trava's lists give a father's initial, the year and his village; the rules joined them to namesakes of other
     # lands (2026-11-22, each read against the census, which names one man of the name in Crna Trava or none)
     ('9125000003', '9025000942', 'the narodni heroj Pavlović Ratko-Ćićko of Berilje (Prokuplje), fallen at Preslap in '
@@ -1527,7 +1552,10 @@ def main():
             book_given[e['_book']][e['first_name']] += 1
     # an entry its parser found to be one man with another book's entry (`same_as`), held as ONE_MAN: Sećanja učesnika's
     # list of Prijepolje's fallen against Mileševski kraj's, whose names the scan spoiled ("Stašššć", "Đaković")
-    SAME_AS = {frozenset((e['soldier_id'], e['same_as'])) for e in entries if e.get('same_as')}
+    # (several books' entries of one man: a list of them, as Zagreb's memorials name a man the census and the list of
+    # Hrvatsko zagorje hold too)
+    SAME_AS = {frozenset((e['soldier_id'], other)) for e in entries if e.get('same_as')
+               for other in ([e['same_as']] if isinstance(e['same_as'], str) else e['same_as'])}
     ONE_MAN_PAIRS.update(SAME_AS)
     by_name = defaultdict(list)
     for e in entries:
@@ -1671,9 +1699,10 @@ def main():
             # Ivana Ivan 0122020796 was led by Jasenica's longer text, not 9002000796); his record's ID is chosen in the
             # order of before, so no record changes its ID by this
             by_before = list(g)
-            g.sort(key=lambda m: (bool(m.get('reference_only')), not m.get('pdf_file'), m['_book'] not in HERO_BOOKS,
-                                  -len(m['additional_info']), m['soldier_id']))
-            if g[0] is not by_before[0]:
+            hero = any(m['_book'] in HERO_BOOKS for m in g)
+            g.sort(key=lambda m: (bool(m.get('reference_only')), m['_book'] in PLAQUES or hero and m['_book'] in STORIES,
+                                  not m.get('pdf_file'), m['_book'] not in HERO_BOOKS, -len(m['additional_info']), m['soldier_id']))
+            if g[0] is not by_before[0] and by_before[0]['_book'] not in PLAQUES:
                 hero_leads.append((by_before[0]['soldier_id'], g[0]['soldier_id']))
             first, rest = g[0], g[1:]
             text = first['additional_info'].strip()
@@ -1733,8 +1762,14 @@ def main():
             rec.update({k: first[k] for k in SOURCE_FIELDS if first.get(k) not in (None, '')})
             # a names-only list of the fallen (Gončin's and Tmušić's Srem, Oborovo) holds no bio for the field
             # extractor: the death from its entries' fields, the village he fell at and the day where it gives them (not
-            # a names-only list of survivors: the Vis spomenica's holders)
-            listed = [m for m in g if m.get('pdf_file') in NAME_LISTS and not m.get('survived')]
+            # a names-only list of survivors: the Vis spomenica's holders), nor one whose fate it leaves open (`fate_unstated`)
+            listed = [m for m in g if m.get('pdf_file') in NAME_LISTS and not m.get('survived') and not m.get('fate_unstated')]
+            # (a plaque beside another book's entry: after the columns, below)
+            plaques = [m for m in listed if m['_book'] in PLAQUES]
+            if len(plaques) < len(g):
+                listed = [m for m in listed if m['_book'] not in PLAQUES]
+            else:
+                plaques = []
             if listed:
                 # (an entry may say how: the Vis plaques' died of wounds are "umro")
                 rec['death_type'] = next((m['death_type'] for m in listed if m.get('death_type')), 'poginuo')
@@ -1755,18 +1790,19 @@ def main():
             # Plana" had shown the census's "1944, Crna Trava"; the census's year and place then show after "ili" where
             # they differ (record_sources.variants), and its place fills in only for the same year. A book that gives
             # the year alone (the Spomenica) still comes after the census
-            exact = next((m for m in columns if EXACT_DAY.fullmatch(m.get('death_date') or '')), None)
+            archive = next((m for m in columns if m['_book'] in DEATH_FROM_ARCHIVES and (m.get('death_date') or m.get('death_year'))), None)
+            exact = archive or next((m for m in columns if EXACT_DAY.fullmatch(m.get('death_date') or '')), None)
             if exact:
                 for k, v in column_fields(exact).items():
                     if k == 'death_type' and census and not type_stated(exact) and type_stated(census[0]):
                         continue                         # the census's stated type, over the list's default
-                    if k in DEATH_KEYS and k not in rec:
+                    if (k in DEATH_KEYS or archive) and k not in rec:
                         rec[k] = v
                         filled.append(k)
             census_place = ''
             if census:
                 c = census_fields(census[0])
-                if exact and c.get('death_date') and c['death_date'] != exact['death_date'][:4]:
+                if exact and c.get('death_date') and c['death_date'] != (exact.get('death_date') or exact['death_year'])[:4]:
                     c.pop('death_place', None)               # another year's place: shown with its year after "ili"
                 for k, v in c.items():
                     # his unit from the census's column only where no book's biography tells it (the field reader's)
@@ -1796,6 +1832,23 @@ def main():
                     if k not in rec and not (k == 'unit_detail' and len(columns) + len(census) < len(g)):
                         rec[k] = v                           # the Spomenica's columns
                         filled.append(k)
+            # the year a names-only list gives alone (a memorial's "poginuo 1944"), where neither the census nor a column
+            # book gave a date
+            if listed and not rec.get('death_date'):
+                rec.update({'death_date': y for y in [next((m['death_year'] for m in listed if m.get('death_year')), '')] if y})
+            # a plaque's death, where no column gave one: marked as a column's, so a biography's own word goes before it;
+            # the way it states ("strijeljan") before a column's plain "poginuo"
+            if plaques:
+                stated = next((m['death_type'] for m in plaques if type_stated(m) and m.get('death_type')), '')
+                if stated and rec.get('death_type') == 'poginuo' and not any(type_stated(m) for m in census + columns):
+                    rec.pop('death_type')
+                death = [column_fields(m) for m in plaques]
+                dated = sorted((d['death_date'] for d in death if d.get('death_date')), key=lambda d: -len(d))
+                for k, v in (('death_type', stated or 'poginuo'), ('death_date', dated[0] if dated else ''),
+                             ('death_place', next((d['death_place'] for d in death if d.get('death_place')), ''))):
+                    if v and not rec.get(k):
+                        rec[k] = v
+                        filled.append(k)
             # a family's papers (Porodična arhiva), a visitor's message, a Wikipedia article: the fields its entry sets by
             # hand, what the prose tells that the field reader can't read ("u Prvoj krajiškoj brigadi ... prešao u Treću
             # krajišku", "komesar Fočansko-čelebićkog odreda"): every fact the text gives stands in its row on the card
@@ -1816,7 +1869,8 @@ def main():
             # "Bosiljevo slove"; the census's place then shows after "ili" where it lies far off (record_sources.variants)
             # (not those a family's papers set: the family's stand, and the field reader must not put a book's first, 2026-11-23,
             # Čelebić Ilije Novak's 1946 against the Lovćenski list's 1945)
-            death_cols = [k for k in ('death_type', 'death_date', 'death_place') if k in filled and k not in family]
+            death_cols = [k for k in ('death_type', 'death_date', 'death_place') if k in filled and k not in family
+                          and not (archive and column_fields(archive).get(k))]
             read = DEATH_PLACE_READS.get(rid)
             if read is not None and 'death_place' in death_cols:
                 death_cols.remove('death_place')         # the census's place stands, or the place read by hand

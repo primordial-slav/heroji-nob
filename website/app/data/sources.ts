@@ -2369,6 +2369,76 @@ export const sources: PdfSource[] = [
     description: 'Pali borci i žrtve fašističkog terora po selima Imotske krajine (str. 163–472), s rođenjem, putem u NOV i smrću. Uneti su pali borci iz dela koji knjiga za svako selo naslovljava »Poginuli borci«, a skojevci, komunisti i politički radnici koje knjiga tamo ubraja označeni su kao aktivisti; žrtve terora nisu unete. Knjiga nije vezana za jednu jedinicu. Gde je sigurno da je reč o borcu koji je već na sajtu, ono što knjiga piše o njemu dodali smo njegovom zapisu.'
   },
   {
+    // znaci.org 00001/126: the title page, the imprint and the seven pages with the three lists
+    id: 'zagreb-zbornik-sjecanja-1982',
+    title: 'Zagreb 1941–1945. Zbornik sjećanja 1',
+    author: 'Grupa autora',
+    pdfPath: '/pdfs/zagreb-zbornik-sjecanja-1982.pdf',
+    thumbnail: '/images/pdf-thumbs/zagreb-zbornik-sjecanja-1982.jpg',
+    brigadeName: '',
+    description: 'Sećanja učesnika pokreta otpora u Zagrebu (Školska knjiga, Zagreb 1982). Iz nje su uneta tri spiska: prozivka boraca Prvog zagrebačkog partizanskog odreda iz leta 1941, sa zanimanjem i sudbinom svakog borca (str. 306–307), imena učesnika u diverzijama 1941. (str. 98–99) i članovi Mesnog komiteta KPH za Zagreb iz 1941, sa kratkim biografijama (str. 101–104). Diverzanti i članovi komiteta koji nisu otišli u partizane označeni su kao aktivisti. Knjiga nije vezana za jednu jedinicu. Gde je sigurno da je reč o borcu koji je već na sajtu, ono što knjiga piše o njemu dodali smo njegovom zapisu. Ostali su među Borcima drugih jedinica.',
+  },
+  {
+    // znaci.org 00001/127: the whole book
+    id: 'telmanovci',
+    title: 'Telmanovci. Zapisi o njemačkoj partizanskoj četi „Ernest Telman“',
+    author: 'Nail Redžić',
+    pdfPath: '/pdfs/telmanovci.pdf',
+    thumbnail: '/images/pdf-thumbs/telmanovci.jpg',
+    brigadeName: '',
+    description: 'Priča o četi u kojoj su se protiv fašizma borili Nemci iz Slavonije i prebezi iz Vermahta (Narodna armija, Beograd 1984). Osnovana je 15. avgusta 1943. u Slatinskom Drenovcu i borila se uz Podravski odred, 18. slavonsku i 25. brodsku brigadu do novembra 1944. Kroz nju je prošlo više od stotinu boraca, a rat je preživeo tek svaki deseti. Knjiga nema spisak, pa smo iz priče izdvojili 86 ljudi: borce čete, njihove porodice i saborce iz drugih jedinica. Uz svakog stoji kratak prikaz onoga što knjiga piše o njemu. Ko je već na sajtu, tome smo to dodali uz zapis. Ostali su među Borcima drugih jedinica.',
+  },
+  {
+    // znaci.org 00003/2866-2868 (one book in three files): the title page, the colophon and the four pages of names
+    id: 'boj-belokranjcev',
+    title: 'Boj Belokranjcev',
+    author: 'Rudi Vogrič',
+    pdfPath: '/pdfs/boj-belokranjcev.pdf',
+    thumbnail: '/images/pdf-thumbs/boj-belokranjcev.jpg',
+    brigadeName: '',
+    description: 'Knjiga o ratu u Beloj krajini (Partizanska knjiga, Ljubljana 1973). Iz nje su uneta četiri spiska: vod partizanske straže iz Dragatuša iz jeseni 1943, sa datumom rođenja i selom svakog borca (str. 342), poslanici prve okružne narodnooslobodilačke skupštine Bele krajine, koja se sastala 18. juna 1944. (str. 535), i poslanici sreskih skupština Metlika i Črnomelj iz jeseni 1944. (str. 536–537). Poslanici su označeni kao aktivisti. Knjiga nije vezana za jednu jedinicu. Gde je sigurno da je reč o borcu koji je već na sajtu, ono što knjiga piše o njemu dodali smo njegovom zapisu. Ostali su među Borcima drugih jedinica.',
+  },
+  {
+    // znaci.org 00003/683, the pages of the people entered; the scan has no title page, the title describes it
+    id: 'dotrscina-strijeljani',
+    title: 'Streljani u Dotršćini 1941–1945. Životopisi',
+    author: 'Autor nepoznat',
+    pdfPath: '/pdfs/dotrscina-strijeljani.pdf',
+    thumbnail: '/images/pdf-thumbs/dotrscina-strijeljani.jpg',
+    brigadeName: '',
+    description: 'Životopisi ljudi streljanih u Dotršćini, šumi kod Maksimira u Zagrebu, po abecednom redu, kucani na mašini oko 1980. Primerak sa kojeg smo radili nema naslovnu stranu ni ime autora, pa je naslov naš. Uneti su zarobljeni partizani i, označeni kao aktivisti, članovi KPJ i SKOJ-a, borci udarnih grupa i oni koje su streljali jer su pomagali partizane; taoci i drugi za koje u životopisu ne piše da su bili u NOP-u nisu uneti. Strane su blede i teško čitljive, zato uz svako ime stoji naš kratak izvod iz životopisa. Knjiga nije vezana za jednu jedinicu. Gde je sigurno da je reč o borcu koji je već na sajtu, ono što knjiga piše o njemu dodali smo njegovom zapisu. Ostali su među Borcima drugih jedinica.'
+  },
+  {
+    // znaci.org 00003/679, the pages with names
+    id: 'zagreb-spomenici-revolucije',
+    title: 'Spomenici i spomen-obilježja radničkog pokreta i narodne revolucije u Zagrebu',
+    author: 'Regionalni zavod za zaštitu spomenika kulture u Zagrebu',
+    pdfPath: '/pdfs/zagreb-spomenici-revolucije.pdf',
+    thumbnail: '/images/pdf-thumbs/zagreb-spomenici-revolucije.jpg',
+    brigadeName: '',
+    description: 'Popis spomenika, bista i spomen-ploča u Zagrebu sa tekstom svake od njih, kucan na mašini 1981. Uneta su imena sa 110 spomenika i ploča: pali borci iz zagrebačkih fabrika, škola, fakulteta, društava i okolnih sela, a kao aktivisti ilegalci, štampari i novinari koji su radili za NOP. Na nekim pločama borci i žrtve fašističkog terora stoje zajedno, bez razlike: ime sa takve ploče dodali smo samo zapisu borca za kojeg znamo i iz druge knjige. Knjiga nije vezana za jednu jedinicu. Gde je sigurno da je reč o borcu koji je već na sajtu, ono što piše na ploči dodali smo njegovom zapisu. Ostali su među Borcima drugih jedinica.'
+  },
+  {
+    // znaci.org 00003/667, the whole booklet
+    id: 'krapina-uspomene-nob-u-kamenu',
+    title: 'Uspomene NOB uklesane u kamenu',
+    author: 'Antun Kozina',
+    pdfPath: '/pdfs/krapina-uspomene-nob-u-kamenu.pdf',
+    thumbnail: '/images/pdf-thumbs/krapina-uspomene-nob-u-kamenu.jpg',
+    brigadeName: '',
+    description: 'Šetnja po spomenicima krapinskog i pregradskog kraja sa tekstom svakog od njih (Krapina, 1966). Uneta su imena palih boraca sa spomenika i ploča u Krapini, Petrovskom, Žutnici, Putkovcu, Straži, Humu na Sutli, Pregradi, Marincima i Vinagori, a kao aktivisti prvi NOO opštine Hum na Sutli i oni koji su poginuli radeći za NOP; žrtve fašističkog terora nisu unete. Knjiga nije vezana za jednu jedinicu. Gde je sigurno da je reč o borcu koji je već na sajtu, ono što knjiga piše o njemu dodali smo njegovom zapisu. Ostali su među Borcima drugih jedinica.'
+  },
+  {
+    // znaci.org 00003/506, the list alone (the book's pp. 10-358); the PDF there is the OCR's text set anew
+    id: 'sibenik-zrtvama-do-pobjede-i-slobode',
+    title: 'Žrtvama do pobjede i slobode',
+    author: 'Dane Berović (ur.)',
+    pdfPath: '/pdfs/sibenik-zrtvama-do-pobjede-i-slobode.pdf',
+    thumbnail: '/images/pdf-thumbs/sibenik-zrtvama-do-pobjede-i-slobode.jpg',
+    brigadeName: '',
+    description: 'Zbornik poginulih boraca, žrtava fašističkog terora i žrtava rata šibenske općine 1941–1945. (Općinski odbor SUBNOR-a Šibenik, 1978), po abecednom redu, s rođenjem, putem u NOV i smrću svakoga od njih. Uneti su borci i, označeni kao aktivisti, oni za koje knjiga piše da su radili za NOP ili ga pomagali, članovi KPJ, SKOJ-a i NOO-a; ostale žrtve terora i rata nisu unete. Knjiga nije vezana za jednu jedinicu. Gde je sigurno da je reč o borcu koji je već na sajtu, ono što knjiga piše o njemu dodali smo njegovom zapisu. Ostali su među Borcima drugih jedinica.'
+  },
+  {
     id: 'knjazevac-pomenik',
     title: 'Pomenik žrtava Drugog svetskog rata područja opštine Knjaževac',
     author: 'Radiša Dragićević (prir.)',

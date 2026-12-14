@@ -122,7 +122,14 @@ INLINE_ENTRIES = {'druga-proleterska.pdf', '12-dalmatinska.pdf', '12-vojvodjansk
                   'kokrski-odred.pdf',   # Kokrški odred: names run on in a few paragraphs (each boxed by its lines)
                   'viski-bataljon.pdf',   # Viški dobrovoljački bataljon: names run on under each platoon
                   # books across units whose names run on (Gončin's and Tmušić's Srem): their records in unit 122
-                  'u-rovovima-srema-poginuli.pdf', 'sremski-front-poginuli.pdf'}
+                  'u-rovovima-srema-poginuli.pdf', 'sremski-front-poginuli.pdf',
+                  'sibenik-zrtvama-do-pobjede-i-slobode.pdf',   # Šibenik: two columns that stand anywhere, around the photographs
+                  'krapina-uspomene-nob-u-kamenu.pdf',   # the Krapina memorials: names in two or three columns, some in a sentence
+                  'zagreb-spomenici-revolucije.pdf',   # Zagreb's: the same, the boxes of the names file
+                  'dotrscina-strijeljani.pdf',   # Dotršćina: a life a page, its box in the people file
+                  'zagreb-zbornik-sjecanja-1982.pdf',   # the saboteurs of 1941 in running text, the lives a paragraph each
+                  'telmanovci.pdf',   # the German company's story: each man's name in running text
+                  'boj-belokranjcev.pdf'}   # Bela krajina's assembly members: names in running text
 
 
 # ─────────────────────────────────────────────
