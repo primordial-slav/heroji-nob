@@ -7,7 +7,8 @@ The company was formed on 15 August 1943 in Slatinski Drenovac by the staff of t
 Germans and of men who had left the Wehrmacht; it fought with the Podravski odred, the 18. slavonska and the 25. brodska
 brigada, and was dissolved on 14 November 1944. More than a hundred passed through it and, the book says, one in ten
 survived. The book prints no roll: it tells their story and names them as it goes, so each entry here is our short account
-of one person in the book's words, typed with the page open (2026-12-14), boxed at the line that names him.
+of one person in the book's words, typed with the page open (2026-12-14), boxed at the paragraph that names him (until that
+evening at the name alone: the card showed four words of the story).
 
   list 1   the company's own people: fighters, commanders, nurses. Since the company has a page of its own (the user,
            2026-12-14) they are the unit's records (brigade code 173, 0173 + the place in the list: a row added later
@@ -210,6 +211,37 @@ SAME: dict[str, str | list[str]] = {
 }
 
 
+MOST_LINES = 12     # of a long paragraph: from two lines over the name
+
+
+def paragraph(words: list[dict], box: tuple) -> tuple:
+    """The box of the paragraph that holds this name: from the indented line over it to the next one, or to a gap (a caption,
+    the page's end)"""
+    lines: list[list[dict]] = []
+    for w in sorted(words, key=lambda w: w['bottom']):
+        if lines and abs(w['bottom'] - lines[-1][0]['bottom']) < 4:
+            lines[-1].append(w)
+        else:
+            lines.append([w])
+    left = [min(w['x0'] for w in l) for l in lines]
+    foot = [max(w['bottom'] for w in l) for l in lines]
+    margin = sorted(left)[len(left) // 2]
+    at = min(range(len(lines)), key=lambda i: abs(foot[i] - box[3] + 1))
+    right = [max(w['x1'] for w in l) for l in lines]
+    edge = sorted(right)[len(right) // 2]
+    opens = [x - margin >= 9 and abs((x - margin) - (edge - y)) > 12 for x, y in zip(left, right)]     # a line as short at its end is a caption's, centred
+    a = b = at
+    while a and not opens[a] and foot[a] - foot[a - 1] < 12:
+        a -= 1
+    while b + 1 < len(lines) and not opens[b + 1] and foot[b + 1] - foot[b] < 12:
+        b += 1
+    if b - a >= MOST_LINES:
+        a = max(a, min(at - 2, b - MOST_LINES + 1))
+        b = min(b, a + MOST_LINES - 1)
+    held = [w for l in lines[a:b + 1] for w in l]
+    return (min(w['x0'] for w in held) - 2, min(w['top'] for w in held) - 2, max(w['x1'] for w in held) + 2, max(w['bottom'] for w in held) + 2)
+
+
 def rows(table: str, pages: dict, pdf) -> list[tuple]:
     """(place, page, the boxes of the name, surname, given name, byname, role, birth year, birthplace, the death, the account)"""
     out = []
@@ -222,6 +254,7 @@ def rows(table: str, pages: dict, pdf) -> list[tuple]:
             pages[n] = Page(pdf.pages[n - 1])
         rects = pages[n].anywhere(shown)
         assert rects, (n, shown)
+        rects = [paragraph(pages[n].words, rects[0])]
         fate = {}
         if died:
             kind, when, where = (x.strip() for x in died.split(',', 2))
