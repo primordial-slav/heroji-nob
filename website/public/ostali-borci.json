@@ -879234,6 +879234,7 @@
     ],
     "rank": "borac",
     "family_fields": [
+      "birth_year",
       "death_date",
       "death_place",
       "death_type",
@@ -923299,7 +923300,12 @@
     "family_fields": [
       "death_date",
       "death_place",
-      "death_type"
+      "death_type",
+      "unit_detail"
+    ],
+    "unit_detail": "1. brigada VDV, 3. bataljon; KNOJ",
+    "manual_fields": [
+      "unit_detail"
     ]
   },
   {
@@ -1030876,7 +1030882,13 @@
       "unit_detail",
       "unit_name"
     ],
-    "rank": "borac"
+    "rank": "borac",
+    "family_fields": [
+      "death_place",
+      "occupation",
+      "party",
+      "unit_detail"
+    ]
   },
   {
     "soldier_id": "0122972384",
@@ -1044162,6 +1044174,10 @@
     "manual_fields": [
       "death_place",
       "death_type"
+    ],
+    "family_fields": [
+      "death_place",
+      "death_type"
     ]
   },
   {
@@ -1044200,7 +1044216,11 @@
       "born": [
         "1916"
       ]
-    }
+    },
+    "family_fields": [
+      "death_place",
+      "death_type"
+    ]
   },
   {
     "soldier_id": "0122961783",
@@ -1190223,7 +1190243,7 @@
     "first_name": "Ive",
     "fathers_name": "Marko",
     "full_name": "Roca Marka Ive",
-    "additional_info": "zvani Prvić; rođen 1902. u Vodicama, rudarski radnik, Hrvat. Pripadao je naprednom radničkom pokretu. Nakon što je zemlja okupirana organizirano je radio; pomagao NOP. Održavao je vezu s drugovima izvan mjesta i tom prilikom je prenosio važni materijal za ilegalce i partizanske borce. Član KPJ postao je 1942. godine. U partizane odlazi 28. Vil 1942. godine i borac je 1. primorske čete. Poginuo je u borbi protiv četnika u selu Rcističevo u Lici. 31. V 1943. godine, kao komandir voda 1. bataljona Sjevernodalmatinskog partizanskog odreda.",
+    "additional_info": "zvani Prvić; rođen 1902. u Vodicama, rudarski radnik, Hrvat. Pripadao je naprednom radničkom pokretu. Nakon što je zemlja okupirana organizirano je radio; pomagao NOP. Održavao je vezu s drugovima izvan mjesta i tom prilikom je prenosio važni materijal za ilegalce i partizanske borce. Član KPJ postao je 1942. godine. U partizane odlazi 28. VII 1942. godine i borac je 1. primorske čete. Poginuo je u borbi protiv četnika u selu Rastičevo u Lici. 31. V 1943. godine, kao komandir voda 1. bataljona Sjevernodalmatinskog partizanskog odreda.",
     "birth_year": "1902",
     "pdf_file": "sibenik-zrtvama-do-pobjede-i-slobode.pdf",
     "pdf_page": 262,
@@ -1190259,7 +1190279,13 @@
       "unit_name"
     ],
     "occupation": "rudarski radnik",
-    "party": "KPJ"
+    "party": "KPJ",
+    "family_fields": [
+      "death_date",
+      "death_place",
+      "rank",
+      "unit_detail"
+    ]
   },
   {
     "soldier_id": "0122972589",

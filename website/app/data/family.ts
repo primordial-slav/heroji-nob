@@ -938,14 +938,14 @@ export const familyContributions: FamilyContribution[] = [
     date: '2026-11',
   },
   {
-    soldierId: '0132037115', // Perkov Filicije Ante of Primošten Burnji, census part Hrvatska: his nephew's son's mail of 2026-11-24
+    soldierId: '0122972383', // (0132037115 until the chain of 2026-12-14) Perkov Filicije Ante of Primošten Burnji, census part Hrvatska: his nephew's son's mail of 2026-11-24
     // (the site's mail fallback, no permission lines: no name); a book's entry and his portrait; rows by override
     photo: '0132037115-1.jpg',
     pieces: [
       {
         kind: 'document',
         file: '0132037115-2.jpg',
-        caption: 'Iz knjige',
+        caption: 'Iz knjige „Žrtvama do pobjede i slobode“ (Šibenik 1978)',
         transcripts: ['PERKOV ANTE Filicija — rođen 1918. u Dragi — Burnji Primošten, zemljoradnik, Hrvat. U Skoj primljen 1942, član KP 1943. Odlaskom u NOV 1943. stupio u sastav 8. šibenske brigade 20. divizije. Te godine poginuo kao borac iste brigade u borbama kod Livna.'],
       },
     ],
@@ -1629,7 +1629,7 @@ export const familyContributions: FamilyContribution[] = [
     date: '2026-11',
   },
   {
-    soldierId: '0132038426', // Roca Marka Ive of Vodice, census part Hrvatska (fell 1943, "Sutjeska"): his granddaughter's form of
+    soldierId: '0122972587', // (0132038426 until the chain of 2026-12-14) Roca Marka Ive of Vodice, census part Hrvatska (fell 1943, "Sutjeska"): his granddaughter's form of
     // 2026-11-27 13:47 with a printed photo (text and name allowed); she is Mile's daughter (0122961423), Ive his father.
     // Odred, vod, day and place patched (family over the census)
     photo: '0132038426-1.jpg',
@@ -1961,7 +1961,7 @@ export const familyContributions: FamilyContribution[] = [
     date: '2026-12',
   },
   {
-    soldierId: '0132038303', // Alfirev Paško Šime of Vodice, census part Hrvatska: his niece's form and photo of 2026-12-05 13:30 (text,
+    soldierId: '0079900261', // (0132038303 until the chain of 2026-12-14) Alfirev Paško Šime of Vodice, census part Hrvatska: his niece's form and photo of 2026-12-05 13:30 (text,
     // photos and name allowed); place of death patched to Kašić (family over the census's Benkovac)
     photo: '0132038303-1.jpg',
     from: 'V. Roca Šestanović, nećakinja',
@@ -2066,10 +2066,10 @@ export const familyContributions: FamilyContribution[] = [
     date: '2026-12',
   },
   {
-    soldierId: '0135000288', // Milošev (Miloševski) Risto Atanas of Novaci, Bitola: his brother's grandson's forms of 2026-12-12 03:29 and
+    soldierId: '0122974240', // (0135000288 until the chain of 2026-12-14) Milošev (Miloševski) Risto Atanas of Novaci, Bitola: his brother's grandson's forms of 2026-12-12 03:29 and
     // 03:32 (text, photos and name allowed), in English, translated; two books' entries on him against the census (patch_record), his
     // oral history as the family's, not in the fields; the portrait is the book's halftone, the coloured version he sent in the album.
-    // The next chain joins Porodična arhiva 9990000148 to the census entry (same_as): if the record gets a 0122 ID, change this key
+    // Porodična arhiva 9990000148, joined to the census entry (same_as)
     photo: '0135000288-1.jpg',
     photoCaption: 'Iz knjige o palim borcima Bitole i okoline',
     pieces: [
@@ -2103,6 +2103,43 @@ export const familyContributions: FamilyContribution[] = [
     // name allowed); no row for a grave, so the note alone
     text: 'Grob mu je u selu Okruglo, opština Rogatica.',
     from: 'D. Đerić, praunuk',
+    date: '2026-12',
+  },
+  {
+    soldierId: '0122974241', // Murn Alojz of Milwaukee and Podgrad, Porodična arhiva 9990000146: his son's missing-fighter form of 2026-12-10
+    // 00:07 (text and photos yes, name no), four photos, the coloured copy left out; not the Tomšičeva's Murn Alojz of Mirna Peč
+    photo: '0122974241-1.jpg',
+    photoCaption: 'U partizanskoj uniformi',
+    pieces: [
+      { kind: 'photo', file: '0122974241-3.jpg', caption: 'Sa saborcima' },
+      { kind: 'photo', file: '0122974241-2.jpg', caption: 'U vojsci Kraljevine Jugoslavije, 13. puk' },
+    ],
+    text: 'Služio je u vojsci Kraljevine Jugoslavije 1937/38. na Sušaku kod Rijeke, u 13. puku, a 1939, 1940. i 1941. bio je po pola godine na vojnim vežbama. Od 1942. do 1946. bio je borac NOVJ: u Tomšičevoj brigadi, od 1944. u 3. bataljonu 1. brigade VDV (vojska državne varnosti), a od 1945. u sastavu KNOJ-a. Umro je 1999. u Podgradu kod Novog Mesta.',
+    from: 'iz porodične arhive',
+    date: '2026-12',
+  },
+  {
+    soldierId: '0098900121', // Sarić Milivoje of Bijelo Polje, 4. sandžačka, Porodična arhiva 9990000147: his grandson's missing-fighter
+    // form of 2026-12-09 22:17 (text and photos yes, name no); the one file that came, a book's page, his portrait cut from it
+    photo: '0098900121-1.jpg',
+    photoCaption: 'Iz knjige „Srez u ratu i revoluciji“',
+    pieces: [
+      {
+        kind: 'document',
+        file: '0098900121-2.jpg',
+        caption: 'Iz knjige „Srez u ratu i revoluciji“ (levo)',
+        transcripts: ['Milivoje Sarić, komandant bataljona u Četvrtoj udarnoj sandžačkoj brigadi i Velimir Stojanović, oficir OZN-e, poslije rata u Bijelom Polju'],
+      },
+    ],
+    text: 'Bio je vojni starješina u 4. sandžačkoj udarnoj brigadi: u 3. bataljonu komandir čete, a kasnije komandant bataljona. U januaru 1944. u selu Šljivansko rukovodio je kursom za komandire četa, a od 12. januara do 12. februara 1944. pohađao je viši oficirski kurs pri Štabu 2. udarnog korpusa. Komandant 3. bataljona Lazar Popivoda posebno je pohvalio njegovu hrabrost i učešće u borbama.',
+    from: 'iz porodične arhive',
+    date: '2026-12',
+  },
+  {
+    soldierId: '0146900038', // Malbaša Marko Mile of Medari, 12. slavonska, Porodična arhiva 9990000149: his granddaughter's missing-fighter
+    // form of 2026-12-13 04:05 (text yes, name no, no photo); her words, her Croatian kept
+    text: 'Tijekom prvih godina rata radio je kao općinar i u gruntovnici u Medarima kod Nove Gradiške, odakle je ilegalno pravio partizanima propusnice za kretanje kroz NDH. Godine 1943. mobiliziran je u domobrane, pa je prebjegao u partizane, gdje je bio ađutant. Zbog njegova odlaska u partizane kažnjena mu je obitelj: majka Marija je obješena, rodna kuća spaljena, ukućani prognani, a žena Staka poslana na prisilni rad u Njemačku. Nakon rata ostao je u vojnoj službi u JNA i umirovljen je kao potpukovnik, počasni pukovnik.',
+    from: 'iz porodične arhive',
     date: '2026-12',
   },
 ]
