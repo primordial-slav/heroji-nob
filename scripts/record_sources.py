@@ -77,7 +77,9 @@ def fill_books() -> set:
 def reference_fields(book: str, e: dict) -> dict:
     """A census or column book's entry as the record's fields (as build_ostali_borci.py gives Ostali borci's)"""
     import build_ostali_borci as ob
-    out = ob.census_fields(e) if book.startswith(CENSUS_BOOK) else ob.column_fields(e)
+    # the book's name goes along: column_fields gives no death where a book of FATE_UNSTATED states none (until 2026-12-14
+    # it was missing here, and 55 men of units' records, Šibl Ivan and Belinić Marko among them, were "poginuo")
+    out = ob.census_fields(e) if book.startswith(CENSUS_BOOK) else ob.column_fields({**e, '_book': book})
     # the unit the census's column names (a division, a brigade) is Ostali borci's sub-unit, never a unit's record's
     out.pop('unit_detail', None)
     if re.fullmatch(r'1[89]\d\d', str(e.get('birth_year') or '')):
