@@ -6975,6 +6975,7 @@
     "soldier_id": "0100000339",
     "pdf_x_end": 356.5,
     "birth_place": "Prebilovci, Čapljina",
+    "death_date": "04.1945",
     "other_sources": [
       {
         "soldier_id": "9022013007",
@@ -6987,15 +6988,17 @@
     ],
     "ethnicity": "Srbin",
     "borrowed": [
-      "death_date",
-      "death_place",
       "ethnicity"
     ],
-    "death_date": "1944",
-    "death_place": "Stepan, Gacko",
     "variants": {
       "born": [
         "1922"
+      ],
+      "death": [
+        {
+          "date": "1944",
+          "place": "Stepan, Gacko"
+        }
       ]
     }
   },
@@ -41540,9 +41543,9 @@
       "0122030883"
     ],
     "death_type": "poginuo",
-    "death_date": "1944",
     "rank": "borac",
-    "birth_place": "Mostar"
+    "birth_place": "Mostar",
+    "death_date": "10.1944"
   },
   {
     "soldier_id": "0100900002",
@@ -41622,7 +41625,6 @@
     "birth_place": "Mostar",
     "ethnicity": "Musliman",
     "death_type": "poginuo",
-    "death_date": "1944",
     "death_place": "Trebinje",
     "from_columns": [
       "death_type",
@@ -41641,7 +41643,8 @@
     "former_ids": [
       "0122030855"
     ],
-    "rank": "borac"
+    "rank": "borac",
+    "death_date": "10.1944"
   },
   {
     "soldier_id": "0100900007",

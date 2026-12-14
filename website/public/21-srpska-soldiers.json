@@ -5343,6 +5343,8 @@
     "rank": "politički komesar",
     "unit_detail": "2. četa, 2. bataljon",
     "party": "KPJ",
+    "death_place": "Stojnik",
+    "death_date": "17.07.1944",
     "other_sources": [
       {
         "soldier_id": "9025001060",
@@ -5352,13 +5354,7 @@
         "source_page": 24,
         "ref_book": "zrtve-rata-1964-srb"
       }
-    ],
-    "death_date": "1944",
-    "borrowed": [
-      "death_date",
-      "death_place"
-    ],
-    "death_place": "Stojnik"
+    ]
   },
   {
     "last_name": "Gajić",
@@ -9145,6 +9141,9 @@
     "birth_place": "Orašac, Aranđelovac",
     "ethnicity": "Srpkinja",
     "occupation": "domaćica",
+    "death_type": "streljan",
+    "death_date": "17.03.1944",
+    "death_place": "Bosuta",
     "rank": "borac",
     "unit_detail": "2. četa, 1. bataljon",
     "other_sources": [
@@ -9157,15 +9156,15 @@
         "ref_book": "zrtve-rata-1964-srb"
       }
     ],
-    "death_type": "poginuo",
-    "borrowed": [
-      "death_date",
-      "death_place",
-      "death_type"
-    ],
-    "death_date": "1943",
-    "death_place": "Bosuta",
-    "birth_date": "13.11.1923"
+    "birth_date": "13.11.1923",
+    "variants": {
+      "death": [
+        {
+          "date": "1943",
+          "place": "Bosuta"
+        }
+      ]
+    }
   },
   {
     "soldier_id": "0080009003",
@@ -19739,6 +19738,8 @@
     "pdf_x_end": 365.0,
     "pdf_x_left": 8.4,
     "birth_place": "Lipe, Smederevo",
+    "death_type": "poginuo",
+    "death_place": "Jezava",
     "birth_year": "1907",
     "borrowed": [
       "birth_year"
@@ -25317,11 +25318,8 @@
     "occupation": "radnik",
     "rank": "borac",
     "death_type": "poginuo",
-    "borrowed": [
-      "death_date",
-      "death_type"
-    ],
     "death_date": "03.01.1945",
+    "death_place": "Bosut",
     "other_sources": [
       {
         "soldier_id": "0021003802",
@@ -29041,7 +29039,7 @@
     "full_name": "Ranković Svetozara Božidar",
     "additional_info": "majka Milojka; borac, rođen 1920. u Darosavi (Partizanima), Aranđelovac, zemljoradnik, Srbin, u 1. šumadijki NOP odred i brigadu stupio 1943, zarobili ga četnici 16. 5. 1944. u Darosavi (Partizanima) i streljali u Rudovcima.",
     "birth_year": "1920",
-    "death_type": "poginuo",
+    "death_type": "streljan",
     "pdf_page": 23,
     "pdf_y": 137.1,
     "pdf_x": 49.8,
@@ -29054,6 +29052,7 @@
     "rank": "borac",
     "pdf_x_end": 385.3,
     "pdf_x_left": 28.2,
+    "death_place": "Rudovci",
     "other_sources": [
       {
         "soldier_id": "9025001363",
@@ -29066,10 +29065,8 @@
     ],
     "death_date": "1944",
     "borrowed": [
-      "death_date",
-      "death_place"
+      "death_date"
     ],
-    "death_place": "Rudovci",
     "variants": {
       "born": [
         "1921"
@@ -31996,6 +31993,8 @@
     "rank": "borac",
     "pdf_x_end": 392.8,
     "pdf_x_left": 36.2,
+    "death_type": "poginuo",
+    "death_date": "11.12.1944",
     "other_sources": [
       {
         "soldier_id": "9013003280",

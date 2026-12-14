@@ -1182,7 +1182,15 @@
     "occupation": "zemljoradnik",
     "death_date": "06.1943",
     "death_place": "Sutjeska",
-    "birth_date": "13.09.1925"
+    "birth_date": "13.09.1925",
+    "variants": {
+      "death": [
+        {
+          "date": "04.1943",
+          "place": "Sutjeska"
+        }
+      ]
+    }
   },
   {
     "last_name": "Amižić",
@@ -2806,7 +2814,7 @@
     "birth_place": "Golubić, Knin",
     "death_type": "poginuo",
     "death_date": "05.1944",
-    "death_place": "kod Visa na brodu Marin II",
+    "death_place": "Vis",
     "rank": "komesar čete",
     "unit_detail": "1. bataljon",
     "other_sources": [
@@ -3332,7 +3340,8 @@
       }
     ],
     "death_place": "Sutjeska",
-    "party": "KPJ 1941"
+    "party": "KPJ 1941",
+    "death_date": "06.1943"
   },
   {
     "last_name": "Baković",
@@ -3743,11 +3752,8 @@
       }
     ],
     "death_date": "02.1945",
-    "borrowed": [
-      "death_date",
-      "death_type"
-    ],
-    "death_type": "poginuo"
+    "death_type": "poginuo",
+    "death_place": "Široki Brijeg"
   },
   {
     "last_name": "Bandalo",
@@ -5688,19 +5694,22 @@
         "ref_book": "zrtve-rata-1964-hrv"
       }
     ],
+    "death_type": "poginuo",
+    "death_date": "11.1944",
+    "death_place": "Knin",
     "ethnicity": "Hrvat",
     "borrowed": [
-      "death_date",
-      "death_place",
-      "death_type",
       "ethnicity"
     ],
-    "death_type": "poginuo",
-    "death_date": "1945",
-    "death_place": "Knin",
     "variants": {
       "born": [
         "1923"
+      ],
+      "death": [
+        {
+          "date": "1945",
+          "place": "Knin"
+        }
       ]
     }
   },
@@ -6730,7 +6739,6 @@
     "birth_place": "Kaštela, Split",
     "death_type": "poginuo",
     "death_date": "02.1944",
-    "death_place": "na Hvar . gođine",
     "rank": "borac",
     "unit_detail": "4. bataljon",
     "other_sources": [
@@ -6767,6 +6775,7 @@
         "unit_file": "ljubljanska-soldiers.json"
       }
     ],
+    "death_place": "Hvar",
     "ethnicity": "Hrvat",
     "borrowed": [
       "ethnicity"
@@ -9731,7 +9740,10 @@
         "pdf_x_end": 416.2,
         "pdf_x_left": 58.8
       }
-    ]
+    ],
+    "death_type": "poginuo",
+    "death_date": "04.1945",
+    "death_place": "Klana"
   },
   {
     "last_name": "Blagaić",
@@ -10246,16 +10258,13 @@
         "ref_book": "zrtve-rata-1964-hrv"
       }
     ],
+    "death_type": "poginuo",
+    "death_date": "04.1944",
+    "death_place": "Blato, Korčula",
     "ethnicity": "Hrvat",
     "borrowed": [
-      "death_date",
-      "death_place",
-      "death_type",
       "ethnicity"
-    ],
-    "death_type": "poginuo",
-    "death_date": "1944",
-    "death_place": "Blato n/k"
+    ]
   },
   {
     "last_name": "Boban",
@@ -14431,7 +14440,10 @@
         "pdf_x_end": 416.8,
         "pdf_x_left": 62.0
       }
-    ]
+    ],
+    "death_type": "poginuo",
+    "death_date": "05.1945",
+    "death_place": "Ilirska Bistrica"
   },
   {
     "last_name": "Budrović",
@@ -14489,7 +14501,10 @@
         "pdf_x_end": 416.6,
         "pdf_x_left": 62.5
       }
-    ]
+    ],
+    "death_type": "poginuo",
+    "death_date": "05.1944",
+    "death_place": "Šolta"
   },
   {
     "last_name": "Budrović",
@@ -16778,10 +16793,10 @@
     "soldier_id": "0036000370",
     "birth_place": "Knin",
     "death_type": "poginuo",
-    "death_date": "1944",
     "death_place": "kod Vukova Klanca u oktobru",
     "rank": "borac",
-    "unit_detail": "1. bataljon"
+    "unit_detail": "1. bataljon",
+    "death_date": "10.1944"
   },
   {
     "last_name": "Cović",
@@ -17071,8 +17086,8 @@
     ],
     "ethnicity": "Srbin",
     "occupation": "zemljoradnik",
-    "death_date": "06.1943",
-    "death_place": "Sutjeska, Tjentište, II"
+    "death_date": "11.06.1943",
+    "death_place": "Sutjeska, Tjentište"
   },
   {
     "last_name": "Crnogorac",
@@ -18134,16 +18149,13 @@
       }
     ],
     "unit_detail": "2. bataljon",
+    "death_type": "poginuo",
+    "death_date": "09.1943",
+    "death_place": "Bosna",
     "ethnicity": "Hrvat",
     "borrowed": [
-      "death_date",
-      "death_place",
-      "death_type",
       "ethnicity"
-    ],
-    "death_type": "poginuo",
-    "death_date": "1943",
-    "death_place": "Sutjeska"
+    ]
   },
   {
     "last_name": "Delić",
@@ -19074,6 +19086,12 @@
     "variants": {
       "born": [
         "1917"
+      ],
+      "death": [
+        {
+          "date": "12.1942",
+          "place": "u Jajc"
+        }
       ]
     }
   },
@@ -22374,16 +22392,13 @@
         "ref_book": "zrtve-rata-1964-hrv"
       }
     ],
+    "death_type": "poginuo",
+    "death_date": "11.1944",
+    "death_place": "Šibenik",
     "ethnicity": "Hrvat",
     "borrowed": [
-      "death_date",
-      "death_place",
-      "death_type",
       "ethnicity"
-    ],
-    "death_type": "poginuo",
-    "death_date": "1944",
-    "death_place": "Vrpolje"
+    ]
   },
   {
     "last_name": "Erceg",
@@ -25023,8 +25038,6 @@
     "soldier_id": "0036000553",
     "birth_place": "Lastovo",
     "death_type": "poginuo",
-    "death_date": "1944",
-    "death_place": "na Braču juno",
     "other_sources": [
       {
         "soldier_id": "0036010602",
@@ -25047,6 +25060,8 @@
         "ref_book": "zrtve-rata-1964-hrv"
       }
     ],
+    "death_date": "06.1944",
+    "death_place": "Brač",
     "ethnicity": "Hrvat",
     "borrowed": [
       "birth_year",
@@ -25512,7 +25527,10 @@
         "pdf_x_end": 412.7,
         "pdf_x_left": 58.3
       }
-    ]
+    ],
+    "death_place": "Gornji Vakuf",
+    "death_type": "poginuo",
+    "death_date": "02.1943"
   },
   {
     "last_name": "Galić Omrčen",
@@ -25687,7 +25705,10 @@
         "pdf_x_end": 412.2,
         "pdf_x_left": 58.0
       }
-    ]
+    ],
+    "death_place": "Posušje",
+    "death_type": "poginuo",
+    "death_date": "10.1943"
   },
   {
     "last_name": "Garić",
@@ -25836,7 +25857,10 @@
         "pdf_x_end": 412.5,
         "pdf_x_left": 58.0
       }
-    ]
+    ],
+    "death_type": "poginuo",
+    "death_date": "11.1943",
+    "death_place": "Pelješac"
   },
   {
     "last_name": "Gavranić",
@@ -25895,7 +25919,10 @@
         "pdf_x_end": 412.2,
         "pdf_x_left": 57.8
       }
-    ]
+    ],
+    "death_type": "poginuo",
+    "death_date": "02.1945",
+    "death_place": "Široki Brijeg"
   },
   {
     "last_name": "Genaio",
@@ -25989,14 +26016,13 @@
         "ref_book": "zrtve-rata-1964-hrv"
       }
     ],
+    "death_type": "poginuo",
     "ethnicity": "Hrvat",
     "borrowed": [
       "death_date",
       "death_place",
-      "death_type",
       "ethnicity"
     ],
-    "death_type": "poginuo",
     "death_date": "1943",
     "death_place": "Sutjeska"
   },
@@ -26064,6 +26090,12 @@
     "variants": {
       "born": [
         "1909"
+      ],
+      "death": [
+        {
+          "date": "03.1943",
+          "place": "Nevesinje"
+        }
       ]
     }
   },
@@ -26261,16 +26293,21 @@
         "ref_book": "zrtve-rata-1964-hrv"
       }
     ],
+    "death_type": "poginuo",
+    "death_date": "10.1943",
+    "death_place": "Pelješac",
     "ethnicity": "Hrvat",
     "borrowed": [
-      "death_date",
-      "death_place",
-      "death_type",
       "ethnicity"
     ],
-    "death_type": "poginuo",
-    "death_date": "1944",
-    "death_place": "Pelješac"
+    "variants": {
+      "death": [
+        {
+          "date": "1944",
+          "place": "Pelješac"
+        }
+      ]
+    }
   },
   {
     "last_name": "Gizdić",
@@ -26458,7 +26495,10 @@
         "pdf_x_end": 412.8,
         "pdf_x_left": 58.5
       }
-    ]
+    ],
+    "death_type": "poginuo",
+    "death_date": "12.1942",
+    "death_place": "Jajce"
   },
   {
     "last_name": "Glumac",
@@ -28750,7 +28790,6 @@
     "soldier_id": "0036000636",
     "birth_place": "Prvić, Šibenik",
     "death_type": "poginuo",
-    "death_place": "na Širokom Brijeg . gođine",
     "rank": "borac",
     "other_sources": [
       {
@@ -28786,6 +28825,7 @@
         "ref_book": "sibenik-zrtvama-do-pobjede-i-slobode"
       }
     ],
+    "death_place": "Široki Brijeg",
     "death_date": "07.02.1945",
     "ethnicity": "Hrvat",
     "borrowed": [
@@ -30934,7 +30974,10 @@
         "pdf_x_end": 412.2,
         "pdf_x_left": 58.3
       }
-    ]
+    ],
+    "death_type": "poginuo",
+    "death_date": "02.1945",
+    "death_place": "Široki Brijeg"
   },
   {
     "last_name": "Herendić",
@@ -30962,7 +31005,10 @@
         "pdf_x_end": 412.9,
         "pdf_x_left": 58.5
       }
-    ]
+    ],
+    "death_place": "Krk",
+    "death_type": "poginuo",
+    "death_date": "04.1945"
   },
   {
     "last_name": "Hrbar",
@@ -31255,16 +31301,13 @@
         "ref_book": "zrtve-rata-1964-hrv"
       }
     ],
+    "death_type": "poginuo",
+    "death_date": "11.1944",
+    "death_place": "Šibenik",
     "ethnicity": "Hrvatica",
     "borrowed": [
-      "death_date",
-      "death_place",
-      "death_type",
       "ethnicity"
-    ],
-    "death_type": "poginuo",
-    "death_date": "1944",
-    "death_place": "Šibenik"
+    ]
   },
   {
     "last_name": "Ivanac",
@@ -31346,16 +31389,13 @@
         "ref_book": "zrtve-rata-1964-hrv"
       }
     ],
+    "death_type": "poginuo",
+    "death_date": "05.1944",
+    "death_place": "na O. Šolta",
     "ethnicity": "Hrvat",
     "borrowed": [
-      "death_date",
-      "death_place",
-      "death_type",
       "ethnicity"
-    ],
-    "death_type": "poginuo",
-    "death_date": "1944",
-    "death_place": "Grohote"
+    ]
   },
   {
     "last_name": "Ivanković",
@@ -31385,7 +31425,8 @@
     "death_type": "poginuo",
     "death_date": "05.1944",
     "rank": "borac",
-    "unit_detail": "3. bataljon"
+    "unit_detail": "3. bataljon",
+    "death_place": "Šolta"
   },
   {
     "last_name": "Ivanović",
@@ -31561,7 +31602,10 @@
         "pdf_x_end": 410.8,
         "pdf_x_left": 59.2
       }
-    ]
+    ],
+    "death_type": "poginuo",
+    "death_date": "09.1943",
+    "death_place": "Klas"
   },
   {
     "last_name": "Ivica",
@@ -31589,7 +31633,10 @@
         "pdf_x_end": 411.9,
         "pdf_x_left": 60.2
       }
-    ]
+    ],
+    "death_type": "poginuo",
+    "death_date": "02.1945",
+    "death_place": "Široki Brijeg"
   },
   {
     "last_name": "Ivica",
@@ -31687,16 +31734,20 @@
         "ref_book": "zrtve-rata-1964-hrv"
       }
     ],
+    "death_type": "poginuo",
+    "death_date": "1944",
     "ethnicity": "Hrvat",
     "borrowed": [
-      "death_date",
-      "death_place",
-      "death_type",
       "ethnicity"
     ],
-    "death_type": "poginuo",
-    "death_date": "1943",
-    "death_place": "Sutjeska"
+    "variants": {
+      "death": [
+        {
+          "date": "1943",
+          "place": "Sutjeska"
+        }
+      ]
+    }
   },
   {
     "last_name": "Ivičević",
@@ -31841,7 +31892,10 @@
         "pdf_x_end": 412.3,
         "pdf_x_left": 61.2
       }
-    ]
+    ],
+    "death_type": "poginuo",
+    "death_date": "05.1944",
+    "death_place": "na O. Šolti"
   },
   {
     "last_name": "Ivić",
@@ -31900,7 +31954,10 @@
         "pdf_x_end": 412.0,
         "pdf_x_left": 61.4
       }
-    ]
+    ],
+    "death_type": "poginuo",
+    "death_date": "03.1945",
+    "death_place": "Bihać"
   },
   {
     "last_name": "Ivić",
@@ -31928,7 +31985,10 @@
     ],
     "birth_place": "Miljevci, Drniš",
     "rank": "borac",
-    "unit_detail": "4. bataljon"
+    "unit_detail": "4. bataljon",
+    "death_type": "poginuo",
+    "death_date": "1942",
+    "death_place": "Bosna"
   },
   {
     "last_name": "Ivić",
@@ -33687,7 +33747,10 @@
         "pdf_x_end": 411.7,
         "pdf_x_left": 60.0
       }
-    ]
+    ],
+    "death_type": "poginuo",
+    "death_date": "11.1943",
+    "death_place": "Pelješac"
   },
   {
     "last_name": "Jelavić",
@@ -33715,7 +33778,8 @@
         "pdf_x_end": 411.9,
         "pdf_x_left": 60.0
       }
-    ]
+    ],
+    "death_type": "poginuo"
   },
   {
     "last_name": "Jelaš",
@@ -34128,16 +34192,13 @@
         "ref_book": "zrtve-rata-1964-hrv"
       }
     ],
+    "death_type": "poginuo",
+    "death_date": "04.1945",
+    "death_place": "Klana",
     "ethnicity": "Hrvat",
     "borrowed": [
-      "death_date",
-      "death_place",
-      "death_type",
       "ethnicity"
-    ],
-    "death_type": "poginuo",
-    "death_date": "1945",
-    "death_place": "Rijeka"
+    ]
   },
   {
     "last_name": "Jenjić",
@@ -34993,7 +35054,15 @@
       }
     ],
     "ethnicity": "Hrvat",
-    "birth_date": "08.09.1919"
+    "birth_date": "08.09.1919",
+    "variants": {
+      "death": [
+        {
+          "date": "04.1943",
+          "place": "G. Vakuf"
+        }
+      ]
+    }
   },
   {
     "last_name": "Jović",
@@ -36907,7 +36976,15 @@
     ],
     "ethnicity": "Hrvat",
     "occupation": "đak",
-    "party": "SKOJ 1941"
+    "party": "SKOJ 1941",
+    "variants": {
+      "death": [
+        {
+          "date": "06.1943",
+          "place": "Prozor"
+        }
+      ]
+    }
   },
   {
     "last_name": "Jurčević",
@@ -37887,7 +37964,15 @@
         "rank": "borac",
         "unit_file": "3-dalmatinska-soldiers.json"
       }
-    ]
+    ],
+    "variants": {
+      "death": [
+        {
+          "date": "03.1943",
+          "place": "Gornji Vakuf"
+        }
+      ]
+    }
   },
   {
     "last_name": "Kaniža",
@@ -39844,7 +39929,10 @@
         "pdf_x_left": 59.4
       }
     ],
-    "unit_detail": "2. bataljon"
+    "unit_detail": "2. bataljon",
+    "death_type": "poginuo",
+    "death_date": "10.1944",
+    "death_place": "Neum"
   },
   {
     "last_name": "Kitarović",
@@ -40072,7 +40160,6 @@
     "birth_year": "",
     "source_url": "https://znaci.org/00001/32_1.htm",
     "soldier_id": "0036000882",
-    "death_place": "kod Gornjeg Vakufa febmara . godinc",
     "other_sources": [
       {
         "soldier_id": "0036010956",
@@ -40088,7 +40175,8 @@
     ],
     "death_type": "poginuo",
     "death_date": "02.1943",
-    "rank": "borac"
+    "rank": "borac",
+    "death_place": "Gornji Vakuf"
   },
   {
     "last_name": "Klarić",
@@ -40304,14 +40392,13 @@
     "death_date": "04.1944",
     "rank": "borac",
     "unit_detail": "4. bataljon",
+    "death_place": "Vis",
     "ethnicity": "Hrvat",
     "borrowed": [
       "birth_year",
-      "death_place",
       "ethnicity"
     ],
-    "birth_year": "1922",
-    "death_place": "Vis"
+    "birth_year": "1922"
   },
   {
     "last_name": "Klemar",
@@ -40584,16 +40671,13 @@
         "ref_book": "zrtve-rata-1964-hrv"
       }
     ],
+    "death_type": "poginuo",
+    "death_date": "04.1944",
+    "death_place": "Blato",
     "ethnicity": "Hrvat",
     "borrowed": [
-      "death_date",
-      "death_place",
-      "death_type",
       "ethnicity"
-    ],
-    "death_type": "poginuo",
-    "death_date": "1944",
-    "death_place": "Korčula"
+    ]
   },
   {
     "last_name": "Kocjančić",
@@ -40835,7 +40919,6 @@
     "birth_place": "Ogorje, Split",
     "death_type": "poginuo",
     "death_date": "04.1944",
-    "death_place": "na Vis ., pad aviona",
     "rank": "borac",
     "unit_detail": "4. bataljon",
     "other_sources": [
@@ -40851,7 +40934,8 @@
         "pdf_x_end": 382.9,
         "pdf_x_left": 24.7
       }
-    ]
+    ],
+    "death_place": "Vis"
   },
   {
     "last_name": "Kokeza",
@@ -42811,7 +42895,10 @@
         "pdf_x_end": 413.0,
         "pdf_x_left": 56.9
       }
-    ]
+    ],
+    "death_type": "poginuo",
+    "death_date": "11.1944",
+    "death_place": "Šibenik"
   },
   {
     "last_name": "Kovačević",
@@ -43334,14 +43421,13 @@
         "ref_book": "zrtve-rata-1964-bih"
       }
     ],
+    "death_type": "poginuo",
+    "death_date": "03.1943",
+    "death_place": "Nevesinje",
     "ethnicity": "Srbin",
     "borrowed": [
-      "death_date",
-      "death_type",
       "ethnicity"
-    ],
-    "death_type": "poginuo",
-    "death_date": "1943"
+    ]
   },
   {
     "last_name": "Kremnja",
@@ -43865,7 +43951,15 @@
     "death_place": "Hercegovina",
     "birth_place": "Radošći, Split",
     "rank": "borac",
-    "unit_detail": "1. bataljon"
+    "unit_detail": "1. bataljon",
+    "variants": {
+      "death": [
+        {
+          "date": "11.1944",
+          "place": "Šibenik"
+        }
+      ]
+    }
   },
   {
     "last_name": "Krkljaša",
@@ -46086,6 +46180,12 @@
     "variants": {
       "born": [
         "1911"
+      ],
+      "death": [
+        {
+          "date": "1943",
+          "place": "Drniš"
+        }
       ]
     }
   },
@@ -46663,7 +46763,10 @@
         "pdf_x_end": 411.4,
         "pdf_x_left": 62.9
       }
-    ]
+    ],
+    "death_type": "poginuo",
+    "death_date": "05.1944",
+    "death_place": "Vis"
   },
   {
     "last_name": "Legin",
@@ -46957,7 +47060,8 @@
         "pdf_x_end": 412.1,
         "pdf_x_left": 63.4
       }
-    ]
+    ],
+    "death_type": "poginuo"
   },
   {
     "last_name": "Lelas",
@@ -47913,7 +48017,6 @@
     "birth_place": "Klis, Split",
     "death_type": "poginuo",
     "death_date": "03.1943",
-    "death_place": "Nevesinje, . gođine",
     "rank": "borac",
     "unit_detail": "4. bataljon",
     "other_sources": [
@@ -47943,7 +48046,8 @@
         "rank": "borac",
         "unit_file": "4-splitska-soldiers.json"
       }
-    ]
+    ],
+    "death_place": "Nevesinje"
   },
   {
     "last_name": "Livić",
@@ -47955,7 +48059,6 @@
     "birth_year": "1921",
     "source_url": "https://znaci.org/00001/32_1.htm",
     "soldier_id": "0036001050",
-    "death_place": "Livno, . podine",
     "other_sources": [
       {
         "soldier_id": "0036011138",
@@ -47995,6 +48098,7 @@
     "death_date": "10.1942",
     "rank": "borac",
     "unit_detail": "4. bataljon",
+    "death_place": "Livno",
     "ethnicity": "Hrvat",
     "borrowed": [
       "ethnicity"
@@ -48170,7 +48274,6 @@
     "birth_year": "1913",
     "source_url": "https://znaci.org/00001/32_1.htm",
     "soldier_id": "0036001055",
-    "death_place": "Jajce, . podine",
     "other_sources": [
       {
         "soldier_id": "0036011141",
@@ -48189,7 +48292,8 @@
     "death_type": "poginuo",
     "death_date": "11.1942",
     "rank": "borac",
-    "unit_detail": "1. bataljon"
+    "unit_detail": "1. bataljon",
+    "death_place": "Jajce"
   },
   {
     "last_name": "Lolić",
@@ -48548,7 +48652,6 @@
     "birth_place": "Olib",
     "death_type": "poginuo",
     "death_date": "09.1944",
-    "death_place": "na Brač . gođine",
     "rank": "borac",
     "unit_detail": "4. bataljon",
     "other_sources": [
@@ -48573,6 +48676,7 @@
         "ref_book": "zrtve-rata-1964-hrv"
       }
     ],
+    "death_place": "Brač",
     "ethnicity": "Hrvat",
     "borrowed": [
       "ethnicity"
@@ -48617,7 +48721,7 @@
     "birth_year": "1919",
     "source_url": "https://znaci.org/00001/32_1.htm",
     "soldier_id": "0036001065",
-    "death_place": "kod Ja.ica . .godire",
+    "death_place": "Jajce",
     "other_sources": [
       {
         "soldier_id": "0036011150",
@@ -48821,7 +48925,10 @@
         "pdf_x_end": 411.2,
         "pdf_x_left": 54.1
       }
-    ]
+    ],
+    "death_type": "poginuo",
+    "death_date": "11.1944",
+    "death_place": "Knin"
   },
   {
     "last_name": "Lukin",
@@ -49768,14 +49875,20 @@
         "ref_book": "zrtve-rata-1964-hrv"
       }
     ],
+    "death_type": "poginuo",
+    "death_date": "03.1945",
+    "death_place": "Bihać",
     "ethnicity": "Hrvat",
     "borrowed": [
-      "death_date",
-      "death_type",
       "ethnicity"
     ],
-    "death_type": "poginuo",
-    "death_date": "1943"
+    "variants": {
+      "death": [
+        {
+          "date": "1943"
+        }
+      ]
+    }
   },
   {
     "last_name": "Majić",
@@ -51190,7 +51303,9 @@
         "pdf_x_left": 56.8
       }
     ],
-    "birth_place": "Split"
+    "birth_place": "Split",
+    "death_type": "poginuo",
+    "death_date": "1944"
   },
   {
     "last_name": "Marinić",
@@ -52672,7 +52787,7 @@
     ],
     "ethnicity": "Hrvat",
     "occupation": "radnik",
-    "death_date": "1943",
+    "death_date": "02.1943",
     "death_place": "Gornji Vakuf"
   },
   {
@@ -55537,8 +55652,6 @@
     "source_url": "https://znaci.org/00001/32_1.htm",
     "soldier_id": "0036001220",
     "death_type": "poginuo",
-    "death_date": "1944",
-    "death_place": "kod Knina novemb",
     "rank": "bolničarka",
     "other_sources": [
       {
@@ -55553,7 +55666,9 @@
         "pdf_y_end": 570.3,
         "pdf_x_left": 60.4
       }
-    ]
+    ],
+    "death_date": "11.1944",
+    "death_place": "Knin"
   },
   {
     "last_name": "Medić",
@@ -55691,7 +55806,8 @@
         "pdf_x_end": 410.7,
         "pdf_x_left": 59.4
       }
-    ]
+    ],
+    "death_type": "poginuo"
   },
   {
     "last_name": "Medić",
@@ -58100,7 +58216,10 @@
         "pdf_x_end": 405.7,
         "pdf_x_left": 49.0
       }
-    ]
+    ],
+    "death_type": "poginuo",
+    "death_date": "09.1943",
+    "death_place": "Klis"
   },
   {
     "last_name": "Milišić",
@@ -58212,14 +58331,12 @@
         "ref_book": "zrtve-rata-1964-hrv"
       }
     ],
+    "death_date": "12.1943",
+    "death_place": "Istočna Bosna",
     "ethnicity": "Hrvat",
     "borrowed": [
-      "death_date",
-      "death_place",
       "ethnicity"
-    ],
-    "death_date": "1943",
-    "death_place": "Istočna Bosna"
+    ]
   },
   {
     "last_name": "Miljković",
@@ -58348,7 +58465,10 @@
         "pdf_x_end": 405.7,
         "pdf_x_left": 48.8
       }
-    ]
+    ],
+    "death_type": "poginuo",
+    "death_date": "02.1943",
+    "death_place": "Gornji Vakuf"
   },
   {
     "last_name": "Miloš",
@@ -60034,7 +60154,8 @@
         "pdf_y_end": 124.8,
         "pdf_x_left": 57.4
       }
-    ]
+    ],
+    "death_type": "poginuo"
   },
   {
     "last_name": "Morožin",
@@ -62641,7 +62762,10 @@
         "pdf_x_end": 412.4,
         "pdf_x_left": 58.2
       }
-    ]
+    ],
+    "death_type": "poginuo",
+    "death_date": "11.1943",
+    "death_place": "Studenci"
   },
   {
     "last_name": "Oslavić",
@@ -63273,7 +63397,15 @@
     "birth_place": "Zrnovnica, Split",
     "ethnicity": "Hrvat",
     "party": "SKOJ",
-    "birth_date": "30.09.1920"
+    "birth_date": "30.09.1920",
+    "variants": {
+      "death": [
+        {
+          "date": "11.1942",
+          "place": "Livno"
+        }
+      ]
+    }
   },
   {
     "last_name": "Pamuković",
@@ -63509,7 +63641,10 @@
         "pdf_x_end": 413.1,
         "pdf_x_left": 58.7
       }
-    ]
+    ],
+    "death_type": "poginuo",
+    "death_date": "02.1945",
+    "death_place": "Široki Brijeg"
   },
   {
     "last_name": "Papić",
@@ -63953,7 +64088,10 @@
         "pdf_x_end": 413.6,
         "pdf_x_left": 59.2
       }
-    ]
+    ],
+    "death_type": "poginuo",
+    "death_date": "11.1944",
+    "death_place": "Knin"
   },
   {
     "last_name": "Paunović",
@@ -64236,7 +64374,10 @@
         "pdf_x_end": 381.9,
         "pdf_x_left": 26.8
       }
-    ]
+    ],
+    "death_type": "poginuo",
+    "death_date": "06.1944",
+    "death_place": "Brač"
   },
   {
     "last_name": "Pavlović",
@@ -65303,7 +65444,10 @@
         "pdf_x_end": 413.0,
         "pdf_x_left": 58.2
       }
-    ]
+    ],
+    "death_type": "poginuo",
+    "death_date": "04.1945",
+    "death_place": "Sv. Juraj"
   },
   {
     "last_name": "Perić",
@@ -65495,7 +65639,10 @@
         "pdf_x_end": 413.4,
         "pdf_x_left": 58.2
       }
-    ]
+    ],
+    "death_type": "poginuo",
+    "death_date": "03.1945",
+    "death_place": "Bihać"
   },
   {
     "last_name": "Peričić",
@@ -65623,7 +65770,10 @@
         "pdf_y_end": 775.1,
         "ref_book": "sibenik-zrtvama-do-pobjede-i-slobode"
       }
-    ]
+    ],
+    "death_type": "poginuo",
+    "death_date": "11.1943",
+    "death_place": "Pelješac"
   },
   {
     "last_name": "Perišić",
@@ -66090,7 +66240,10 @@
         "pdf_x_end": 414.2,
         "pdf_x_left": 59.2
       }
-    ]
+    ],
+    "death_type": "poginuo",
+    "death_date": "06.1944",
+    "death_place": "Brač"
   },
   {
     "last_name": "Perković",
@@ -67564,7 +67717,6 @@
     "birth_place": "Postojna",
     "death_type": "poginuo",
     "death_date": "11.1944",
-    "death_place": "Knin, . gođine",
     "rank": "borac",
     "unit_detail": "3. bataljon",
     "other_sources": [
@@ -67589,6 +67741,7 @@
         "ref_book": "zrtve-rata-1964-slo"
       }
     ],
+    "death_place": "Knin",
     "ethnicity": "Slovenac",
     "borrowed": [
       "ethnicity"
@@ -67771,7 +67924,6 @@
     "birth_place": "Mrljane, Biograd",
     "death_type": "poginuo",
     "death_date": "10.1944",
-    "death_place": "kod Neuma, . gođine",
     "rank": "borac",
     "unit_detail": "4. bataljon",
     "other_sources": [
@@ -67787,7 +67939,8 @@
         "pdf_x_end": 387.2,
         "pdf_x_left": 28.0
       }
-    ]
+    ],
+    "death_place": "Neum"
   },
   {
     "last_name": "Pikunić",
@@ -68458,7 +68611,10 @@
         "pdf_x_end": 414.9,
         "pdf_x_left": 58.2
       }
-    ]
+    ],
+    "death_type": "poginuo",
+    "death_date": "1944",
+    "death_place": "Zvečanje"
   },
   {
     "last_name": "Pivčević",
@@ -68915,15 +69071,20 @@
       }
     ],
     "death_type": "poginuo",
+    "death_date": "10.1943",
+    "death_place": "Studenec",
+    "ethnicity": "Hrvat",
     "borrowed": [
-      "death_date",
-      "death_place",
-      "death_type",
       "ethnicity"
     ],
-    "death_date": "16.11.1943",
-    "death_place": "Studenci, Imotski",
-    "ethnicity": "Hrvat"
+    "variants": {
+      "death": [
+        {
+          "date": "16.11.1943",
+          "place": "Studenec"
+        }
+      ]
+    }
   },
   {
     "last_name": "Pletikosić",
@@ -69100,17 +69261,21 @@
         "ref_book": "zrtve-rata-1964-hrv"
       }
     ],
+    "death_type": "poginuo",
+    "death_date": "03.1945",
+    "death_place": "Bihać",
     "ethnicity": "Hrvat",
     "borrowed": [
-      "death_date",
-      "death_type",
       "ethnicity"
     ],
-    "death_type": "poginuo",
-    "death_date": "1943",
     "variants": {
       "born": [
         "1910"
+      ],
+      "death": [
+        {
+          "date": "1943"
+        }
       ]
     }
   },
@@ -69274,7 +69439,10 @@
         "pdf_x_end": 415.1,
         "pdf_x_left": 59.9
       }
-    ]
+    ],
+    "death_type": "poginuo",
+    "death_date": "05.1945",
+    "death_place": "Ilirska Bistrica"
   },
   {
     "last_name": "Poljak",
@@ -69356,16 +69524,21 @@
         "ref_book": "zrtve-rata-1964-hrv"
       }
     ],
+    "death_place": "Grahovo, Crna Gora",
+    "death_type": "poginuo",
+    "death_date": "1944",
     "ethnicity": "Hrvat",
     "borrowed": [
-      "death_date",
-      "death_place",
-      "death_type",
       "ethnicity"
     ],
-    "death_type": "poginuo",
-    "death_date": "1943",
-    "death_place": "Sutjeska"
+    "variants": {
+      "death": [
+        {
+          "date": "1943",
+          "place": "Sutjeska"
+        }
+      ]
+    }
   },
   {
     "last_name": "Poljičak",
@@ -70153,7 +70326,6 @@
     "birth_place": "Kljake, Drniš",
     "death_type": "poginuo",
     "death_date": "04.1944",
-    "death_place": "na Korčuli . gođine",
     "rank": "bolničarka",
     "other_sources": [
       {
@@ -70169,7 +70341,8 @@
         "pdf_x_left": 24.2
       }
     ],
-    "unit_detail": "2. bataljon"
+    "unit_detail": "2. bataljon",
+    "death_place": "Korčula"
   },
   {
     "last_name": "Prelić",
@@ -70712,7 +70885,7 @@
       }
     ],
     "birth_place": "Bročanac, Split",
-    "death_place": "kod Neveslnia . gorttnp",
+    "death_place": "Nevesinje",
     "unit_detail": "3. bataljon",
     "ethnicity": "Srbin",
     "borrowed": [
@@ -71436,7 +71609,9 @@
         "pdf_x_end": 411.9,
         "pdf_x_left": 56.8
       }
-    ]
+    ],
+    "death_type": "poginuo",
+    "death_date": "03.1943"
   },
   {
     "last_name": "Radalj",
@@ -71537,7 +71712,10 @@
         "pdf_x_end": 412.4,
         "pdf_x_left": 57.5
       }
-    ]
+    ],
+    "death_type": "poginuo",
+    "death_date": "02.1943",
+    "death_place": "Livno"
   },
   {
     "last_name": "Radelić",
@@ -71959,7 +72137,10 @@
         "pdf_x_end": 410.2,
         "pdf_x_left": 57.5
       }
-    ]
+    ],
+    "death_type": "poginuo",
+    "death_date": "11.1944",
+    "death_place": "Šibenik"
   },
   {
     "last_name": "Radić",
@@ -72360,7 +72541,6 @@
     "birth_place": "Radučić, Knin",
     "death_type": "poginuo",
     "death_date": "03.1943",
-    "death_place": "kod G. Vakufa . gođine",
     "rank": "borac",
     "unit_detail": "4. bataljon",
     "other_sources": [
@@ -72385,6 +72565,7 @@
         "ref_book": "zrtve-rata-1964-hrv"
       }
     ],
+    "death_place": "G. Vakuf",
     "ethnicity": "Srbin",
     "borrowed": [
       "birth_year",
@@ -75420,7 +75601,7 @@
     "birth_place": "Split",
     "death_type": "poginuo",
     "death_date": "02.1945",
-    "death_place": "na Sirokom Brijeg . gocline",
+    "death_place": "Široki Brijeg",
     "rank": "borac",
     "unit_detail": "4. bataljon",
     "other_sources": [
@@ -76543,23 +76724,26 @@
         "unit_file": "3-dalmatinska-soldiers.json"
       }
     ],
+    "death_type": "poginuo",
+    "death_date": "10.1943",
+    "death_place": "Pelješac",
     "ethnicity": "Hrvat",
     "borrowed": [
-      "death_date",
-      "death_place",
-      "death_type",
       "ethnicity",
       "occupation",
       "party"
     ],
     "occupation": "zemljoradnik",
-    "death_type": "poginuo",
-    "death_date": "1944",
-    "death_place": "Pelješc",
     "party": "SKOJ 1942",
     "variants": {
       "born": [
         "1925"
+      ],
+      "death": [
+        {
+          "date": "1944",
+          "place": "Pelješac"
+        }
       ]
     }
   },
@@ -78328,7 +78512,8 @@
         "pdf_x_end": 411.8,
         "pdf_x_left": 56.7
       }
-    ]
+    ],
+    "death_type": "poginuo"
   },
   {
     "last_name": "Senduka",
@@ -78900,16 +79085,21 @@
         "ref_book": "zrtve-rata-1964-hrv"
       }
     ],
+    "death_type": "poginuo",
+    "death_date": "09.1943",
+    "death_place": "Klis",
     "ethnicity": "Hrvat",
     "borrowed": [
-      "death_date",
-      "death_place",
-      "death_type",
       "ethnicity"
     ],
-    "death_type": "ubijen",
-    "death_date": "1942",
-    "death_place": "Klis"
+    "variants": {
+      "death": [
+        {
+          "date": "1942",
+          "place": "Klis"
+        }
+      ]
+    }
   },
   {
     "last_name": "Sevelj",
@@ -79431,16 +79621,13 @@
         "ref_book": "zrtve-rata-1964-hrv"
       }
     ],
+    "death_type": "poginuo",
+    "death_date": "04.1945",
+    "death_place": "Klana",
     "ethnicity": "Srbin",
     "borrowed": [
-      "death_date",
-      "death_place",
-      "death_type",
       "ethnicity"
     ],
-    "death_type": "poginuo",
-    "death_date": "1945",
-    "death_place": "Trst",
     "variants": {
       "born": [
         "1926"
@@ -79942,16 +80129,21 @@
     ],
     "rank": "borac",
     "unit_detail": "2. bataljon",
+    "death_type": "poginuo",
+    "death_date": "10.1944",
+    "death_place": "Neum",
     "ethnicity": "Hrvat",
     "borrowed": [
-      "death_date",
-      "death_place",
-      "death_type",
       "ethnicity"
     ],
-    "death_type": "poginuo",
-    "death_date": "1944",
-    "death_place": "Neretva, Metković"
+    "variants": {
+      "death": [
+        {
+          "date": "1944",
+          "place": "Neretva, Metković"
+        }
+      ]
+    }
   },
   {
     "last_name": "Siško",
@@ -82331,7 +82523,10 @@
         "pdf_x_end": 414.5,
         "pdf_x_left": 59.0
       }
-    ]
+    ],
+    "death_type": "poginuo",
+    "death_date": "04.1945",
+    "death_place": "Krk"
   },
   {
     "last_name": "Srdanović",
@@ -82834,7 +83029,10 @@
         "pdf_x_left": 59.2
       }
     ],
-    "birth_place": "Blizna, Derventa"
+    "birth_place": "Blizna, Derventa",
+    "death_type": "poginuo",
+    "death_date": "04.1945",
+    "death_place": "Klana"
   },
   {
     "last_name": "Stanin",
@@ -83820,6 +84018,9 @@
     "birth_place": "Šibenik",
     "rank": "borac",
     "unit_detail": "4. bataljon",
+    "death_type": "poginuo",
+    "death_place": "Široki Brijeg",
+    "death_date": "09.02.1945",
     "other_sources": [
       {
         "soldier_id": "9021037906",
@@ -83845,13 +84046,8 @@
     "ethnicity": "Hrvat",
     "borrowed": [
       "death_date",
-      "death_place",
-      "death_type",
       "ethnicity"
-    ],
-    "death_type": "poginuo",
-    "death_date": "09.02.1945",
-    "death_place": "Široki brijeg mostar"
+    ]
   },
   {
     "last_name": "Stropin",
@@ -84585,16 +84781,21 @@
     "birth_place": "Gradac, Ploče",
     "rank": "borac",
     "unit_detail": "3. bataljon",
+    "death_type": "poginuo",
+    "death_date": "11.1944",
+    "death_place": "Knin",
     "ethnicity": "Hrvat",
     "borrowed": [
-      "death_date",
-      "death_place",
-      "death_type",
       "ethnicity"
     ],
-    "death_type": "poginuo",
-    "death_date": "1943",
-    "death_place": "Knin"
+    "variants": {
+      "death": [
+        {
+          "date": "1943",
+          "place": "Knin"
+        }
+      ]
+    }
   },
   {
     "last_name": "Sutić",
@@ -85055,7 +85256,10 @@
         "pdf_x_end": 410.9,
         "pdf_x_left": 58.8
       }
-    ]
+    ],
+    "death_type": "poginuo",
+    "death_date": "02.1945",
+    "death_place": "Široki Brijeg"
   },
   {
     "last_name": "Švorinić",
@@ -85927,7 +86131,6 @@
     "birth_place": "Klis, Split",
     "death_type": "poginuo",
     "death_date": "03.1943",
-    "death_place": "Konjic, . gođine",
     "other_sources": [
       {
         "soldier_id": "0036012025",
@@ -85950,6 +86153,7 @@
         "ref_book": "zrtve-rata-1964-hrv"
       }
     ],
+    "death_place": "Konjic",
     "ethnicity": "Hrvat",
     "borrowed": [
       "ethnicity"
@@ -94469,7 +94673,7 @@
     "soldier_id": "0036002110",
     "birth_place": "Dragarevo, Štip",
     "death_type": "poginuo",
-    "death_place": "u Ilir",
+    "death_place": "Ilirska Bistrica",
     "rank": "borac",
     "unit_detail": "1. bataljon",
     "other_sources": [
@@ -94485,7 +94689,8 @@
         "pdf_x_end": 386.7,
         "pdf_x_left": 28.0
       }
-    ]
+    ],
+    "death_date": "05.1945"
   },
   {
     "last_name": "Šaban",
@@ -94825,16 +95030,21 @@
         "ref_book": "zrtve-rata-1964-hrv"
       }
     ],
+    "death_type": "poginuo",
+    "death_date": "12.1944",
+    "death_place": "Knin",
     "ethnicity": "Hrvat",
     "borrowed": [
-      "death_date",
-      "death_place",
-      "death_type",
       "ethnicity"
     ],
-    "death_type": "poginuo",
-    "death_date": "1943",
-    "death_place": "Požužlje"
+    "variants": {
+      "death": [
+        {
+          "date": "1943",
+          "place": "Požužlje"
+        }
+      ]
+    }
   },
   {
     "last_name": "Ševo",
@@ -94862,7 +95072,10 @@
         "pdf_x_end": 411.9,
         "pdf_x_left": 58.4
       }
-    ]
+    ],
+    "death_type": "poginuo",
+    "death_date": "11.1944",
+    "death_place": "Knin"
   },
   {
     "last_name": "Šitin",
@@ -104076,13 +104289,11 @@
     ],
     "party": "SKOJ 1938, KPJ 1941",
     "death_type": "poginuo",
-    "borrowed": [
-      "death_date",
-      "death_place",
-      "death_type"
-    ],
-    "death_date": "1943",
+    "death_date": "08.06.1943",
     "death_place": "Tara",
+    "borrowed": [
+      "death_place"
+    ],
     "birth_date": "13.03.1918"
   },
   {
@@ -119276,7 +119487,10 @@
     "pdf_x_left": 53.2,
     "birth_place": "Dubrava, Šibenik",
     "rank": "borac",
-    "unit_detail": "1. bataljon"
+    "unit_detail": "1. bataljon",
+    "death_type": "poginuo",
+    "death_date": "10.1943",
+    "death_place": "Pelješac"
   },
   {
     "last_name": "Livić",
@@ -124737,11 +124951,11 @@
     "ethnicity": "Hrvat",
     "occupation": "trgovački pomoćnik",
     "death_type": "poginuo",
-    "death_date": "1942",
     "death_place": "kraj Studenih Vrila",
     "rank": "kurir",
     "party": "KPJ",
-    "unit_detail": "10. hercegovačka brigada"
+    "unit_detail": "10. hercegovačka brigada",
+    "death_date": "08.1942"
   },
   {
     "soldier_id": "0036900034",
@@ -125371,9 +125585,9 @@
     "occupation": "domaćica",
     "death_type": "poginuo",
     "death_date": "17.10.1943",
-    "death_place": "kod Zrmanje u Lici njemačke avijacije",
     "rank": "bolničarka",
-    "unit_detail": "1. bataljon"
+    "unit_detail": "1. bataljon",
+    "death_place": "kod Zrmanje u Lici"
   },
   {
     "soldier_id": "0036900051",

@@ -4982,7 +4982,6 @@
     "additional_info": "rođ. 1925. Glamočani. Stupila u NOV 1943. u novembru. Poginula u novembru 1943. na Bos. Gradišku.",
     "birth_year": "1925",
     "death_type": "poginuo",
-    "death_date": "1943",
     "pdf_page": 19,
     "pdf_y": 218.4,
     "pdf_x": 90.1,
@@ -4992,7 +4991,8 @@
     "birth_place": "Glamočani, Laktaši",
     "soldier_id": "0107000198",
     "pdf_x_end": 354.4,
-    "pdf_x_left": 73.0
+    "pdf_x_left": 73.0,
+    "death_date": "11.1943"
   },
   {
     "last_name": "Janjuz",
@@ -5060,7 +5060,6 @@
     "additional_info": "rođ. 1925. Glamočani. Stupio u NOV februara 1944. Poginuo u januaru 1945. kod Prijedora.",
     "birth_year": "1925",
     "death_type": "poginuo",
-    "death_date": "1945",
     "pdf_page": 19,
     "pdf_y": 166.3,
     "pdf_x": 90.1,
@@ -5070,7 +5069,8 @@
     "birth_place": "Glamočani, Laktaši",
     "soldier_id": "0107000202",
     "pdf_x_end": 354.3,
-    "pdf_x_left": 73.3
+    "pdf_x_left": 73.3,
+    "death_date": "01.1945"
   },
   {
     "last_name": "Janjuš",
@@ -6275,7 +6275,6 @@
     "additional_info": "rođ. 1928. Glamočani. Stupio u NOV avgusta 1943. Poginuo u maju 1944. kod Ramići — Tunjice.",
     "birth_year": "1928",
     "death_type": "poginuo",
-    "death_date": "1944",
     "pdf_page": 19,
     "pdf_y": 183.6,
     "pdf_x": 90.1,
@@ -6286,6 +6285,7 @@
     "soldier_id": "0107000251",
     "pdf_x_end": 354.2,
     "pdf_x_left": 73.3,
+    "death_date": "05.1944",
     "other_sources": [
       {
         "soldier_id": "9022020777",
@@ -17465,7 +17465,9 @@
       "0122960649"
     ],
     "rank": "borac",
-    "birth_place": "Piskavica"
+    "birth_place": "Piskavica",
+    "death_type": "poginuo",
+    "death_date": "1944"
   },
   {
     "soldier_id": "0107900012",
@@ -17658,7 +17660,9 @@
       "0122960709"
     ],
     "rank": "borac",
-    "birth_place": "Piskavica"
+    "birth_place": "Piskavica",
+    "death_type": "poginuo",
+    "death_date": "1944"
   },
   {
     "soldier_id": "0107900061",
@@ -17936,7 +17940,9 @@
       "0122960688"
     ],
     "rank": "borac",
-    "birth_place": "Piskavica"
+    "birth_place": "Piskavica",
+    "death_type": "poginuo",
+    "death_date": "1945"
   },
   {
     "soldier_id": "0107900002",
@@ -17953,7 +17959,9 @@
       "0122960687"
     ],
     "rank": "borac",
-    "birth_place": "Piskavica"
+    "birth_place": "Piskavica",
+    "death_type": "poginuo",
+    "death_date": "1944"
   },
   {
     "soldier_id": "0107900035",
@@ -18225,7 +18233,9 @@
       "0122960701"
     ],
     "rank": "borac",
-    "birth_place": "Piskavica"
+    "birth_place": "Piskavica",
+    "death_type": "poginuo",
+    "death_date": "1944"
   },
   {
     "soldier_id": "0107900069",
@@ -18345,7 +18355,14 @@
     "former_ids": [
       "0122960772"
     ],
-    "rank": "borac"
+    "rank": "borac",
+    "variants": {
+      "death": [
+        {
+          "date": "1945"
+        }
+      ]
+    }
   },
   {
     "soldier_id": "0107900053",
@@ -18379,7 +18396,9 @@
       "0122960715"
     ],
     "rank": "borac",
-    "birth_place": "Piskavica"
+    "birth_place": "Piskavica",
+    "death_type": "poginuo",
+    "death_date": "1944"
   },
   {
     "soldier_id": "0107900050",
@@ -18532,7 +18551,9 @@
       "0122960771"
     ],
     "rank": "borac",
-    "birth_place": "Niševići"
+    "birth_place": "Niševići",
+    "death_type": "poginuo",
+    "death_date": "1944"
   },
   {
     "soldier_id": "0107900045",
@@ -18685,7 +18706,9 @@
       "0122960712"
     ],
     "rank": "borac",
-    "birth_place": "Piskavica"
+    "birth_place": "Piskavica",
+    "death_type": "poginuo",
+    "death_date": "1944"
   },
   {
     "soldier_id": "0107900049",

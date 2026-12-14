@@ -1460,12 +1460,11 @@
     ],
     "birth_place": "Deliblato",
     "rank": "borac",
+    "death_date": "30.11.1944",
     "ethnicity": "Srbin",
     "borrowed": [
-      "death_date",
       "ethnicity"
-    ],
-    "death_date": "1944"
+    ]
   },
   {
     "last_name": "Augsin",
@@ -2068,7 +2067,7 @@
     "death_date": "11.12.1944",
     "rank": "borac",
     "pdf_x_end": 362.1,
-    "death_place": "Drave ., Bistrinci"
+    "death_place": "Drava, Bistrinci"
   },
   {
     "last_name": "Babić",
@@ -5321,6 +5320,9 @@
     "birth_place": "Novi Sad",
     "rank": "borac",
     "pdf_x_end": 353.2,
+    "death_type": "poginuo",
+    "death_date": "11.1944",
+    "death_place": "Našice",
     "other_sources": [
       {
         "soldier_id": "9027003797",
@@ -5333,14 +5335,8 @@
     ],
     "ethnicity": "Srbin",
     "borrowed": [
-      "death_date",
-      "death_place",
-      "death_type",
       "ethnicity"
-    ],
-    "death_type": "poginuo",
-    "death_date": "1944",
-    "death_place": "Našice"
+    ]
   },
   {
     "last_name": "Beška",
@@ -5550,7 +5546,10 @@
     "soldier_id": "0022000263",
     "birth_place": "Negotin",
     "rank": "borac",
-    "pdf_x_end": 366.9
+    "pdf_x_end": 366.9,
+    "death_type": "poginuo",
+    "death_date": "09.08.1945",
+    "death_place": "Morava"
   },
   {
     "last_name": "Bilner",
@@ -5954,6 +5953,10 @@
     "pdf_x_end": 347.4,
     "death_type": "poginuo",
     "death_date": "1944",
+    "death_place": "Belišće",
+    "borrowed": [
+      "death_place"
+    ],
     "other_sources": [
       {
         "soldier_id": "0111010146",
@@ -35781,6 +35784,10 @@
     "pdf_x_end": 365.4,
     "death_type": "poginuo",
     "death_date": "1945",
+    "death_place": "Adolfovac",
+    "borrowed": [
+      "death_place"
+    ],
     "other_sources": [
       {
         "soldier_id": "0111010795",
@@ -43625,7 +43632,8 @@
     "soldier_id": "0022002012",
     "birth_place": "Mikpuševci",
     "rank": "borac",
-    "pdf_x_end": 348.2
+    "pdf_x_end": 348.2,
+    "death_type": "poginuo"
   },
   {
     "last_name": "Mudri",
@@ -43662,6 +43670,9 @@
     "pdf_x_end": 365.1,
     "birth_place": "Vukovar",
     "rank": "desetar",
+    "death_type": "poginuo",
+    "death_date": "10.1944",
+    "death_place": "Petrovaradin",
     "other_sources": [
       {
         "soldier_id": "9021055858",
@@ -43701,14 +43712,8 @@
     ],
     "ethnicity": "ostalo",
     "borrowed": [
-      "death_date",
-      "death_place",
-      "death_type",
       "ethnicity"
-    ],
-    "death_type": "poginuo",
-    "death_date": "1944",
-    "death_place": "Petrovaradin"
+    ]
   },
   {
     "last_name": "Mudrinski",
@@ -51707,6 +51712,9 @@
     "birth_place": "Stari Sivac",
     "rank": "borac",
     "pdf_x_end": 350.0,
+    "death_type": "poginuo",
+    "death_date": "11.1944",
+    "death_place": "Batina",
     "other_sources": [
       {
         "soldier_id": "9027003026",
@@ -51719,14 +51727,8 @@
     ],
     "ethnicity": "Srbin",
     "borrowed": [
-      "death_date",
-      "death_place",
-      "death_type",
       "ethnicity"
-    ],
-    "death_type": "poginuo",
-    "death_date": "1944",
-    "death_place": "Batina skela"
+    ]
   },
   {
     "last_name": "Plavšić",
@@ -54313,6 +54315,8 @@
     "pdf_x_end": 348.6,
     "birth_place": "Mala Vašica",
     "rank": "borac",
+    "death_type": "poginuo",
+    "death_date": "29.08.1944",
     "other_sources": [
       {
         "soldier_id": "9027007369",
@@ -54325,13 +54329,9 @@
     ],
     "ethnicity": "Srbin",
     "borrowed": [
-      "death_date",
       "death_place",
-      "death_type",
       "ethnicity"
     ],
-    "death_type": "poginuo",
-    "death_date": "1944",
     "death_place": "Bekteš"
   },
   {
@@ -55573,6 +55573,9 @@
     "birth_place": "Novi Sad",
     "rank": "borac",
     "pdf_x_end": 355.2,
+    "death_type": "poginuo",
+    "death_date": "16.11.1944",
+    "death_place": "Batina",
     "other_sources": [
       {
         "soldier_id": "9027003731",
@@ -55585,14 +55588,16 @@
     ],
     "ethnicity": "Srbin",
     "borrowed": [
-      "death_date",
-      "death_place",
-      "death_type",
       "ethnicity"
     ],
-    "death_type": "poginuo",
-    "death_date": "1945",
-    "death_place": "Bariče"
+    "variants": {
+      "death": [
+        {
+          "date": "1945",
+          "place": "Bariče"
+        }
+      ]
+    }
   },
   {
     "last_name": "Rajkov",
@@ -58179,15 +58184,12 @@
       }
     ],
     "death_type": "poginuo",
-    "borrowed": [
-      "death_date",
-      "death_place",
-      "death_type",
-      "ethnicity"
-    ],
+    "death_date": "21.11.1944",
+    "death_place": "Dunav",
     "ethnicity": "ostalo",
-    "death_date": "1944",
-    "death_place": "Zmajevac, Batina"
+    "borrowed": [
+      "ethnicity"
+    ]
   },
   {
     "last_name": "Salazin",

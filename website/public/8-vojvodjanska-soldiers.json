@@ -19927,7 +19927,9 @@
     "pdf_y_end": 457.3,
     "pdf_file": "8-vojvodjanska.pdf",
     "soldier_id": "0078000658",
-    "pdf_x_end": 353.6
+    "pdf_x_end": 353.6,
+    "death_date": "20.01.1945",
+    "death_place": "Suhomlaka"
   },
   {
     "last_name": "Orlović",
@@ -22268,8 +22270,9 @@
     "pdf_y_end": 518.3,
     "pdf_file": "8-vojvodjanska.pdf",
     "soldier_id": "0078000732",
-    "death_place": "kod Bakše, pust",
-    "pdf_x_end": 344.2
+    "death_place": "Bakša, Mađarska",
+    "pdf_x_end": 344.2,
+    "death_date": "18.02.1945"
   },
   {
     "last_name": "Poljaković",
@@ -27682,7 +27685,9 @@
     "pdf_y_end": 196.2,
     "pdf_file": "8-vojvodjanska.pdf",
     "soldier_id": "0078000908",
-    "pdf_x_end": 339.1
+    "pdf_x_end": 339.1,
+    "death_date": "30.03.1945",
+    "death_place": "Stapar"
   },
   {
     "last_name": "Tomašev",
@@ -29461,7 +29466,7 @@
     "pdf_file": "8-vojvodjanska.pdf",
     "soldier_id": "0078000968",
     "pdf_x_end": 339.9,
-    "death_date": "30.11.1944",
+    "death_date": "20.11.1944",
     "death_place": "Drava",
     "rank": "borac",
     "other_sources": [
@@ -29491,7 +29496,15 @@
         "pdf_x_end": 366.7,
         "unit_file": "51-divizija-soldiers.json"
       }
-    ]
+    ],
+    "variants": {
+      "death": [
+        {
+          "date": "30.11.1944",
+          "place": "Drava"
+        }
+      ]
+    }
   },
   {
     "last_name": "Vojnić",

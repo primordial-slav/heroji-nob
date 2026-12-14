@@ -6679,6 +6679,10 @@
         "rank": "borac",
         "unit_file": "druga-licka-soldiers.json"
       }
+    ],
+    "death_date": "23.01.1945",
+    "borrowed": [
+      "death_date"
     ]
   },
   {
@@ -8762,6 +8766,9 @@
     "source_page": 377,
     "soldier_id": "0118000279",
     "birth_place": "Merdželat, Dervenska, Svrljig",
+    "death_type": "poginuo",
+    "death_date": "08.05.1945",
+    "death_place": "Lužani",
     "other_sources": [
       {
         "soldier_id": "9025032036",
@@ -8774,14 +8781,16 @@
     ],
     "ethnicity": "Srbin",
     "borrowed": [
-      "death_date",
-      "death_place",
-      "death_type",
       "ethnicity"
     ],
-    "death_type": "poginuo",
-    "death_date": "1945",
-    "death_place": "Vrbanje"
+    "variants": {
+      "death": [
+        {
+          "date": "1945",
+          "place": "Vrbanje"
+        }
+      ]
+    }
   },
   {
     "last_name": "Jović",
@@ -10314,7 +10323,8 @@
     "soldier_id": "0118000330",
     "birth_place": "Rudopolje, Bruvno, Gračac",
     "death_type": "poginuo",
-    "death_date": "1942"
+    "death_date": "28.10.1942",
+    "death_place": "Velika Popina"
   },
   {
     "last_name": "Krainović",
@@ -13275,6 +13285,9 @@
     "source_page": 384,
     "soldier_id": "0118000434",
     "birth_place": "Koraćica, Mladenovac",
+    "death_type": "poginuo",
+    "death_date": "31.01.1945",
+    "death_place": "Ilinci",
     "other_sources": [
       {
         "soldier_id": "9013003847",
@@ -27549,7 +27562,8 @@
     "source_url": "https://biblioteka.poreklo.rs/ResCarta/jsp/RcWebImageViewer.jsp?doc_id=b6ed63f4-83a8-458b-80d7-1d3dff4a056f/00000001/00000001/00009287&pg_seq=410",
     "source_page": 405,
     "soldier_id": "0118000851",
-    "birth_place": "Medak, Gospić"
+    "birth_place": "Medak, Gospić",
+    "death_type": "umro"
   },
   {
     "last_name": "Uzelac",
@@ -29798,7 +29812,10 @@
     "source_url": "https://biblioteka.poreklo.rs/ResCarta/jsp/RcWebImageViewer.jsp?doc_id=b6ed63f4-83a8-458b-80d7-1d3dff4a056f/00000001/00000001/00009287&pg_seq=372",
     "source_page": 367,
     "soldier_id": "0118000916",
-    "birth_place": "Komić, Udbina"
+    "birth_place": "Komić, Udbina",
+    "death_type": "poginuo",
+    "death_date": "21.03.1943",
+    "death_place": "Lovinac"
   },
   {
     "last_name": "Ćurčić",
@@ -29812,6 +29829,9 @@
     "source_page": 367,
     "soldier_id": "0118000917",
     "birth_place": "Komić, Udbina",
+    "death_type": "poginuo",
+    "death_date": "21.03.1943",
+    "death_place": "Lovinac",
     "other_sources": [
       {
         "soldier_id": "9008001101",
@@ -39280,7 +39300,10 @@
     "occupation": "seljak",
     "rank": "borac",
     "unit_detail": "3. bataljon",
-    "birth_place": "Medak"
+    "birth_place": "Medak",
+    "death_type": "poginuo",
+    "death_date": "11.1943",
+    "death_place": "na brdu Čememica kod Srba"
   },
   {
     "soldier_id": "0118900043",
@@ -45216,6 +45239,10 @@
     "unit_detail": "2. bataljon",
     "variants": {
       "death": [
+        {
+          "date": "08.09.1944",
+          "place": "Jelova gora, Užice"
+        },
         {
           "date": "1945",
           "place": "Donji Lapac"

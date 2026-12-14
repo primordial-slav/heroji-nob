@@ -363,6 +363,7 @@
     "rank": "komandir čete",
     "unit_detail": "1. bataljon",
     "death_place": "Sremska Mitrovica",
+    "death_date": "11.1944",
     "other_sources": [
       {
         "soldier_id": "9014009277",
@@ -571,7 +572,10 @@
     "pdf_x_end": 391.1,
     "birth_place": "Baličevac, Merošina",
     "occupation": "zemljoradnik",
-    "rank": "borac"
+    "rank": "borac",
+    "death_date": "17.06.1944",
+    "death_place": "Blace",
+    "death_type": "ubijen"
   },
   {
     "last_name": "Anđelković",
@@ -591,7 +595,10 @@
     "birth_place": "Baličevac, Merošina",
     "occupation": "zemljoradnik",
     "rank": "borac",
-    "unit_detail": "2. bataljon"
+    "unit_detail": "2. bataljon",
+    "death_date": "17.06.1944",
+    "death_place": "Blace",
+    "death_type": "ubijen"
   },
   {
     "last_name": "Anđelković",
@@ -612,6 +619,9 @@
     "occupation": "zemljoradnik",
     "rank": "kurir",
     "unit_detail": "2. četa, 2. bataljon",
+    "death_date": "10.1944",
+    "death_place": "Leštane, Grocka",
+    "death_type": "ubijen",
     "other_sources": [
       {
         "soldier_id": "9025026846",
@@ -636,14 +646,8 @@
     ],
     "ethnicity": "Srbin",
     "borrowed": [
-      "death_date",
-      "death_place",
-      "death_type",
       "ethnicity"
-    ],
-    "death_type": "poginuo",
-    "death_date": "1944",
-    "death_place": "Leštak, Beograd"
+    ]
   },
   {
     "last_name": "Anđelković",
@@ -1565,7 +1569,9 @@
     "pdf_y_end": 485.2,
     "pdf_file": "5-srpska.pdf",
     "soldier_id": "0127000042",
-    "pdf_x_end": 358.9
+    "pdf_x_end": 358.9,
+    "death_date": "proleće 1944",
+    "death_type": "streljan"
   },
   {
     "last_name": "Bani",
@@ -4902,7 +4908,8 @@
     "birth_place": "Biljeg, Merošina",
     "occupation": "fizički radnik",
     "death_type": "poginuo",
-    "death_date": "1944"
+    "death_place": "Jablanica",
+    "death_date": "07.1944"
   },
   {
     "last_name": "Ignjatović",
@@ -6794,7 +6801,10 @@
     "birth_place": "Baličevac, Merošina",
     "occupation": "zemljoradnik",
     "rank": "borac",
-    "unit_detail": "3. bataljon"
+    "unit_detail": "3. bataljon",
+    "death_date": "17.06.1944",
+    "death_place": "Blace",
+    "death_type": "ubijen"
   },
   {
     "last_name": "Janković",
@@ -7677,8 +7687,8 @@
     "soldier_id": "0127000215",
     "pdf_x_end": 357.9,
     "death_type": "poginuo",
-    "death_date": "1945",
     "death_place": "Šarengrad, Sremski front",
+    "death_date": "01.1945",
     "other_sources": [
       {
         "soldier_id": "9013002644",
@@ -9261,9 +9271,9 @@
     "birth_place": "Ozrem, Gornji Milanovac",
     "occupation": "zemljoradnik",
     "death_type": "umro",
-    "death_date": "1945",
     "rank": "borac",
     "unit_detail": "4. bataljon",
+    "death_date": "06.1945",
     "other_sources": [
       {
         "soldier_id": "9014009420",
@@ -13849,8 +13859,8 @@
     "occupation": "zemljoradnik",
     "rank": "borac",
     "unit_detail": "3. bataljon",
-    "death_type": "poginuo",
-    "death_date": "16.06.1944",
+    "death_type": "ubijen",
+    "death_date": "17.06.1944",
     "death_place": "Blace",
     "other_sources": [
       {
@@ -13867,7 +13877,15 @@
         "since": "1944-06-12",
         "unit_file": "4-srpska-soldiers.json"
       }
-    ]
+    ],
+    "variants": {
+      "death": [
+        {
+          "date": "16.06.1944",
+          "place": "Blace"
+        }
+      ]
+    }
   },
   {
     "last_name": "Milenković",
@@ -19268,9 +19286,9 @@
     "birth_place": "Bajčince, Prokuplje",
     "occupation": "zemljoradnik",
     "death_type": "poginuo",
-    "death_date": "1944",
     "rank": "politički komesar",
-    "unit_detail": "3. četa, 2. bataljon"
+    "unit_detail": "3. četa, 2. bataljon",
+    "death_date": "07.1944"
   },
   {
     "last_name": "Pavlović",
@@ -19323,7 +19341,10 @@
     "soldier_id": "0127000549",
     "pdf_x_end": 378.4,
     "birth_place": "Baličevac, Merošina",
-    "occupation": "zemljoradnik"
+    "occupation": "zemljoradnik",
+    "death_date": "17.06.1944",
+    "death_place": "Blace",
+    "death_type": "ubijen"
   },
   {
     "last_name": "Pavlović",
@@ -19583,7 +19604,10 @@
     "soldier_id": "0127000557",
     "pdf_x_end": 359.3,
     "birth_place": "Baličevac, Merošina",
-    "occupation": "zemljoradnik"
+    "occupation": "zemljoradnik",
+    "death_date": "17.06.1944",
+    "death_place": "Blace",
+    "death_type": "ubijen"
   },
   {
     "last_name": "Pavlović",
@@ -21154,7 +21178,7 @@
       }
     ],
     "death_type": "poginuo",
-    "death_date": "06.1944",
+    "death_date": "07.1944",
     "death_place": "Kopaonik",
     "party": "KPJ 1943",
     "ethnicity": "Srbin",
@@ -21169,6 +21193,10 @@
         {
           "date": "1943",
           "place": "Šiljegovci"
+        },
+        {
+          "date": "06.1944",
+          "place": "Kopaonik"
         }
       ]
     }
@@ -24078,8 +24106,8 @@
     "pdf_file": "5-srpska.pdf",
     "soldier_id": "0127000679",
     "pdf_x_end": 363.8,
-    "death_date": "1945",
-    "death_place": "Januara",
+    "death_date": "01.1945",
+    "death_place": "Leštane, Beograd",
     "death_type": "umro",
     "rank": "borac",
     "unit_detail": "1. četa, 3. bataljon"
@@ -24947,8 +24975,8 @@
     "birth_place": "Donja Rečica, Prokuplje",
     "occupation": "zemljoradnik",
     "death_type": "poginuo",
-    "death_date": "1944",
-    "rank": "komandir voda"
+    "rank": "komandir voda",
+    "death_date": "07.1944"
   },
   {
     "last_name": "Spasojević",
@@ -25346,7 +25374,10 @@
     "birth_place": "Baličevac, Merošina",
     "occupation": "zemljoradnik",
     "rank": "borac",
-    "unit_detail": "3. bataljon"
+    "unit_detail": "3. bataljon",
+    "death_type": "ubijen",
+    "death_date": "17.06.1944",
+    "death_place": "Blace"
   },
   {
     "last_name": "Stanojević",
@@ -28539,7 +28570,10 @@
     "birth_place": "Batušinac, Merošina, Srbija",
     "occupation": "zemljoradnik",
     "rank": "borac",
-    "unit_detail": "3. bataljon"
+    "unit_detail": "3. bataljon",
+    "death_date": "17.06.1944",
+    "death_place": "Blace",
+    "death_type": "ubijen"
   },
   {
     "last_name": "Vasić",
@@ -31338,9 +31372,9 @@
     "soldier_id": "0127000874",
     "pdf_x_end": 352.3,
     "death_type": "poginuo",
-    "death_date": "1945",
     "rank": "borac",
-    "death_place": "Šarengrad, Sremski front"
+    "death_place": "Šarengrad, Sremski front",
+    "death_date": "01.1945"
   },
   {
     "last_name": "Živanović",
@@ -31786,6 +31820,7 @@
     "occupation": "zemljoradnik",
     "death_type": "poginuo",
     "unit_detail": "4. bataljon",
+    "death_place": "Opatovac",
     "other_sources": [
       {
         "soldier_id": "9014009359",
@@ -31811,11 +31846,9 @@
     "ethnicity": "Srbin",
     "borrowed": [
       "death_date",
-      "death_place",
       "ethnicity"
     ],
     "death_date": "1945",
-    "death_place": "Vusternič",
     "variants": {
       "born": [
         "1922"

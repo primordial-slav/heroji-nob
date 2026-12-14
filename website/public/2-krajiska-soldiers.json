@@ -14624,10 +14624,10 @@
     "soldier_id": "0024000469",
     "ethnicity": "Srbin",
     "death_type": "umro",
-    "death_date": "1944",
     "rank": "desetar",
     "unit_detail": "2. bataljon",
     "pdf_x_end": 389.8,
+    "death_date": "30.10.1944",
     "other_sources": [
       {
         "soldier_id": "9025006497",
@@ -16807,7 +16807,10 @@
     "ethnicity": "Srpkinja",
     "occupation": "domaćica",
     "rank": "bolničarka",
-    "unit_detail": "2. četa, 2. bataljon"
+    "unit_detail": "2. četa, 2. bataljon",
+    "death_type": "poginuo",
+    "death_date": "30.05.1943",
+    "death_place": "Tuzla"
   },
   {
     "last_name": "Kolaković",
@@ -17849,9 +17852,9 @@
     "soldier_id": "0024000576",
     "death_type": "poginuo",
     "death_date": "04.08.1944",
-    "death_place": "kod Rudnice (Raška) prilikom prelaska preko reke Ibar",
     "unit_detail": "3. bataljon",
-    "pdf_x_end": 390.3
+    "pdf_x_end": 390.3,
+    "death_place": "Rudnica, Raška"
   },
   {
     "last_name": "Kočević",
@@ -38126,10 +38129,10 @@
     "ethnicity": "Musliman",
     "death_type": "poginuo",
     "death_date": "14.02.1944",
-    "death_place": "Kukavice, Rogatica, prilikom napada na Rogaticu",
     "rank": "vodnik",
     "unit_detail": "3. četa, 3. bataljon",
-    "pdf_x_end": 369.3
+    "pdf_x_end": 369.3,
+    "death_place": "Kukavica, Rogatica"
   },
   {
     "last_name": "Solujić",
@@ -41925,6 +41928,9 @@
     "ethnicity": "Srbin",
     "rank": "borac",
     "unit_detail": "1. četa, 1. bataljon",
+    "death_type": "poginuo",
+    "death_date": "1945",
+    "death_place": "Bijeljina",
     "other_sources": [
       {
         "soldier_id": "9016003227",
@@ -42763,6 +42769,9 @@
     "unit_detail": "3. četa, 1. bataljon",
     "pdf_x_end": 360.6,
     "birth_place": "Ovsište, Topola",
+    "death_type": "poginuo",
+    "death_date": "04.1945",
+    "death_place": "Sava",
     "other_sources": [
       {
         "soldier_id": "9130000053",
@@ -44779,10 +44788,11 @@
     "ethnicity": "Srbin",
     "occupation": "radnik",
     "death_type": "poginuo",
-    "death_date": "1944",
     "rank": "desetar",
     "unit_detail": "3. bataljon",
     "pdf_x_end": 394.5,
+    "death_date": "03.11.1944",
+    "death_place": "Oštra, Čačak",
     "other_sources": [
       {
         "soldier_id": "9025015473",
@@ -44793,10 +44803,14 @@
         "ref_book": "zrtve-rata-1964-srb"
       }
     ],
-    "death_place": "Donji Milanovac",
-    "borrowed": [
-      "death_place"
-    ]
+    "variants": {
+      "death": [
+        {
+          "date": "1944",
+          "place": "Donji Milanovac"
+        }
+      ]
+    }
   },
   {
     "last_name": "Vuković",
@@ -45638,7 +45652,7 @@
     "occupation": "zemljoradnik",
     "death_type": "poginuo",
     "death_date": "01.1943",
-    "death_place": "kod Bosanske Gradiške . (Bosanska Gradiška)",
+    "death_place": "Bosanska Gradiška",
     "rank": "borac",
     "pdf_x_end": 354.8,
     "birth_place": "Rasavci, Prijedor",
@@ -48177,7 +48191,7 @@
     "occupation": "zemljoradnik",
     "death_type": "poginuo",
     "death_date": "početkom decembra 1943",
-    "death_place": "na Ćrvenim . Stijenama kod Sarajeva",
+    "death_place": "Crvene stijene, Sarajevo",
     "other_sources": [
       {
         "soldier_id": "0023001948",
@@ -48968,7 +48982,6 @@
     "birth_place": "Tuzla",
     "ethnicity": "Musliman",
     "death_type": "poginuo",
-    "death_date": "1944",
     "death_place": "Zvornik",
     "from_columns": [
       "death_type",
@@ -48988,6 +49001,7 @@
       "0122909055"
     ],
     "unit_detail": "2. bataljon",
+    "death_date": "11.1944",
     "variants": {
       "born": [
         "1912"
@@ -49648,7 +49662,6 @@
     "birth_place": "Husino, Tuzla",
     "ethnicity": "ostalo",
     "death_type": "poginuo",
-    "death_date": "1945",
     "death_place": "Babina Greda",
     "from_columns": [
       "death_type",
@@ -49666,6 +49679,7 @@
     "former_ids": [
       "0122909196"
     ],
+    "death_date": "04.1945",
     "birth_date": "28.09.1909"
   },
   {
@@ -49775,8 +49789,8 @@
     ],
     "birth_place": "Tuzla",
     "death_type": "poginuo",
-    "death_date": "1943",
-    "party": "SKOJ"
+    "party": "SKOJ",
+    "death_date": "12.1943"
   },
   {
     "soldier_id": "0024900027",
@@ -50325,7 +50339,7 @@
     ],
     "birth_place": "Tuzla",
     "death_type": "poginuo",
-    "death_date": "1944"
+    "death_date": "12.1944"
   },
   {
     "soldier_id": "0024900013",
@@ -50443,8 +50457,8 @@
     ],
     "birth_place": "Bileća",
     "death_type": "poginuo",
-    "death_date": "1943",
-    "unit_detail": "3. četa, 2. bataljon"
+    "unit_detail": "3. četa, 2. bataljon",
+    "death_date": "12.1943"
   },
   {
     "soldier_id": "0024900115",
@@ -50665,7 +50679,6 @@
     "birth_place": "Dobrnja, Tuzla",
     "ethnicity": "Musliman",
     "death_type": "poginuo",
-    "death_date": "1944",
     "death_place": "Sandžak",
     "from_columns": [
       "death_type",
@@ -50684,6 +50697,7 @@
     "former_ids": [
       "0122909397"
     ],
+    "death_date": "05.1944",
     "variants": {
       "death": [
         {
@@ -50735,7 +50749,6 @@
     "birth_place": "Tuzla",
     "ethnicity": "Srbin",
     "death_type": "umro",
-    "death_date": "1944",
     "death_place": "na Sjemeću kod Rogatice",
     "from_columns": [
       "death_type",
@@ -50755,7 +50768,8 @@
       "0122909419"
     ],
     "rank": "borac",
-    "party": "SKOJ"
+    "party": "SKOJ",
+    "death_date": "07.1944"
   },
   {
     "soldier_id": "0024900032",
@@ -50868,7 +50882,15 @@
       "0122906172"
     ],
     "occupation": "zemljoradnik",
-    "rank": "borac"
+    "rank": "borac",
+    "variants": {
+      "death": [
+        {
+          "date": "10.12.1944",
+          "place": "Drina, Zvornik"
+        }
+      ]
+    }
   },
   {
     "soldier_id": "0024900127",
@@ -52095,7 +52117,7 @@
     ],
     "birth_place": "Dobrnje, Tuzla",
     "death_type": "poginuo",
-    "death_date": "1943"
+    "death_date": "12.1943"
   },
   {
     "soldier_id": "0024900120",
@@ -52118,8 +52140,8 @@
     ],
     "birth_place": "Pasci, Tuzla",
     "death_type": "poginuo",
-    "death_date": "1944",
-    "unit_detail": "2. bataljon"
+    "unit_detail": "2. bataljon",
+    "death_date": "12.1944"
   },
   {
     "soldier_id": "0024900099",

@@ -568,9 +568,9 @@
     "occupation": "zemljoradnik",
     "rank": "borac",
     "death_type": "poginuo",
-    "death_date": "04.1945",
     "death_place": "Šarengrad, Vukovar",
     "unit_detail": "2. četa, 1. bataljon",
+    "death_date": "19.04.1945",
     "other_sources": [
       {
         "soldier_id": "0001000060",
@@ -9315,6 +9315,9 @@
     "ethnicity": "Srbin",
     "occupation": "đak",
     "rank": "borac",
+    "death_place": "Bosna, Nemila",
+    "death_type": "poginuo",
+    "death_date": "27.05.1943",
     "other_sources": [
       {
         "soldier_id": "9022010757",
@@ -9325,17 +9328,15 @@
         "ref_book": "zrtve-rata-1964-bih"
       }
     ],
-    "death_type": "poginuo",
-    "borrowed": [
-      "death_date",
-      "death_place",
-      "death_type"
-    ],
-    "death_date": "1944",
-    "death_place": "Sutjeska, Zelengora",
     "variants": {
       "born": [
         "1928"
+      ],
+      "death": [
+        {
+          "date": "1944",
+          "place": "Sutjeska, Zelengora"
+        }
       ]
     }
   },
@@ -12030,9 +12031,10 @@
     "ethnicity": "Srbin",
     "occupation": "zemljoradnik",
     "death_type": "poginuo",
-    "death_date": "1942",
     "rank": "borac",
     "unit_detail": "2. četa, 4. bataljon",
+    "death_date": "11.12.1942",
+    "death_place": "Sanski Most",
     "other_sources": [
       {
         "soldier_id": "9022024812",
@@ -15829,7 +15831,10 @@
     "birth_place": "Krnja Jela, Bos. Petrovac",
     "ethnicity": "Srbin",
     "occupation": "šumski radnik",
-    "rank": "borac"
+    "rank": "borac",
+    "death_place": "Vrbas, Baljvine",
+    "death_type": "poginuo",
+    "death_date": "17.02.1943"
   },
   {
     "last_name": "Grbić",
@@ -23868,9 +23873,10 @@
     "ethnicity": "Srbin",
     "occupation": "zemljoradnik",
     "death_type": "poginuo",
-    "death_date": "1942",
     "rank": "borac",
     "unit_detail": "2. četa, 4. bataljon",
+    "death_date": "01.10.1942",
+    "death_place": "Sitnica, Ključ",
     "other_sources": [
       {
         "soldier_id": "9022000458",
@@ -24519,7 +24525,6 @@
     "occupation": "zemljoradnik",
     "rank": "borac",
     "death_type": "poginuo",
-    "death_date": "1943",
     "death_place": "Sutjeska",
     "unit_detail": "3. četa, 3. bataljon",
     "other_sources": [
@@ -24574,7 +24579,16 @@
         "pdf_y_end": 621.2,
         "unit_file": "7-krajiska-soldiers.json"
       }
-    ]
+    ],
+    "death_date": "21.01.1943",
+    "variants": {
+      "death": [
+        {
+          "date": "10.06.1943",
+          "place": "Sutjeska"
+        }
+      ]
+    }
   },
   {
     "last_name": "Kaurin",
@@ -35531,8 +35545,8 @@
     "occupation": "zemljoradnik",
     "death_type": "poginuo",
     "death_date": "19.05.1944",
-    "death_place": "u rejonu Stranjana (Prijepolje) prilikom prelaska komunikacije",
-    "rank": "borac"
+    "rank": "borac",
+    "death_place": "Stranjani, Prijepolje"
   },
   {
     "last_name": "Maksimović",
@@ -37035,7 +37049,10 @@
     "ethnicity": "Srpkinja",
     "occupation": "domaćica",
     "rank": "bolničarka",
-    "unit_detail": "3. četa, 2. bataljon"
+    "unit_detail": "3. četa, 2. bataljon",
+    "death_type": "poginuo",
+    "death_date": "11.11.1943",
+    "death_place": "Mokra Gora, Titovo Užice"
   },
   {
     "last_name": "Maričić",
@@ -38359,7 +38376,7 @@
         "ref_book": "botic"
       }
     ],
-    "death_date": "1942",
+    "death_date": "03.09.1942",
     "borrowed": [
       "death_date"
     ],
@@ -40292,7 +40309,10 @@
     "ethnicity": "Srbin",
     "occupation": "zemljoradnik",
     "rank": "borac",
-    "unit_detail": "1. četa, 3. bataljon"
+    "unit_detail": "1. četa, 3. bataljon",
+    "death_place": "Vrbas, Baljvine",
+    "death_type": "poginuo",
+    "death_date": "17.02.1943"
   },
   {
     "last_name": "Mikić",
@@ -44919,6 +44939,9 @@
     "occupation": "zemljoradnik",
     "rank": "borac",
     "unit_detail": "2. četa, 2. bataljon",
+    "death_place": "Vrbas, Baljvine",
+    "death_type": "poginuo",
+    "death_date": "17.02.1943",
     "other_sources": [
       {
         "soldier_id": "9005001373",
@@ -44937,14 +44960,6 @@
         "ref_book": "zrtve-rata-1964-bih"
       }
     ],
-    "death_type": "poginuo",
-    "borrowed": [
-      "death_date",
-      "death_place",
-      "death_type"
-    ],
-    "death_date": "1943",
-    "death_place": "Na reci, Bosni",
     "variants": {
       "born": [
         "1923"
@@ -65311,7 +65326,10 @@
     "birth_place": "Solotuša, Bajina Bašta",
     "ethnicity": "Srpkinja",
     "occupation": "domaćica",
-    "rank": "bolničarka"
+    "rank": "bolničarka",
+    "death_type": "ubijen",
+    "death_date": "04.1944",
+    "death_place": "Ravni, Titovo Užice"
   },
   {
     "last_name": "Tesla",
@@ -75642,9 +75660,10 @@
     "ethnicity": "Srbin",
     "occupation": "zemljoradnik",
     "death_type": "poginuo",
-    "death_date": "1944",
     "rank": "borac",
     "unit_detail": "3. četa, 2. bataljon",
+    "death_date": "22.12.1944",
+    "death_place": "Otok, Vinkovci",
     "other_sources": [
       {
         "soldier_id": "9014004220",
@@ -75671,7 +75690,7 @@
       "death": [
         {
           "date": "1945",
-          "place": "Vinkovci"
+          "place": "Otok, Vinkovci"
         }
       ]
     }
@@ -80523,7 +80542,9 @@
       "0122960658"
     ],
     "rank": "borac",
-    "birth_place": "Piskavica"
+    "birth_place": "Piskavica",
+    "death_type": "poginuo",
+    "death_date": "1945"
   },
   {
     "soldier_id": "0123900038",
@@ -80540,7 +80561,9 @@
       "0122960660"
     ],
     "rank": "borac",
-    "birth_place": "Piskavica"
+    "birth_place": "Piskavica",
+    "death_type": "poginuo",
+    "death_date": "1942"
   },
   {
     "soldier_id": "0123900016",
@@ -80577,7 +80600,9 @@
       "0122960711"
     ],
     "rank": "borac",
-    "birth_place": "Piskavica"
+    "birth_place": "Piskavica",
+    "death_type": "poginuo",
+    "death_date": "1943"
   },
   {
     "soldier_id": "0123900035",
@@ -80594,7 +80619,9 @@
       "0122960651"
     ],
     "rank": "borac",
-    "birth_place": "Piskavica"
+    "birth_place": "Piskavica",
+    "death_type": "poginuo",
+    "death_date": "1942"
   },
   {
     "soldier_id": "0123900036",
@@ -80611,7 +80638,9 @@
       "0122960652"
     ],
     "rank": "borac",
-    "birth_place": "Piskavica"
+    "birth_place": "Piskavica",
+    "death_type": "poginuo",
+    "death_date": "1943"
   },
   {
     "soldier_id": "0123900033",
@@ -80634,7 +80663,7 @@
     ],
     "birth_place": "Tuzla",
     "death_type": "poginuo",
-    "death_date": "1943"
+    "death_date": "10.1943"
   },
   {
     "soldier_id": "0123900043",
@@ -80651,7 +80680,9 @@
       "0122960671"
     ],
     "rank": "borac",
-    "birth_place": "Piskavica"
+    "birth_place": "Piskavica",
+    "death_type": "poginuo",
+    "death_date": "1942"
   },
   {
     "soldier_id": "0123900042",
@@ -80668,7 +80699,9 @@
       "0122960670"
     ],
     "rank": "borac",
-    "birth_place": "Piskavica"
+    "birth_place": "Piskavica",
+    "death_type": "poginuo",
+    "death_date": "1942"
   },
   {
     "soldier_id": "0123900054",
@@ -80702,7 +80735,9 @@
       "0122960669"
     ],
     "rank": "borac",
-    "birth_place": "Piskavica"
+    "birth_place": "Piskavica",
+    "death_type": "poginuo",
+    "death_date": "1943"
   },
   {
     "soldier_id": "0123900064",
@@ -80833,7 +80868,9 @@
       "0122960677"
     ],
     "rank": "borac",
-    "birth_place": "Piskavica"
+    "birth_place": "Piskavica",
+    "death_type": "poginuo",
+    "death_date": "1943"
   },
   {
     "soldier_id": "0123900029",
@@ -81117,7 +81154,9 @@
       "0122960682"
     ],
     "rank": "borac",
-    "birth_place": "Piskavica"
+    "birth_place": "Piskavica",
+    "death_type": "poginuo",
+    "death_date": "1943"
   },
   {
     "soldier_id": "0123900018",
@@ -81153,7 +81192,9 @@
       "0122960686"
     ],
     "rank": "borac",
-    "birth_place": "Piskavica"
+    "birth_place": "Piskavica",
+    "death_type": "poginuo",
+    "death_date": "1943"
   },
   {
     "soldier_id": "0123900060",
@@ -81239,7 +81280,9 @@
       "0122960713"
     ],
     "rank": "borac",
-    "birth_place": "Piskavica"
+    "birth_place": "Piskavica",
+    "death_type": "poginuo",
+    "death_date": "1943"
   },
   {
     "soldier_id": "0123900019",
@@ -81322,7 +81365,9 @@
       "0122960721"
     ],
     "rank": "borac",
-    "birth_place": "Piskavica"
+    "birth_place": "Piskavica",
+    "death_type": "poginuo",
+    "death_date": "1943"
   },
   {
     "soldier_id": "0123900015",
@@ -81509,7 +81554,9 @@
       "0122960719"
     ],
     "rank": "borac",
-    "birth_place": "Piskavica"
+    "birth_place": "Piskavica",
+    "death_type": "poginuo",
+    "death_date": "1943"
   },
   {
     "soldier_id": "0123900049",
@@ -81526,7 +81573,9 @@
       "0122960718"
     ],
     "rank": "borac",
-    "birth_place": "Piskavica"
+    "birth_place": "Piskavica",
+    "death_type": "poginuo",
+    "death_date": "1942"
   },
   {
     "soldier_id": "0123900058",
@@ -81633,7 +81682,14 @@
     "former_ids": [
       "0122960650"
     ],
-    "rank": "borac"
+    "rank": "borac",
+    "variants": {
+      "death": [
+        {
+          "date": "1942"
+        }
+      ]
+    }
   },
   {
     "soldier_id": "0123900052",
@@ -81702,7 +81758,9 @@
       "0122960662"
     ],
     "rank": "borac",
-    "birth_place": "Piskavica"
+    "birth_place": "Piskavica",
+    "death_type": "poginuo",
+    "death_date": "1944"
   },
   {
     "soldier_id": "0123900053",

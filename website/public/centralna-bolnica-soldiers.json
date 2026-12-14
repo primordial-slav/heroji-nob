@@ -8110,7 +8110,10 @@
     "occupation": "domaćica",
     "rank": "bolničarka",
     "pdf_x_end": 362.6,
-    "party": "KPJ"
+    "party": "KPJ",
+    "death_type": "poginuo",
+    "death_date": "13.06.1943",
+    "death_place": "Sutjeska, Tjentište"
   },
   {
     "last_name": "Karanović",
@@ -16347,6 +16350,9 @@
     "ethnicity": "Hrvatica",
     "occupation": "učenica",
     "rank": "borac",
+    "death_type": "ubijen",
+    "death_date": "sredinom juna 1943",
+    "death_place": "Foča",
     "other_sources": [
       {
         "soldier_id": "9021046747",
@@ -16356,15 +16362,7 @@
         "source_page": 2231,
         "ref_book": "zrtve-rata-1964-hrv"
       }
-    ],
-    "death_type": "poginuo",
-    "borrowed": [
-      "death_date",
-      "death_place",
-      "death_type"
-    ],
-    "death_date": "1943",
-    "death_place": "Sutjeska"
+    ]
   },
   {
     "last_name": "Radočaj",
@@ -17660,7 +17658,15 @@
         "unit_file": "prva-proleterska-soldiers.json"
       }
     ],
-    "party": "KPJ 1936"
+    "party": "KPJ 1936",
+    "variants": {
+      "death": [
+        {
+          "date": "07.1943",
+          "place": "Kržanja, Podgorica"
+        }
+      ]
+    }
   },
   {
     "last_name": "Sever",
@@ -19110,13 +19116,19 @@
         "unit_file": "mosorski-odred-soldiers.json"
       }
     ],
-    "death_date": "1944",
+    "death_date": "06.1943",
     "borrowed": [
       "death_date"
     ],
     "variants": {
       "born": [
         "1921"
+      ],
+      "death": [
+        {
+          "date": "1944",
+          "place": "Nemački logor"
+        }
       ]
     }
   },

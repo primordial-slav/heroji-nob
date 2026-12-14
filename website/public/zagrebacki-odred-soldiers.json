@@ -2110,8 +2110,8 @@
     "pdf_x_end": 538.4,
     "birth_place": "Zrinjščina, Zelina",
     "death_type": "poginuo",
-    "death_date": "1945",
     "death_place": "Hraščina Trgovišće",
+    "death_date": "05.1945",
     "other_sources": [
       {
         "soldier_id": "9021059714",
@@ -2834,8 +2834,8 @@
     "pdf_x_end": 544.7,
     "birth_place": "Kladeščica, Zelina",
     "death_type": "ubijen",
-    "death_date": "1944",
-    "death_place": "Lepoglava"
+    "death_place": "Lepoglava",
+    "death_date": "02.1944"
   },
   {
     "last_name": "Bunčić",
@@ -2856,7 +2856,7 @@
     "death_place": "Gudovec",
     "birth_place": "Žitomir, Zelina",
     "death_type": "poginuo",
-    "death_date": "1944",
+    "death_date": "12.1944",
     "other_sources": [
       {
         "soldier_id": "0035101436",
@@ -3272,8 +3272,8 @@
     "pdf_x_end": 829.3,
     "birth_place": "Vukovje, Zelina",
     "death_type": "poginuo",
-    "death_date": "1945",
     "death_place": "Kostajnica",
+    "death_date": "02.1945",
     "birth_year": "1912",
     "other_sources": [
       {
@@ -5053,7 +5053,7 @@
     "pdf_x_end": 852.5,
     "birth_place": "Kučanec, Sesvete",
     "death_type": "poginuo",
-    "death_date": "1943",
+    "death_date": "10.1943",
     "other_sources": [
       {
         "soldier_id": "9021035810",
@@ -5564,8 +5564,8 @@
     "pdf_x_end": 851.6,
     "birth_place": "Drenova Donja, Zelina",
     "death_type": "poginuo",
-    "death_date": "1945",
     "death_place": "kod Varaždinskih Toplica",
+    "death_date": "03.1945",
     "birth_year": "1926",
     "other_sources": [
       {
@@ -6828,8 +6828,8 @@
     "pdf_x_end": 527.1,
     "birth_place": "Kladeščica, Zelina",
     "death_type": "poginuo",
-    "death_date": "1944",
-    "death_place": "u Zelinskoj Gori"
+    "death_place": "u Zelinskoj Gori",
+    "death_date": "07.1944"
   },
   {
     "last_name": "Gregurić",
@@ -6901,9 +6901,9 @@
     "pdf_x_end": 576.7,
     "birth_place": "Kladeščica, Zelina",
     "death_type": "poginuo",
-    "death_date": "1945",
     "rank": "kurir",
-    "death_place": "Lepoglava"
+    "death_place": "Lepoglava",
+    "death_date": "04.1945"
   },
   {
     "last_name": "Grelc",
@@ -14746,7 +14746,6 @@
     "pdf_x_end": 846.5,
     "birth_place": "Donja Stubica",
     "death_type": "poginuo",
-    "death_date": "1944",
     "ethnicity": "Hrvat",
     "death_place": "Belec",
     "other_sources": [
@@ -14799,7 +14798,16 @@
         "pdf_y_end": 136.9,
         "unit_file": "1-zagorska-soldiers.json"
       }
-    ]
+    ],
+    "death_date": "03.1944",
+    "variants": {
+      "death": [
+        {
+          "date": "05.11.1944",
+          "place": "Belec"
+        }
+      ]
+    }
   },
   {
     "last_name": "Martinjak",
@@ -15627,8 +15635,8 @@
     "soldier_id": "0147000669",
     "pdf_x_end": 847.4,
     "death_type": "poginuo",
-    "death_date": "1943",
-    "death_place": "u Glavnici Gornjoj u rujnu"
+    "death_place": "u Glavnici Gornjoj u rujnu",
+    "death_date": "09.1943"
   },
   {
     "last_name": "Milec",
@@ -16273,7 +16281,7 @@
     "pdf_x_end": 536.5,
     "birth_place": "Podgorje Bistričko, Donja Stubica",
     "death_type": "poginuo",
-    "death_date": "1945"
+    "death_date": "04.1945"
   },
   {
     "last_name": "Muhek",
@@ -17407,8 +17415,8 @@
     "pdf_x_end": 839.4,
     "birth_place": "Vugrovec, Sesvete",
     "death_type": "ubijen",
-    "death_date": "1944",
-    "death_place": "Gornja Stubica"
+    "death_place": "Gornja Stubica",
+    "death_date": "01.1944"
   },
   {
     "last_name": "Ožbolt",
@@ -17427,8 +17435,8 @@
     "pdf_x_end": 847.1,
     "birth_place": "Vugrovec",
     "death_type": "ubijen",
-    "death_date": "1944",
-    "death_place": "Gornja Stubica"
+    "death_place": "Gornja Stubica",
+    "death_date": "01.1944"
   },
   {
     "last_name": "Pajač",
@@ -17901,8 +17909,8 @@
     "occupation": "poljoprivrednik",
     "birth_place": "Orešje Gornje, Zelina",
     "death_type": "poginuo",
-    "death_date": "1944",
     "death_place": "kod Varaždinskih Toplica",
+    "death_date": "11.1944",
     "birth_year": "1916",
     "borrowed": [
       "birth_year"
@@ -18156,8 +18164,8 @@
     "pdf_x_end": 837.0,
     "birth_place": "Psarjevo Gornje, Zelina",
     "death_type": "poginuo",
-    "death_date": "1944",
     "death_place": "Bihać",
+    "death_date": "07.1944",
     "other_sources": [
       {
         "soldier_id": "9021059675",
@@ -18618,7 +18626,7 @@
     "pdf_x_end": 847.1,
     "birth_place": "Drenova Gornja, Zelina",
     "death_type": "poginuo",
-    "death_date": "1944",
+    "death_date": "02.1944",
     "birth_year": "1924",
     "other_sources": [
       {
@@ -20363,7 +20371,7 @@
     "pdf_x_end": 844.9,
     "birth_place": "Žitomir, Zelina",
     "death_type": "poginuo",
-    "death_date": "1944"
+    "death_date": "12.1944"
   },
   {
     "last_name": "Prvčić",
@@ -23362,8 +23370,8 @@
     "pdf_x_end": 840.5,
     "birth_place": "Bosna",
     "death_type": "poginuo",
-    "death_date": "1944",
     "death_place": "u Vrbovečkoj Dubravi",
+    "death_date": "05.1944",
     "birth_year": "1920",
     "other_sources": [
       {
@@ -23774,8 +23782,8 @@
     "pdf_x_end": 864.8,
     "birth_place": "Vuger Selo, Sesvete",
     "death_type": "ubijen",
-    "death_date": "1943",
-    "death_place": "Zelina"
+    "death_place": "Zelina",
+    "death_date": "10.1943"
   },
   {
     "last_name": "Tripalo",
@@ -26938,8 +26946,8 @@
     "occupation": "poljoprivrednik",
     "birth_place": "Polonje, Zelina",
     "death_type": "poginuo",
-    "death_date": "1944",
     "death_place": "Garešnica",
+    "death_date": "12.1944",
     "birth_year": "1925",
     "borrowed": [
       "birth_year"
@@ -27173,8 +27181,8 @@
     "pdf_x_end": 833.2,
     "birth_place": "Komin, Zelina",
     "death_type": "poginuo",
-    "death_date": "1945",
     "death_place": "Koprivnica",
+    "death_date": "03.1945",
     "birth_year": "1913",
     "other_sources": [
       {
@@ -27361,7 +27369,7 @@
     "pdf_x_end": 821.1,
     "birth_place": "Okunščak, Dugo Selo",
     "death_type": "poginuo",
-    "death_date": "1944"
+    "death_date": "02.1944"
   },
   {
     "last_name": "Šantić",
@@ -27794,10 +27802,10 @@
     "pdf_x_end": 553.8,
     "birth_place": "Bukovec, Zelina",
     "death_type": "poginuo",
-    "death_date": "1944",
     "ethnicity": "Hrvat",
     "occupation": "poljoprivrednik",
     "death_place": "Konjščina",
+    "death_date": "03.1944",
     "other_sources": [
       {
         "soldier_id": "0035112800",
@@ -30273,9 +30281,9 @@
     ],
     "birth_place": "Brdovec",
     "death_type": "poginuo",
-    "death_date": "1944",
     "death_place": "Kašina",
     "rank": "borac",
+    "death_date": "12.1944",
     "birth_date": "17.03.1929"
   },
   {
@@ -30298,9 +30306,9 @@
     ],
     "birth_place": "Podgrađe Bistričko",
     "death_type": "poginuo",
-    "death_date": "1944",
     "death_place": "Sljemena",
-    "rank": "borac"
+    "rank": "borac",
+    "death_date": "02.1944"
   },
   {
     "soldier_id": "0147900016",

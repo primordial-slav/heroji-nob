@@ -1085,8 +1085,9 @@
     "soldier_id": "0074000046",
     "birth_place": "Brenčić, Ljig",
     "death_type": "poginuo",
-    "death_date": "1944",
     "pdf_x_end": 450.0,
+    "death_date": "12.1944",
+    "death_place": "Sremski front, Matora šuma, Erdevik",
     "other_sources": [
       {
         "soldier_id": "9014007824",
@@ -1123,10 +1124,8 @@
     ],
     "ethnicity": "Srbin",
     "borrowed": [
-      "death_place",
       "ethnicity"
     ],
-    "death_place": "Fruška gora",
     "birth_date": "25.01.1920"
   },
   {
@@ -4095,10 +4094,10 @@
     "soldier_id": "0074000158",
     "birth_place": "Smederevo",
     "death_type": "poginuo",
-    "death_date": "1945",
     "rank": "mitraljezac",
     "pdf_x_end": 419.0,
     "death_place": "Sremski front",
+    "death_date": "02.1945",
     "other_sources": [
       {
         "soldier_id": "9025029330",
@@ -7127,9 +7126,10 @@
     "soldier_id": "0074000271",
     "birth_place": "Ripanj, Beograd",
     "death_type": "poginuo",
-    "death_date": "1945",
     "pdf_x_end": 419.2,
     "occupation": "zemljoradnik",
+    "death_date": "01.1945",
+    "death_place": "Sremski front",
     "other_sources": [
       {
         "soldier_id": "0021001175",
@@ -13532,7 +13532,8 @@
     "pdf_x": 126.1,
     "pdf_y": 547.9,
     "pdf_x_end": 422.2,
-    "pdf_y_end": 565.7
+    "pdf_y_end": 565.7,
+    "birth_place": "Drugovac, Smederevo"
   },
   {
     "last_name": "Milanović",
@@ -13839,7 +13840,8 @@
     "pdf_file": "22-srpska.pdf",
     "soldier_id": "0074000547",
     "pdf_x_end": 455.8,
-    "rank": "desetar"
+    "rank": "desetar",
+    "birth_place": "Drugovac"
   },
   {
     "last_name": "Milić",
@@ -13978,9 +13980,9 @@
     "soldier_id": "0074000553",
     "birth_place": "Šabajići, Danilovgrad",
     "death_type": "poginuo",
-    "death_date": "1944",
-    "death_place": "na Sremskom frontu decembra meseca",
     "pdf_x_end": 454.3,
+    "death_date": "12.1944",
+    "death_place": "Sremski front",
     "other_sources": [
       {
         "soldier_id": "9014007892",
@@ -14605,8 +14607,9 @@
     "pdf_file": "22-srpska.pdf",
     "soldier_id": "0074000576",
     "death_type": "poginuo",
-    "death_date": "1945",
-    "pdf_x_end": 454.0
+    "pdf_x_end": 454.0,
+    "death_date": "03.1945",
+    "death_place": "Sremski front"
   },
   {
     "last_name": "Milovanović",
@@ -15727,7 +15730,7 @@
     "soldier_id": "0074000619",
     "birth_place": "Velika Ivanča, Mladenovac",
     "death_type": "poginuo",
-    "death_place": "Sremski front, Berkasovo",
+    "death_place": "Berkasovo, Šid",
     "pdf_x_end": 419.6,
     "other_sources": [
       {
@@ -15792,15 +15795,20 @@
       }
     ],
     "occupation": "zemljoradnik",
+    "death_date": "23.03.1945",
     "ethnicity": "Srbin",
     "borrowed": [
-      "death_date",
       "ethnicity"
     ],
-    "death_date": "1944",
     "variants": {
       "born": [
         "1910"
+      ],
+      "death": [
+        {
+          "date": "1944",
+          "place": "Birkosova"
+        }
       ]
     }
   },
@@ -26712,7 +26720,8 @@
     "pdf_file": "22-srpska.pdf",
     "soldier_id": "0074001032",
     "rank": "borac",
-    "pdf_x_end": 453.3
+    "pdf_x_end": 453.3,
+    "birth_place": "Drugovac, Smederevo"
   },
   {
     "last_name": "Stojković",

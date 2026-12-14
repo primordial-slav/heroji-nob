@@ -11588,9 +11588,9 @@
     "pdf_file": "tuzlanski-odred.pdf",
     "soldier_id": "0025000576",
     "death_type": "poginuo",
-    "death_date": "1943",
     "pdf_x_end": 613.0,
     "rank": "politički radnik",
+    "death_date": "11.11.1943",
     "other_sources": [
       {
         "soldier_id": "9032000465",
@@ -20464,13 +20464,13 @@
         "unit_file": "15-majevicka-soldiers.json"
       }
     ],
+    "death_type": "streljan",
+    "death_date": "1944",
+    "death_place": "Osijek",
     "birth_year": "1921",
     "borrowed": [
       "birth_place",
       "birth_year",
-      "death_date",
-      "death_place",
-      "death_type",
       "ethnicity",
       "occupation",
       "party"
@@ -20478,13 +20478,16 @@
     "birth_place": "Ljubuški",
     "ethnicity": "Srbin",
     "occupation": "student",
-    "death_type": "streljan",
-    "death_date": "1944",
     "party": "KPJ",
-    "death_place": "Majevica",
     "variants": {
       "born": [
         "1922"
+      ],
+      "death": [
+        {
+          "date": "1944",
+          "place": "Majevica"
+        }
       ]
     }
   },
@@ -22872,7 +22875,7 @@
     ],
     "birth_place": "Tuzla",
     "death_type": "poginuo",
-    "death_date": "1943"
+    "death_date": "11.1943"
   },
   {
     "soldier_id": "0025900009",
@@ -23334,7 +23337,7 @@
     ],
     "birth_place": "Puračić, Lukavac",
     "death_type": "poginuo",
-    "death_date": "1944",
+    "death_date": "04.1944",
     "other_sources": [
       {
         "soldier_id": "9022034073",
@@ -23461,7 +23464,7 @@
     ],
     "birth_place": "Černovice, Rumunija",
     "death_type": "umro",
-    "death_date": "1943"
+    "death_date": "12.1943"
   },
   {
     "soldier_id": "0025900028",
@@ -23484,8 +23487,8 @@
     ],
     "birth_place": "Osoje, Tuzla",
     "death_type": "poginuo",
-    "death_date": "1945",
-    "death_place": "Zavidovići, Krivaja"
+    "death_place": "Zavidovići, Krivaja",
+    "death_date": "03.1945"
   },
   {
     "soldier_id": "0025900057",
@@ -23680,7 +23683,7 @@
     ],
     "birth_place": "Tuzla",
     "death_type": "poginuo",
-    "death_date": "1943"
+    "death_date": "12.1943"
   },
   {
     "soldier_id": "0025900033",
@@ -23703,7 +23706,7 @@
     ],
     "birth_place": "Tuzla",
     "death_type": "poginuo",
-    "death_date": "1944"
+    "death_date": "04.1944"
   },
   {
     "soldier_id": "0025900034",
@@ -23774,8 +23777,8 @@
     ],
     "birth_place": "Tuzla",
     "death_type": "poginuo",
-    "death_date": "1944",
-    "unit_detail": "XIX birčanska brigada"
+    "unit_detail": "XIX birčanska brigada",
+    "death_date": "02.1944"
   },
   {
     "soldier_id": "0025900036",

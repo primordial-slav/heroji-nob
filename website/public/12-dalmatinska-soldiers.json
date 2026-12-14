@@ -6255,9 +6255,9 @@
     ],
     "soldier_id": "0050000150",
     "death_type": "poginuo",
-    "death_place": "u Komiži . nesretnim slučajem",
     "rank": "borac",
     "unit_detail": "četa za vezu",
+    "death_place": "Komiža",
     "other_sources": [
       {
         "soldier_id": "9021015638",
@@ -15066,13 +15066,28 @@
         "pdf_x_end": 385.1,
         "pdf_x_left": 26.3,
         "unit_file": "1-dalmatinska-soldiers.json"
+      },
+      {
+        "soldier_id": "0036100928",
+        "name": "Đapić Marko",
+        "additional_info": "borac 1. bataljona, oden u Biteliću, Sinj, zemljoradnik, Srbin, u NOB od 1942, poginuo na Braču septembra 1944. godine.",
+        "pdf_file": "borci-sutjeske-1-dalmatinska.pdf",
+        "pdf_page": 18,
+        "pdf_x": 15.8,
+        "pdf_y": 447.9,
+        "pdf_x_end": 170.3,
+        "pdf_y_end": 489.5,
+        "pdf_x_left": 12.0,
+        "unit_file": "1-dalmatinska-soldiers.json"
       }
     ],
     "ethnicity": "Srbin",
     "borrowed": [
       "birth_year",
-      "ethnicity"
+      "ethnicity",
+      "occupation"
     ],
+    "occupation": "zemljoradnik",
     "birth_year": "1915"
   },
   {

@@ -1043,10 +1043,10 @@
     "pdf_file": "20-srpska.pdf",
     "soldier_id": "0091000032",
     "occupation": "zemljoradnik",
-    "death_date": "1945",
     "rank": "borac",
     "pdf_x_end": 331.7,
-    "pdf_x_left": 49.7
+    "pdf_x_left": 49.7,
+    "death_date": "02.1945"
   },
   {
     "last_name": "Borovac",
@@ -1158,11 +1158,11 @@
     "birth_place": "Bovan, Aleksinac",
     "occupation": "zemljoradnik",
     "death_type": "umro",
-    "death_date": "1945",
     "rank": "borac",
     "unit_detail": "1. bataljon",
     "pdf_x_end": 317.1,
     "pdf_x_left": 35.3,
+    "death_date": "03.1945",
     "other_sources": [
       {
         "soldier_id": "9025000282",
@@ -1739,7 +1739,7 @@
     "additional_info": "1917, Valakonje, Boljevac, zemljoradnik. U NOVJ od 16. oktobra 1944, borac 2. čete 4. bataljona. Na dan 21. decembra 1944. godine, kod sela Batara, Bosna, zarobili ga Nemci iz 7. SS divizije »Princ Eugen« i odmah streljali.",
     "birth_year": "1917",
     "birth_place": "Valakonje, Boljevac",
-    "death_type": "poginuo",
+    "death_type": "streljan",
     "pdf_page": 11,
     "pdf_y": 46.7,
     "pdf_x": 66.3,
@@ -2538,9 +2538,10 @@
     "pdf_file": "20-srpska.pdf",
     "soldier_id": "0091000083",
     "occupation": "zemljoradnik",
-    "death_place": "kod Grlišta septembra meseca iste godine za osloboćenje Zaječara",
+    "death_place": "Grlište",
     "pdf_x_end": 352.3,
-    "pdf_x_left": 70.1
+    "pdf_x_left": 70.1,
+    "death_date": "09.1944"
   },
   {
     "last_name": "Ilić",
@@ -5638,9 +5639,9 @@
     "birth_place": "Krušar, Ćuprija",
     "occupation": "zemljoradnik",
     "death_type": "umro",
-    "death_date": "1944",
     "rank": "borac",
     "unit_detail": "3. četa, 3. bataljon",
+    "death_date": "12.1944",
     "other_sources": [
       {
         "soldier_id": "9185000109",
@@ -6343,10 +6344,10 @@
     "pdf_file": "20-srpska.pdf",
     "soldier_id": "0091000200",
     "occupation": "zemljoradnik",
-    "death_date": "1945",
     "pdf_x_end": 317.3,
     "pdf_x_left": 35.5,
-    "death_place": "Lukavac, Tuzla"
+    "death_place": "Lukavac, Tuzla",
+    "death_date": "03.1945"
   },
   {
     "last_name": "Marković",
@@ -7749,7 +7750,6 @@
     "full_name": "Milić M Radivoje",
     "additional_info": "1922, Ćićevac, Kruševac, zemljorad nik. U NOVJ od oktobra 1944, borac 1. čete 3. bataljona. Izviđač. Udavio se u Uni, kod Bosanske Dubice, 1. maja 1945. godine, pri pokušaju izviđačke grupe da pređe reku.",
     "birth_year": "1922",
-    "death_type": "poginuo",
     "pdf_page": 32,
     "pdf_y": 191.2,
     "pdf_x": 64.3,
@@ -7759,6 +7759,8 @@
     "pdf_x_end": 328.8,
     "pdf_x_left": 47.0,
     "birth_place": "Ćićevac, Kruševac",
+    "death_type": "poginuo",
+    "death_date": "01.05.1945",
     "rank": "izviđač",
     "unit_detail": "1. četa, 3. bataljon"
   },
@@ -9506,6 +9508,8 @@
     "unit_detail": "1. četa, 2. bataljon",
     "pdf_x_end": 302.4,
     "pdf_x_left": 20.9,
+    "death_date": "22.11.1944",
+    "death_place": "Strmac, Požega",
     "other_sources": [
       {
         "soldier_id": "9017000129",
@@ -9539,12 +9543,8 @@
     ],
     "ethnicity": "Srbin",
     "borrowed": [
-      "death_date",
-      "death_place",
       "ethnicity"
     ],
-    "death_date": "1944",
-    "death_place": "Užička Požega",
     "variants": {
       "born": [
         "1915"
@@ -14505,9 +14505,10 @@
     "pdf_x_left": 23.7,
     "occupation": "zemljoradnik",
     "death_type": "nestao",
-    "death_date": "1945",
     "rank": "borac",
     "unit_detail": "1. bataljon",
+    "death_date": "05.1945",
+    "death_place": "Sisak",
     "other_sources": [
       {
         "soldier_id": "9025009891",
@@ -14534,10 +14535,16 @@
     ],
     "ethnicity": "Srbin",
     "borrowed": [
-      "death_place",
       "ethnicity"
     ],
-    "death_place": "Tuzla"
+    "variants": {
+      "death": [
+        {
+          "date": "1945",
+          "place": "Tuzla"
+        }
+      ]
+    }
   },
   {
     "last_name": "Spasić",
@@ -15397,9 +15404,9 @@
     "pdf_x_left": 18.7,
     "occupation": "zemljoradnik",
     "death_type": "poginuo",
-    "death_date": "1945",
     "rank": "borac",
     "unit_detail": "1. bataljon",
+    "death_date": "05.1945",
     "other_sources": [
       {
         "soldier_id": "9025009894",
@@ -16217,11 +16224,11 @@
     "pdf_file": "20-srpska.pdf",
     "soldier_id": "0091000512",
     "occupation": "zemljoradnik",
-    "death_date": "1945",
     "rank": "borac",
     "unit_detail": "2. bataljon",
     "pdf_x_end": 317.3,
     "pdf_x_left": 35.5,
+    "death_date": "03.1945",
     "other_sources": [
       {
         "soldier_id": "9025029822",
@@ -16262,11 +16269,11 @@
     "pdf_file": "20-srpska.pdf",
     "soldier_id": "0091000513",
     "occupation": "zemljoradnik",
-    "death_date": "1945",
     "rank": "borac",
     "unit_detail": "2. četa, 1. bataljon",
     "pdf_x_end": 317.5,
-    "pdf_x_left": 35.5
+    "pdf_x_left": 35.5,
+    "death_date": "06.1945"
   },
   {
     "last_name": "Stojanović-Stojković",
@@ -18718,7 +18725,7 @@
     "additional_info": "1924, Sokobanja, zanatski radnik, mesar. U NOVJ od oktobra 1944, borac voda za vezu 3. bataljona. Ranjen 3. maja 1945. godine u borbi protiv Nemaca kod Siska. Prenesen u vojnu bolnicu i podlegao ranama 3. juna iste godine. Sahranjen na groblju u Sisku, 4. juna 1945. godine.",
     "birth_year": "1924",
     "birth_place": "Sokobanja",
-    "death_type": "poginuo",
+    "death_type": "umro",
     "pdf_page": 13,
     "pdf_y": 92.8,
     "pdf_x": 61.9,
@@ -18729,7 +18736,9 @@
     "rank": "borac",
     "unit_detail": "3. bataljon",
     "pdf_x_end": 327.1,
-    "pdf_x_left": 44.9
+    "pdf_x_left": 44.9,
+    "death_date": "03.06.1945",
+    "death_place": "Sisak"
   },
   {
     "last_name": "Živković",

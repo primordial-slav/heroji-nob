@@ -5192,6 +5192,12 @@
     "variants": {
       "born": [
         "1918"
+      ],
+      "death": [
+        {
+          "date": "02.1943",
+          "place": "kod Sarića Koliba na Raduši"
+        }
       ]
     }
   },
@@ -16080,7 +16086,7 @@
     "rank": "borac",
     "pdf_x_end": 369.1,
     "pdf_y_end": 60.8,
-    "death_place": "na reci Limu u Srbiju"
+    "death_place": "Lim"
   },
   {
     "last_name": "Draća",
@@ -23712,7 +23718,15 @@
         "pdf_x_left": 25.2
       }
     ],
-    "mothers_name": "Marta"
+    "mothers_name": "Marta",
+    "variants": {
+      "death": [
+        {
+          "date": "20.01.1945",
+          "place": "Pleternica"
+        }
+      ]
+    }
   },
   {
     "last_name": "Hercegovac",
@@ -25422,7 +25436,15 @@
     "unit_detail": "2. četa, 1. bataljon",
     "death_type": "poginuo",
     "death_date": "07.06.1943",
-    "death_place": "Uzlup"
+    "death_place": "Uzlup",
+    "variants": {
+      "death": [
+        {
+          "date": "28.05.1943",
+          "place": "Uzlup"
+        }
+      ]
+    }
   },
   {
     "last_name": "Ivković",
@@ -90712,9 +90734,9 @@
     "occupation": "radnik",
     "death_type": "poginuo",
     "death_date": "1944",
-    "death_place": "u Drvaru prilikom vazdušnog desanta",
     "rank": "borac",
-    "pdf_x_end": 362.6
+    "pdf_x_end": 362.6,
+    "death_place": "Drvar"
   },
   {
     "last_name": "Stojisavljević",
@@ -94507,7 +94529,8 @@
         "pdf_y_end": 153.1,
         "pdf_x_left": 62.8
       }
-    ]
+    ],
+    "death_place": "Ruševo"
   },
   {
     "last_name": "Topaji",
@@ -94587,12 +94610,12 @@
         "ref_book": "sremski-front-poginuli"
       }
     ],
+    "death_place": "kod Novak-Bapske",
     "birth_place": "Kikinda",
     "ethnicity": "Mađar",
     "occupation": "zemljoradnik",
     "death_type": "poginuo",
     "death_date": "12.04.1945",
-    "death_place": "kod Novak-Bapske",
     "rank": "borac"
   },
   {
@@ -96756,6 +96779,12 @@
     "variants": {
       "born": [
         "1920"
+      ],
+      "death": [
+        {
+          "date": "05.1943",
+          "place": "Foča"
+        }
       ]
     }
   },
@@ -98389,10 +98418,10 @@
     "soldier_id": "0010001931",
     "death_type": "poginuo",
     "death_date": "25.05.1944",
-    "death_place": "u Drvaru prilikom vazdušnog desanta na Drvar",
     "rank": "borac",
     "pdf_x_end": 179.9,
     "birth_place": "Dalmacija",
+    "death_place": "Drvar",
     "other_sources": [
       {
         "soldier_id": "9021000732",
@@ -104086,9 +104115,9 @@
     "occupation": "zemljoradnik",
     "death_type": "poginuo",
     "death_date": "25.05.1944",
-    "death_place": "u Drvaru prilikom vazdušnog desanta",
     "rank": "borac",
-    "pdf_x_end": 181.0
+    "pdf_x_end": 181.0,
+    "death_place": "Drvar"
   },
   {
     "last_name": "Zeljković",
@@ -109281,6 +109310,9 @@
     "occupation": "zemljoradnik",
     "rank": "borac",
     "pdf_x_end": 366.7,
+    "death_place": "Šidski Banovci, Srem",
+    "death_type": "poginuo",
+    "death_date": "17.12.1944",
     "other_sources": [
       {
         "soldier_id": "9014001096",
@@ -166247,10 +166279,11 @@
     "birth_place": "Vojska, Odžaci",
     "ethnicity": "Mađar",
     "death_type": "poginuo",
-    "death_date": "1945",
     "rank": "borac",
     "pdf_x_end": 296.8,
-    "pdf_x_left": 15.0
+    "pdf_x_left": 15.0,
+    "death_date": "12.04.1945",
+    "death_place": "Lovaš"
   },
   {
     "last_name": "Dosenović",
@@ -176608,6 +176641,14 @@
     "rank": "borac",
     "pdf_x_end": 352.0,
     "pdf_x_left": 70.7,
+    "death_type": "poginuo",
+    "borrowed": [
+      "death_date",
+      "death_place",
+      "death_type"
+    ],
+    "death_date": "01.1945",
+    "death_place": "Nemci",
     "other_sources": [
       {
         "soldier_id": "0038000174",
@@ -176910,6 +176951,9 @@
     "rank": "bolničarka",
     "pdf_x_end": 317.9,
     "pdf_x_left": 36.9,
+    "death_type": "poginuo",
+    "death_date": "03.12.1944",
+    "death_place": "Fruška gora",
     "other_sources": [
       {
         "soldier_id": "9013000555",
@@ -189300,10 +189344,10 @@
     "ethnicity": "Srbin",
     "occupation": "zemljoradnik",
     "death_type": "poginuo",
-    "death_date": "1945",
     "rank": "borac",
     "pdf_x_end": 334.0,
-    "pdf_x_left": 52.5
+    "pdf_x_left": 52.5,
+    "death_date": "19.04.1945"
   },
   {
     "last_name": "Marković",
@@ -238016,7 +238060,10 @@
     "birth_place": "Vrtoče, Bos. Petrovac",
     "ethnicity": "Srbin",
     "occupation": "zemljoradnik",
-    "rank": "desetar, vodnik"
+    "rank": "desetar, vodnik",
+    "death_type": "poginuo",
+    "death_date": "1943",
+    "death_place": "Tara"
   },
   {
     "last_name": "Ivetić",
@@ -241378,10 +241425,10 @@
     "ethnicity": "Hrvat",
     "occupation": "zemljoradnik",
     "death_type": "poginuo",
-    "death_date": "1945",
     "death_place": "Zagreb",
     "rank": "borac",
-    "party": "SKOJ"
+    "party": "SKOJ",
+    "death_date": "05.1945"
   },
   {
     "soldier_id": "0010900015",
@@ -242135,9 +242182,9 @@
     "ethnicity": "Hrvat",
     "occupation": "zemljoradnik",
     "death_type": "poginuo",
-    "death_date": "1945",
     "death_place": "Sarajevo",
-    "rank": "borac"
+    "rank": "borac",
+    "death_date": "03.1945"
   },
   {
     "soldier_id": "0010900040",
@@ -242445,7 +242492,8 @@
     "birth_place": "Skakavac, Bosanski Petrovac",
     "occupation": "zemljoradnik",
     "death_type": "poginuo",
-    "death_date": "1943"
+    "death_date": "06.1943",
+    "death_place": "Zelengora"
   },
   {
     "soldier_id": "0010900005",

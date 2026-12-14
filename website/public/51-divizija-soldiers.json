@@ -15215,7 +15215,8 @@
     "pdf_file": "51-divizija.pdf",
     "soldier_id": "0111000420",
     "rank": "borac",
-    "pdf_x_end": 570.1
+    "pdf_x_end": 570.1,
+    "death_date": "15.11.1944"
   },
   {
     "last_name": "Plavšić",
@@ -17127,14 +17128,14 @@
         "unit_file": "7-vojvodjanska-soldiers.json"
       }
     ],
-    "ethnicity": "ostalo",
+    "death_date": "21.11.1944",
     "borrowed": [
       "death_date",
       "death_place",
       "ethnicity"
     ],
-    "death_date": "1944",
-    "death_place": "Zmajevac, Batina"
+    "death_place": "Dunav",
+    "ethnicity": "ostalo"
   },
   {
     "last_name": "Sarić",
@@ -20482,7 +20483,15 @@
     ],
     "unit_detail": "8. vojvođanska brigada",
     "death_date": "30.11.1944",
-    "death_place": "Drava"
+    "death_place": "Drava",
+    "variants": {
+      "death": [
+        {
+          "date": "20.11.1944",
+          "place": "Drava"
+        }
+      ]
+    }
   },
   {
     "last_name": "Vojnić",
@@ -27277,8 +27286,9 @@
     "birth_place": "Čurug, Žabalj",
     "pdf_x_end": 359.1,
     "death_type": "poginuo",
-    "death_date": "1944",
     "rank": "borac",
+    "death_date": "11.12.1944",
+    "death_place": "Belišće",
     "other_sources": [
       {
         "soldier_id": "0022000280",
@@ -40104,10 +40114,10 @@
     "soldier_id": "0111010564",
     "birth_place": "Subotica",
     "death_type": "poginuo",
-    "death_date": "1945",
     "rank": "borac",
     "pdf_x_end": 351.7,
     "death_place": "Crnci",
+    "death_date": "21.01.1945",
     "other_sources": [
       {
         "soldier_id": "0078000375",
@@ -45097,7 +45107,6 @@
     "soldier_id": "0111010721",
     "birth_place": "Subotica",
     "death_type": "poginuo",
-    "death_date": "1945",
     "rank": "borac",
     "pdf_x_end": 358.3,
     "death_place": "Crnci",
@@ -45124,6 +45133,7 @@
         "unit_file": "8-vojvodjanska-soldiers.json"
       }
     ],
+    "death_date": "21.01.1945",
     "ethnicity": "Srbin",
     "borrowed": [
       "ethnicity"
@@ -46352,8 +46362,9 @@
     "soldier_id": "0111010762",
     "birth_place": "M. Hrastovac, D. Miholjac",
     "death_type": "poginuo",
-    "death_date": "1945",
-    "pdf_x_end": 348.7
+    "pdf_x_end": 348.7,
+    "death_date": "18.04.1945",
+    "death_place": "Kvutovi"
   },
   {
     "last_name": "Lastavac",
@@ -47394,7 +47405,6 @@
     "soldier_id": "0111010795",
     "birth_place": "Belegiš, St. Pazova",
     "death_type": "poginuo",
-    "death_date": "1945",
     "rank": "zamenik komesara",
     "pdf_x_end": 351.2,
     "other_sources": [
@@ -47420,12 +47430,12 @@
         "unit_file": "7-vojvodjanska-soldiers.json"
       }
     ],
+    "death_date": "21.01.1945",
+    "death_place": "Adolfovac",
     "ethnicity": "Srbin",
     "borrowed": [
-      "death_place",
       "ethnicity"
-    ],
-    "death_place": "Adolfovac"
+    ]
   },
   {
     "last_name": "Lončarević",
@@ -53235,7 +53245,6 @@
     "soldier_id": "0111010978",
     "birth_place": "Samoš",
     "death_type": "poginuo",
-    "death_date": "1945",
     "pdf_x_end": 348.9,
     "death_place": "Čađavica",
     "other_sources": [
@@ -53260,6 +53269,7 @@
         "unit_file": "12-vojvodjanska-soldiers.json"
       }
     ],
+    "death_date": "04.1945",
     "ethnicity": "Srbin",
     "borrowed": [
       "ethnicity"
@@ -54794,8 +54804,9 @@
     "soldier_id": "0111011024",
     "birth_place": "Podovi, Sanski Most",
     "death_type": "poginuo",
-    "death_date": "1944",
-    "pdf_x_end": 344.7
+    "pdf_x_end": 344.7,
+    "death_date": "28.11.1944",
+    "death_place": "između B. N. Sela i Dolova"
   },
   {
     "last_name": "Pantelić",
@@ -59149,9 +59160,10 @@
     "soldier_id": "0111011167",
     "birth_place": "Hrtkovci, Ruma",
     "death_type": "poginuo",
-    "death_date": "1945",
     "pdf_x_end": 356.1,
-    "rank": "borac"
+    "rank": "borac",
+    "death_date": "07.02.1945",
+    "death_place": "Petrovo Selo, Slavonija"
   },
   {
     "last_name": "Rajić",
@@ -71520,9 +71532,9 @@
     "soldier_id": "0111011574",
     "birth_place": "Ban. Dubica",
     "death_type": "poginuo",
-    "death_date": "1945",
     "pdf_x_end": 355.9,
     "death_place": "Petlovac",
+    "death_date": "03.1945",
     "other_sources": [
       {
         "soldier_id": "0075002472",
@@ -74363,9 +74375,9 @@
     ],
     "birth_place": "Dabovci",
     "death_type": "poginuo",
-    "death_date": "1944",
     "death_place": "Prnjavor",
-    "rank": "borac"
+    "rank": "borac",
+    "death_date": "10.1944"
   },
   {
     "soldier_id": "0111900012",

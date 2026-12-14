@@ -8350,7 +8350,10 @@
     "soldier_id": "0073000347",
     "pdf_x_end": 356.6,
     "rank": "borac",
-    "unit_detail": "4. četa, 1. bataljon"
+    "unit_detail": "4. četa, 1. bataljon",
+    "death_place": "Donji Milanovac",
+    "death_type": "poginuo",
+    "death_date": "14.09.1944"
   },
   {
     "last_name": "Dinić",
@@ -29637,9 +29640,9 @@
     "death_place": "kod Bevanje u februaru",
     "birth_place": "Boževac, Malo Crniće",
     "death_type": "poginuo",
-    "death_date": "1945",
     "rank": "borac",
-    "unit_detail": "izviđačka četa"
+    "unit_detail": "izviđačka četa",
+    "death_date": "02.1945"
   },
   {
     "last_name": "Marinković",
@@ -48450,6 +48453,9 @@
     "soldier_id": "0073002027",
     "pdf_x_end": 387.7,
     "rank": "borac",
+    "death_type": "poginuo",
+    "death_date": "04.1945",
+    "death_place": "Vlaška Mala",
     "other_sources": [
       {
         "soldier_id": "9025015972",
@@ -48462,14 +48468,8 @@
     ],
     "ethnicity": "Srbin",
     "borrowed": [
-      "death_date",
-      "death_place",
-      "death_type",
       "ethnicity"
-    ],
-    "death_type": "poginuo",
-    "death_date": "1945",
-    "death_place": "Vlaška Mala"
+    ]
   },
   {
     "last_name": "Pantić",
@@ -50609,9 +50609,9 @@
     "soldier_id": "0073002116",
     "pdf_x_end": 382.2,
     "death_type": "poginuo",
-    "death_date": "1945",
     "rank": "borac",
-    "unit_detail": "1. četa, 2. bataljon"
+    "unit_detail": "1. četa, 2. bataljon",
+    "death_date": "01.1945"
   },
   {
     "last_name": "Paunović",
@@ -58452,6 +58452,7 @@
     "rank": "borac",
     "unit_detail": "1. četa, 3. bataljon",
     "death_place": "Čačak",
+    "death_date": "krajem novembra 1944",
     "other_sources": [
       {
         "soldier_id": "9025010862",
@@ -58464,10 +58465,16 @@
     ],
     "ethnicity": "Srbin",
     "borrowed": [
-      "death_date",
       "ethnicity"
     ],
-    "death_date": "1945"
+    "variants": {
+      "death": [
+        {
+          "date": "1945",
+          "place": "Čačak"
+        }
+      ]
+    }
   },
   {
     "last_name": "Radivojević",
@@ -69619,10 +69626,10 @@
     "soldier_id": "0073002883",
     "pdf_x_end": 382.8,
     "death_type": "umro",
-    "death_date": "1945",
     "rank": "borac",
     "unit_detail": "3. četa, 2. bataljon",
     "death_place": "Zagreb",
+    "death_date": "05.1945",
     "other_sources": [
       {
         "soldier_id": "9025019444",
@@ -72043,7 +72050,7 @@
     "death_date": "25.05.1945",
     "rank": "borac",
     "unit_detail": "3. četa, 4. bataljon",
-    "death_place": "u Dvoru na Uni"
+    "death_place": "Dvor na Uni"
   },
   {
     "last_name": "Tasić",
@@ -76171,9 +76178,9 @@
     "soldier_id": "0073003167",
     "pdf_x_end": 384.9,
     "death_type": "poginuo",
-    "death_date": "1945",
     "rank": "borac",
     "unit_detail": "2. četa, 2. bataljon",
+    "death_date": "01.1945",
     "other_sources": [
       {
         "soldier_id": "9025010843",
@@ -76401,10 +76408,10 @@
     "soldier_id": "0073003177",
     "pdf_x_end": 385.0,
     "death_type": "poginuo",
-    "death_date": "1945",
     "death_place": "između Odžaka i Vlaške Male u aprilu",
     "rank": "borac",
     "unit_detail": "2. četa, 2. bataljon",
+    "death_date": "04.1945",
     "other_sources": [
       {
         "soldier_id": "9025019320",

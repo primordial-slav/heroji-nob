@@ -2601,11 +2601,11 @@
     "pdf_file": "borci-sutjeske-10-hercegovacka.pdf",
     "soldier_id": "0043000094",
     "pdf_x_end": 477.1,
-    "death_place": "na Sutjesci . godinc",
     "birth_place": "Konjic",
     "occupation": "železnički radnik",
     "death_type": "poginuo",
     "death_date": "06.1943",
+    "death_place": "Sutjeska",
     "rank": "borac"
   },
   {
@@ -2624,6 +2624,9 @@
     "soldier_id": "0043000095",
     "pdf_x_end": 477.0,
     "party": "SKOJ",
+    "death_type": "poginuo",
+    "death_date": "13.06.1943",
+    "death_place": "Sutjeska, Tjentište",
     "ethnicity": "Musliman",
     "occupation": "radnik",
     "unit_detail": "3. bataljon"
@@ -5413,6 +5416,9 @@
     "occupation": "đak",
     "rank": "omladinski rukovodilac",
     "unit_detail": "2. bataljon",
+    "death_place": "Ivica, Ljubinje",
+    "death_type": "poginuo",
+    "death_date": "08.1943",
     "other_sources": [
       {
         "soldier_id": "9080000112",
@@ -5437,14 +5443,8 @@
     ],
     "ethnicity": "Crnogorac",
     "borrowed": [
-      "death_date",
-      "death_place",
-      "death_type",
       "ethnicity"
     ],
-    "death_type": "poginuo",
-    "death_date": "1943",
-    "death_place": "Ivica, Ljubinje",
     "variants": {
       "death": [
         {
@@ -7156,7 +7156,7 @@
     "ethnicity": "Srpkinja",
     "occupation": "domaćica",
     "rank": "borac",
-    "death_type": "poginuo",
+    "death_type": "ubijen",
     "death_date": "06.1943",
     "death_place": "Podorašac, Konjic",
     "party": "SKOJ",
@@ -8655,6 +8655,12 @@
     "variants": {
       "born": [
         "1907"
+      ],
+      "death": [
+        {
+          "date": "03.1943",
+          "place": "Nevesinje"
+        }
       ]
     }
   },
@@ -11071,7 +11077,7 @@
       "death": [
         {
           "date": "05.1943",
-          "place": "na Morinama kod Nevesinja maja"
+          "place": "Morine, Nevesinje"
         }
       ]
     }
@@ -15187,7 +15193,9 @@
     "occupation": "domaćica",
     "rank": "referent saniteta bataljona",
     "unit_detail": "2. bataljon",
-    "party": "SKOJ 1941, KPJ 1943"
+    "party": "SKOJ 1941, KPJ 1943",
+    "death_type": "poginuo",
+    "death_date": "16.05.1944"
   },
   {
     "last_name": "Kašiković",
@@ -19528,7 +19536,8 @@
     "birth_place": "Budimlije, Glamoč",
     "ethnicity": "Musliman",
     "occupation": "zemljoradnik",
-    "rank": "borac"
+    "rank": "borac",
+    "death_type": "ubijen"
   },
   {
     "last_name": "Lučić",
@@ -28570,7 +28579,7 @@
       "death": [
         {
           "date": "05.1943",
-          "place": "na Kobiljoj glavi kod Gacka maja"
+          "place": "Kobilja glava, Gacko"
         }
       ]
     }
@@ -39854,7 +39863,10 @@
     "ethnicity": "Srbin",
     "occupation": "zemljoradnik",
     "rank": "borac",
-    "unit_detail": "4. bataljon"
+    "unit_detail": "4. bataljon",
+    "death_date": "07.1943",
+    "death_place": "Nevesinje",
+    "death_type": "ubijen"
   },
   {
     "last_name": "Čolović",
@@ -39876,6 +39888,7 @@
     "occupation": "zemljoradnik",
     "rank": "borac",
     "unit_detail": "4. bataljon",
+    "death_type": "ubijen",
     "other_sources": [
       {
         "soldier_id": "9022024022",
@@ -39886,13 +39899,11 @@
         "ref_book": "zrtve-rata-1964-bih"
       }
     ],
-    "death_type": "poginuo",
+    "death_date": "1943",
     "borrowed": [
       "death_date",
-      "death_place",
-      "death_type"
+      "death_place"
     ],
-    "death_date": "1943",
     "death_place": "Nevesinje"
   },
   {
@@ -41222,7 +41233,10 @@
     "occupation": "domaćica",
     "rank": "borac",
     "unit_detail": "6. bataljon",
-    "party": "KPJ"
+    "party": "KPJ",
+    "death_type": "ubijen",
+    "death_date": "07.1943",
+    "death_place": "Davidovići, Bileća"
   },
   {
     "last_name": "Šarenac",
@@ -41408,7 +41422,7 @@
     "other_sources": [
       {
         "soldier_id": "0125000800",
-        "name": "Šarenac Đure Špiro",
+        "name": "Šarenac Špiro",
         "additional_info": "rođen 1918, Donji Davidovići, Bileća, zemljoradnik, član KPJ od 1941, u Bataljonu od januara 1942, borac.",
         "pdf_file": "mostarski-bataljon.pdf",
         "pdf_page": 29,
@@ -43553,7 +43567,6 @@
     "birth_place": "Šobadine, Bileća",
     "ethnicity": "Srbin",
     "death_type": "poginuo",
-    "death_date": "1943",
     "death_place": "Mosko",
     "from_columns": [
       "death_type",
@@ -43573,7 +43586,8 @@
       "0122030784"
     ],
     "rank": "borac",
-    "unit_detail": "1. bataljon"
+    "unit_detail": "1. bataljon",
+    "death_date": "12.1943"
   },
   {
     "soldier_id": "0043900070",
@@ -44183,7 +44197,6 @@
     "birth_place": "Cerovac, Trebinje",
     "ethnicity": "Srbin",
     "death_type": "poginuo",
-    "death_date": "1943",
     "death_place": "Nadenići, Gacko",
     "from_columns": [
       "death_type",
@@ -44204,7 +44217,8 @@
     ],
     "rank": "vodni delegat",
     "unit_detail": "2. vod, 3. četa, 2. bataljon",
-    "party": "KPJ"
+    "party": "KPJ",
+    "death_date": "09.1943"
   },
   {
     "soldier_id": "0043900046",
@@ -44414,7 +44428,8 @@
     "former_ids": [
       "0122928431"
     ],
-    "rank": "mitraljezac, načelnik štaba"
+    "rank": "mitraljezac, načelnik štaba",
+    "death_type": "ubijen"
   },
   {
     "soldier_id": "0043900035",
@@ -44495,9 +44510,9 @@
     ],
     "birth_place": "Tasovčići, Čapljina",
     "death_type": "poginuo",
-    "death_date": "1943",
     "rank": "komandir čete",
-    "party": "KPJ"
+    "party": "KPJ",
+    "death_date": "11.1943"
   },
   {
     "soldier_id": "0043900024",
@@ -45731,9 +45746,9 @@
     "ethnicity": "Srpkinja",
     "occupation": "domaćica",
     "death_type": "poginuo",
-    "death_date": "1943",
     "rank": "borac",
-    "party": "SKOJ 1942"
+    "party": "SKOJ 1942",
+    "death_date": "06.1943"
   },
   {
     "soldier_id": "0043900031",
@@ -45970,9 +45985,9 @@
     "occupation": "krojačka radnica",
     "birth_place": "Sarajevo",
     "death_type": "poginuo",
-    "death_place": "kod sela Prešljenica (Hercegovina) četnika na bolnicu",
     "rank": "bolničarka",
-    "party": "SKOJ 1934"
+    "party": "SKOJ 1934",
+    "death_place": "kod sela Prešljenica (Hercegovina)"
   },
   {
     "soldier_id": "0043900056",
@@ -46267,9 +46282,9 @@
     ],
     "birth_place": "Podgorje",
     "death_type": "poginuo",
-    "death_date": "1944",
     "rank": "borac",
-    "unit_detail": "1. bataljon"
+    "unit_detail": "1. bataljon",
+    "death_date": "02.1944"
   },
   {
     "soldier_id": "0043900108",
@@ -46551,7 +46566,6 @@
     "birth_place": "Baljci, Bileća",
     "ethnicity": "Srbin",
     "death_type": "poginuo",
-    "death_date": "1944",
     "death_place": "Trebinje",
     "from_columns": [
       "death_type",
@@ -46571,6 +46585,7 @@
       "0122030862"
     ],
     "rank": "borac",
+    "death_date": "10.1944",
     "variants": {
       "death": [
         {
@@ -46807,9 +46822,10 @@
     "birth_place": "Domaševo, Ljubomir",
     "occupation": "zemljoradnik",
     "death_type": "poginuo",
-    "death_date": "1943",
     "rank": "komandir voda",
-    "unit_detail": "1. bataljon"
+    "unit_detail": "1. bataljon",
+    "death_date": "06.1943",
+    "death_place": "Sutjeska"
   },
   {
     "soldier_id": "0043900118",
@@ -46866,11 +46882,11 @@
     ],
     "birth_place": "Grab, Zubci",
     "death_type": "umro",
-    "death_date": "1942",
     "death_place": "u Glamoču",
     "rank": "omladinski rukovodilac",
     "unit_detail": "3. četa, 1. bataljon",
-    "party": "SKOJ"
+    "party": "SKOJ",
+    "death_date": "11.1942"
   },
   {
     "soldier_id": "0043900041",
@@ -47021,8 +47037,8 @@
     "occupation": "zemljoradnik",
     "death_type": "ubijen",
     "death_date": "1943",
-    "death_place": "u Kor jeniće . goline",
-    "birth_place": "Riječani, Nikšić"
+    "birth_place": "Riječani, Nikšić",
+    "death_place": "u Kor jeniće"
   },
   {
     "soldier_id": "0043900002",
@@ -47051,7 +47067,7 @@
     "occupation": "zemljoradnik",
     "death_type": "poginuo",
     "death_date": "1946",
-    "death_place": "kod Banja Luke . bandi"
+    "death_place": "Banja Luka"
   },
   {
     "soldier_id": "0043900130",
@@ -47068,9 +47084,9 @@
       "0122030794"
     ],
     "death_type": "poginuo",
-    "death_date": "1944",
     "rank": "borac",
-    "unit_detail": "1. bataljon"
+    "unit_detail": "1. bataljon",
+    "death_date": "10.1944"
   },
   {
     "soldier_id": "0043900121",

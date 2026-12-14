@@ -2046,7 +2046,7 @@
     "occupation": "lekar",
     "death_type": "poginuo",
     "death_date": "21.10.1941",
-    "death_place": "u Jarčujaku kod Kraljeva . u trenutku",
+    "death_place": "Jarčujak, Kraljevo",
     "rank": "referent saniteta",
     "other_sources": [
       {
@@ -4476,6 +4476,9 @@
     "birth_place": "Guča",
     "occupation": "zemljoradnik",
     "rank": "borac",
+    "death_place": "Loznica, Čačak",
+    "death_type": "streljan",
+    "death_date": "16.08.1943",
     "other_sources": [
       {
         "soldier_id": "9123000049",
@@ -4506,6 +4509,9 @@
     "birth_place": "Guča",
     "occupation": "trgovac",
     "rank": "borac",
+    "death_type": "streljan",
+    "death_date": "07.12.1941",
+    "death_place": "Jelica",
     "other_sources": [
       {
         "soldier_id": "9025018852",
@@ -4539,17 +4545,17 @@
     ],
     "ethnicity": "Srbin",
     "borrowed": [
-      "death_date",
-      "death_place",
-      "death_type",
       "ethnicity"
     ],
-    "death_type": "poginuo",
-    "death_date": "1941",
-    "death_place": "Guča",
     "variants": {
       "born": [
         "1898"
+      ],
+      "death": [
+        {
+          "date": "1941",
+          "place": "Guča"
+        }
       ]
     }
   },
@@ -5301,6 +5307,9 @@
     "birth_place": "Brekovo, Arilje",
     "occupation": "zemljoradnik",
     "rank": "borac",
+    "death_type": "poginuo",
+    "death_date": "12.1941",
+    "death_place": "Goričani",
     "other_sources": [
       {
         "soldier_id": "9016003668",
@@ -6449,6 +6458,7 @@
     "death_type": "umro",
     "death_date": "1946",
     "rank": "borac",
+    "death_place": "Rajac",
     "other_sources": [
       {
         "soldier_id": "9016004003",
@@ -9941,6 +9951,9 @@
     "birth_place": "Grab",
     "occupation": "krojač",
     "rank": "borac",
+    "death_type": "streljan",
+    "death_date": "28.09.1944",
+    "death_place": "Ježevica, Čačak",
     "other_sources": [
       {
         "soldier_id": "9016000206",
@@ -11235,7 +11248,10 @@
     "pdf_x_end": 391.1,
     "pdf_x_left": 31.5,
     "birth_place": "Čačak",
-    "occupation": "student medicine"
+    "occupation": "student medicine",
+    "death_place": "Lisa, Ivanjica",
+    "death_type": "ubijen",
+    "death_date": "25.11.1941"
   },
   {
     "last_name": "Janković",
@@ -14056,6 +14072,9 @@
     "birth_place": "Čačak",
     "occupation": "baštovan",
     "rank": "borac",
+    "death_type": "poginuo",
+    "death_date": "08.12.1941",
+    "death_place": "Milićevci",
     "other_sources": [
       {
         "soldier_id": "9025008933",
@@ -14081,15 +14100,16 @@
     ],
     "ethnicity": "Srbin",
     "borrowed": [
-      "death_date",
-      "death_type",
       "ethnicity"
     ],
-    "death_type": "poginuo",
-    "death_date": "1945",
     "variants": {
       "born": [
         "1904"
+      ],
+      "death": [
+        {
+          "date": "1945"
+        }
       ]
     }
   },
@@ -16232,6 +16252,9 @@
     "birth_place": "Rekovac",
     "occupation": "lekar",
     "party": "KPJ",
+    "death_place": "Čačak",
+    "death_type": "streljan",
+    "death_date": "20.07.1941",
     "other_sources": [
       {
         "soldier_id": "9057000082",
@@ -16800,6 +16823,9 @@
     "birth_place": "Sokolići",
     "occupation": "zemljoradnik",
     "rank": "borac",
+    "death_place": "Preljinska Baluga",
+    "death_type": "ubijen",
+    "death_date": "08.03.1943",
     "other_sources": [
       {
         "soldier_id": "9016002103",
@@ -16885,6 +16911,9 @@
     "birth_place": "Sokolići",
     "occupation": "zemljoradnik",
     "rank": "borac",
+    "death_place": "Preljinska Baluga",
+    "death_type": "ubijen",
+    "death_date": "08.03.1943",
     "other_sources": [
       {
         "soldier_id": "9016002104",
@@ -21344,8 +21373,8 @@
     "occupation": "zemljoradnik",
     "death_type": "poginuo",
     "death_date": "28.11.1941",
-    "death_place": "u Guči prilikom bombardovanja",
     "rank": "borac",
+    "death_place": "Guča",
     "other_sources": [
       {
         "soldier_id": "9025021185",
@@ -22923,6 +22952,9 @@
     "birth_place": "Virovo",
     "occupation": "zemljoradnik",
     "rank": "borac",
+    "death_date": "18.09.1941",
+    "death_place": "Zapadna Morava, Ovčar Banja",
+    "death_type": "poginuo",
     "other_sources": [
       {
         "soldier_id": "9025001654",
@@ -22956,14 +22988,8 @@
     ],
     "ethnicity": "Srbin",
     "borrowed": [
-      "death_date",
-      "death_place",
-      "death_type",
       "ethnicity"
-    ],
-    "death_type": "poginuo",
-    "death_date": "1941",
-    "death_place": "Ovčar banja, Čačak"
+    ]
   },
   {
     "last_name": "Marić",
@@ -26130,8 +26156,8 @@
     "occupation": "domaćica",
     "death_type": "poginuo",
     "death_date": "09.11.1941",
-    "death_place": "u Trbušanima prilikom bombardovanja partizanskog voza avijacije",
     "rank": "borac",
+    "death_place": "Trbušani",
     "other_sources": [
       {
         "soldier_id": "9016004370",
@@ -28876,6 +28902,9 @@
     "birth_place": "Družetići, G. Milanovac",
     "occupation": "obućar",
     "rank": "borac",
+    "death_type": "streljan",
+    "death_date": "19.12.1941",
+    "death_place": "Užice",
     "other_sources": [
       {
         "soldier_id": "9016004407",
@@ -30499,6 +30528,9 @@
     "birth_place": "Milićevci",
     "occupation": "trgovac",
     "party": "KPJ",
+    "death_type": "poginuo",
+    "death_date": "07.12.1941",
+    "death_place": "Milićevci",
     "other_sources": [
       {
         "soldier_id": "9016001509",
@@ -31788,6 +31820,9 @@
     "party": "SKOJ",
     "birth_place": "Kaona",
     "rank": "borac",
+    "death_date": "29.11.1941",
+    "death_place": "Guča",
+    "death_type": "streljan",
     "other_sources": [
       {
         "soldier_id": "9016000478",
@@ -35917,6 +35952,9 @@
     "occupation": "učitelj",
     "rank": "borac",
     "party": "SKOJ",
+    "death_type": "poginuo",
+    "death_date": "14.10.1941",
+    "death_place": "Kraljevo",
     "other_sources": [
       {
         "soldier_id": "9025018847",
@@ -35942,14 +35980,8 @@
     ],
     "ethnicity": "Srbin",
     "borrowed": [
-      "death_date",
-      "death_place",
-      "death_type",
       "ethnicity"
-    ],
-    "death_type": "poginuo",
-    "death_date": "1941",
-    "death_place": "Kraljevo"
+    ]
   },
   {
     "last_name": "Plazinčić",
@@ -40345,6 +40377,9 @@
     "birth_place": "Slatina",
     "occupation": "trgovački pomoćnik",
     "rank": "borac",
+    "death_place": "Zapadna Morava, Mršinci",
+    "death_type": "poginuo",
+    "death_date": "14.09.1943",
     "other_sources": [
       {
         "soldier_id": "9016004049",
@@ -41608,6 +41643,9 @@
     "birth_place": "Vapa",
     "occupation": "zemljoradnik",
     "party": "SKOJ",
+    "death_place": "Baluga",
+    "death_type": "streljan",
+    "death_date": "22.08.1941",
     "other_sources": [
       {
         "soldier_id": "9016003617",
@@ -43405,11 +43443,11 @@
     "pdf_x_end": 385.9,
     "pdf_x_left": 26.3,
     "party": "KPJ",
+    "death_place": "Jabuka, Pljevalja",
     "birth_place": "Čačak",
     "occupation": "mehaničar",
     "death_type": "poginuo",
     "death_date": "05.12.1943",
-    "death_place": "Jabuka, Pljevalja",
     "rank": "komandir čete",
     "other_sources": [
       {
@@ -44073,6 +44111,9 @@
     "birth_place": "Ljubić",
     "occupation": "zemljoradnik",
     "rank": "borac",
+    "death_place": "Morava",
+    "death_type": "poginuo",
+    "death_date": "02.12.1941",
     "other_sources": [
       {
         "soldier_id": "9016001533",
@@ -46769,6 +46810,8 @@
     "pdf_x_end": 382.7,
     "pdf_y_end": 443.8,
     "pdf_x_left": 23.3,
+    "death_type": "poginuo",
+    "death_date": "17.10.1941",
     "other_sources": [
       {
         "soldier_id": "9016004020",
@@ -49037,6 +49080,9 @@
     "birth_place": "Sarajevo",
     "occupation": "domaćica",
     "party": "KPJ",
+    "death_place": "Preljinska Baluga",
+    "death_type": "ubijen",
+    "death_date": "08.10.1943",
     "other_sources": [
       {
         "soldier_id": "9016004171",
@@ -49431,6 +49477,9 @@
     "pdf_x_end": 392.6,
     "pdf_y_end": 283.0,
     "pdf_x_left": 33.8,
+    "death_type": "streljan",
+    "death_date": "24.08.1944",
+    "death_place": "Ježevica, Požega",
     "other_sources": [
       {
         "soldier_id": "9016004178",
@@ -49922,11 +49971,6 @@
     "variants": {
       "born": [
         "1921"
-      ],
-      "death": [
-        {
-          "date": "1942"
-        }
       ]
     }
   },
@@ -50447,6 +50491,9 @@
     "birth_place": "Pranjani",
     "occupation": "zemljoradnik",
     "rank": "borac",
+    "death_type": "streljan",
+    "death_date": "27.11.1941",
+    "death_place": "Krušik, Valjevo",
     "other_sources": [
       {
         "soldier_id": "9025011403",
@@ -50472,14 +50519,8 @@
     ],
     "ethnicity": "Srbin",
     "borrowed": [
-      "death_date",
-      "death_place",
-      "death_type",
       "ethnicity"
-    ],
-    "death_type": "poginuo",
-    "death_date": "1941",
-    "death_place": "Valjevo"
+    ]
   },
   {
     "last_name": "Zendiček",
@@ -50760,6 +50801,9 @@
     "birth_place": "Gornja Gorevnica",
     "occupation": "zemljoradnik",
     "rank": "borac",
+    "death_type": "poginuo",
+    "death_date": "01.12.1941",
+    "death_place": "Morava, Parmenac",
     "other_sources": [
       {
         "soldier_id": "9025009035",
@@ -50785,14 +50829,8 @@
     ],
     "ethnicity": "Srbin",
     "borrowed": [
-      "death_date",
-      "death_place",
-      "death_type",
       "ethnicity"
-    ],
-    "death_type": "poginuo",
-    "death_date": "1941",
-    "death_place": "Čačak"
+    ]
   },
   {
     "last_name": "Ćirjaković",
@@ -50814,6 +50852,9 @@
     "occupation": "zemljoradnik",
     "rank": "borac",
     "party": "KPJ",
+    "death_type": "poginuo",
+    "death_date": "17.04.1942",
+    "death_place": "Virovo",
     "other_sources": [
       {
         "soldier_id": "9016000061",
@@ -54070,6 +54111,8 @@
     "occupation": "zemljoradnik",
     "rank": "borac",
     "party": "KPJ",
+    "death_type": "poginuo",
+    "death_date": "15.07.1943",
     "other_sources": [
       {
         "soldier_id": "9016002493",
@@ -55881,15 +55924,13 @@
     "rank": "referent saniteta",
     "unit_detail": "2. bataljon; 2. proleterska brigada",
     "party": "KPJ",
+    "death_type": "streljan",
+    "death_date": "početkom 1944",
     "ethnicity": "Srpkinja",
     "borrowed": [
-      "death_date",
       "death_place",
-      "death_type",
       "ethnicity"
     ],
-    "death_type": "poginuo",
-    "death_date": "08.1943",
     "death_place": "Foča",
     "other_sources": [
       {
@@ -55944,7 +55985,15 @@
         "unit_file": "2-proleterska-divizija-soldiers.json"
       }
     ],
-    "birth_date": "07.07.1920"
+    "birth_date": "07.07.1920",
+    "variants": {
+      "death": [
+        {
+          "date": "08.1943",
+          "place": "Foča"
+        }
+      ]
+    }
   },
   {
     "soldier_id": "0126900051",
@@ -56137,7 +56186,9 @@
       "0122906469"
     ],
     "birth_place": "Rekovac",
-    "occupation": "lekar"
+    "occupation": "lekar",
+    "death_type": "streljan",
+    "death_date": "20.07.1941"
   },
   {
     "soldier_id": "0126900014",

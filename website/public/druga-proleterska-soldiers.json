@@ -43180,7 +43180,14 @@
         "unit_file": "cacanski-odred-soldiers.json"
       }
     ],
-    "birth_date": "07.07.1920"
+    "birth_date": "07.07.1920",
+    "variants": {
+      "death": [
+        {
+          "date": "početkom 1944"
+        }
+      ]
+    }
   },
   {
     "last_name": "Đorđević",
@@ -60075,6 +60082,9 @@
     "rank": "komandir voda",
     "unit_detail": "1. četa, 4. bataljon",
     "occupation": "bankarski činovnik",
+    "death_place": "Grivska, Arilje",
+    "death_type": "streljan",
+    "death_date": "11.07.1944",
     "other_sources": [
       {
         "soldier_id": "9025018047",
@@ -60085,17 +60095,15 @@
         "ref_book": "zrtve-rata-1964-srb"
       }
     ],
-    "death_type": "poginuo",
-    "borrowed": [
-      "death_date",
-      "death_place",
-      "death_type"
-    ],
-    "death_date": "1942",
-    "death_place": "Arilje",
     "variants": {
       "born": [
         "1912"
+      ],
+      "death": [
+        {
+          "date": "1942",
+          "place": "Grivska, Arilje"
+        }
       ]
     }
   },
@@ -69215,11 +69223,11 @@
     "ethnicity": "Srbin",
     "occupation": "zemljoradnik",
     "death_type": "poginuo",
-    "death_date": "1943",
-    "death_place": "na Sutjesci Juna",
     "rank": "borac",
     "unit_detail": "4. bataljon",
-    "party": "SKOJ 1942"
+    "party": "SKOJ 1942",
+    "death_date": "06.1943",
+    "death_place": "Sutjeska"
   },
   {
     "last_name": "Trkulja",
@@ -72805,7 +72813,7 @@
     "rank": "borac",
     "death_type": "poginuo",
     "death_date": "05.1943",
-    "death_place": "Drina",
+    "death_place": "Drina, Foča",
     "unit_detail": "3. četa, 4. bataljon",
     "party": "KPJ",
     "other_sources": [
@@ -72854,6 +72862,12 @@
     "variants": {
       "born": [
         "1922"
+      ],
+      "death": [
+        {
+          "date": "06.1943",
+          "place": "Drina, Foča"
+        }
       ]
     }
   },
@@ -78033,7 +78047,6 @@
     "ethnicity": "Crnogorac",
     "death_type": "poginuo",
     "death_date": "01.1944",
-    "death_place": "Krće. Pljevlja",
     "from_columns": [
       "death_type",
       "death_date",
@@ -78066,6 +78079,7 @@
     "rank": "borac",
     "unit_detail": "4. bataljon",
     "party": "SKOJ",
+    "death_place": "Krće, Pljevlja",
     "variants": {
       "born": [
         "1924"
@@ -83322,8 +83336,8 @@
     "birth_place": "Korita",
     "occupation": "zemljoradnik",
     "death_type": "poginuo",
-    "death_date": "1944",
-    "rank": "borac"
+    "rank": "borac",
+    "death_date": "10.1944"
   },
   {
     "soldier_id": "0039900179",

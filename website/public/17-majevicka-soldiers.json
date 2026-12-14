@@ -7127,7 +7127,8 @@
     "birth_place": "Brčko",
     "occupation": "radnik",
     "death_type": "poginuo",
-    "death_date": "1945"
+    "death_place": "Kalinovik",
+    "death_date": "05.1945"
   },
   {
     "last_name": "Karajčić",
@@ -9654,7 +9655,7 @@
     "birth_place": "Jahinju, Kosovo",
     "death_type": "nestao",
     "death_date": "04.05.1945",
-    "death_place": "kod Fojnice prilikom vođenja borbe"
+    "death_place": "Fojnica"
   },
   {
     "last_name": "Macan",
@@ -10599,6 +10600,9 @@
     "pdf_x_end": 458.4,
     "pdf_x_left": 127.2,
     "birth_place": "Balatun, Bijeljina",
+    "death_type": "streljan",
+    "death_date": "05.1944",
+    "death_place": "Balatun, Bijeljina",
     "other_sources": [
       {
         "soldier_id": "9022002118",
@@ -10611,17 +10615,17 @@
     ],
     "ethnicity": "Srbin",
     "borrowed": [
-      "death_date",
-      "death_place",
-      "death_type",
       "ethnicity"
     ],
-    "death_type": "poginuo",
-    "death_date": "1944",
-    "death_place": "Smagovo",
     "variants": {
       "born": [
         "1919"
+      ],
+      "death": [
+        {
+          "date": "1944",
+          "place": "Smagovo"
+        }
       ]
     }
   },
@@ -14058,7 +14062,7 @@
     "death_type": "poginuo",
     "death_date": "28.06.1944",
     "rank": "komandir čete",
-    "death_place": "Bratunac nesretnim slučajem",
+    "death_place": "Bratunac",
     "other_sources": [
       {
         "soldier_id": "9022034382",
@@ -15615,7 +15619,8 @@
     "pdf_x_left": 127.8,
     "death_type": "nestao",
     "death_date": "19.04.1944",
-    "birth_place": "Vlasenica"
+    "birth_place": "Vlasenica",
+    "death_place": "Majevica"
   },
   {
     "last_name": "Petrović",
@@ -22592,13 +22597,19 @@
         "unit_file": "15-majevicka-soldiers.json"
       }
     ],
-    "death_place": "Majevica",
+    "death_place": "Osijek",
     "borrowed": [
       "death_place"
     ],
     "variants": {
       "born": [
         "1922"
+      ],
+      "death": [
+        {
+          "date": "1944",
+          "place": "Majevica"
+        }
       ]
     }
   },
@@ -22959,7 +22970,7 @@
     "birth_place": "Smoluća, Lukavac",
     "death_type": "poginuo",
     "death_date": "11.1944",
-    "death_place": "u Tuzli nesretnim slučajem",
+    "death_place": "Tuzla",
     "other_sources": [
       {
         "soldier_id": "9022022491",
@@ -23418,8 +23429,8 @@
     "pdf_x_left": 112.9,
     "birth_place": "Mačkovec, Lopare",
     "death_type": "umro",
-    "death_date": "1945",
     "death_place": "Sarajevo",
+    "death_date": "04.1945",
     "other_sources": [
       {
         "soldier_id": "9022022081",
@@ -24616,7 +24627,7 @@
     ],
     "birth_place": "Tuzla",
     "death_type": "poginuo",
-    "death_date": "1944",
+    "death_date": "05.1944",
     "birth_date": "25.09.1924"
   },
   {
@@ -24639,9 +24650,9 @@
       "0122909072"
     ],
     "death_type": "poginuo",
-    "death_date": "1944",
     "death_place": "Majevica",
-    "birth_place": "Vršani, Slavinovići, Tuzla"
+    "birth_place": "Vršani, Slavinovići, Tuzla",
+    "death_date": "10.1944"
   },
   {
     "soldier_id": "0029900019",
@@ -24856,7 +24867,6 @@
     "birth_place": "Tuzla",
     "ethnicity": "Muslimanka",
     "death_type": "poginuo",
-    "death_date": "1944",
     "death_place": "Na Majevici",
     "from_columns": [
       "death_type",
@@ -24875,7 +24885,8 @@
     "former_ids": [
       "0122909227"
     ],
-    "unit_detail": "2. četa, 2. bataljon; Majevički NOP odred"
+    "unit_detail": "2. četa, 2. bataljon; Majevički NOP odred",
+    "death_date": "05.1944"
   },
   {
     "soldier_id": "0029900024",
@@ -24899,7 +24910,7 @@
     "birth_place": "Tuzla",
     "occupation": "domaćica",
     "death_type": "poginuo",
-    "death_date": "1944"
+    "death_date": "01.1944"
   },
   {
     "soldier_id": "0029900050",
@@ -24922,9 +24933,9 @@
     ],
     "birth_place": "Trebinje",
     "death_type": "poginuo",
-    "death_date": "1944",
     "death_place": "na Kamenitom brijegu, na Majevici",
-    "unit_detail": "Majevički partizanski odred"
+    "unit_detail": "Majevički partizanski odred",
+    "death_date": "04.1944"
   },
   {
     "soldier_id": "0029900025",
@@ -25088,8 +25099,8 @@
     ],
     "birth_place": "Breške, Tuzla",
     "death_type": "poginuo",
-    "death_date": "1945",
-    "death_place": "na Glasinac na Romanija"
+    "death_place": "na Glasinac na Romanija",
+    "death_date": "03.1945"
   },
   {
     "soldier_id": "0029900051",
@@ -25112,6 +25123,7 @@
     ],
     "birth_place": "Vareš",
     "unit_detail": "VI istočnobosanska brigada",
+    "death_type": "ubijen",
     "birth_date": "05.10.1916"
   },
   {
@@ -25253,8 +25265,8 @@
     ],
     "birth_place": "Tuzla",
     "death_type": "ubijen",
-    "death_date": "1945",
     "death_place": "Nijemaca i ustaša iz Sarajeva",
+    "death_date": "04.1945",
     "birth_date": "13.09.1919"
   },
   {
@@ -25494,7 +25506,7 @@
     ],
     "birth_place": "Požarnica, Tuzla",
     "death_type": "poginuo",
-    "death_date": "1944"
+    "death_date": "12.1944"
   },
   {
     "soldier_id": "0029900038",
@@ -25539,8 +25551,8 @@
     ],
     "birth_place": "Tuzla",
     "death_type": "umro",
-    "death_date": "1944",
-    "death_place": "Šibošnica"
+    "death_place": "Šibošnica",
+    "death_date": "02.1944"
   },
   {
     "soldier_id": "0029900014",
@@ -25754,7 +25766,7 @@
     ],
     "birth_place": "Tuzla",
     "death_type": "poginuo",
-    "death_date": "1944"
+    "death_date": "10.1944"
   },
   {
     "soldier_id": "0029900042",
@@ -25869,8 +25881,8 @@
       "0122909692"
     ],
     "death_type": "poginuo",
-    "death_date": "1943",
     "birth_place": "Tuzla",
+    "death_date": "12.1943",
     "birth_date": "01.12.1924"
   },
   {

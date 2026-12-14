@@ -22790,6 +22790,9 @@
     "birth_place": "Kalinovac, Ub",
     "rank": "borac",
     "pdf_x_end": 349.7,
+    "death_type": "poginuo",
+    "death_date": "28.10.1944",
+    "death_place": "Sremska Mitrovica",
     "other_sources": [
       {
         "soldier_id": "9025033876",
@@ -22829,14 +22832,8 @@
     ],
     "ethnicity": "Srbin",
     "borrowed": [
-      "death_date",
-      "death_place",
-      "death_type",
       "ethnicity"
-    ],
-    "death_type": "poginuo",
-    "death_date": "1944",
-    "death_place": "Šašinci"
+    ]
   },
   {
     "last_name": "Jurković",
@@ -34565,6 +34562,9 @@
     "birth_place": "Desić, Šabac",
     "rank": "borac",
     "pdf_x_end": 353.1,
+    "death_type": "poginuo",
+    "death_date": "17.01.1945",
+    "death_place": "Lovas, Srem",
     "other_sources": [
       {
         "soldier_id": "9014008549",
@@ -38217,6 +38217,9 @@
     "birth_place": "Skela, Obrenovac",
     "rank": "borac",
     "pdf_x_end": 355.6,
+    "death_type": "poginuo",
+    "death_date": "03.1945",
+    "death_place": "Sava",
     "other_sources": [
       {
         "soldier_id": "9025023190",
@@ -38241,14 +38244,16 @@
     ],
     "ethnicity": "Srbin",
     "borrowed": [
-      "death_date",
-      "death_place",
-      "death_type",
       "ethnicity"
     ],
-    "death_type": "umro",
-    "death_date": "1945",
-    "death_place": "Novi Sad"
+    "variants": {
+      "death": [
+        {
+          "date": "1945",
+          "place": "Novi Sad"
+        }
+      ]
+    }
   },
   {
     "last_name": "Mikača",
@@ -41699,6 +41704,9 @@
     "birth_place": "Železnik, Beograd",
     "rank": "borac",
     "pdf_x_end": 332.4,
+    "death_type": "poginuo",
+    "death_date": "16.04.1945",
+    "death_place": "Cerna, Slavonija",
     "other_sources": [
       {
         "soldier_id": "9214319041",
@@ -41708,15 +41716,7 @@
         "source_page": 317,
         "ref_book": "ulice-beograda"
       }
-    ],
-    "death_type": "poginuo",
-    "borrowed": [
-      "death_date",
-      "death_place",
-      "death_type"
-    ],
-    "death_date": "1945",
-    "death_place": "Srem"
+    ]
   },
   {
     "last_name": "Mitrović",
@@ -47671,6 +47671,9 @@
     "rank": "borac",
     "pdf_x_end": 317.6,
     "birth_place": "Krnule, Vladimirci",
+    "death_type": "poginuo",
+    "death_date": "05.1945",
+    "death_place": "Kupa",
     "other_sources": [
       {
         "soldier_id": "9025036849",
@@ -47684,15 +47687,17 @@
     "ethnicity": "Srbin",
     "borrowed": [
       "birth_year",
-      "death_date",
-      "death_place",
-      "death_type",
       "ethnicity"
     ],
     "birth_year": "1920",
-    "death_type": "poginuo",
-    "death_date": "1945",
-    "death_place": "Mala Moštanica"
+    "variants": {
+      "death": [
+        {
+          "date": "1945",
+          "place": "Mala Moštanica"
+        }
+      ]
+    }
   },
   {
     "last_name": "Pantelić",
@@ -53323,7 +53328,10 @@
     "pdf_file": "12-krajiska-poginuli.pdf",
     "soldier_id": "0054002466",
     "rank": "borac",
-    "pdf_x_end": 348.4
+    "pdf_x_end": 348.4,
+    "death_place": "Ugar, Skender-Vakuf",
+    "death_type": "poginuo",
+    "death_date": "08.01.1944"
   },
   {
     "last_name": "Popović",
@@ -81278,6 +81286,9 @@
     "birth_place": "Krkovci, Sanski Most",
     "rank": "komandir čete",
     "pdf_x_end": 351.8,
+    "death_type": "poginuo",
+    "death_date": "01.01.1944",
+    "death_place": "Banja Luka",
     "other_sources": [
       {
         "soldier_id": "9042002986",
@@ -82138,9 +82149,10 @@
     "soldier_id": "0054003823",
     "birth_place": "Korenita, Loznica",
     "death_type": "poginuo",
-    "death_date": "1945",
     "rank": "borac",
-    "pdf_x_end": 355.8
+    "pdf_x_end": 355.8,
+    "death_date": "21.04.1945",
+    "death_place": "Andrijevci, Slavonija"
   },
   {
     "last_name": "Živanović",

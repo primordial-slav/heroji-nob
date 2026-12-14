@@ -3794,7 +3794,10 @@
     "soldier_id": "0060000102",
     "occupation": "kovač",
     "rank": "borac",
-    "pdf_x_end": 261.5
+    "pdf_x_end": 261.5,
+    "death_type": "poginuo",
+    "death_date": "08.1943",
+    "death_place": "Korana, Slunj"
   },
   {
     "last_name": "Bekić",
@@ -4650,9 +4653,10 @@
     "soldier_id": "0060000127",
     "birth_place": "Kartalije Selo",
     "death_type": "poginuo",
-    "death_date": "1944",
     "rank": "borac",
-    "pdf_x_end": 270.7
+    "pdf_x_end": 270.7,
+    "death_date": "11.01.1944",
+    "death_place": "Plaški"
   },
   {
     "last_name": "Bjelić",
@@ -10720,6 +10724,8 @@
     "birth_place": "Mali Kozinac",
     "rank": "borac",
     "pdf_x_end": 440.1,
+    "death_type": "poginuo",
+    "death_date": "21.07.1944",
     "other_sources": [
       {
         "soldier_id": "9028000067",
@@ -21258,7 +21264,10 @@
     "soldier_id": "0060000547",
     "birth_place": "Bović",
     "rank": "desetar",
-    "pdf_x_end": 264.6
+    "pdf_x_end": 264.6,
+    "death_type": "poginuo",
+    "death_date": "27.03.1945",
+    "death_place": "Una, Bihać"
   },
   {
     "last_name": "Gledić",
@@ -26735,6 +26744,8 @@
     "birth_place": "Grabovac",
     "rank": "komandir voda",
     "pdf_x_end": 473.8,
+    "death_type": "poginuo",
+    "death_date": "19.09.1943",
     "other_sources": [
       {
         "soldier_id": "9019000266",
@@ -42036,9 +42047,10 @@
     "soldier_id": "0060001061",
     "birth_place": "Katinovac",
     "death_type": "poginuo",
-    "death_date": "1944",
     "rank": "delegat voda",
-    "pdf_x_end": 263.9
+    "pdf_x_end": 263.9,
+    "death_date": "31.12.1944",
+    "death_place": "Vaganac"
   },
   {
     "last_name": "Lacković",
@@ -51803,7 +51815,7 @@
     "death_date": "10.06.1944",
     "rank": "borac",
     "pdf_x_end": 265.3,
-    "death_place": "na putu za Siciliju . u VPB Krbavica",
+    "death_place": "na putu za Siciliju u VPB Krbavica",
     "other_sources": [
       {
         "soldier_id": "9021017583",
@@ -51834,7 +51846,7 @@
       "death": [
         {
           "date": "1943",
-          "place": "na putu za Siciliju . u VPB Krbavica"
+          "place": "na putu za Siciliju u VPB Krbavica"
         }
       ]
     }
@@ -59711,6 +59723,9 @@
     "birth_place": "Brezova Glava",
     "rank": "borac",
     "pdf_x_end": 455.4,
+    "death_type": "poginuo",
+    "death_date": "30.01.1943",
+    "death_place": "Bosanski Doljani",
     "other_sources": [
       {
         "soldier_id": "9021016947",
@@ -59735,14 +59750,8 @@
     ],
     "ethnicity": "Srbin",
     "borrowed": [
-      "death_date",
-      "death_place",
-      "death_type",
       "ethnicity"
-    ],
-    "death_type": "poginuo",
-    "death_date": "1943",
-    "death_place": "B. Krupa"
+    ]
   },
   {
     "last_name": "Nadarević",
@@ -62093,6 +62102,8 @@
     "birth_place": "Blatuša",
     "rank": "borac",
     "pdf_x_end": 415.6,
+    "death_type": "poginuo",
+    "death_date": "09.06.1943",
     "other_sources": [
       {
         "soldier_id": "9021053646",
@@ -62105,13 +62116,9 @@
     ],
     "ethnicity": "Srbin",
     "borrowed": [
-      "death_date",
       "death_place",
-      "death_type",
       "ethnicity"
     ],
-    "death_type": "poginuo",
-    "death_date": "1943",
     "death_place": "Lika"
   },
   {
@@ -74708,6 +74715,8 @@
     "birth_place": "G. Primišlje",
     "rank": "komandir voda",
     "pdf_x_end": 269.8,
+    "death_type": "poginuo",
+    "death_date": "18.10.1943",
     "other_sources": [
       {
         "soldier_id": "9021043569",
@@ -74740,13 +74749,9 @@
     ],
     "ethnicity": "Srbin",
     "borrowed": [
-      "death_date",
       "death_place",
-      "death_type",
       "ethnicity"
     ],
-    "death_type": "poginuo",
-    "death_date": "1943",
     "death_place": "Veljun",
     "variants": {
       "born": [
@@ -77265,6 +77270,9 @@
     "birth_place": "Štipan",
     "rank": "borac",
     "pdf_x_end": 441.2,
+    "death_type": "poginuo",
+    "death_date": "16.02.1943",
+    "death_place": "Mrežnica, Perjasica",
     "other_sources": [
       {
         "soldier_id": "9021054996",
@@ -77277,14 +77285,16 @@
     ],
     "ethnicity": "Srbin",
     "borrowed": [
-      "death_date",
-      "death_place",
-      "death_type",
       "ethnicity"
     ],
-    "death_type": "poginuo",
-    "death_date": "1943",
-    "death_place": "Drežnik"
+    "variants": {
+      "death": [
+        {
+          "date": "1943",
+          "place": "Drežnik"
+        }
+      ]
+    }
   },
   {
     "last_name": "Rončević",
@@ -82765,6 +82775,9 @@
     "birth_place": "Gaćeško Selo",
     "rank": "borac",
     "pdf_x_end": 268.4,
+    "death_place": "Mrežnica",
+    "death_type": "poginuo",
+    "death_date": "15.07.1943",
     "other_sources": [
       {
         "soldier_id": "9028000383",
@@ -85130,7 +85143,10 @@
     "soldier_id": "0060002158",
     "birth_place": "M. Trepča",
     "rank": "borac",
-    "pdf_x_end": 262.8
+    "pdf_x_end": 262.8,
+    "death_type": "poginuo",
+    "death_date": "28.10.1944",
+    "death_place": "Kupa, Kupčina"
   },
   {
     "last_name": "Trkulja",
@@ -87918,6 +87934,9 @@
     "birth_place": "Ostrožin",
     "rank": "borac",
     "pdf_x_end": 274.7,
+    "death_type": "poginuo",
+    "death_date": "22.07.1944",
+    "death_place": "Mrežnica, Perjasica",
     "other_sources": [
       {
         "soldier_id": "9021054436",
@@ -87930,14 +87949,16 @@
     ],
     "ethnicity": "Srbin",
     "borrowed": [
-      "death_date",
-      "death_place",
-      "death_type",
       "ethnicity"
     ],
-    "death_type": "poginuo",
-    "death_date": "1943",
-    "death_place": "Mrežnica, Karlovac"
+    "variants": {
+      "death": [
+        {
+          "date": "1943",
+          "place": "Mrežnica, Perjasica"
+        }
+      ]
+    }
   },
   {
     "last_name": "Vojnović",
@@ -97235,6 +97256,9 @@
     "rank": "borac",
     "unit_detail": "četa za vezu",
     "pdf_x_end": 269.5,
+    "death_type": "poginuo",
+    "death_date": "10.04.1945",
+    "death_place": "Korana, Slunj",
     "other_sources": [
       {
         "soldier_id": "9021043331",
@@ -97259,14 +97283,8 @@
     ],
     "ethnicity": "Srbin",
     "borrowed": [
-      "death_date",
-      "death_place",
-      "death_type",
       "ethnicity"
-    ],
-    "death_type": "poginuo",
-    "death_date": "1945",
-    "death_place": "Slunj"
+    ]
   },
   {
     "last_name": "Zobenica",
@@ -98410,6 +98428,9 @@
     "birth_place": "Utinjsko Brdo",
     "rank": "borac",
     "pdf_x_end": 440.2,
+    "death_type": "poginuo",
+    "death_date": "20.06.1943",
+    "death_place": "Korana, Slunj",
     "other_sources": [
       {
         "soldier_id": "9018000818",
@@ -98443,6 +98464,9 @@
     "birth_place": "Utinjsko Brdo",
     "rank": "borac",
     "pdf_x_end": 440.0,
+    "death_type": "poginuo",
+    "death_date": "20.06.1943",
+    "death_place": "Korana, Slunj",
     "other_sources": [
       {
         "soldier_id": "9018000818",
@@ -100802,6 +100826,8 @@
     "birth_place": "Blatuša",
     "rank": "intendant",
     "pdf_x_end": 254.7,
+    "death_type": "poginuo",
+    "death_date": "20.05.1943",
     "other_sources": [
       {
         "soldier_id": "9021053658",
@@ -100814,13 +100840,9 @@
     ],
     "ethnicity": "Srbin",
     "borrowed": [
-      "death_date",
       "death_place",
-      "death_type",
       "ethnicity"
     ],
-    "death_type": "poginuo",
-    "death_date": "1943",
     "death_place": "Rijeka mrežnica"
   },
   {
@@ -103569,7 +103591,7 @@
       "death": [
         {
           "date": "27.11.1942",
-          "place": "u Drvaru na Uni . godne"
+          "place": "Dvor na Uni"
         },
         {
           "date": "29.11.1942",
@@ -103955,9 +103977,10 @@
     "soldier_id": "0060002653",
     "birth_place": "Krnjački Grabovac",
     "death_type": "poginuo",
-    "death_date": "1943",
     "rank": "borac",
     "pdf_x_end": 460.1,
+    "death_date": "11.08.1943",
+    "death_place": "kod Zalčeve kose",
     "other_sources": [
       {
         "soldier_id": "9021017326",
@@ -103978,10 +104001,8 @@
     ],
     "ethnicity": "Srbin",
     "borrowed": [
-      "death_place",
       "ethnicity"
-    ],
-    "death_place": "Jolčeva kosa"
+    ]
   },
   {
     "last_name": "Živković",
@@ -105251,7 +105272,7 @@
     "death_type": "poginuo",
     "death_date": "1943",
     "rank": "komandant bataljona",
-    "death_place": "U Lici",
+    "death_place": "Vrhovine",
     "other_sources": [
       {
         "soldier_id": "0097000124",
@@ -111545,7 +111566,16 @@
     "rank": "obavještajni oficir",
     "unit_detail": "omladinska četa; Zumberački partizanski odred",
     "death_type": "poginuo",
-    "death_date": "1942"
+    "death_date": "1942",
+    "death_place": "kod Tounja",
+    "variants": {
+      "death": [
+        {
+          "date": "06.06.1943",
+          "place": "kod Tounja"
+        }
+      ]
+    }
   },
   {
     "soldier_id": "0060900331",
@@ -112174,8 +112204,9 @@
     "ethnicity": "Srbin",
     "occupation": "seljak",
     "death_type": "poginuo",
-    "death_date": "1945",
-    "rank": "komesar čete"
+    "rank": "komesar čete",
+    "death_date": "07.04.1945",
+    "death_place": "Primišlje"
   },
   {
     "soldier_id": "0060900266",
@@ -113830,9 +113861,10 @@
     "ethnicity": "Srbin",
     "occupation": "seljak",
     "death_type": "poginuo",
-    "death_date": "1944",
     "rank": "zamjenik komesara čete",
-    "party": "KPJ 1943"
+    "party": "KPJ 1943",
+    "death_date": "01.02.1944",
+    "death_place": "Plaški"
   },
   {
     "soldier_id": "0060900380",
@@ -115740,8 +115772,8 @@
     ],
     "birth_place": "Tuzla",
     "death_type": "poginuo",
-    "death_date": "1944",
     "death_place": "u selu Ahovu, na području Velike Kladuše",
+    "death_date": "05.1944",
     "birth_date": "28.11.1922"
   },
   {

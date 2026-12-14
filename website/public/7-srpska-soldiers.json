@@ -975,7 +975,8 @@
       }
     ],
     "death_date": "07.09.1944",
-    "rank": "borac"
+    "rank": "borac",
+    "death_place": "Zaječar"
   },
   {
     "last_name": "Barbulović",
@@ -2114,7 +2115,7 @@
     "pdf_x_end": 340.8,
     "soldier_id": "0085000096",
     "death_date": "07.10.1944",
-    "death_place": "kod s. Luke V širem rejonu Bora",
+    "death_place": "Luka, Bor",
     "other_sources": [
       {
         "soldier_id": "9025015544",
@@ -4335,12 +4336,11 @@
     ],
     "death_date": "30.06.1944",
     "rank": "borac",
+    "death_place": "Beli Potok, Knjaževac",
     "ethnicity": "Srbin",
     "borrowed": [
-      "death_place",
       "ethnicity"
-    ],
-    "death_place": "Beli Potok, Zaječar"
+    ]
   },
   {
     "last_name": "Gligorijević",
@@ -4491,7 +4491,7 @@
     "pdf_x_end": 341.2,
     "soldier_id": "0085000200",
     "death_date": "29.04.1945",
-    "death_place": "Zarići V borbi protivu Nemaca i ustaša na reci Uni"
+    "death_place": "Zarići"
   },
   {
     "last_name": "Gogić",
@@ -5596,7 +5596,9 @@
     "birth_place": "Ruplje - belički",
     "pdf_x_end": 361.9,
     "soldier_id": "0085000253",
-    "rank": "borac"
+    "rank": "borac",
+    "death_place": "Ciganište",
+    "death_date": "06.04.1945"
   },
   {
     "last_name": "Ilić",
@@ -6358,8 +6360,9 @@
     "birth_place": "Oreškovica, Požarevac",
     "pdf_x_end": 319.3,
     "soldier_id": "0085000291",
-    "death_date": "1944",
-    "rank": "borac"
+    "rank": "borac",
+    "death_place": "Kablar",
+    "death_date": "01.12.1944"
   },
   {
     "last_name": "Janković",
@@ -9166,7 +9169,9 @@
     "birth_place": "Dobro Selo, Lapac",
     "pdf_x_end": 355.6,
     "soldier_id": "0085000415",
-    "rank": "borac"
+    "rank": "borac",
+    "death_date": "19.04.1945",
+    "death_place": "Sava"
   },
   {
     "last_name": "Manojlović",
@@ -9339,13 +9344,10 @@
         "ref_book": "crna-trava"
       }
     ],
-    "death_date": "1945",
     "rank": "borac",
     "unit_detail": "1. bataljon",
-    "death_place": "Bosanski Brod",
-    "borrowed": [
-      "death_place"
-    ]
+    "death_date": "02.03.1945",
+    "death_place": "na Prekom brdu kod Brčkog"
   },
   {
     "last_name": "Marinković",
@@ -10513,7 +10515,7 @@
     "full_name": "Miladinović B Miodrag",
     "additional_info": "(1925, s. Crveni Breg-Crna Trava), borac od 1943, Drugog bataljona, četnici ga zarobili 31. 7. 1944. i streljali u Boljevcu.",
     "birth_year": "1925",
-    "death_type": "poginuo",
+    "death_type": "streljan",
     "pdf_page": 27,
     "pdf_y": 353.3,
     "pdf_x": 48.9,
@@ -10552,14 +10554,21 @@
       }
     ],
     "rank": "borac",
+    "death_place": "Boljevac",
     "ethnicity": "Srbin",
     "borrowed": [
       "death_date",
-      "death_place",
       "ethnicity"
     ],
     "death_date": "1944",
-    "death_place": "Avala, Beograd"
+    "variants": {
+      "death": [
+        {
+          "date": "1944",
+          "place": "Avala, Beograd"
+        }
+      ]
+    }
   },
   {
     "last_name": "Miladinović",
@@ -12204,7 +12213,7 @@
     "pdf_x_end": 317.2,
     "soldier_id": "0085000552",
     "death_date": "06.02.1945",
-    "death_place": "Žabari, V širem rejonu Brčkog",
+    "death_place": "Žabari, Brčko",
     "rank": "borac",
     "unit_detail": "2. bataljon"
   },
@@ -16611,6 +16620,7 @@
     "death_date": "30.04.1945",
     "rank": "borac",
     "unit_detail": "1. bataljon",
+    "death_place": "Una",
     "other_sources": [
       {
         "soldier_id": "9025004618",
@@ -16623,10 +16633,8 @@
     ],
     "ethnicity": "Srbin",
     "borrowed": [
-      "death_place",
       "ethnicity"
-    ],
-    "death_place": "Una, Bihać"
+    ]
   },
   {
     "soldier_id": "0085009006",
@@ -17403,7 +17411,8 @@
         "pdf_y_end": 348.3
       }
     ],
-    "death_date": "1944"
+    "death_date": "1944",
+    "death_place": "Sokobanja"
   },
   {
     "last_name": "Radosavljević",
@@ -23179,7 +23188,7 @@
     "pdf_x_end": 324.0,
     "soldier_id": "0085001066",
     "death_date": "30.04.1945",
-    "death_place": "kod s. Unčana V borbi",
+    "death_place": "Unčani",
     "other_sources": [
       {
         "soldier_id": "9025035800",
@@ -28765,9 +28774,9 @@
     ],
     "birth_place": "Vagani",
     "death_type": "poginuo",
-    "death_date": "1945",
     "death_place": "Doboj",
     "rank": "borac",
+    "death_date": "03.1945",
     "other_sources": [
       {
         "soldier_id": "9022020285",

@@ -303,7 +303,7 @@
     "pdf_x_end": 360.7,
     "death_type": "poginuo",
     "death_date": "02.11.1944",
-    "death_place": "u Laćarku . (šga nekoliko dana docnije)",
+    "death_place": "Laćarak",
     "birth_place": "Šumadija"
   },
   {
@@ -1684,10 +1684,10 @@
     "soldier_id": "0021000079",
     "pdf_x_end": 361.6,
     "death_type": "poginuo",
-    "death_date": "1945",
     "rank": "bolničarka",
     "unit_detail": "2. bataljon",
-    "birth_place": "Loznica"
+    "birth_place": "Loznica",
+    "death_date": "01.1945"
   },
   {
     "last_name": "Alimpić",
@@ -15714,7 +15714,9 @@
     "soldier_id": "0021000682",
     "pdf_x_end": 348.8,
     "birth_place": "Aleksinac",
-    "occupation": "radnica"
+    "occupation": "radnica",
+    "death_type": "ubijen",
+    "death_date": "1944"
   },
   {
     "last_name": "Dimitrijević",
@@ -16373,8 +16375,8 @@
     "occupation": "zemljoradnik",
     "death_type": "poginuo",
     "death_date": "03.01.1945",
-    "death_place": "na Bosutu . ili se utopio",
-    "unit_detail": "3. bataljon"
+    "unit_detail": "3. bataljon",
+    "death_place": "Bosut"
   },
   {
     "last_name": "Dinić",
@@ -23187,7 +23189,7 @@
     "occupation": "zemljoradnik",
     "death_type": "poginuo",
     "death_date": "18.10.1944",
-    "death_place": "kod Beograda ( . kod Slanca ili sutradan kod Malog Mokrog Luga)",
+    "death_place": "Beograd",
     "unit_detail": "1. četa, 2. bataljon",
     "other_sources": [
       {
@@ -24297,6 +24299,9 @@
     "birth_place": "Zavlaka, Krupanj",
     "occupation": "zemljoradnik",
     "unit_detail": "3. četa, 3. bataljon",
+    "death_type": "poginuo",
+    "death_date": "03.01.1945",
+    "death_place": "Bosut",
     "other_sources": [
       {
         "soldier_id": "9025015287",
@@ -24321,14 +24326,8 @@
     ],
     "ethnicity": "Srbin",
     "borrowed": [
-      "death_date",
-      "death_place",
-      "death_type",
       "ethnicity"
-    ],
-    "death_type": "poginuo",
-    "death_date": "1945",
-    "death_place": "Vinkovci"
+    ]
   },
   {
     "last_name": "Grujić",
@@ -26026,8 +26025,8 @@
     "soldier_id": "0021001126",
     "pdf_x_end": 364.1,
     "death_type": "umro",
-    "death_place": "U Sremskoj Mitrovici",
     "unit_detail": "3. četa",
+    "death_place": "Sremska Mitrovica",
     "other_sources": [
       {
         "soldier_id": "9013002187",
@@ -26403,7 +26402,10 @@
     "pdf_x_end": 359.2,
     "birth_place": "Roksance, Barajevo",
     "occupation": "zemljoradnik",
-    "unit_detail": "2. četa, 1. bataljon"
+    "unit_detail": "2. četa, 1. bataljon",
+    "death_type": "poginuo",
+    "death_date": "03.01.1945",
+    "death_place": "Bosut"
   },
   {
     "last_name": "Ilić",
@@ -27279,6 +27281,10 @@
     "unit_detail": "3. bataljon, mitraljeska četa",
     "death_type": "poginuo",
     "death_date": "1945",
+    "death_place": "Sremski front",
+    "borrowed": [
+      "death_place"
+    ],
     "other_sources": [
       {
         "soldier_id": "0074000271",
@@ -30258,9 +30264,9 @@
     "pdf_file": "4-srpska.pdf",
     "soldier_id": "0021001288",
     "pdf_x_end": 363.4,
+    "death_place": "Novak Bapska",
     "death_type": "poginuo",
     "death_date": "1945",
-    "death_place": "kod Novak Bapske januara (šš)",
     "other_sources": [
       {
         "soldier_id": "9013002266",
@@ -48181,6 +48187,9 @@
     "birth_place": "Donje Leskovice, Valjevo",
     "occupation": "zemljoradnik",
     "unit_detail": "1. bataljon",
+    "death_type": "poginuo",
+    "death_date": "03.01.1945",
+    "death_place": "Bosut",
     "other_sources": [
       {
         "soldier_id": "9014009170",
@@ -60934,7 +60943,9 @@
     "pdf_x_end": 363.9,
     "birth_place": "Prekopčelica, Lebane",
     "occupation": "zemljoradnik",
-    "unit_detail": "2. četa, 4. bataljon"
+    "unit_detail": "2. četa, 4. bataljon",
+    "death_type": "poginuo",
+    "death_date": "krajem jula 1944"
   },
   {
     "last_name": "Miladinović",
@@ -62027,7 +62038,15 @@
         "rank": "borac",
         "unit_file": "5-srpska-soldiers.json"
       }
-    ]
+    ],
+    "variants": {
+      "death": [
+        {
+          "date": "17.06.1944",
+          "place": "Blace"
+        }
+      ]
+    }
   },
   {
     "last_name": "Milenković",
@@ -66439,6 +66458,9 @@
     "birth_place": "Raševica",
     "occupation": "zemljoradnik",
     "unit_detail": "4. bataljon",
+    "death_type": "poginuo",
+    "death_date": "03.01.1945",
+    "death_place": "Bosut",
     "other_sources": [
       {
         "soldier_id": "9025024038",
@@ -66451,14 +66473,8 @@
     ],
     "ethnicity": "Srbin",
     "borrowed": [
-      "death_date",
-      "death_place",
-      "death_type",
       "ethnicity"
     ],
-    "death_type": "poginuo",
-    "death_date": "1945",
-    "death_place": "Vrbnica, Hrvatska",
     "variants": {
       "born": [
         "1923"
@@ -67463,6 +67479,7 @@
     "death_type": "nestao",
     "rank": "izviđač",
     "unit_detail": "2. bataljon",
+    "death_place": "Novak Bapska",
     "other_sources": [
       {
         "soldier_id": "9014009261",
@@ -69401,8 +69418,12 @@
     "occupation": "zemljoradnik",
     "ethnicity": "Srbin",
     "borrowed": [
+      "death_place",
+      "death_type",
       "ethnicity"
     ],
+    "death_type": "poginuo",
+    "death_place": "Jezava",
     "other_sources": [
       {
         "soldier_id": "0080000694",
@@ -72350,15 +72371,21 @@
     ],
     "death_type": "poginuo",
     "death_place": "Sremski front, Berkasovo",
-    "ethnicity": "Srbin",
+    "death_date": "23.03.1945",
     "borrowed": [
       "death_date",
       "ethnicity"
     ],
-    "death_date": "1944",
+    "ethnicity": "Srbin",
     "variants": {
       "born": [
         "1910"
+      ],
+      "death": [
+        {
+          "date": "1944",
+          "place": "Birkosova"
+        }
       ]
     }
   },
@@ -79710,7 +79737,10 @@
     "pdf_x_end": 357.7,
     "birth_place": "Lozna",
     "ethnicity": "Rom",
-    "unit_detail": "1. četa, 3. bataljon"
+    "unit_detail": "1. četa, 3. bataljon",
+    "death_type": "poginuo",
+    "death_date": "12.05.1945",
+    "death_place": "Kozje"
   },
   {
     "last_name": "Nikolić",
@@ -82034,6 +82064,9 @@
     "birth_place": "Bačevcn, Valjevo",
     "occupation": "zemljoradnik",
     "unit_detail": "1. četa, 1. bataljon",
+    "death_type": "poginuo",
+    "death_date": "03.01.1945",
+    "death_place": "Bosut",
     "other_sources": [
       {
         "soldier_id": "9025034523",
@@ -82058,14 +82091,8 @@
     ],
     "ethnicity": "Srbin",
     "borrowed": [
-      "death_date",
-      "death_place",
-      "death_type",
       "ethnicity"
-    ],
-    "death_type": "poginuo",
-    "death_date": "1945",
-    "death_place": "Čelatovci.srem"
+    ]
   },
   {
     "last_name": "Ninošević",
@@ -82430,7 +82457,10 @@
     "soldier_id": "0021003477",
     "pdf_x_end": 362.5,
     "birth_place": "Gornja",
-    "occupation": "zemljoradnik"
+    "occupation": "zemljoradnik",
+    "death_date": "25.04.1945",
+    "death_place": "Okučani",
+    "death_type": "poginuo"
   },
   {
     "last_name": "Novaković",
@@ -84436,7 +84466,10 @@
     "pdf_file": "4-srpska.pdf",
     "soldier_id": "0021003564",
     "pdf_x_end": 362.6,
-    "birth_place": "Gornjane"
+    "birth_place": "Gornjane",
+    "death_place": "Šarengrad",
+    "death_type": "poginuo",
+    "death_date": "20.01.1945"
   },
   {
     "last_name": "Paković",
@@ -84503,6 +84536,7 @@
     "soldier_id": "0021003567",
     "pdf_x_end": 362.5,
     "occupation": "opančarski radnik",
+    "death_type": "poginuo",
     "rank": "desetar, komandir bataljona",
     "unit_detail": "1. bataljon"
   },
@@ -86298,7 +86332,10 @@
     "pdf_x_end": 362.7,
     "birth_place": "Balpčevac",
     "occupation": "zemljoradnik",
-    "unit_detail": "4. bataljon"
+    "unit_detail": "4. bataljon",
+    "death_type": "poginuo",
+    "death_date": "16.06.1944",
+    "death_place": "Blace"
   },
   {
     "last_name": "Pavlović",
@@ -86643,6 +86680,9 @@
     "birth_place": "Gola Glava",
     "occupation": "pinter",
     "unit_detail": "3. četa, 1. bataljon",
+    "death_type": "poginuo",
+    "death_date": "21.04.1945",
+    "death_place": "Stari Slatnik",
     "other_sources": [
       {
         "soldier_id": "9025034694",
@@ -86655,14 +86695,8 @@
     ],
     "ethnicity": "Srbin",
     "borrowed": [
-      "death_date",
-      "death_place",
-      "death_type",
       "ethnicity"
-    ],
-    "death_type": "poginuo",
-    "death_date": "1945",
-    "death_place": "Slatinac sl.bro"
+    ]
   },
   {
     "last_name": "Pavlović",
@@ -89930,8 +89964,10 @@
     "death_date": "03.01.1945",
     "ethnicity": "Srbin",
     "borrowed": [
+      "death_place",
       "ethnicity"
     ],
+    "death_place": "Bosut",
     "other_sources": [
       {
         "soldier_id": "0080000888",
@@ -93282,7 +93318,9 @@
     "pdf_x_end": 363.4,
     "birth_place": "Ranilović, Aranđelovac",
     "occupation": "zemljoradnik",
-    "unit_detail": "inžinjerijska četa"
+    "unit_detail": "inžinjerijska četa",
+    "death_type": "umro",
+    "death_place": "Grčića salaš"
   },
   {
     "last_name": "Petrović",
@@ -94183,8 +94221,8 @@
     "birth_place": "Gornjane, Bor",
     "occupation": "zemljoradnik",
     "death_type": "poginuo",
-    "death_date": "1945",
     "death_place": "Šarengrad",
+    "death_date": "01.1945",
     "other_sources": [
       {
         "soldier_id": "9025008036",
@@ -96450,7 +96488,7 @@
     "occupation": "zemljoradnik",
     "death_type": "umro",
     "death_date": "06.05.1945",
-    "death_place": "u Divizijskoj bolnici (njti poginuo . kod Križa)",
+    "death_place": "u Divizijskoj bolnici",
     "other_sources": [
       {
         "soldier_id": "9014012541",
@@ -102290,6 +102328,9 @@
     "birth_place": "Osečina",
     "occupation": "zemljoradnik",
     "unit_detail": "3. četa, 4. bataljon",
+    "death_date": "06.04.1945",
+    "death_type": "poginuo",
+    "death_place": "Berkasovo",
     "other_sources": [
       {
         "soldier_id": "9025023711",
@@ -102314,14 +102355,8 @@
     ],
     "ethnicity": "Srbin",
     "borrowed": [
-      "death_date",
-      "death_place",
-      "death_type",
       "ethnicity"
-    ],
-    "death_type": "poginuo",
-    "death_date": "1945",
-    "death_place": "Berkasovo, Srem"
+    ]
   },
   {
     "last_name": "Ranković",
@@ -105689,7 +105724,10 @@
     "pdf_x_end": 356.7,
     "birth_place": "Drenovac",
     "unit_detail": "1. četa, 2. bataljon",
-    "occupation": "zemljoradnik"
+    "occupation": "zemljoradnik",
+    "death_type": "poginuo",
+    "death_date": "23.12.1944",
+    "death_place": "Otok"
   },
   {
     "last_name": "Sandić",
@@ -106891,6 +106929,8 @@
     "birth_place": "Osaonica",
     "occupation": "zemljoradnik",
     "unit_detail": "3. četa, 1. bataljon",
+    "death_type": "poginuo",
+    "death_date": "05.04.1945",
     "other_sources": [
       {
         "soldier_id": "9025033519",
@@ -106915,13 +106955,9 @@
     ],
     "ethnicity": "Srbin",
     "borrowed": [
-      "death_date",
       "death_place",
-      "death_type",
       "ethnicity"
     ],
-    "death_type": "poginuo",
-    "death_date": "1945",
     "death_place": "Šid"
   },
   {
@@ -109741,6 +109777,9 @@
     "pdf_x_end": 361.4,
     "birth_place": "Ljubava",
     "occupation": "zemljoradnik",
+    "death_place": "Selci, Đakovo",
+    "death_type": "poginuo",
+    "death_date": "16.04.1945",
     "other_sources": [
       {
         "soldier_id": "9025035605",
@@ -109753,14 +109792,8 @@
     ],
     "ethnicity": "Srbin",
     "borrowed": [
-      "death_date",
-      "death_place",
-      "death_type",
       "ethnicity"
     ],
-    "death_type": "poginuo",
-    "death_date": "1945",
-    "death_place": "Đakovo",
     "variants": {
       "born": [
         "1916"
@@ -119411,7 +119444,10 @@
     "pdf_x_end": 364.4,
     "birth_place": "Čečina",
     "occupation": "zemljoradnik",
-    "unit_detail": "2. bataljon"
+    "unit_detail": "2. bataljon",
+    "death_type": "poginuo",
+    "death_date": "13.04.1945",
+    "death_place": "Vinkovci"
   },
   {
     "last_name": "Stojanović",
@@ -122580,6 +122616,9 @@
     "pdf_x_end": 363.9,
     "birth_place": "Lipolist, Šabac",
     "occupation": "zemljoradnik",
+    "death_type": "poginuo",
+    "death_date": "03.01.1945",
+    "death_place": "Bosut",
     "other_sources": [
       {
         "soldier_id": "9014012663",
@@ -127417,9 +127456,9 @@
     "pdf_x_end": 360.0,
     "birth_place": "Vranje, Crna Trava",
     "death_type": "poginuo",
-    "death_date": "1944",
     "rank": "politički komesar čete",
-    "unit_detail": "3. bataljon"
+    "unit_detail": "3. bataljon",
+    "death_date": "07.1944"
   },
   {
     "last_name": "Tomić",
@@ -127552,9 +127591,9 @@
     "pdf_x_end": 360.4,
     "birth_place": "Vranje, Crna Trava",
     "death_type": "poginuo",
-    "death_date": "1944",
     "rank": "zamenik komandira čete",
-    "unit_detail": "3. bataljon"
+    "unit_detail": "3. bataljon",
+    "death_date": "07.1944"
   },
   {
     "last_name": "Tomić",
@@ -129422,6 +129461,8 @@
     "birth_place": "Donje Leskovice, Valjevo",
     "occupation": "zemljoradnik",
     "unit_detail": "2. četa, 1. bataljon",
+    "death_place": "Dunav",
+    "death_type": "poginuo",
     "other_sources": [
       {
         "soldier_id": "9014012693",
@@ -137238,6 +137279,9 @@
     "birth_place": "Belegoš, Prokuplje",
     "occupation": "mašinbravar",
     "rank": "vodnik",
+    "death_type": "poginuo",
+    "death_date": "03.01.1945",
+    "death_place": "Bosut",
     "other_sources": [
       {
         "soldier_id": "9014008975",
@@ -137327,8 +137371,8 @@
     "occupation": "zemljoradnik",
     "death_type": "umro",
     "death_date": "07.03.1945",
-    "death_place": "V Zemunu",
-    "unit_detail": "3. četa"
+    "unit_detail": "3. četa",
+    "death_place": "Zemun"
   },
   {
     "last_name": "Vulović",
@@ -137369,6 +137413,9 @@
     "birth_place": "Oplanić, Knić",
     "occupation": "zemljoradnik",
     "unit_detail": "3. bataljon",
+    "death_type": "poginuo",
+    "death_date": "03.01.1945",
+    "death_place": "Bosut",
     "other_sources": [
       {
         "soldier_id": "9025012924",
@@ -137393,14 +137440,8 @@
     ],
     "ethnicity": "Srbin",
     "borrowed": [
-      "death_date",
-      "death_place",
-      "death_type",
       "ethnicity"
-    ],
-    "death_type": "poginuo",
-    "death_date": "1945",
-    "death_place": "Na reci bosut"
+    ]
   },
   {
     "last_name": "Vulović",
@@ -146805,7 +146846,7 @@
       },
       {
         "soldier_id": "0086009001",
-        "name": "Ćakić Krsta Dušan",
+        "name": "Ćakić Dušan",
         "additional_info": "rođen 1909, Gubavce, Medveđa, komandant 3. bataljona, poginuo 18/19. avgusta 1944, Lebane.",
         "pdf_file": "15-srpska.pdf",
         "pdf_page": 16,
@@ -149124,6 +149165,9 @@
     "occupation": "zemljoradnik",
     "rank": "desetar",
     "unit_detail": "2. četa",
+    "death_type": "poginuo",
+    "death_date": "03.01.1945",
+    "death_place": "Bosut",
     "other_sources": [
       {
         "soldier_id": "9025003978",
@@ -149148,14 +149192,8 @@
     ],
     "ethnicity": "Srbin",
     "borrowed": [
-      "death_date",
-      "death_place",
-      "death_type",
       "ethnicity"
-    ],
-    "death_type": "poginuo",
-    "death_date": "1945",
-    "death_place": "Srem"
+    ]
   },
   {
     "last_name": "Živković",

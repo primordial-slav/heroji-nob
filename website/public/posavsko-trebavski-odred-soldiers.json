@@ -7219,10 +7219,10 @@
     "ethnicity": "Srbin",
     "occupation": "đak",
     "death_type": "umro",
-    "death_date": "1944",
     "rank": "borac",
     "pdf_x_end": 343.4,
     "death_place": "Derventa",
+    "death_date": "04.1944",
     "other_sources": [
       {
         "soldier_id": "9111000448",
@@ -25886,10 +25886,10 @@
     "ethnicity": "Srbin",
     "occupation": "zemljoradnik",
     "death_type": "poginuo",
-    "death_date": "1944",
     "rank": "komandant bataljona",
     "pdf_x_end": 377.9,
     "death_place": "Ljuba, Ilok",
+    "death_date": "04.1944",
     "other_sources": [
       {
         "soldier_id": "0049010870",
@@ -29108,7 +29108,6 @@
     "ethnicity": "Srbin",
     "occupation": "zemljoradnik",
     "death_type": "poginuo",
-    "death_date": "1944",
     "rank": "borac",
     "pdf_x_end": 391.4,
     "death_place": "Crni vrh",
@@ -29146,9 +29145,16 @@
         "unit_file": "18-hrvatska-soldiers.json"
       }
     ],
+    "death_date": "07.1944",
     "variants": {
       "born": [
         "1926"
+      ],
+      "death": [
+        {
+          "date": "08.1944",
+          "place": "Crni vrh"
+        }
       ]
     }
   },
@@ -33143,7 +33149,9 @@
     "occupation": "zemljoradnik",
     "rank": "vodnik",
     "pdf_x_end": 374.2,
-    "party": "KPJ"
+    "party": "KPJ",
+    "death_type": "umro",
+    "death_date": "1948"
   },
   {
     "last_name": "Perić",
@@ -38512,10 +38520,10 @@
     "birth_place": "Osječani, Doboj",
     "ethnicity": "Srbin",
     "death_type": "poginuo",
-    "death_date": "1945",
     "rank": "komandant bataljona",
     "pdf_x_end": 342.4,
-    "death_place": "Kožuhe, Doboj"
+    "death_place": "Kožuhe, Doboj",
+    "death_date": "05.1945"
   },
   {
     "last_name": "Simičević",
@@ -47992,14 +48000,11 @@
     "ethnicity": "Srbin",
     "occupation": "zemljoradnik",
     "death_type": "poginuo",
-    "death_date": "1945",
     "rank": "zamjenik komandira čete",
     "pdf_x_end": 340.0,
     "party": "KPJ",
-    "death_place": "Snagovo, Zvornik",
-    "borrowed": [
-      "death_place"
-    ],
+    "death_date": "10.02.1945",
+    "death_place": "Lisina, Zvornik",
     "other_sources": [
       {
         "soldier_id": "0052000280",

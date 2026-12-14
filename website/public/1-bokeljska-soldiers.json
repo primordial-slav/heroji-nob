@@ -4252,9 +4252,9 @@
     "birth_place": "Sutorina, Herceg-Novi",
     "soldier_id": "0102000082",
     "death_date": "07.11.1944",
-    "death_place": "na Grkavcu . godin",
     "unit_detail": "2. bataljon",
     "pdf_x_end": 468.1,
+    "death_place": "Grkavac",
     "other_sources": [
       {
         "soldier_id": "9186000012",
@@ -6546,7 +6546,6 @@
     "birth_place": "Kotor",
     "soldier_id": "0102000127",
     "death_date": "23.10.1944",
-    "death_place": "na Poljicima . godin",
     "unit_detail": "3. bataljon",
     "pdf_x_end": 482.4,
     "other_sources": [
@@ -6583,12 +6582,21 @@
       }
     ],
     "rank": "borac",
+    "death_place": "Poljica",
     "ethnicity": "Crnogorka",
     "borrowed": [
       "birth_year",
       "ethnicity"
     ],
-    "birth_year": "1925"
+    "birth_year": "1925",
+    "variants": {
+      "death": [
+        {
+          "date": "1944",
+          "place": "Krivošije"
+        }
+      ]
+    }
   },
   {
     "last_name": "Perušković",
@@ -6607,9 +6615,9 @@
     "birth_place": "Kuti, Herceg-Novi",
     "soldier_id": "0102000128",
     "death_date": "14.10.1944",
-    "death_place": "u Sutorini . godin",
     "unit_detail": "2. bataljon",
-    "pdf_x_end": 482.6
+    "pdf_x_end": 482.6,
+    "death_place": "Sutorina"
   },
   {
     "last_name": "Petković",
@@ -6700,7 +6708,6 @@
     "birth_place": "Donja Lastva, Tivat",
     "soldier_id": "0102000130",
     "death_date": "18.12.1944",
-    "death_place": "u Titogradu . godin",
     "unit_detail": "3. bataljon",
     "pdf_x_end": 483.0,
     "other_sources": [
@@ -6729,6 +6736,7 @@
       }
     ],
     "rank": "borac",
+    "death_place": "Titograd",
     "birth_year": "1914",
     "borrowed": [
       "birth_year"
@@ -6751,9 +6759,9 @@
     "birth_place": "Virpazar, Bar",
     "soldier_id": "0102000131",
     "death_date": "10.11.1944",
-    "death_place": "na Grkavcu . godin",
     "unit_detail": "3. bataljon",
-    "pdf_x_end": 482.4
+    "pdf_x_end": 482.4,
+    "death_place": "Grkavac"
   },
   {
     "last_name": "Plamenac",
@@ -8451,7 +8459,6 @@
     "birth_place": "Podi, Herceg-Novi",
     "soldier_id": "0102000165",
     "death_date": "26.03.1945",
-    "death_place": "u Đakovici . godin",
     "unit_detail": "1. bataljon",
     "pdf_x_end": 469.0,
     "other_sources": [
@@ -8467,7 +8474,8 @@
         "pdf_y_end": 313.5
       }
     ],
-    "rank": "borac"
+    "rank": "borac",
+    "death_place": "Đakovica"
   },
   {
     "last_name": "Tomičić",
@@ -9178,7 +9186,6 @@
     "birth_place": "Zvečevo, Kotor",
     "soldier_id": "0102000181",
     "death_date": "24.12.1944",
-    "death_place": "na Lomu kod Kolašina . godin",
     "unit_detail": "1. bataljon",
     "pdf_x_end": 464.8,
     "other_sources": [
@@ -9215,6 +9222,7 @@
       }
     ],
     "rank": "borac",
+    "death_place": "Lom, Kolašin",
     "ethnicity": "Crnogorac",
     "borrowed": [
       "birth_year",
@@ -9358,7 +9366,6 @@
     "birth_place": "Kotor",
     "soldier_id": "0102000185",
     "death_date": "10.11.1944",
-    "death_place": "na Grkavcu . godin",
     "unit_detail": "3. bataljon",
     "pdf_x_end": 464.8,
     "other_sources": [
@@ -9400,6 +9407,7 @@
       }
     ],
     "rank": "borac",
+    "death_place": "Grkavac",
     "birth_year": "1922",
     "borrowed": [
       "birth_year"
@@ -67246,7 +67254,6 @@
     "birth_place": "Kubasi, Kotor",
     "ethnicity": "Crnogorac",
     "death_type": "poginuo",
-    "death_date": "1944",
     "death_place": "Bijela Gora",
     "from_columns": [
       "death_type",
@@ -67275,7 +67282,8 @@
     ],
     "former_ids": [
       "0122916132"
-    ]
+    ],
+    "death_date": "11.1944"
   },
   {
     "soldier_id": "0102900021",
