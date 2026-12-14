@@ -2098,6 +2098,13 @@ export const familyContributions: FamilyContribution[] = [
     from: 'M. Mirić, unuka',
     date: '2026-12',
   },
+  {
+    soldierId: '0042000750', // Đerić Vasilija Gojko of Okruglo, 6. istočnobosanska: his great-grandson's form of 2026-12-13 23:24 (text and
+    // name allowed); no row for a grave, so the note alone
+    text: 'Grob mu je u selu Okruglo, opština Rogatica.',
+    from: 'D. Đerić, praunuk',
+    date: '2026-12',
+  },
 ]
 
 export function contributionsFor(soldierId: string, otherIds: (string | undefined)[] = []): FamilyContribution[] {
