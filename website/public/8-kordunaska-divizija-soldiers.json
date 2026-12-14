@@ -27148,6 +27148,19 @@
         "ref_book": "hak-16-gornje-dubrave"
       },
       {
+        "soldier_id": "9209000270",
+        "name": "Ivković Milan, Rade",
+        "additional_info": "Rođen 1923, Ponikve, Ogulin. Postolarski pomoćnik. U Oblasnoj upravi Saveza metalskih radnika za Hrvatsku. Strijeljan u Dotršćini 4. 3. 1943.",
+        "pdf_file": "dotrscina-strijeljani.pdf",
+        "pdf_page": 149,
+        "pdf_x": 63.5,
+        "pdf_y": 46.3,
+        "pdf_x_end": 316.1,
+        "pdf_y_end": 175.0,
+        "role": "activist",
+        "ref_book": "dotrscina-strijeljani"
+      },
+      {
         "soldier_id": "0120000129",
         "name": "Ivković Rade Milan",
         "additional_info": "1923, Ponikve, Ogulin.",
@@ -27156,12 +27169,19 @@
         "unit_file": "1-proleterski-bataljon-soldiers.json"
       }
     ],
+    "death_date": "1943",
     "ethnicity": "Srbin",
     "borrowed": [
-      "death_date",
       "ethnicity"
     ],
-    "death_date": "1943"
+    "variants": {
+      "death": [
+        {
+          "date": "04.03.1943",
+          "place": "Dotrščina, Zagreb"
+        }
+      ]
+    }
   },
   {
     "last_name": "Ivković",
@@ -28687,6 +28707,19 @@
         "source_url": "https://biblioteka.poreklo.rs/ResCarta/jsp/RcWebImageViewer.jsp?doc_id=6b106046-9636-495b-a1d2-ee797e7c60e3/00000001/00000001/00001279&pg_seq=298",
         "source_page": 276,
         "ref_book": "zbornik-heroja-1957"
+      },
+      {
+        "soldier_id": "9208077041",
+        "name": "Janjanin Rade",
+        "additional_info": "Zagreb, Šimunska cesta 25, Poljoprivredno-šumarski fakultet, spomen-ploča onima koji su, ne pognuvši glavu pred neprijateljem, dali svoje živote u NOB-u i revoluciji: Janjanin Rade.",
+        "pdf_file": "zagreb-spomenici-revolucije.pdf",
+        "pdf_page": 93,
+        "pdf_x": 384.2,
+        "pdf_y": 453.3,
+        "pdf_x_end": 486.5,
+        "pdf_y_end": 463.0,
+        "role": "participant",
+        "ref_book": "zagreb-spomenici-revolucije"
       }
     ],
     "birth_place": "Donje Dubrave, Ogulin",
@@ -48462,6 +48495,18 @@
         "ref_book": "hak-19-vojnic"
       },
       {
+        "soldier_id": "9208060230",
+        "name": "Martinović Mile",
+        "additional_info": "Zagreb, Trg maršala Tita 4, Učiteljski dom, spomen-ploče učiteljima i profesorima koji su poginuli u borbi ili izgubili život kao žrtve fašističkog nasilja: Martinović Mile.",
+        "pdf_file": "zagreb-spomenici-revolucije.pdf",
+        "pdf_page": 74,
+        "pdf_x": 221.0,
+        "pdf_y": 364.7,
+        "pdf_x_end": 335.1,
+        "pdf_y_end": 378.8,
+        "ref_book": "zagreb-spomenici-revolucije"
+      },
+      {
         "soldier_id": "0044010574",
         "name": "Martinović Ninka Mile",
         "additional_info": "rođen 1911, Krstinja — Vrginmost, Srbin, učitelj, u NOVJ od 1941, član KPJ prije rata. Prvi komesar brigade od 15. X 1942, zatim 5. kordunaške brigade. Poginuo 1944. u Petrovoj Gori — nesretan slučaj.",
@@ -53622,15 +53667,7 @@
     "ethnicity": "Srbin",
     "borrowed": [
       "ethnicity"
-    ],
-    "variants": {
-      "death": [
-        {
-          "date": "1943",
-          "place": "Drenovača, Lika"
-        }
-      ]
-    }
+    ]
   },
   {
     "last_name": "Miljević",
@@ -75755,15 +75792,7 @@
     "ethnicity": "Srbin",
     "borrowed": [
       "ethnicity"
-    ],
-    "variants": {
-      "death": [
-        {
-          "date": "1943",
-          "place": "Drenovača"
-        }
-      ]
-    }
+    ]
   },
   {
     "last_name": "Relja",
@@ -79181,15 +79210,7 @@
     "ethnicity": "Srbin",
     "borrowed": [
       "ethnicity"
-    ],
-    "variants": {
-      "death": [
-        {
-          "date": "1943",
-          "place": "Drenovača"
-        }
-      ]
-    }
+    ]
   },
   {
     "last_name": "Selak",
@@ -102100,7 +102121,21 @@
     "death_date": "03.1943",
     "rank": "komesar čete",
     "pdf_x_end": 260.4,
-    "death_place": "Neretva"
+    "death_place": "Neretva",
+    "other_sources": [
+      {
+        "soldier_id": "9208047009",
+        "name": "Škrinjar Zvonimir",
+        "additional_info": "Zagreb, Kačićeva 26, Tehnički fakultet, spomen-ploča studentima koji su, boreći se pod zastavom Partije, dali svoje živote u oslobodilačkom ratu: Škrinjar Zvonimir.",
+        "pdf_file": "zagreb-spomenici-revolucije.pdf",
+        "pdf_page": 52,
+        "pdf_x": 238.5,
+        "pdf_y": 638.8,
+        "pdf_x_end": 366.8,
+        "pdf_y_end": 652.9,
+        "ref_book": "zagreb-spomenici-revolucije"
+      }
+    ]
   },
   {
     "last_name": "Škrtić",
@@ -113881,7 +113916,7 @@
     "ethnicity": "Srbin",
     "death_type": "poginuo",
     "death_date": "15.02.1943",
-    "death_place": "Drenovača, Lika",
+    "death_place": "Drenovača",
     "from_columns": [
       "death_type",
       "death_date",

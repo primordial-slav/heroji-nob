@@ -5927,6 +5927,18 @@
     "party": "SKOJ 1939, KPJ 1941",
     "other_sources": [
       {
+        "soldier_id": "9208060021",
+        "name": "Bubalo Dane",
+        "additional_info": "Zagreb, Trg maršala Tita 4, Učiteljski dom, spomen-ploče učiteljima i profesorima koji su poginuli u borbi ili izgubili život kao žrtve fašističkog nasilja: Bubalo Dane.",
+        "pdf_file": "zagreb-spomenici-revolucije.pdf",
+        "pdf_page": 69,
+        "pdf_x": 239.7,
+        "pdf_y": 182.8,
+        "pdf_x_end": 323.8,
+        "pdf_y_end": 194.9,
+        "ref_book": "zagreb-spomenici-revolucije"
+      },
+      {
         "soldier_id": "0001300188",
         "name": "Bubalo Danilo",
         "additional_info": "zvani Dane; Učitelj, rođen 1921, Ličko Petrovo Selo, Titova Korenica. Poginuo septembra 1941, Grabovac, Obrenovac.",
@@ -7596,11 +7608,60 @@
     "pdf_y_end": 205.1,
     "pdf_file": "posavski-odred.pdf",
     "soldier_id": "0110000279",
-    "death_type": "poginuo",
+    "death_type": "umro",
     "rank": "bolničarka, potpukovnik",
     "pdf_x_end": 374.7,
     "birth_place": "Prijedor",
-    "party": "KPJ 1938"
+    "party": "KPJ 1938",
+    "death_date": "1989",
+    "death_place": "Beograd",
+    "other_sources": [
+      {
+        "soldier_id": "9212002006",
+        "name": "Pihler Lujza",
+        "additional_info": "Uz njemačku partizansku četu „Ernest Telman“: sestra Hansa Pihlera, komandira čete „Ernest Telman“. Borila se u Španiji, zatim u partizanima u Jugoslaviji. Kraj rata dočekala u Beogradu kao major Jugoslovenske armije.",
+        "pdf_file": "telmanovci.pdf",
+        "pdf_page": 20,
+        "pdf_x": 85.0,
+        "pdf_y": 378.4,
+        "pdf_x_end": 131.1,
+        "pdf_y_end": 387.9,
+        "ref_book": "telmanovci"
+      },
+      {
+        "soldier_id": "0001200749",
+        "name": "Pihler Lujza",
+        "additional_info": "ili Denić Borka; instrumentarka, rođena 1903. u Prijedoru, Austrijanka, dječja negovateljica, borac Spanske republikanske armije, član KPJ od 1938.",
+        "pdf_file": "prva-proleterska-stroj-u-rudom.pdf",
+        "pdf_page": 2,
+        "pdf_x": 280.3,
+        "pdf_y": 718.7,
+        "pdf_x_end": 588.3,
+        "pdf_y_end": 750.8,
+        "pdf_x_left": 255.6,
+        "unit_detail": "hirurška ekipa",
+        "rank": "borac",
+        "unit_file": "prva-proleterska-soldiers.json"
+      },
+      {
+        "soldier_id": "0117000460",
+        "name": "Pihler Lujza-Demić",
+        "additional_info": "zvana Borka; medicinska sestra u Centralnoj bolnici, rođena 1903, Prijedor, medicinska sestra, Jevrejka, učesnik španskog građanskog rata 1936-1939, u NOB od 1941, član KPJ od marta 1938, krajem rata referent saniteta 27. divizije. Umrla 1989. godine.u Beogradu.",
+        "pdf_file": "borci-sutjeske-centralna-bolnica.pdf",
+        "pdf_page": 28,
+        "pdf_x": 197.2,
+        "pdf_y": 423.2,
+        "pdf_x_end": 367.8,
+        "pdf_y_end": 508.5,
+        "unit_file": "centralna-bolnica-soldiers.json"
+      }
+    ],
+    "ethnicity": "Jevrejka",
+    "borrowed": [
+      "ethnicity",
+      "occupation"
+    ],
+    "occupation": "medicinska sestra"
   },
   {
     "last_name": "Despotović",
