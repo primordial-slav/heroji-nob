@@ -191,6 +191,8 @@ PRINTS_TWICE = {'spomenica-crnogorskim-antifasistima'}
 LEFT_OUT = {
     '9019000982',   # Vukas Pere Đuro of Močila, "Strijeljan kao dezerter kod Močila 11. 4. 1945." (0060002337, 2026-10-30)
     '9036000261',   # Debeljak Josip, one of the seven secretaries of the SKOJ, killed in Zagreb on 15. 10. 1931: not this war (2026-12-13)
+    '9119000041',   # Vujačić Todorov Petar of Riječani, taken from his village and killed by the 10. hercegovačka in 1943: a man
+                    # our own side killed, no fighter (0043900040, 2026-12-14)
 }
 
 
