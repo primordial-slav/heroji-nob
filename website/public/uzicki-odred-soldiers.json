@@ -1571,7 +1571,7 @@
     "fathers_name": "I",
     "full_name": "Baruh I Isidor",
     "additional_info": "zvani Isa; borac Užičke čete »Radoje Marić«, jedan od organizatora ustanka u užičkom kraju, član KPJ, mašinski inžinjer, rođen 23. aprila 1919. u Beogradu, poginuo u borbi protiv Nijemaca i albanskih žandara na Drežničkoj Gradini, kod Užica, 18. avgusta 1941, narodni heroj.",
-    "birth_year": "1919",
+    "birth_year": "1910",
     "pdf_page": 4,
     "pdf_y": 416.1,
     "pdf_x": 122.6,
@@ -1592,8 +1592,39 @@
         "source_url": "https://biblioteka.poreklo.rs/ResCarta/jsp/RcWebImageViewer.jsp?doc_id=961e23a3-6026-49b1-9716-5ea2ff7b8ea7/00000001/00000001/00008460&pg_seq=225",
         "source_page": 221,
         "ref_book": "prva-niska-gimnazija"
+      },
+      {
+        "soldier_id": "9213000005",
+        "name": "Baruh I. Isidor",
+        "additional_info": "Baruh, I. Isidor, narodni heroj; rođen 23. IV 1910. u Beogradu, poginuo u NOB-u 19. VIII 1941. na Drežničkoj Gradini kod Titovog Užica.",
+        "source_url": "https://biblioteka.poreklo.rs/ResCarta/jsp/RcWebImageViewer.jsp?doc_id=18488981-0d51-4527-ad32-08edf60e8a02/00000001/00000001/00002715&pg_seq=605",
+        "source_page": 556,
+        "ref_book": "botic"
+      },
+      {
+        "soldier_id": "9002000058",
+        "name": "Baruh Ilije Isidor",
+        "additional_info": "Rođen je 23. aprila 1910. u Beogradu.",
+        "source_url": "https://biblioteka.poreklo.rs/ResCarta/jsp/RcWebImageViewer.jsp?doc_id=6b106046-9636-495b-a1d2-ee797e7c60e3/00000001/00000001/00007644&pg_seq=67",
+        "source_page": 63,
+        "ref_book": "narodni-heroji-1982"
+      },
+      {
+        "soldier_id": "9025004737",
+        "name": "Baruh (Ilija) Isidor",
+        "additional_info": "rođen 1910, Beograd-Stari Grad (Beograd Stari Grad). Jevrej, poginuo od ustaša 1941. u NOBu, Topovske šupe",
+        "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/Srb.pdf#page=158",
+        "source_page": 158,
+        "ref_book": "zrtve-rata-1964-srb"
       }
-    ]
+    ],
+    "ethnicity": "Jevrej",
+    "borrowed": [
+      "death_place",
+      "ethnicity"
+    ],
+    "death_place": "Topovske šupe",
+    "birth_date": "23.04.1910"
   },
   {
     "last_name": "Baruh",
@@ -31209,14 +31240,29 @@
             926.0
           ]
         ],
+        "unit_detail": "1. četa, 4. bataljon",
         "rank": "desetar",
+        "unit_file": "druga-proleterska-soldiers.json"
+      },
+      {
+        "soldier_id": "0039100808",
+        "name": "Polinčević Save Milomir",
+        "additional_info": "zvani Polimac; desetar u 1. četi 4. bataljona, rođen 1922, Buar, Užice, zemljoradnik, Srbin, u NOB od 1941, član KPJ, poginuo na Košuru, kod Tjentišta, 8. juna 1943. godine.",
+        "pdf_file": "borci-sutjeske-druga-proleterska.pdf",
+        "pdf_page": 50,
+        "pdf_x": 103.6,
+        "pdf_y": 575.6,
+        "pdf_x_end": 273.9,
+        "pdf_y_end": 640.5,
         "unit_file": "druga-proleterska-soldiers.json"
       }
     ],
     "ethnicity": "Srbin",
     "borrowed": [
-      "ethnicity"
+      "ethnicity",
+      "party"
     ],
+    "party": "KPJ",
     "birth_date": "16.05.1922"
   },
   {
@@ -48424,6 +48470,12 @@
     "unit_detail": "1. četa, 1. bataljon",
     "pdf_x_end": 478.8,
     "death_place": "Lučke kolibe",
+    "ethnicity": "Srbin",
+    "borrowed": [
+      "ethnicity",
+      "party"
+    ],
+    "party": "KPJ",
     "other_sources": [
       {
         "soldier_id": "0039000989",
@@ -48435,7 +48487,20 @@
         "pdf_y": 667.2,
         "pdf_x_end": 641.5,
         "pdf_y_end": 676.4,
+        "unit_detail": "1. četa, 1. bataljon",
         "rank": "borac",
+        "unit_file": "druga-proleterska-soldiers.json"
+      },
+      {
+        "soldier_id": "0039101323",
+        "name": "Šunjević Milenka Ljubiša",
+        "additional_info": "borac 1. čete 1. bataljona, rođen 1924, Bitolj, radnik, Srbin, u NOB od 1941, član KPJ, poginuo na brdu Mala Košuta, na Zelengori, 10. juna 1943.",
+        "pdf_file": "borci-sutjeske-druga-proleterska.pdf",
+        "pdf_page": 63,
+        "pdf_x": 315.7,
+        "pdf_y": 673.3,
+        "pdf_x_end": 486.3,
+        "pdf_y_end": 704.1,
         "unit_file": "druga-proleterska-soldiers.json"
       }
     ]

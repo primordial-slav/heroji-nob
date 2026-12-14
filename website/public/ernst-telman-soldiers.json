@@ -15,7 +15,32 @@
     "pdf_y": 381.4,
     "pdf_x_end": 289.3,
     "pdf_y_end": 391.9,
-    "soldier_id": "0173000001"
+    "soldier_id": "0173000001",
+    "party": "KPJ",
+    "borrowed": [
+      "party"
+    ],
+    "other_sources": [
+      {
+        "soldier_id": "0139000271",
+        "name": "Muker Ivan",
+        "additional_info": "791394, poručnik, šef za motore rođen 25. 11. 1899, u Daruvaru. u NOB od 18. 2. 1943. u I vazd. bazi od 16. 1. 1944. član KPJ",
+        "pdf_file": "eskadrile-novj.pdf",
+        "pdf_page": 8,
+        "pdf_x": 198.6,
+        "pdf_y": 115.7,
+        "pdf_x_end": 357.8,
+        "pdf_y_end": 157.8,
+        "unit_detail": "1. eskadrila NOVJ (352. skvadron)",
+        "rank": "poručnik",
+        "unit_file": "eskadrile-novj-soldiers.json"
+      }
+    ],
+    "variants": {
+      "born": [
+        "25.11.1899"
+      ]
+    }
   },
   {
     "last_name": "Vaupotiš",
@@ -54,10 +79,10 @@
   },
   {
     "last_name": "Štajnbrikner",
-    "middle_name": "",
+    "middle_name": "Andrija",
     "first_name": "Adam",
-    "fathers_name": "",
-    "full_name": "Štajnbrikner Adam",
+    "fathers_name": "Andrija",
+    "full_name": "Štajnbrikner Andrija Adam",
     "additional_info": "zvani Žan; zamjenik komesara i sekretar partijske ćelije čete, a od avgusta 1944. njen politički komesar do rasformiranja u novembru 1944. Preživio rat i ostao da živi u Slavoniji.",
     "birth_year": "",
     "rank": "politički komesar čete",
@@ -68,7 +93,27 @@
     "pdf_y": 230.5,
     "pdf_x_end": 178.2,
     "pdf_y_end": 240.7,
-    "soldier_id": "0173000004"
+    "soldier_id": "0173000004",
+    "birth_place": "Petrijevci, Valpovo",
+    "borrowed": [
+      "birth_place",
+      "death_type"
+    ],
+    "death_type": "umro",
+    "other_sources": [
+      {
+        "soldier_id": "0104001444",
+        "name": "Stajnbriker Andrija Zan",
+        "additional_info": "rođen u s. Petrijevci (umro poslije",
+        "pdf_file": "osjecka.pdf",
+        "pdf_page": 37,
+        "pdf_x": 114.9,
+        "pdf_y": 403.4,
+        "pdf_x_end": 394.7,
+        "pdf_y_end": 411.9,
+        "unit_file": "osjecka-soldiers.json"
+      }
+    ]
   },
   {
     "last_name": "Mašah",
@@ -193,7 +238,7 @@
     "fathers_name": "",
     "full_name": "Kaucman Oto",
     "additional_info": "politički komesar čete. Metalostrugar u tvornici vagona u Slavonskom Brodu, sindikalista i skojevac. U partizane otišao početkom marta 1943, u Osamnaestu brigadu, gdje je bio politički delegat voda i sekretar bataljonskog biroa SKOJ-a. Poginuo 28. novembra 1943. u borbi s tenkovima kod ceste Našice – Podravska Slatina: poveo je veći dio čete preko Vojlovice i ostao na njenoj obali da ga štiti. Imao je dvadeset godina.",
-    "birth_year": "",
+    "birth_year": "1923",
     "birth_place": "Slavonski Brod",
     "occupation": "metalostrugar",
     "rank": "politički komesar čete",
@@ -207,7 +252,36 @@
     "pdf_y": 415.8,
     "pdf_x_end": 272.9,
     "pdf_y_end": 426.3,
-    "soldier_id": "0173000011"
+    "soldier_id": "0173000011",
+    "other_sources": [
+      {
+        "soldier_id": "9021042574",
+        "name": "Kavcman (Ivan) Oto",
+        "additional_info": "rođen 1923, Slavonski Brod. ostalo, poginuo 1943. u NOBu, Mikleuš",
+        "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/Hrv.pdf#page=2043",
+        "source_page": 2043,
+        "ref_book": "zrtve-rata-1964-hrv"
+      },
+      {
+        "soldier_id": "0030000326",
+        "name": "Kaucman Oto",
+        "additional_info": "borac, Nijemac, rođen u s. Bukovica (Podravska Slatina), poginuo u s. Vrhovci Grad 12. februara 1944. godine, kao komesar čete u 4. bataljonu.",
+        "pdf_file": "25-brodska-sastav.pdf",
+        "pdf_page": 5,
+        "pdf_x": 50.1,
+        "pdf_y": 315.1,
+        "pdf_x_end": 331.9,
+        "pdf_y_end": 340.3,
+        "unit_detail": "4. bataljon",
+        "rank": "komesar čete",
+        "unit_file": "25-brodska-soldiers.json"
+      }
+    ],
+    "borrowed": [
+      "birth_year",
+      "ethnicity"
+    ],
+    "ethnicity": "Nijemac"
   },
   {
     "last_name": "Kaucman",
@@ -216,7 +290,7 @@
     "fathers_name": "",
     "full_name": "Kaucman Ervin",
     "additional_info": "politički komesar čete poslije brata Ota. Mašinski tehničar, skojevac, radio u Zagrebu. U partizanima od 1943. Poginuo 12. februara 1944. u selu Vrhovci Gradski, kad je granata pogodila kuću u kojoj je bila komanda čete.",
-    "birth_year": "",
+    "birth_year": "1921",
     "birth_place": "Slavonski Brod",
     "occupation": "mašinski tehničar",
     "rank": "politički komesar čete",
@@ -230,7 +304,36 @@
     "pdf_y": 422.8,
     "pdf_x_end": 157.0,
     "pdf_y_end": 432.3,
-    "soldier_id": "0173000012"
+    "soldier_id": "0173000012",
+    "other_sources": [
+      {
+        "soldier_id": "9021042573",
+        "name": "Kavcman (Ivan) Ervin",
+        "additional_info": "rođen 1921, Slavonski Brod. ostalo, poginuo 1944. u NOBu, Gradski vrhovci",
+        "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/Hrv.pdf#page=2043",
+        "source_page": 2043,
+        "ref_book": "zrtve-rata-1964-hrv"
+      },
+      {
+        "soldier_id": "0030000325",
+        "name": "Kaucman Ervin",
+        "additional_info": "rođen 1921, Slavonski Brod, komesar čete u 4. bataljonu, poginuo 12. II 1944. u s. Vrhovci Grad, Našice",
+        "pdf_file": "25-brodska-poginuli.pdf",
+        "pdf_page": 11,
+        "pdf_x": 49.5,
+        "pdf_y": 160.4,
+        "pdf_x_end": 331.3,
+        "pdf_y_end": 177.5,
+        "unit_detail": "4. bataljon",
+        "rank": "komesar čete",
+        "unit_file": "25-brodska-soldiers.json"
+      }
+    ],
+    "borrowed": [
+      "birth_year",
+      "ethnicity"
+    ],
+    "ethnicity": "ostalo"
   },
   {
     "last_name": "Majer",
@@ -238,8 +341,8 @@
     "first_name": "Emilija",
     "fathers_name": "",
     "full_name": "Majer Emilija",
-    "additional_info": "zvani Ema; bolničarka čete, pletilja, skojevka od 1939, zatim član KPJ. U partizane otišla u prvoj polovini 1943. i završila sanitetski kurs; bolničarka Prvog bataljona Diljskog odreda, istakla se u spasavanju ranjenih kod sela Sikirevaca. Poginula 28. novembra 1943. na cesti Našice – Podravska Slatina, u borbi s tenkovima, i sahranjena na seoskom groblju nedaleko od Donje Motičine.",
-    "birth_year": "",
+    "additional_info": "zvana Ema; bolničarka čete, pletilja, skojevka od 1939, zatim član KPJ. U partizane otišla u prvoj polovini 1943. i završila sanitetski kurs; bolničarka Prvog bataljona Diljskog odreda, istakla se u spasavanju ranjenih kod sela Sikirevaca. Poginula 28. novembra 1943. na cesti Našice – Podravska Slatina, u borbi s tenkovima, i sahranjena na seoskom groblju nedaleko od Donje Motičine.",
+    "birth_year": "1922",
     "birth_place": "Sijekovac, Bosanski Brod",
     "occupation": "pletilja",
     "rank": "bolničarka",
@@ -253,14 +356,41 @@
     "pdf_y": 292.7,
     "pdf_x_end": 207.5,
     "pdf_y_end": 302.9,
-    "soldier_id": "0173000013"
+    "soldier_id": "0173000013",
+    "other_sources": [
+      {
+        "soldier_id": "9061002827",
+        "name": "Majer Samuela Ema",
+        "additional_info": "Jevreji Jugoslavije, učesnici NOR: Majer Samuela Ema, učenica iz Slavonskog Broda. Član SKOJ-a od 1939. U NOV od aprila 1943. Borac u Moslavini. Poginula u drugoj polovini 1944. Mesto pogibije nepoznato.",
+        "pdf_file": "jevreji-jugoslavije-ucesnici-nor.pdf",
+        "pdf_page": 131,
+        "pdf_x": 326.5,
+        "pdf_y": 291.2,
+        "pdf_x_end": 494.6,
+        "pdf_y_end": 315.9,
+        "ref_book": "jevreji-jugoslavije-ucesnici-nor"
+      },
+      {
+        "soldier_id": "9022008042",
+        "name": "Majer (Samuel) Ema",
+        "additional_info": "rođena 1922, Sijekovac (Bosanski Brod). Jevrejka, poginula od Nemaca 1943. u NOBu, Podravina",
+        "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/BiH.pdf#page=833",
+        "source_page": 833,
+        "ref_book": "zrtve-rata-1964-bih"
+      }
+    ],
+    "ethnicity": "Jevrejka",
+    "borrowed": [
+      "birth_year",
+      "ethnicity"
+    ]
   },
   {
     "last_name": "Majer",
-    "middle_name": "",
+    "middle_name": "Emanuela",
     "first_name": "Hilda",
-    "fathers_name": "",
-    "full_name": "Majer Hilda",
+    "fathers_name": "Emanuel",
+    "full_name": "Majer Emanuela Hilda",
     "additional_info": "krojačica, skojevka, borac Diljskog odreda, zatim čete „Ernest Telman“. Poginula u ljeto 1944. nedaleko od sela Grabarja: izletjela je iz zaklona i iz stojećeg stava pucala na neprijateljskog mitraljesca, pozivajući drugove da udare jače. Imala je tek dvadeset godina.",
     "birth_year": "1924",
     "birth_place": "Sijekovac, Bosanski Brod",
@@ -276,7 +406,69 @@
     "pdf_y": 82.9,
     "pdf_x_end": 155.8,
     "pdf_y_end": 93.1,
-    "soldier_id": "0173000014"
+    "soldier_id": "0173000014",
+    "other_sources": [
+      {
+        "soldier_id": "9061002829",
+        "name": "Majer Samuela Hilda",
+        "additional_info": "Jevreji Jugoslavije, učesnici NOR: Majer Samuela Hilda, učenica iz Slavonskog Broda. Član SKOJ-a od 1939. U NOV od aprila 1943. Radila po sektoru saniteta u ustanovama VI korpusa na Papuku. Poginula ujesen 1943. godine.",
+        "pdf_file": "jevreji-jugoslavije-ucesnici-nor.pdf",
+        "pdf_page": 131,
+        "pdf_x": 326.5,
+        "pdf_y": 335.7,
+        "pdf_x_end": 494.5,
+        "pdf_y_end": 360.4,
+        "ref_book": "jevreji-jugoslavije-ucesnici-nor"
+      },
+      {
+        "soldier_id": "9061002830",
+        "name": "Majer Hilda",
+        "additional_info": "Jevreji Jugoslavije, učesnici NOR: Majer Hilda, učenica iz Osijeka. Rođena 1924. u Sijekovcu (Slavonski Brod). U NOV od 1942. Borac u 1. bataljonu Osječke brigade. Poginula 17. VII 1944. kod Čosinaca.",
+        "pdf_file": "jevreji-jugoslavije-ucesnici-nor.pdf",
+        "pdf_page": 131,
+        "pdf_x": 326.6,
+        "pdf_y": 360.8,
+        "pdf_x_end": 494.5,
+        "pdf_y_end": 385.5,
+        "ref_book": "jevreji-jugoslavije-ucesnici-nor"
+      },
+      {
+        "soldier_id": "9054000145",
+        "name": "Majer S. Hilda",
+        "additional_info": "Popis poginulih drugarica-boraca i rukovodioca u jedinicama VI. korpusa NOVJ (23. XII 1944): Borac Osječke Brigade Majer S. Hilda, 1924, Sijekovac B. Brod Der venta, 17. VII. između Čosinaca i Graharja",
+        "pdf_file": "zene-vi-korpus-poginule.pdf",
+        "pdf_page": 9,
+        "pdf_x": 205.0,
+        "pdf_y": 710.3,
+        "pdf_x_end": 572.5,
+        "pdf_y_end": 734.6,
+        "ref_book": "zene-vi-korpus-poginule"
+      },
+      {
+        "soldier_id": "9022008043",
+        "name": "Majer (Samuel) Hilda",
+        "additional_info": "rođena 1924, Sijekovac (Bosanski Brod). ostalo, poginula 1944. u NOBu, Požeška kotlina",
+        "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/BiH.pdf#page=833",
+        "source_page": 833,
+        "ref_book": "zrtve-rata-1964-bih"
+      },
+      {
+        "soldier_id": "0104000875",
+        "name": "Majer Emanuela Hilda",
+        "additional_info": "rođena 1924, u s. Sijekovcu, B. Brod, poginula 1944.",
+        "pdf_file": "osjecka.pdf",
+        "pdf_page": 10,
+        "pdf_x": 164.3,
+        "pdf_y": 466.5,
+        "pdf_x_end": 444.4,
+        "pdf_y_end": 483.9,
+        "unit_file": "osjecka-soldiers.json"
+      }
+    ],
+    "ethnicity": "ostalo",
+    "borrowed": [
+      "ethnicity"
+    ]
   },
   {
     "last_name": "Bertreger",
@@ -303,7 +495,7 @@
     "fathers_name": "",
     "full_name": "Štumberger Beta",
     "additional_info": "studentkinja filozofije iz Slavonskog Broda, sekretar skojevske grupe čete. S Ervinom Kaucmanom uređivala prve zidne novine. Pisac o njoj poslije novembra 1943. nije našao ni traga ni glasa.",
-    "birth_year": "",
+    "birth_year": "1922",
     "birth_place": "Slavonski Brod",
     "occupation": "studentkinja",
     "rank": "borac",
@@ -314,7 +506,28 @@
     "pdf_y": 99.3,
     "pdf_x_end": 161.7,
     "pdf_y_end": 109.8,
-    "soldier_id": "0173000016"
+    "soldier_id": "0173000016",
+    "other_sources": [
+      {
+        "soldier_id": "9021042666",
+        "name": "Štrumberger (Pavo) Beta",
+        "additional_info": "rođena 1922, Slavonski Brod. Hrvatica, poginula 1943. u NOBu, Mikleuš",
+        "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/Hrv.pdf#page=2051",
+        "source_page": 2051,
+        "ref_book": "zrtve-rata-1964-hrv"
+      }
+    ],
+    "ethnicity": "Hrvatica",
+    "borrowed": [
+      "birth_year",
+      "death_date",
+      "death_place",
+      "death_type",
+      "ethnicity"
+    ],
+    "death_type": "poginuo",
+    "death_date": "1943",
+    "death_place": "Mikleuš"
   },
   {
     "last_name": "Pihler",
@@ -336,7 +549,34 @@
     "pdf_y": 252.5,
     "pdf_x_end": 272.7,
     "pdf_y_end": 263.0,
-    "soldier_id": "0173000017"
+    "soldier_id": "0173000017",
+    "other_sources": [
+      {
+        "soldier_id": "9061003338",
+        "name": "Pihler Ivan",
+        "additional_info": "Jevreji Jugoslavije, učesnici NOR: Pihler Ivan, službenik iz Slavonskog Broda. Rođen 1901. u Novoj Topoli. U NOV od avgusta 1941 Bio je na sledećim dužnostima: komesar čete u Banijskom partizanskom odredu; intendant u 3 operativnoj zoni Hrvatske; šef šifrantskog odseka u Štabu VI korpusa. Nosilac Partizanske spomenice 1941.",
+        "pdf_file": "jevreji-jugoslavije-ucesnici-nor.pdf",
+        "pdf_page": 154,
+        "pdf_x": 106.2,
+        "pdf_y": 513.9,
+        "pdf_x_end": 273.9,
+        "pdf_y_end": 557.3,
+        "ref_book": "jevreji-jugoslavije-ucesnici-nor"
+      },
+      {
+        "soldier_id": "9077000063",
+        "name": "Pihler Ivan",
+        "additional_info": "Starješinski kadar banijskih partizanskih odreda: intendant Banijskog partizanskog odreda.",
+        "pdf_file": "banijski-odredi-kadar.pdf",
+        "pdf_page": 2,
+        "pdf_x": 292.6,
+        "pdf_y": 439.6,
+        "pdf_x_end": 344.2,
+        "pdf_y_end": 449.6,
+        "source_page": 373,
+        "ref_book": "banijski-odredi-kadar"
+      }
+    ]
   },
   {
     "last_name": "Jung",
@@ -432,14 +672,28 @@
     "pdf_y": 248.9,
     "pdf_x_end": 177.6,
     "pdf_y_end": 259.1,
-    "soldier_id": "0173000022"
+    "soldier_id": "0173000022",
+    "other_sources": [
+      {
+        "soldier_id": "9061000336",
+        "name": "Andelfinger Ivan",
+        "additional_info": "Jevreji Jugoslavije, učesnici NOR: Andelfinger Ivan, trgovac Iz Orahovice, rođen 1906. U NOV od 1942. Bio je na sledećim dužnostima: borac u 1, a zatim u 2. slavonskom odredu; na političkoj dužnosti u Moslavičkoj brigadi; pomoćnik Komandanta mesta Voćin; radu u Komandi požeškog vojnog područja.",
+        "pdf_file": "jevreji-jugoslavije-ucesnici-nor.pdf",
+        "pdf_page": 16,
+        "pdf_x": 303.4,
+        "pdf_y": 568.3,
+        "pdf_x_end": 471.3,
+        "pdf_y_end": 606.1,
+        "ref_book": "jevreji-jugoslavije-ucesnici-nor"
+      }
+    ]
   },
   {
     "last_name": "Šulc",
-    "middle_name": "",
+    "middle_name": "F",
     "first_name": "Antun",
-    "fathers_name": "",
-    "full_name": "Šulc Antun",
+    "fathers_name": "F",
+    "full_name": "Šulc F Antun",
     "additional_info": "u četu stupio sa šesnaest godina, sredinom oktobra 1943, kad su partizani razoružali njemački radni logor Josipovac-Kravice kod Osijeka. Poslije rata oficir JNA, živio u Zagrebu.",
     "birth_year": "",
     "rank": "borac",
@@ -449,7 +703,25 @@
     "pdf_y": 376.9,
     "pdf_x_end": 140.7,
     "pdf_y_end": 386.4,
-    "soldier_id": "0173000023"
+    "soldier_id": "0173000023",
+    "birth_place": "Badljevina, Pakrac",
+    "borrowed": [
+      "birth_place"
+    ],
+    "other_sources": [
+      {
+        "soldier_id": "0017001545",
+        "name": "Šulc F Antun",
+        "additional_info": "Badljevina, Pakrac",
+        "pdf_file": "18-slavonska.pdf",
+        "pdf_page": 49,
+        "pdf_x": 164.4,
+        "pdf_y": 609.2,
+        "pdf_x_end": 313.8,
+        "pdf_y_end": 618.2,
+        "unit_file": "18-slavonska-soldiers.json"
+      }
+    ]
   },
   {
     "last_name": "Kop",
@@ -458,7 +730,7 @@
     "fathers_name": "",
     "full_name": "Kop Đuro",
     "additional_info": "u četu stupio sredinom oktobra 1943. iz razoružanog njemačkog radnog logora Josipovac-Kravice. Poginuo 28. novembra 1943. kod ceste Našice – Podravska Slatina, sa sedamnaest godina.",
-    "birth_year": "",
+    "birth_year": "1925",
     "rank": "borac",
     "death_type": "poginuo",
     "death_date": "28.11.1943",
@@ -469,7 +741,24 @@
     "pdf_y": 363.8,
     "pdf_x_end": 197.1,
     "pdf_y_end": 374.0,
-    "soldier_id": "0173000024"
+    "soldier_id": "0173000024",
+    "other_sources": [
+      {
+        "soldier_id": "9021029401",
+        "name": "Kop (Franjo) Đuro",
+        "additional_info": "rođen 1925, Badljevina (Pakrac). Hrvat, poginuo 1943. u NOBu, Mikleuš-p.slat.",
+        "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/Hrv.pdf#page=1472",
+        "source_page": 1472,
+        "ref_book": "zrtve-rata-1964-hrv"
+      }
+    ],
+    "birth_place": "Badljevina, Pakrac",
+    "borrowed": [
+      "birth_place",
+      "birth_year",
+      "ethnicity"
+    ],
+    "ethnicity": "Hrvat"
   },
   {
     "last_name": "Špicer",
@@ -656,7 +945,7 @@
     "fathers_name": "",
     "full_name": "Šmid Hinko",
     "additional_info": "metalostrugar iz Slavonskog Broda, drug iz djetinjstva komesara Ota Kaucmana. Poginuo 28. novembra 1943. na obali rječice Vojlovice, u borbi s tenkovima.",
-    "birth_year": "",
+    "birth_year": "1920",
     "birth_place": "Slavonski Brod",
     "occupation": "metalostrugar",
     "rank": "borac",
@@ -669,7 +958,30 @@
     "pdf_y": 175.5,
     "pdf_x_end": 272.0,
     "pdf_y_end": 186.0,
-    "soldier_id": "0173000032"
+    "soldier_id": "0173000032",
+    "other_sources": [
+      {
+        "soldier_id": "9021042662",
+        "name": "Šmit (Valentin) Hinko",
+        "additional_info": "rođen 1920, Slavonski Brod. Hrvat, poginuo 1944. u NOBu, Mikleuš",
+        "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/Hrv.pdf#page=2050",
+        "source_page": 2050,
+        "ref_book": "zrtve-rata-1964-hrv"
+      }
+    ],
+    "ethnicity": "Hrvat",
+    "borrowed": [
+      "birth_year",
+      "ethnicity"
+    ],
+    "variants": {
+      "death": [
+        {
+          "date": "1944",
+          "place": "Novi Miljevci, Podravska Slatina"
+        }
+      ]
+    }
   },
   {
     "last_name": "Vejnović",
@@ -726,7 +1038,25 @@
     "pdf_y": 311.9,
     "pdf_x_end": 279.8,
     "pdf_y_end": 322.1,
-    "soldier_id": "0173000035"
+    "soldier_id": "0173000035",
+    "birth_place": "Đurđenovac, Našice",
+    "borrowed": [
+      "birth_place"
+    ],
+    "other_sources": [
+      {
+        "soldier_id": "0017000583",
+        "name": "Lasinger Đuro",
+        "additional_info": "s. Đurđenovac, Našice",
+        "pdf_file": "18-slavonska.pdf",
+        "pdf_page": 40,
+        "pdf_x": 195.8,
+        "pdf_y": 592.7,
+        "pdf_x_end": 359.0,
+        "pdf_y_end": 601.7,
+        "unit_file": "18-slavonska-soldiers.json"
+      }
+    ]
   },
   {
     "last_name": "Šlarb",
@@ -772,7 +1102,7 @@
     "fathers_name": "",
     "full_name": "Augustinčić Marijan",
     "additional_info": "u četu došao krajem decembra 1943. Poginuo u martu 1944. pred selom Lukavcem, u patroli koja je išla pred četom.",
-    "birth_year": "",
+    "birth_year": "1925",
     "birth_place": "Koritna, Đakovo",
     "rank": "borac",
     "death_type": "poginuo",
@@ -798,7 +1128,35 @@
         341.1
       ]
     ],
-    "soldier_id": "0173000038"
+    "soldier_id": "0173000038",
+    "other_sources": [
+      {
+        "soldier_id": "9021005583",
+        "name": "Augustinović (Marijan) Marijan",
+        "additional_info": "rođen 1925, Koritna (Djakovo). Hrvat, poginuo 1944. u NOBu, Podr.slatina",
+        "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/Hrv.pdf#page=245",
+        "source_page": 245,
+        "ref_book": "zrtve-rata-1964-hrv"
+      },
+      {
+        "soldier_id": "0030000021",
+        "name": "Augustinović Marijan",
+        "additional_info": "rođen u s. Koritna, Đakovo, 2. četa 1. bataljona, poginuo 8. III 1945. u s. Lukavac, Bijeljina",
+        "pdf_file": "25-brodska-poginuli.pdf",
+        "pdf_page": 2,
+        "pdf_x": 77.0,
+        "pdf_y": 72.5,
+        "pdf_x_end": 357.1,
+        "pdf_y_end": 89.7,
+        "unit_detail": "2. četa, 1. bataljon",
+        "unit_file": "25-brodska-soldiers.json"
+      }
+    ],
+    "ethnicity": "Hrvat",
+    "borrowed": [
+      "birth_year",
+      "ethnicity"
+    ]
   },
   {
     "last_name": "Delipura",
@@ -833,7 +1191,26 @@
         350.9
       ]
     ],
-    "soldier_id": "0173000039"
+    "soldier_id": "0173000039",
+    "birth_place": "Filipovac, Lipik, Daruvar",
+    "borrowed": [
+      "birth_place"
+    ],
+    "other_sources": [
+      {
+        "soldier_id": "0030000158",
+        "name": "Delpura Pavle",
+        "additional_info": "rođen u s. Filipovac, Lipik, Daruvar, 3. četa 2. bataljon, poginuo 8. III 1944. u s. Lukavac, Podravska Slatina 21 25. Brodska brigada 321",
+        "pdf_file": "25-brodska-poginuli.pdf",
+        "pdf_page": 5,
+        "pdf_x": 56.6,
+        "pdf_y": 501.4,
+        "pdf_x_end": 338.4,
+        "pdf_y_end": 535.8,
+        "unit_detail": "3. četa, 2. bataljon",
+        "unit_file": "25-brodska-soldiers.json"
+      }
+    ]
   },
   {
     "last_name": "Petković",
@@ -850,7 +1227,28 @@
     "pdf_y": 486.4,
     "pdf_x_end": 228.9,
     "pdf_y_end": 496.6,
-    "soldier_id": "0173000040"
+    "soldier_id": "0173000040",
+    "birth_place": "Dobrović (Podravska Slatina)",
+    "borrowed": [
+      "birth_place",
+      "ethnicity"
+    ],
+    "ethnicity": "Srbin",
+    "other_sources": [
+      {
+        "soldier_id": "0030000588",
+        "name": "Petkovič Stevo",
+        "additional_info": "borac, Srbin, rođen u s. Dobrović (Podravska Slatina), kraj rada dočekao kao komandant bataljona, živi u Zadru.",
+        "pdf_file": "25-brodska-sastav.pdf",
+        "pdf_page": 10,
+        "pdf_x": 73.6,
+        "pdf_y": 78.2,
+        "pdf_x_end": 354.5,
+        "pdf_y_end": 103.5,
+        "rank": "komandant bataljona",
+        "unit_file": "25-brodska-soldiers.json"
+      }
+    ]
   },
   {
     "last_name": "Štok",
@@ -905,7 +1303,21 @@
         398.2
       ]
     ],
-    "soldier_id": "0173000042"
+    "soldier_id": "0173000042",
+    "other_sources": [
+      {
+        "soldier_id": "0030000318",
+        "name": "Kantazan Ervin",
+        "additional_info": "rođen u s. Bukovica, Podravska Slatina, poginuo 12. II 1944. u s. Vrhovci Grad, Našice",
+        "pdf_file": "25-brodska-poginuli.pdf",
+        "pdf_page": 11,
+        "pdf_x": 49.5,
+        "pdf_y": 108.5,
+        "pdf_x_end": 330.6,
+        "pdf_y_end": 125.7,
+        "unit_file": "25-brodska-soldiers.json"
+      }
+    ]
   },
   {
     "last_name": "Tavrih",
@@ -956,7 +1368,7 @@
     "fathers_name": "",
     "full_name": "Tot Stjepan",
     "additional_info": "Mađar iz sela Dobrovića. Poginuo 12. februara 1944. u selu Vrhovci Gradski, od granate.",
-    "birth_year": "",
+    "birth_year": "1927",
     "birth_place": "Dobrović, Podravska Slatina",
     "ethnicity": "Mađar",
     "rank": "borac",
@@ -983,7 +1395,57 @@
         417.9
       ]
     ],
-    "soldier_id": "0173000045"
+    "soldier_id": "0173000045",
+    "other_sources": [
+      {
+        "soldier_id": "9021032021",
+        "name": "Tot (Stjepan) Stjepan",
+        "additional_info": "rođen 1926, Dobrović (Podravska Slatina). ostalo, poginuo 1944. u NOBu, Vrhovci-požega",
+        "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/Hrv.pdf#page=1634",
+        "source_page": 1634,
+        "ref_book": "zrtve-rata-1964-hrv"
+      },
+      {
+        "soldier_id": "0030000771",
+        "name": "Tot Stjepan",
+        "additional_info": "rođen 1927, Dobrović, Podravska Sistina, 2. četa 4. bataljon, poginuo 12. I 1944. u s. Vrhovci Grad, Slavonska Požega",
+        "pdf_file": "25-brodska-poginuli.pdf",
+        "pdf_page": 22,
+        "pdf_x": 76.6,
+        "pdf_y": 298.8,
+        "pdf_x_end": 356.6,
+        "pdf_y_end": 324.1,
+        "unit_detail": "2. četa, 4. bataljon",
+        "rank": "borac",
+        "unit_file": "25-brodska-soldiers.json"
+      },
+      {
+        "soldier_id": "0030000772",
+        "name": "Tot Stjepan",
+        "additional_info": "borac, Mađar, rođen u s. Dobrović (Podravska Slatina), poginuo u s. Vrhovci Grad 12. februara 1944. godine, kao borac 3. bataljona.",
+        "pdf_file": "25-brodska-sastav.pdf",
+        "pdf_page": 13,
+        "pdf_x": 46.5,
+        "pdf_y": 152.1,
+        "pdf_x_end": 327.5,
+        "pdf_y_end": 176.9,
+        "unit_file": "25-brodska-soldiers.json"
+      }
+    ],
+    "borrowed": [
+      "birth_year"
+    ],
+    "variants": {
+      "born": [
+        "1926"
+      ],
+      "death": [
+        {
+          "date": "12.01.1944",
+          "place": "Gradski Vrhovci, Slavonska Požega"
+        }
+      ]
+    }
   },
   {
     "last_name": "Đurišić",
@@ -992,7 +1454,7 @@
     "fathers_name": "",
     "full_name": "Đurišić Svetozar",
     "additional_info": "poginuo 12. februara 1944. u selu Vrhovci Gradski, od granate.",
-    "birth_year": "",
+    "birth_year": "1921",
     "rank": "borac",
     "death_type": "poginuo",
     "death_date": "12.02.1944",
@@ -1003,7 +1465,37 @@
     "pdf_y": 417.5,
     "pdf_x_end": 202.3,
     "pdf_y_end": 427.7,
-    "soldier_id": "0173000046"
+    "soldier_id": "0173000046",
+    "other_sources": [
+      {
+        "soldier_id": "9021032027",
+        "name": "Đuričić (Stojan) Svetozar",
+        "additional_info": "rođen 1921, Donja Bukovica (Podravska Slatina). Srbin, poginuo 1944. u NOBu, Požeški gradac",
+        "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/Hrv.pdf#page=1634",
+        "source_page": 1634,
+        "ref_book": "zrtve-rata-1964-hrv"
+      },
+      {
+        "soldier_id": "0030000905",
+        "name": "Đuričić Svetozar",
+        "additional_info": "rođen 1921, Donja Bukovica, Podravska Slatina, 2. četa 4. bataljon, poginuo 12. II 1944. u s. Vrhovci Grad, Slavonska Požega",
+        "pdf_file": "25-brodska-poginuli.pdf",
+        "pdf_page": 7,
+        "pdf_x": 45.5,
+        "pdf_y": 161.5,
+        "pdf_x_end": 326.9,
+        "pdf_y_end": 187.3,
+        "unit_detail": "2. četa, 4. bataljon",
+        "unit_file": "25-brodska-soldiers.json"
+      }
+    ],
+    "borrowed": [
+      "birth_place",
+      "birth_year",
+      "ethnicity"
+    ],
+    "birth_place": "Donja Bukovica, Podravska Slatina",
+    "ethnicity": "Srbin"
   },
   {
     "last_name": "Jovanović",
@@ -1035,7 +1527,21 @@
         506.5
       ]
     ],
-    "soldier_id": "0173000047"
+    "soldier_id": "0173000047",
+    "other_sources": [
+      {
+        "soldier_id": "0017000427",
+        "name": "Jovanović Mile",
+        "additional_info": "s. D. Bukovica, Podr. Slatina",
+        "pdf_file": "18-slavonska.pdf",
+        "pdf_page": 37,
+        "pdf_x": 156.6,
+        "pdf_y": 356.6,
+        "pdf_x_end": 353.6,
+        "pdf_y_end": 365.6,
+        "unit_file": "18-slavonska-soldiers.json"
+      }
+    ]
   },
   {
     "last_name": "Magić",
@@ -1052,7 +1558,26 @@
     "pdf_y": 454.6,
     "pdf_x_end": 178.8,
     "pdf_y_end": 465.1,
-    "soldier_id": "0173000048"
+    "soldier_id": "0173000048",
+    "ethnicity": "Hrvat",
+    "borrowed": [
+      "ethnicity"
+    ],
+    "other_sources": [
+      {
+        "soldier_id": "0030000429",
+        "name": "Magić Ante",
+        "additional_info": "borac, Hrvat, u ratu postao pomoćnik komesara bataljona, živi u Zagrebu.",
+        "pdf_file": "25-brodska-sastav.pdf",
+        "pdf_page": 7,
+        "pdf_x": 50.6,
+        "pdf_y": 376.5,
+        "pdf_x_end": 331.1,
+        "pdf_y_end": 392.9,
+        "rank": "pomoćnik komesara bataljona",
+        "unit_file": "25-brodska-soldiers.json"
+      }
+    ]
   },
   {
     "last_name": "Vukmanović",
