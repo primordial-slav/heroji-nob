@@ -415,6 +415,18 @@ FALLEN_LIST_RE = re.compile(
 MONTH_SLIPS = {'juno': 'juna', 'novemb': 'novembra', 'febmara': 'februara', 'maria': 'marta'}
 
 
+SAME_YEAR_RE = re.compile(r'\b((?:poginu|umr|streljan|strijeljan|ubijen|nesta)\w*(?:\s+je)?\s+(?:[^\s.,;]+\.?\s+){0,3}?)iste\s+god(?:ine\b|\.)')
+
+
+def same_year(text: str) -> str:
+    """"U NOVJ od 27. X 1944, poginuo 27. XII iste godine kod sela Tojšići": the year is the last one named before it (the
+    14. srpska dates its fallen so; 70 cards had the place and no date, 2026-12-14)"""
+    def year(m):
+        years = re.findall(r'(?<!\d)19[34]\d(?!\d)', text[:m.start()])
+        return f'{m.group(1)}{years[-1]}. godine' if years else m.group(0)
+    return SAME_YEAR_RE.sub(year, text)
+
+
 def scan_slips(text: str) -> str:
     """The scans' slips in the words a death is told in, where they hide the date or the place behind them: "1943, godine u
     Grmeču", "1945. godnne kod Donjeg Rajića", "12. aprpla 1944. na Mokrom Dolu", "ubici na Sutjesci", "u napdu na Dvor",
@@ -1788,7 +1800,7 @@ class Extractor:
             return {}
         text = NICK_PREFIX.sub('', info or '').strip()
         text = re.sub(r'\s*\((?:općina [^)]*|ČSSR)\)$', '', text)          # 17. slavonska: section the soldier was listed under
-        text = re.sub(r'\s+', ' ', text)
+        text = same_year(re.sub(r'\s+', ' ', text))
         if not text or len(text) < 3:
             return {}
         # a list's span of years, an end of it often lost, and nothing else ("Kanižarica —1944", "Sela, 1927—", the
@@ -1829,6 +1841,17 @@ class Extractor:
             text = re.sub(r'\bpog\.', 'poginuo', text)                    # 12. dalmatinska's abbreviation
             # its day and month without a year ("poginuo 27. 4. kod Klane"; the parser dated it by the heading)
             text = re.sub(r'\b(poginu[ol]a?|umr[ol]a?)\s+\d{1,2}[.,]\s*\d{1,2}\.(?!\s*19)\s*', r'\1 ', text)
+        if code == 22:
+            # 7. vojvođanska abbreviates its fallen, which the reader passed over until 2026-12-14 (678 men, 436 of them
+            # with no death of their own on the card): "pog. 7.03.1945, Bolman.", "pog, 20.01.1945, Adolfovac."
+            text = re.sub(r'\bpog\s*[.,]\s*', 'poginuo ', text)
+            text = re.sub(r',\s*7\.\s?VUB(?:/P)?\.?$', '', text)          # "pog. 7.03.1945, Bolman, 7. VUB/P.": the brigade
+            text = re.sub(r'\bŠvap\.\s+(?=Bazij)', 'Švapsko ', text)        # "Švap. Bazije", in full in ten other entries
+            # a date before the death is the day he joined: "Gospođinci, 24.10.1944, borac, pog. u borbi", "Čurug, borac,
+            # 20.10.1944, pog. na virovitičkom mostobranu" (the bridgehead was in February 1945)
+            text = re.sub(rf'(^|,)\s*\d{{1,2}}\.\s?\d{{1,2}}\.?\s?194\d\s*,(?=\s*(?:[{L}][^,;.]*,\s*)?poginuo\b)', r'\1', text)
+            # the place after a full stop or a semicolon: "pog. 27.03.1945. Bolman.", "pog. 20.01.1945; Bazije."
+            text = re.sub(rf'(\bpoginuo\s(?:\d{{1,2}}\.\s?){{2}}194\d)[.;]\s+(?=[{U}])', r'\1, ', text)
         if code == 10:
             # the brigade's roster (zbornik, knj. 3) abbreviates "rođ.", which the OCR also reads "rod."
             text = re.sub(r'^-?ro[dđ]\.,?\s*', 'rođen ', text)

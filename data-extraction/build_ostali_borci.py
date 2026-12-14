@@ -568,6 +568,24 @@ MERGED_IDS = {
 # entries checked by hand to be two men, where the rules would join them (a hero and an entry that names no father,
 # of one name and birth year)
 TWO_MEN = [
+    ('9006000275', '9002000925', 'Popović Branko of Kazanci (Nikšić), 4. proleterska, fallen at Kupres on 14. 8. 1942, is '
+                                 'not the narodni heroj Popović Obrada Branko of Verići (Banja Luka), drowned in the '
+                                 'Sana in July 1944 (board 98, 2026-12-14)'),
+    ('9006000275', '9001000845', 'the same, against the Zbornik of 1957'),
+    ('9142000014', '9025025539', 'the narodni heroj Živković Radosava Živko of Buče (Berane), a general after the war, is '
+                                 'not the census\'s Živković (Milan) Živko of Trnjane (Požarevac), fallen at Gračanica in 1944'),
+    ('9142000014', '9005001886', 'nor the Živković Živko of Makce (Veliko Gradište) who came home with the Medalja za hrabrost'),
+    ('9002001313', '9005001886', 'the same, against Narodni heroji Jugoslavije'),
+    ('9042004772', '9022010578', 'Zorić Mile Dušan of Otiš (Sanski Most), a holder of the Spomenica, is not the census\'s '
+                                 'Zorić (Milan) Dušan of Prkosi (Bosanski Petrovac), fallen in 1945'),
+    ('9086000244', '9022008702', 'Stupar Jovana Mile-Mijo of Skakavac (Bosanski Petrovac), fallen on Zelengora in June 1943, '
+                                 'is not the census\'s Stupar (Jovo) Mile of Kršlje (Bosanski Novi), dead at Bosanski Novi'),
+    ('9007001456', '9022004217', 'Čović Dmitra Nikola of Široka Kula, alive in Belgrade after the war, is not the census\'s '
+                                 'Čović (Dragutin) Nikola of Donji Jelovac (Bosanska Dubica), fallen at Belgrade in 1944'),
+    ('9160000391', '9021027430', 'Mitrović Mirkov Milan of Gornja Kržanja (Kuči), died in 1986, is not the census\'s Mitrović '
+                                 '(Mirko) Milan of Donje Predrijevo (Orahovica), fallen in 1943'),
+    ('9016001815', '9025023124', 'Jovanović Milosava Života of Preljina, shot at Čačak on 11. 12. 1941, is not the census\'s '
+                                 'Jovanović (Milosav) Života of Obrenovac, fallen at Obrenovac in 1944'),
     ('9085000107', '9001000745', 'Nikolić Živojin-Žoja of Stubline (Obrenovac), killed at Han Pijesak in January 1942, '
                                  'is not the narodni heroj Nikolić Vujice Živojin-Brka of Stol (Babušnica)'),
     ('9085000107', '9002000819', 'the same, against Narodni heroji Jugoslavije\'s entry of Brka'),

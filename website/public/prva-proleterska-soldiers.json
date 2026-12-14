@@ -42488,14 +42488,27 @@
         "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/BiH.pdf#page=1100",
         "source_page": 1100,
         "ref_book": "zrtve-rata-1964-bih"
+      },
+      {
+        "soldier_id": "0010000196",
+        "name": "Bratić Pere Momir",
+        "additional_info": "rođen u Mračaju, Bugojno, radnik, Srbin, borac, poginuo 13. 11. 1943. selo Vesela kod Bugojna",
+        "pdf_file": "3-krajiska-proleterska.pdf",
+        "pdf_page": 14,
+        "pdf_x": 206.7,
+        "pdf_y": 186.3,
+        "pdf_x_end": 367.4,
+        "pdf_y_end": 224.1,
+        "rank": "borac",
+        "unit_file": "3-krajiska-proleterska-soldiers.json"
       }
     ],
-    "death_date": "1943",
+    "death_date": "13.11.1943",
     "borrowed": [
       "death_date",
       "death_place"
     ],
-    "death_place": "Čipuljić"
+    "death_place": "Vesela, Bugojno"
   },
   {
     "soldier_id": "0001001182",
@@ -301610,28 +301623,7 @@
     "occupation": "trgovački pomoćnik",
     "rank": "borac",
     "unit_detail": "4. bataljon",
-    "pdf_x_end": 350.4,
-    "other_sources": [
-      {
-        "soldier_id": "9020015890",
-        "name": "Novak (Franc) Ivan",
-        "additional_info": "rođen 1923, Bistrica pri Tržiču (Tržič). Slovenac, poginuo 1944. u NOBu, Nepoznato",
-        "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/Slo.pdf#page=553",
-        "source_page": 553,
-        "ref_book": "zrtve-rata-1964-slo"
-      }
-    ],
-    "death_type": "poginuo",
-    "borrowed": [
-      "death_date",
-      "death_type"
-    ],
-    "death_date": "1944",
-    "variants": {
-      "born": [
-        "1923"
-      ]
-    }
+    "pdf_x_end": 350.4
   },
   {
     "soldier_id": "0001008538",
@@ -494135,25 +494127,9 @@
         "source_url": "https://biblioteka.poreklo.rs/ResCarta/jsp/RcWebImageViewer.jsp?doc_id=324db83c-42bd-429c-80fc-afea5cb62257/00000001/00000001/00009425&pg_seq=51",
         "source_page": 49,
         "ref_book": "vasojevici"
-      },
-      {
-        "soldier_id": "9025025539",
-        "name": "Živković (Milan) Živko",
-        "additional_info": "rođen 1912, Trnjane (Požarevac). Srbin, poginuo 1944. u NOBu, Gračanica",
-        "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/Srb.pdf#page=983",
-        "source_page": 983,
-        "ref_book": "zrtve-rata-1964-srb"
       }
     ],
     "party": "KPJ 1935",
-    "death_type": "poginuo",
-    "borrowed": [
-      "death_date",
-      "death_place",
-      "death_type"
-    ],
-    "death_date": "1944",
-    "death_place": "Gračanica",
     "birth_date": "20.12.1912"
   },
   {
@@ -499990,7 +499966,6 @@
     "fathers_name": "",
     "full_name": "Radosavljević Vasilije",
     "additional_info": "zvani Vaso; zamenik komandira Omladinske čete 3. bataljona, rođen u Gornjem Milanovcu, radnik, Srbin, u NOB od 1941, član KPJ, kao ranjenik poginuo u bolnici u Šekovićima sredinom jula 1943.",
-    "birth_year": "",
     "pdf_page": 79,
     "pdf_y": 396.0,
     "pdf_x": 45.7,
@@ -500006,7 +499981,28 @@
     "rank": "zamenik komandira",
     "unit_detail": "3. bataljon, omladinska četa",
     "pdf_x_end": 213.9,
-    "party": "KPJ"
+    "party": "KPJ",
+    "other_sources": [
+      {
+        "soldier_id": "9025011217",
+        "name": "Radosavljević (Mihailo) Vasilije",
+        "additional_info": "rođen 1921, Gornji Milanovac. Srbin, poginuo 1944. u NOBu, 1.proleterska brigad",
+        "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/Srb.pdf#page=424",
+        "source_page": 424,
+        "ref_book": "zrtve-rata-1964-srb"
+      }
+    ],
+    "birth_year": "1921",
+    "borrowed": [
+      "birth_year"
+    ],
+    "variants": {
+      "death": [
+        {
+          "date": "1944"
+        }
+      ]
+    }
   },
   {
     "last_name": "Reljić-Bošković",

@@ -32701,7 +32701,6 @@
     "fathers_name": "Ivan",
     "full_name": "Čolić Ivana Marko",
     "additional_info": "iz Biograda, u borbi na koti 611, 26. IV 1945.",
-    "birth_year": "",
     "death_type": "poginuo",
     "pdf_page": 10,
     "pdf_y": 256.7,
@@ -32711,7 +32710,25 @@
     "soldier_id": "0079001319",
     "pdf_x_end": 441.4,
     "birth_place": "Biograd",
-    "death_date": "26.04.1945"
+    "death_date": "26.04.1945",
+    "other_sources": [
+      {
+        "soldier_id": "9021001083",
+        "name": "Colić (Ivan) Marko",
+        "additional_info": "rođen 1925, Gornje Raštane (Biograd). Hrvat, poginuo 1945. u NOBu, Katarina-rijeka",
+        "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/Hrv.pdf#page=29",
+        "source_page": 29,
+        "ref_book": "zrtve-rata-1964-hrv"
+      }
+    ],
+    "ethnicity": "Hrvat",
+    "borrowed": [
+      "birth_year",
+      "death_place",
+      "ethnicity"
+    ],
+    "birth_year": "1925",
+    "death_place": "Katarina, Rijeka"
   },
   {
     "last_name": "Čubrilo",
@@ -55739,7 +55756,8 @@
     "birth_place": "Prvić-Šepurina",
     "ethnicity": "Hrvat",
     "death_type": "umro",
-    "rank": "bolničar"
+    "rank": "bolničar",
+    "death_date": "krajem 1944"
   },
   {
     "soldier_id": "0079900645",
