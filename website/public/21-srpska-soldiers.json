@@ -6325,7 +6325,6 @@
     "full_name": "Grujić Dmitra Milorad",
     "additional_info": "majka Lenka; zvani Gancer; borac, rođen 1896. u Darosavi (Partizanima), Aranđelovac, zemljoradnik, Srbin, u 1. šumadijski NOP odred stupio 27. 7. 1941, kaonije bio kurir između OK KPJ za Kragujevac i cggaba brigade, četnici ga opkolili (u zemunici) 18. 5. 1944. u Darosavi (PartizanimaJ, pa je izvršio samoubistvo.",
     "birth_year": "1896",
-    "death_type": "poginuo",
     "pdf_page": 7,
     "pdf_y": 15.9,
     "pdf_x": 57.8,
@@ -6334,9 +6333,11 @@
     "soldier_id": "0080000228",
     "pdf_x_end": 393.7,
     "pdf_x_left": 36.2,
+    "death_date": "18.05.1944",
     "birth_place": "Darosava (Partizanima), Aranđelovac",
     "ethnicity": "Srbin",
     "occupation": "zemljoradnik",
+    "death_type": "poginuo",
     "rank": "kurir",
     "other_sources": [
       {
@@ -6348,12 +6349,10 @@
         "ref_book": "zrtve-rata-1964-srb"
       }
     ],
-    "death_date": "1944",
+    "death_place": "Partizani",
     "borrowed": [
-      "death_date",
       "death_place"
     ],
-    "death_place": "Partizani",
     "variants": {
       "born": [
         "1895"
@@ -33481,6 +33480,8 @@
     "ethnicity": "Srpkinja",
     "occupation": "domaćica",
     "rank": "borac",
+    "death_date": "17.05.1944",
+    "death_place": "Ranilović",
     "other_sources": [
       {
         "soldier_id": "9025001127",
@@ -33490,13 +33491,7 @@
         "source_page": 27,
         "ref_book": "zrtve-rata-1964-srb"
       }
-    ],
-    "death_date": "1944",
-    "borrowed": [
-      "death_date",
-      "death_place"
-    ],
-    "death_place": "Partizani"
+    ]
   },
   {
     "last_name": "Stojić",

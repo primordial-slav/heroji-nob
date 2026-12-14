@@ -415,6 +415,67 @@ FALLEN_LIST_RE = re.compile(
 MONTH_SLIPS = {'juno': 'juna', 'novemb': 'novembra', 'febmara': 'februara', 'maria': 'marta'}
 
 
+# A man who took his own life (board 100, 2026-12-14: 50 cards had no death, a score more the census's): "izvršio samoubistvo",
+# "ubio se", "sam se ubio", "se je sam ustrelil"; an attempt is none ("pokušao izvršiti", "u nameri da izvrši")
+SELF_KILLED_RE = re.compile(
+    r'\bi[sz]t?vrši(?:o|la)\s+(?:je\s+)?(?P<mid>(?:19\d\d\.?\s+)?)samou\w+'
+    r'|\b(?:(?:sam|sama|nehotice|nehotično|slučajno)\s+)?se\s+(?:je\s+)?(?:(?:sam|sama|nehotice|slučajno)\s+)?(?:ubi(?:o|la)|ustreli?la?)\b(?!\s+(?:ga|je|ju)\b)'
+    r'|\bubi(?:o|la)\s+(?:je\s+)?se\b(?:\s+(?:slučajno|nehotice))?', re.I)
+# so as not to be taken alive, hunted, wounded, or by accident: the books' "poginuo"; in prison, ill, or in despair: "umro"
+_NOT_TAKEN = re.compile(r'\bda\s[^.;]{0,60}?\bruk[eu]\b|\buruke\b|\bopkol|zarobljavanj|predavši|došli da ga|otkri(?:li|ven|vanj)|bezizlazn|nehoti|slučaj', re.I)
+_IN_DESPAIR = re.compile(r'depresi|rastrojst|obol[ei]|razbol|\btifus|mučen|\bzatvor|\blogor|nepoznatih razloga', re.I)
+_HUNTED = re.compile(r'ranjen|ranjav|ranil|\bruke\b|četni|ustaš|N[ij]*em[ac]|neprijat|teror|proganjan|proboj|borb|žandar|mađar|bugar|[Ii]talijan', re.I)
+# "da ne bi živ pao u ruke neprijatelju 8-IV-1944 u Kavadaru", "da ne padne ustašama u ruke u Rastoci": out of the way of the
+# day and the place after it; so the weapon, a commissar's duty, the terror that drove him
+_LEST_RE = re.compile(r'\s*,?\s*\bda\s+(?:[^\s.;,\d]+\s+){1,7}?(?:u\s?ruke|[^\s.;,\d]+(?:ke|ve)\s+ruke)\b(?:\s+(?:n\w*p\w*ij\w*|gestapo\w*|(?:agent\w*\s+)?Specijaln\w+\s+polici\w+|'
+                      r'N[ij]*emcima|N[ij]*emaca|četnicima|ustašama|fašistima|nedićevcima))?\s*,?', re.I)
+_SELF_HOW_RE = re.compile(r'\s*,?\s*\b(?:(?:ručnom\s+)?bombom|trovanjem|v[j]?ešanjem|iz\s+puške|kao\s+teški\s+ranjenik(?:\s+na\s+nosilima)?|obol[ij]\w*\s+od\s+tifusa|'
+                          r'pod\s+pritiskom\s+[^.;,\d]*?terora|(?:od|zbog)\s+terora\s+[^.;,\d]*|u\s+bijegu\s+pred\s+\w+|u\s+(?:psihičkom|nervnom)\s+rastrojstvu|'
+                          r'u\s+(?:teškoj\s+)?depresi\w+(?:\s+stanju)?|u\s+agoniji|iz\s+nepoznatih\s+razloga)\b', re.I)
+_DAY_BEFORE_RE = re.compile(rf'(?P<day>(?:\d{{1,2}}\.\s?(?:\d{{1,2}}\.|[IVX]{{1,4}}\.?|(?:{MONTHS}))\s?|(?:(?:krajem|početkom|sredinom)\s+)?(?:{MONTHS})\s)194\d)'
+                            r'\.?\d?\s*(?:god(?:ine|\.))?\s*,?\s*(?:je\s+)?$', re.I)
+
+
+_HYPHEN_DATE_RE = re.compile(r'(?<![\w-])([l\d]?\d)\s?-\s?((?:[IVXl1]\s?){1,5})-\s?(194\d)(?!\d)')
+
+
+def hyphen_dates(text: str) -> str:
+    """"Poginuo 29-X-1941 u Šujici", as the books of the national heroes print their days (2026-12-14: 125 of them showed the
+    year alone, and the census's place): "29. X 1941", the month's I also where the scan read 1 or l ("15-111-1945")"""
+    def day(m):
+        month = re.sub(r'\s', '', m.group(2)).replace('1', 'I').replace('l', 'I')
+        if month not in ('I', 'II', 'III', 'IV', 'V', 'VI', 'VII', 'VIII', 'IX', 'X', 'XI', 'XII'):
+            return m.group(0)
+        return f"{m.group(1).replace('l', '1')}. {month} {m.group(3)}"
+    return re.sub(r',(?=\s+Za\s+narodnog\s+heroja\b)', '.', _HYPHEN_DATE_RE.sub(day, text))
+
+
+def self_killed(text: str) -> str:
+    """The entry with his suicide told as the books tell any other death, "poginuo" or "umro", the day printed before it
+    ("u decembru 1943. godine izvršio samoubistvo", "5. prosinca 1944. ubila se") behind it, for death() to read"""
+    m = SELF_KILLED_RE.search(text)
+    if not m or DEATH_RE.search(text[:m.start()]):
+        return text
+    before, after = text[:m.start()], text[m.end():]
+    ends = [s.end() for s in re.finditer(rf'(?<=[{L}]{{3}})\.\s+(?=[{U}])|(?<=19\d\d)\.\s+(?=[{U}])|;\s', before)]
+    here = before[ends[-1] if ends else 0:]                             # his sentence, and the one before it
+    near = before[ends[-2] if len(ends) > 1 else 0:]
+    stop = re.search(rf'^\s*\.\s+(?=[{U}])|(?<=[{L}]{{2}})\.\s+(?=[{U}])|;\s|(?<=19\d\d)\.\s+(?=[{U}])|,\s+(?=Za\s+narod)', after)
+    rest, tail = (after[:stop.start()], after[stop.start():]) if stop else (after, '')
+    told = here + m.group(0) + rest
+    year = re.search(r'19(?:4[6-9]|[5-9]\d)', rest) or re.search(r'po(?:sle|slije)\s+(?:rata|oslobođenja)', here + rest)
+    if year or not _NOT_TAKEN.search(told) and (_IN_DESPAIR.search(near + rest) and not re.search(r'ranjeni[kc]|teško ranjen', near + rest)
+                                                or not _HUNTED.search(near + rest)):
+        verb = 'umrla' if re.search(r'ila\b', m.group(0)) else 'umro'
+    else:
+        verb = 'poginula' if re.search(r'ila\b', m.group(0)) else 'poginuo'
+    rest = _SELF_HOW_RE.sub('', _LEST_RE.sub(' ', rest))
+    day = None if DATE_RE.search(rest) else _DAY_BEFORE_RE.search(re.sub(
+        rf'\bu\s+({_LOC_MONTHS})\s+(?=194\d)', lambda l: _GENITIVE_MONTH[l.group(1).lower()] + ' ', before))
+    when = m.group('mid') or (day.group('day') + '. ' if day else '')
+    return f'{before}{verb} {when}{rest.strip()}{tail}'
+
+
 SAME_YEAR_RE = re.compile(r'\b((?:poginu|umr|streljan|strijeljan|ubijen|nesta)\w*(?:\s+je)?\s+(?:[^\s.,;]+\.?\s+){0,3}?)iste\s+god(?:ine\b|\.)')
 
 
@@ -1910,7 +1971,7 @@ class Extractor:
         # the next entry glued on before the first death: "... krajem rata politički komesar bolničke čete. iRCEGOVIĆ Stipe
         # ANTE, borac ..., poginuo na Zelengori": that death is the other soldier's
         if not (dm and GLUED_RE.search(text[:dm.start()])):
-            out.update(self.death(text, place_re, converted_only))
+            out.update(self.death(self_killed(hyphen_dates(text)), place_re, converted_only))
         if code == 37 and not out.get('death_type') and 'Iz spiska poginulih boraca' in text:
             out['death_type'] = 'poginuo'       # 16. omladinska's list of its fallen "u Pokuplju i na Žumberku": 77 names alone
         if fallen and not out.get('death_type'):

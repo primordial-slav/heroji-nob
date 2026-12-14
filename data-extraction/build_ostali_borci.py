@@ -193,6 +193,8 @@ LEFT_OUT = {
     '9036000261',   # Debeljak Josip, one of the seven secretaries of the SKOJ, killed in Zagreb on 15. 10. 1931: not this war (2026-12-13)
     '9119000041',   # Vujačić Todorov Petar of Riječani, taken from his village and killed by the 10. hercegovačka in 1943: a man
                     # our own side killed, no fighter (0043900040, 2026-12-14)
+    '9119000076',   # Draganić Gojov Đorđije of Broćanac, in the movement until May 1942, "kada pristupa četnicima", hid after the
+                    # liberation and took his own life when found (0122961281; board 100, 2026-12-14)
 }
 
 
@@ -482,6 +484,8 @@ ONE_MAN = [
     ('9003000727', '9022033377', 'Crnogorac Jovanov Gojko: Trebinjci and the census, Tulje 1928, Ivan sedlo 1945'),
     ('9060000056', '9148000011', 'Vemić Matije Nikola of Pljevlja, b. 1914, airman, fell 5. 4. 1945 at Plitvice: Prilog u '
                                  'krvi and Verni, which unit_named read as the 19. sjevernodalmatinska (0079900191; board 82)'),
+    ('9057000057', '9061001562', 'Griner Simon, b. 1897, a doctor of Sarajevo, took his own life in Italy in 1944: the '
+                                 'doctors\' list and Jevreji Jugoslavije (board 100, 2026-12-14)'),
 ]
 # pairs a reading found, two records of 122 or the census parts a letter or a name form apart, which no block by name
 # brings together (the deeper search of 2026-12-04, quality/deep_dups.py, written on the user's "fix them yourself"):

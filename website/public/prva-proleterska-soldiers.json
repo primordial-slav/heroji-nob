@@ -343130,7 +343130,7 @@
     "fathers_name": "",
     "full_name": "Popović Dejan",
     "additional_info": "dr, 1897, Surčin, Zemun, Srbija, Srbin, lekar, član KPJ od 1941, u NOB od avgusta 1941, u brigadi od decembra 1941, prištapske jedinice, lekar u brigadnom sanitetu, poginuo 17. 06. 1943, Miljevina, Foča",
-    "birth_year": "",
+    "birth_year": "1897",
     "pdf_file": "prva-proleterska-3.pdf",
     "pdf_page": 75,
     "pdf_y": 511.7,
@@ -343143,7 +343143,26 @@
     "death_date": "17.06.1943",
     "death_place": "Miljevina, Foča",
     "unit_detail": "prištapske jedinice",
-    "party": "KPJ 1941"
+    "party": "KPJ 1941",
+    "borrowed": [
+      "birth_place",
+      "birth_year"
+    ],
+    "birth_place": "Surčin, Zemun",
+    "other_sources": [
+      {
+        "soldier_id": "0117000465",
+        "name": "Popović Dejan",
+        "additional_info": "dr; upravnik Centralne bolnice, rođen 1897, Surčin, Zemun, lekar, Srbin, u NOB od 1941, član KPJ od 1941, u probijanju sa Sutjeske uhvaćen i ubijen od ustaša u selu Govza, Miljevina, 17. juna 1943.",
+        "pdf_file": "borci-sutjeske-centralna-bolnica.pdf",
+        "pdf_page": 29,
+        "pdf_x": 48.6,
+        "pdf_y": 236.7,
+        "pdf_x_end": 220.1,
+        "pdf_y_end": 300.4,
+        "unit_file": "centralna-bolnica-soldiers.json"
+      }
+    ]
   },
   {
     "soldier_id": "0001009742",
@@ -516947,10 +516966,12 @@
         "unit_file": "posavski-odred-soldiers.json"
       }
     ],
-    "ethnicity": "Srbin",
+    "death_place": "Ratari, Obrenovac",
     "borrowed": [
+      "death_place",
       "ethnicity"
     ],
+    "ethnicity": "Srbin",
     "birth_date": "25.05.1901"
   },
   {

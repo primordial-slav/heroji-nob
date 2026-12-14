@@ -19388,6 +19388,9 @@
     "birth_place": "Radmanovac",
     "rank": "komandir čete",
     "pdf_x_end": 436.2,
+    "death_type": "poginuo",
+    "death_date": "22.06.1944",
+    "death_place": "Petrovina",
     "other_sources": [
       {
         "soldier_id": "9018001197",
@@ -19400,8 +19403,26 @@
         "pdf_x_end": 392.1,
         "pdf_y_end": 255.9,
         "ref_book": "hak-19-vojnic"
+      },
+      {
+        "soldier_id": "0002001752",
+        "name": "Džodan Jankov Mišo",
+        "additional_info": "1925, Radmanovac, Vojnić, 3. kordunaški bataljon, opkoljen od Nijemaca, sam se ubio 22. 6. 1944. (8. divizija)",
+        "pdf_file": "prva-licka-proleterska.pdf",
+        "pdf_page": 621,
+        "pdf_x": 128.9,
+        "pdf_y": 585.7,
+        "pdf_x_end": 463.9,
+        "pdf_y_end": 604.8,
+        "unit_detail": "3. kordunaški bataljon",
+        "unit_file": "soldiers.json"
       }
-    ]
+    ],
+    "variants": {
+      "born": [
+        "1925"
+      ]
+    }
   },
   {
     "last_name": "Elkasović",
@@ -116612,7 +116633,9 @@
     ],
     "birth_place": "Kokirevo",
     "ethnicity": "Srbin",
-    "occupation": "trgovački pomoćnik"
+    "occupation": "trgovački pomoćnik",
+    "death_type": "poginuo",
+    "death_date": "krajem 1944"
   },
   {
     "soldier_id": "0060900262",
