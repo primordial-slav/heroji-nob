@@ -1532,9 +1532,9 @@ export const units: Unit[] = [
   },
   {
     id: 'ernst-telman',
-    name: 'Njemačka partizanska četa „Ernest Telman“',
+    name: 'Nemačka partizanska četa „Ernest Telman“',
     nameEn: 'German Partisan Company "Ernst Thälmann"',
-    description: 'Formirana 15. avgusta 1943. u Slatinskom Drenovcu, od Nemaca iz Slavonije i vojnika koji su prebegli iz Vermahta, rasformirana 14. novembra 1944. Borci čete koje pominje priča o njoj.',
+    description: 'Formirana 15. avgusta 1943. u Slatinskom Drenovcu, od Nemaca iz Slavonije i vojnika koji su prebegli iz Vermahta, rasformirana 14. novembra 1944. Borci čete poznati po imenu.',
     image: '/images/pdf-thumbs/telmanovci.jpg',
     soldierCount: 61,
     dataFile: '/ernst-telman-soldiers.json',

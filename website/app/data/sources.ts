@@ -2385,7 +2385,7 @@ export const sources: PdfSource[] = [
     author: 'Nail Redžić',
     pdfPath: '/pdfs/telmanovci.pdf',
     thumbnail: '/images/pdf-thumbs/telmanovci.jpg',
-    brigadeName: 'Njemačka partizanska četa „Ernest Telman“',
+    brigadeName: 'Nemačka partizanska četa „Ernest Telman“',
     description: 'Priča o četi u kojoj su se protiv fašizma borili Nemci iz Slavonije i prebezi iz Vermahta (Narodna armija, Beograd 1984). Osnovana je 15. avgusta 1943. u Slatinskom Drenovcu i borila se uz Podravski odred, 18. slavonsku i 25. brodsku brigadu do novembra 1944. Kroz nju je prošlo više od stotinu boraca, a rat je preživeo tek svaki deseti. Knjiga nema spisak, pa smo iz priče izdvojili 86 ljudi: 61 iz čete i 25 oko nje, porodice boraca i saborce iz drugih jedinica. Uz svakog stoji kratak prikaz onoga što knjiga piše o njemu. Saborci i porodice koji nisu bili u četi nalaze se u svojim jedinicama ili među Borcima drugih jedinica.',
   },
   {

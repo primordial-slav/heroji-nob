@@ -1343,7 +1343,7 @@ BRIGADE_CONFIGS = {
         'original_casing': 'title',
     },
     173: {
-        'name': 'Njemačka partizanska četa „Ernest Telman“',
+        'name': 'Nemačka partizanska četa „Ernest Telman“',
         'json_file': 'ernst-telman-soldiers.json',
         'language': 'hr',
         'name_format': 'standard',    # typed from the story, the fields set by hand (parse_telmanovci.py)

@@ -625,7 +625,7 @@ const sl: Record<string, UnitText> = {
   },
   'ernst-telman': {
     name: 'Nemška partizanska četa »Ernst Thälmann«',
-    description: 'Ustanovljena 15. avgusta 1943 v Slatinskem Drenovcu, iz Nemcev iz Slavonije in vojakov, ki so prebežali iz Wehrmachta, razpuščena 14. novembra 1944. Borci čete, ki jih omenja zgodba o njej.',
+    description: 'Ustanovljena 15. avgusta 1943 v Slatinskem Drenovcu, iz Nemcev iz Slavonije in vojakov, ki so prebežali iz Wehrmachta, razpuščena 14. novembra 1944. Borci čete, ki jih poznamo po imenu.',
   },
   'viski-bataljon': {
     name: 'Viški prostovoljni bataljon',
@@ -1386,7 +1386,7 @@ const mk: Record<string, UnitText> = {
   },
   'ernst-telman': {
     name: 'Германска партизанска чета „Ернст Телман“',
-    description: 'Формирана на 15 август 1943 во Слатински Дреновац, од Германци од Славонија и војници пребегани од Вермахтот, расформирана на 14 ноември 1944. Борците на четата што ги спомнува приказната за неа.',
+    description: 'Формирана на 15 август 1943 во Слатински Дреновац, од Германци од Славонија и војници пребегани од Вермахтот, расформирана на 14 ноември 1944. Борците на четата познати по име.',
   },
   'viski-bataljon': {
     name: 'Вишки доброволен баталјон',
@@ -2149,7 +2149,7 @@ const en: Record<string, UnitText> = {
   },
   'ernst-telman': {
     name: 'German Partisan Company “Ernst Thälmann”',
-    description: 'Formed on 15 August 1943 in Slatinski Drenovac from Germans of Slavonia and soldiers who had deserted from the Wehrmacht, and disbanded on 14 November 1944. The fighters named in the company’s story.',
+    description: 'Formed on 15 August 1943 in Slatinski Drenovac from Germans of Slavonia and soldiers who had deserted from the Wehrmacht, and disbanded on 14 November 1944. The fighters of the company who are known by name.',
   },
   'viski-bataljon': {
     name: 'Vis Volunteer Battalion',

@@ -620,7 +620,7 @@ UNITS = {
         note="Nothing in the gallery names the battalion, nor does its book (Huljić, Vis 1941-1945): the photos of the "
              "3. (viški) bataljon of the XII brigade show another unit. The card shows its roll's page."),
     "ernst-telman": dict(
-        name="Njemačka partizanska četa „Ernest Telman“", tags=[],
+        name="Nemačka partizanska četa „Ernest Telman“", tags=[],
         caption=r"telman|thalmann|thälmann", photo=None,
         note="Nothing in the gallery names the company, nor does a group of its people stand in its book (Redžić, "
              "Telmanovci: single portraits) or on the web (searched 2026-12-14). The card shows the book's title page."),
