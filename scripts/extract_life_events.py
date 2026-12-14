@@ -459,7 +459,10 @@ def life_events(s: dict, code: int) -> list[dict]:
             step = {'k': 'death', 'd': iso(when[0]), 's': 0, '_at': 10 ** 6}
             if when[1]:
                 step['e'] = iso(when[1])                                 # fell between two days: "3—8. juna 1943"
-            for i, e in enumerate(entries):
+            # a death the family reported is cited from the family's own entry, where it has one, not from a book that tells
+            # another (Nožinić Mićo 0047000297: typhus on the Neretva, Borci Sutjeske "poginuo"; 13, 2026-12-14)
+            theirs = any(f.startswith('death') for f in s.get('family_fields') or [])
+            for i, e in sorted(enumerate(entries), key=lambda x: theirs and x[1].get('ref_book') != 'porodicna-arhiva'):
                 ph = death_phrase(e.get('additional_info') or '')
                 # not a clause that prints another year: the date is the family's or another book's (Ivanović Špiro's
                 # "1976" pointed at Borci Sutjeske's "Umro 1984. godine", 2026-11-21)
