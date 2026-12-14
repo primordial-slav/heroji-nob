@@ -147,11 +147,12 @@ COLUMN_BOOKS = {'dotrscina-strijeljani',            # (a life a page, its facts 
                 'telmanovci',                  # the German company in Slavonia: our account of each man in the book's words
                 'botic',                       # the clerks' union's dead: a line a person, its facts typed by hand (parse_botic.py)
                 'ulice-beograda',              # the people of Belgrade's streets: the facts typed by hand (parse_ulice_beograda.py)
+                'ulice-zrenjanina',            # the people of Zrenjanin's streets: the same (parse_ulice_zrenjanina.py)
                 'kamnik-zbornik'}              # Kamnik's dead by village: birth, death, where, how, by whom, activity
 # a column book that lists the living with the dead and leaves many with no fate at all (the Pohorje roster's "Arh
 # Matevž, 1926, Prevalje"): no death where the entry gives none, rather than the lists of the fallen's "poginuo"
 FATE_UNSTATED = {'pohorski-partizani-1943', 'boj-belokranjcev', 'zagreb-zbornik-sjecanja-1982', 'telmanovci', 'botic',
-                 'ulice-beograda'}
+                 'ulice-beograda', 'ulice-zrenjanina'}
 # a book of which one list only is a table: its other lists' entries are read as text (Crna Trava's heroes, whose
 # paragraphs give the birth and the death in words: "rođen 1924. u selu Mačkatici")
 COLUMN_LISTS = {'crna-trava': 'Oni koji su u naše danas i sutra ugradili svoje živote'}

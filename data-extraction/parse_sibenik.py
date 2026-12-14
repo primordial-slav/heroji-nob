@@ -658,6 +658,39 @@ def cut_pdf() -> None:
     print(f'{PDF.name}: {LAST - FIRST + 1} pages, {PDF.stat().st_size / 1e6:.1f} MB')
 
 
+# deaths whose date the reader took from the arrest, the joining or a wound (board 93, every entry with an exact date on a card
+# with the year alone or none read, 2026-12-14): the day after ("a sutradan je ubijena"), the year or month alone where the entry
+# says no more, '' where it gives no date of death
+DEATHS = {
+    '9206000085': '1941-10-29',  # Antulov Mate Ivan: was 1941-10-25
+    '9206000130': '1944',  # Badžim Krste Marko: was 1944-07
+    '9206000149': '1942-07-02',  # Balin Ive Estera: was 1942-07-01
+    '9206000250': '1942-08-11',  # Belamarić Ante Ante: was 1942-08-10
+    '9206000733': '',  # Čeko Ivana Jere: was 1943-09
+    '9206000753': '1943',  # Čičmir Krste Krste: was 1943-03-29
+    '9206000973': '',  # Džepina Mate Blaž: was 1943-06-12
+    '9206001025': '1943-03',  # Erceg Marka Tome: was 1943-03-15
+    '9206001330': '1943',  # Grgurev Mihovila Josip: was 1943-09
+    '9206001783': '1943',  # Juroš Nikole Vice: was 1942-11
+    '9206001820': '1943-04-05',  # Kapov Marka Ljubo: was 1943-04-04
+    '9206001847': '1944',  # Karadžole Jose Vinko: was 1944-07
+    '9206001878': '1944',  # Klarin Marka Julije: was 1944-12
+    '9206002290': '',  # Lovrić Šime Nikola: was 1943-11
+    '9206002881': '1944',  # Ničeno Ive Jakov: was 1944-05-25
+    '9206003047': '1942-08-11',  # Pekas Mate Vinko: was 1942-08-10
+    '9206003073': '',  # Periša Ive Anica: was 1943-09-09
+    '9206003162': '',  # Petković Marka Vica: was 1942-09
+    '9206003252': '',  # Poljičak Luke Mate: was 1943-04-05
+    '9206003477': '1943-02',  # Reškov Jakova Mile: was 1943-02-03
+    '9206003642': '1943',  # Sladić Marka Albert: was 1942-02
+    '9206003646': '1943-04-05',  # Sladić Jose Ante: was 1943-04-04
+    '9206003854': '1943',  # Šeneta Luke Stipe: was 1943-02
+    '9206003979': '1943',  # Šoda Ante Ante: was 1943-03-15
+    '9206004106': '',  # Tomaš Grge Miho: was 1943-10
+    '9206004317': '1941-10-13',  # Vrljević Miloša Duško: was 1941-10-12
+}
+
+
 def main() -> None:
     if '--pdf' in sys.argv:
         return cut_pdf()
@@ -674,6 +707,10 @@ def main() -> None:
             r['role'] = role
         if role is not None:
             recs.append(r)
+    for r in recs:
+        if r['soldier_id'] in DEATHS:
+            died = DEATHS[r['soldier_id']]
+            r['death_year'], r['death_date'] = died[:4], died if len(died) > 4 else ''
     roles = Counter(r.get('role', 'borac') for r in recs)
     print(f'{len(every)} entries, {dict(roles)}, {len(every) - len(recs)} left out')
     if '--dropped' in sys.argv:

@@ -4077,6 +4077,15 @@ export const sources: PdfSource[] = [
     description: 'Životopisi ljudi po kojima su nazvane ulice Beograda, Zemuna, Batajnice, Surčina, Borče, Krnjače, Železnika, Žarkova, Rakovice i Resnika, stanje iz 1998. Iz knjige je uzeto oko pet stotina učesnika NOB-a (str. 19–359): narodni heroji, borci, i, označeni kao aktivisti, ilegalci i članovi KPJ i SKOJ-a streljani na Banjici i u Jajincima. Duži životopisi su skraćeni. Ljudi poznati po onome što su radili pre ili posle rata, žrtve i poginuli u aprilskom ratu nisu uneti. Knjiga nije vezana za jednu jedinicu. Gde je sigurno da je reč o borcu koji je već na sajtu, ono što knjiga piše o njemu dodali smo njegovom zapisu. Ostali su među Borcima drugih jedinica.'
   },
   {
+    id: 'ulice-zrenjanina',
+    title: 'Nazivi ulica grada Zrenjanina',
+    author: 'Petar Subić',
+    pdfPath: 'poreklo:ulice-zrenjanina',
+    thumbnail: '/images/pdf-thumbs/ulice-zrenjanina.jpg',
+    brigadeName: '',
+    description: 'Životopisi ljudi po kojima su nazvane ulice Zrenjanina (Velikog Bečkereka, Petrovgrada). Iz knjige je uzeto 112 učesnika NOB-a: narodni heroji, borci banatskih odreda i, označeni kao aktivisti, ilegalci i članovi KPJ i SKOJ-a iz grada i okoline, streljani 1941–1944. na Bagljašu, u Melencima, Kumanu, Dragutinovu i Novom Miloševu. Duži životopisi su skraćeni. Strana u zapisu je strana skena. Ljudi poznati po onome što su radili pre ili posle rata nisu uneti. Knjiga nije vezana za jednu jedinicu. Gde je sigurno da je reč o borcu koji je već na sajtu, ono što knjiga piše o njemu dodali smo njegovom zapisu. Ostali su među Borcima drugih jedinica.'
+  },
+  {
     // Trajkovski's survey of Macedonia's memorials (archive.org, CC BY-NC-ND 4.0): its second part's names, read from
     // archive.org's scan, which stays there (nothing derived from it on the site but the entries)
     id: 'trajkovski-1986',
