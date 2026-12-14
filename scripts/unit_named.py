@@ -14,6 +14,8 @@ where novj/site_links.json ties it to a unit on the site; so a name that fits tw
   is the 16. banijska or the 3. banijska): no unit;
 - a brigade by its number and name, the one brigade of the war so named, under any of its names ("4. sandžačke NOU
   brigade", "II krajiškoj brigadi", "3. lič. brig.", "1. hrvatske brigade" for the 1. lička);
+- a Slovene brigade that goes by its name alone ("u Tomšičevoj brigadi", "v Šercerjevi in Bazoviški brigadi"), the
+  adjective in any case (NAMED_BRIGADES; 2026-12-14, Murn Alojz);
 - a division alone ("8. div.", "2. proleterske divizije"); a KNOJ division only where KNOJ is printed, and its
   adjectives must fit the division's names ("3. prolet. divizija" fits none);
 - an odred by its name ("Tuzlanskog NOP odreda").
@@ -279,6 +281,30 @@ OD = re.compile(r'\b([A-ZČĆŽŠĐ][a-zčćžšđ]+(?:sko-[a-zčćžšđ]+)?)\s
                 r'narodnooslobodila\w*\s+)?(?:odred\w*|NOPO|POd?)\b')
 
 
+# the Slovene brigades that go by a name without a number: the adjective's stem -> the table's number (novj/brigades.json).
+# Those off the site count too, as the other units of an entry (2026-12-14, board 91: Murn Alojz, "u Tomšičevoj brigadi")
+NAMED_BRIGADES = {'tomsicev': 8, 'gubcev': 140, 'cankarjev': 141, 'sercerjev': 142, 'gradnikov': 144, 'presernov': 145,
+                  'slandrov': 146, 'levstikov': 147, 'ljubljansk': 148, 'bracicev': 153, 'gregorcicev': 154,
+                  'kosovelov': 156, 'vojkov': 159, 'bazovisk': 161, 'zidanskov': 164}
+NAMED_STEM = (r'(?:Tomši[čć]evv?|Gub[čć]ev|Cankarjev|[ŠS]ercerjev|Gradnikov|Prešernov|Šlandrov|Levstikov|Ljubljansk|'
+              r'Bra[čć]i[čć]ev|Gregor[čć]i[čć]ev|Kosovelov|Vojkov|Bazovi[šs]k|Zidanškov)')
+NAMED_ADJ = NAMED_STEM + r'(?:a|e|i|o|u|oj|om)'
+# (the adjective, others beside it, then the word brigade, cut short in the census's columns ("Cankarjeva brig", "Gubčeva
+# br."): "v Tomšičevi, Šercerjevi in Cankarjevi brigadi"; never "Cankarjev bataljon", nor "brigade" of the next unit)
+NAMED = re.compile(r'\b' + NAMED_ADJ + r'(?:\s*(?:,|\bin\b|\bi\b|\bter\b|\bte\b|\bpa\b)\s*(?:(?:nato|potem|u|v)\s+)?' + NAMED_ADJ +
+                   r')*(?:\s+i\s+[A-ZČŠŽ][a-zčšž]+)?\s+(?:(?:NOU|NOB|NO|[Uu]darn\w*|[Nn]arodno\w+|[Pp]artizansk\w*|[Ss]lovensk\w*|'
+                   r'[Pp]rolet[ae]rsk\w*)\s+){0,2}(?:\d{1,2}\.\s*)?(?:[Bb]rigad\w*|[Bb]rig\b\.?|[Bb]riga\b|[Bb]r\.|b rigad\w*)')
+# the same brigades by the man's whole name ("XIII. brigade Mirka Bračiča", "3. SNOUB Jana Gradnika", "X. SNOUB
+# Ljubljanske"). Not "Matija Gubec", which is Croatia's brigade of that name as well ("kao borac brigade »Matija Gubec«",
+# Zagorje's books); so "Gubčeva brigada" counts only in a text that isn't about a Croat or a place in Croatia
+WHOLE_NAME = re.compile(r'(?:\bSNOUB|\b[Bb]rigad\w*)\s+[„»"]?(?:(?:Toneta?|Ivana?|Jana|Ljub[oa]|Franceta?|Mirka?|Sre[čc]ka?|'
+                        r'Milo[šs]a?|Frana?|Slavka?)\s+(Tomši[čć]|Cankar|Šercer|Gradnik|Prešer|Bra[čć]i[čć]|Kosovel|'
+                        r'Zidanš|Levstik|[ŠS]land)\w*|(Ljubljansk)(?:e|a|i|o)\b)')
+WHOLE_STEMS = {'tomsic': 8, 'cankar': 141, 'sercer': 142, 'gradnik': 144, 'preser': 145, 'sland': 146, 'levstik': 147,
+               'ljubljansk': 148, 'bracic': 153, 'kosovel': 156, 'zidans': 164}
+CROATIA = re.compile(r'\bHrvat|\bop[ćc]ina\b|Zagor(?:je|ja|ju)|Varaždin|Moslavin|Kalnik')
+
+
 def strip_heading(t: str) -> str:
     """the entry's text without a list's heading before it ("Mosorski partizanski odred, II dio: ...: 1921, Krilo";
     the field reader's own rule, extract_structured_fields.Extractor.heading)"""
@@ -340,9 +366,32 @@ def mentions(t: str) -> list[tuple]:
                 return
             pos = m.start() + 1
             yield m
+    # the name first: "5. Cankarjeva brigada" has the name of July 1943 and no other brigade's, "9. maja v Kosovelovi
+    # brigadi" a day before it; a number match over the same words is skipped below
+    by_name = []
+    for m in NAMED.finditer(t):
+        if any(s < m.end() and m.start() < e for s, e in used) or named_for(m):
+            continue
+        by_name.append(m.span())
+        word = re.sub(r'^rigad', 'brigad', m.group(0).split()[-1])           # "Sercerjeva b rigada"
+        for x in re.finditer(r'\b' + NAMED_ADJ + r'\b', m.group(0)):
+            stem = next(s for s in NAMED_BRIGADES if fold(x.group(0)).startswith(s))
+            if stem == 'gubcev' and CROATIA.search(t):
+                out.append((None, 'brigade, 2 of the name', f'{x.group(0)} {word}'))
+                continue
+            code = site.get(('brigades', NAMED_BRIGADES[stem]))
+            out.append((code, 'brigade by its name alone' if code else 'brigade not on the site', f'{x.group(0)} {word}'))
+    for m in WHOLE_NAME.finditer(t):
+        if any(s < m.end() and m.start() < e for s, e in used + by_name) or named_for(m):
+            continue
+        by_name.append(m.span())
+        code = site.get(('brigades', WHOLE_STEMS[next(s for s in WHOLE_STEMS if fold(m.group(1) or m.group(2)).startswith(s))]))
+        out.append((code, 'brigade by its name alone' if code else 'brigade not on the site', m.group(0)))
+    used += by_name
     for rx in (NB, WB):
         for m in again(rx):
-            if any(s <= m.start() < e for s, e in used) or ENEMY.search(near(m)) or named_for(m):
+            if (any(s <= m.start() < e for s, e in used) or any(s < m.end() and m.start() < e for s, e in by_name)
+                    or ENEMY.search(near(m)) or named_for(m)):
                 continue
             num = ord_value(re.findall(r'[a-z0-9]+', fold(m.group(1))))
             words = words_of(m.group(2))

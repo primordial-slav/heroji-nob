@@ -1407,6 +1407,28 @@ def load_overrides() -> dict[str, dict]:
     return json.loads(OVERRIDES.read_text(encoding='utf-8')) if OVERRIDES.exists() else {}
 
 
+def follow_overrides(overrides: dict[str, dict], record_of, records_now: set[str]) -> int:
+    """Each override's "for" on the record that holds its entry now (record_of), so a man who went to his unit or joined
+    another record keeps his fix's marks: scripts/apply_corrections.py (OVERRIDE_MARK) and patch_record.py find them by
+    "for", and after the chain of 2026-12-14 Perkov, Alfirev, Roca and the two Petrenj had lost the family's (board 92).
+    Printed where the record it was written for is still there (the entry left it for another man's?), and where no
+    record holds the entry. The number changed."""
+    n = 0
+    for e, o in sorted(overrides.items()):
+        now, was = record_of(e), o.get('for')
+        if not now:
+            if was not in records_now:
+                print(f'  OVERRIDE {e}: written for {was}, which is no record now, and no record holds the entry: check it')
+            continue
+        if now == was:
+            continue
+        if was in records_now:
+            print(f'  OVERRIDE {e}: its entry left {was}, which is still a record, for {now}: check it')
+        o['for'] = now
+        n += 1
+    return n
+
+
 def apply_overrides(rec: dict, g: list[dict], overrides: dict[str, dict], family: dict, applied: set[str]) -> None:
     """The fields set by hand for any of the record's entries, on the record as assembled; marked in manual_fields, so no
     later step reads them otherwise (the normalizer, the field reader, the places and the one form). A family's field
@@ -1417,8 +1439,6 @@ def apply_overrides(rec: dict, g: list[dict], overrides: dict[str, dict], family
         if not o:
             continue
         applied.add(m['soldier_id'])
-        if o.get('for') and o['for'] != rec['soldier_id']:
-            print(f"  OVERRIDE {m['soldier_id']}: written for {o['for']}, now on {rec['soldier_id']}: check it")
         for k, v in (o.get('fields') or {}).items():
             if k in OVERRIDE_REFUSED:
                 print(f"  OVERRIDE {m['soldier_id']}: {k} may not be set by hand, left out")
@@ -2029,6 +2049,15 @@ def main():
             print(f'  redirect {k} -> {moved.pop(k)} dropped: no such record now')
         write_text(MOVED, json.dumps(moved, ensure_ascii=False, indent=0, sort_keys=True) + '\n')
         print('Written', MOVED)
+        followed = follow_overrides(overrides, lambda e: moved.get(holder_of(e), holder_of(e)), records_now)
+        if followed:
+            write_text(OVERRIDES, json.dumps(dict(sorted(overrides.items())), ensure_ascii=False, indent=1) + '\n')
+            print(f'Written {OVERRIDES}: {followed} now name the record that holds their entry')
+        # a family's note is keyed by the record too (website/app/data/family.ts), and is written by hand
+        family_ts = (ROOT / 'website' / 'app' / 'data' / 'family.ts').read_text(encoding='utf-8')
+        for k in re.findall(r"soldierId:\s*'(\d{10})'", family_ts):
+            if k not in records_now:
+                print(f"  family.ts {k} is no record now: {moved.get(k) or 'no redirect either'}; change its key")
         # the entries left out, with the entries on the site they go with: scripts/attach_left_out.py gives each to the
         # records that hold its man (2026-10-31: they had shown nowhere)
         ON_SITE.parent.mkdir(parents=True, exist_ok=True)

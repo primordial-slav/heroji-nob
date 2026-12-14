@@ -80,6 +80,11 @@ UNITS = [(r'Šercerjev', 141), (r'Tomšičev', 70), (r'Zidanškov', 65), (r'Bra�
          (r'Kokršk\w* odred', 171), (r'Zapadnodolenjsk\w* odred', 68), (r'Ljubljansk\w* brigad', 4),
          (r'Dvanajst\w* brigad|XII\. brigad', 63)]
 FIXES = {'TOM AZI N': 'TOMAZIN', 'SLEjyiENIK': 'SLEMENIK', 'KMET _Janez': 'KMET Janez'}
+# names whose number the text layer garbled past the rules below, so that each went into the entry before his (2026-12-14:
+# Brežjak Franc's held Britovšek's Tomšičeva brigada); read on the page. The line as the layer has it -> (list, number)
+LOST_NUMBERS = {'ji. BRAUNSBERGER Jože': ('II', 14), '! 7, BRITOVŠEK Rudolf': ('II', 17), ']g BOGATAJ Anton': ('II', 18),
+                '13g. OFRIČ Frane': ('II', 138), '1 lO.SONJAK Ivan': ('III', 110), 'BESEDNJAK Boštjan': ('IV', 8),
+                '45 KENDA Jože': ('IV', 45), '87-ORAŽE Jože': ('IV', 87), '119. ST ANTA Ivan': ('IV', 119)}
 
 
 def build_pdf() -> None:
@@ -118,6 +123,9 @@ def read() -> list[dict]:
             continue
         if t.startswith('Imen in priimkov ter drugih podatkov'):              # the note closing list I
             continue
+        lost = LOST_NUMBERS.get(t)
+        if lost and lost == (kind, last_no + 1):
+            t = f"{lost[1]}. {t[re.search(rf'[{U}]{{4,}}|ST ANTA', t).start():].replace('ST ANTA', 'STANTA')}"
         m = re.match(r'^(\d{1,3})\s?\.\s*(.*)$', t)
         # the list's next number, or one or two further on where the text layer lost a number, before a name in
         # capitals ("9. B1L1NA Marija" after 7.: no 8. on the page)
@@ -190,7 +198,8 @@ def main() -> None:
         counts[e['kind']] = counts.get(e['kind'], 0) + 1
     print('entries per list:', counts)
     people, order = {}, []                                              # one man in two lists is one entry
-    for e in raw:
+    late = set(LOST_NUMBERS.values())                     # last, so the numbers of those read before stay put
+    for e in sorted(raw, key=lambda e: (e['kind'], e['no']) in late):
         p = parse(e)
         key = None if p['unnamed'] else (p['last'], p['given'])
         printed = f"{e['title']}: {'' if e.get('guessed') else str(e['no']) + '. '}{p['text']}"
@@ -202,7 +211,7 @@ def main() -> None:
         if key:
             people[key] = person
         order.append(person)
-    out, left, added = [], [], []
+    out, left, added, found = [], [], [], []
     for person in order:
         e, p, all_text = person['e'], person['p'], ' '.join(person['texts'])
         new = ''
@@ -229,14 +238,22 @@ def main() -> None:
             # "Dr. ARH Zdravnik na Ljubnem ob Savinji": the book gives the surname and the trade, no given name
             rec['first_name'], rec['name'] = '', rec['last_name']
         rec['_at'] = len(out) + len(added)
-        (added if new else out).append(rec)
+        # (Dr. Ofner was read as a fighter by the courier in his entry, Oraže Jože: an activist now, his number kept)
+        kept = not new or (e['kind'], e['no']) == ('IV', 86)
+        (found if (e['kind'], e['no']) in late else out if kept else added).append(rec)
     for i, r in enumerate(out, 1):
         r['soldier_id'] = f'{PREFIX}{i:06d}'
     for i, r in enumerate(added, 1001):                      # after the first reading's, whose numbers stay put
         r['soldier_id'] = f'{PREFIX}{i:06d}'
+    for i, r in enumerate(found, 1001 + len(added)):         # 2026-12-14 (LOST_NUMBERS), after those
+        r['soldier_id'] = f'{PREFIX}{i:06d}'
     print(f"added on 2026-10-19: {sum(not r.get('role') for r in added)} fighters, "
           f"{sum(bool(r.get('role')) for r in added)} activists")
     out = sorted(out + added, key=lambda r: r.pop('_at'))
+    for r in found:                                       # each in his place in the book
+        r.pop('_at')
+        at = next((i for i, x in enumerate(out) if (x['pdf_page'], x['pdf_y']) > (r['pdf_page'], r['pdf_y'])), len(out))
+        out.insert(at, r)
     stats = entry_boxes.fill_boxes(out)
     OUT.write_text(json.dumps(out, ensure_ascii=False, indent=1), encoding='utf-8')
     print(f'{len(out)} entries -> {OUT.relative_to(HERE.parent)}; boxes: {entry_boxes.describe(stats, stats["boxed"])}')
