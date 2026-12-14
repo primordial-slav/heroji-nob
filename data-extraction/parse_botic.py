@@ -1,6 +1,6 @@
 """
 The union of bank, insurance, trade and industry clerks of Yugoslavia (BOTIČ) and its fallen: a book across units from
-the Poreklo library (doc 00002715, Belgrade 1970). Its index of names gives a short life to the union's members, "uglavnom
+the Poreklo library (doc 00002715; Ašković, Radmilović, Petrović, Institut za savremenu istoriju, Belgrade 1971). Its index of names gives a short life to the union's members, "uglavnom
 za one koji su pali u NOB-u" (scans 604-619, book p. 555-570), and after it stands a roll of the fallen whom the text does
 not name, by branch: Belgrade, Zagreb, Novi Sad (scans 619-625, book p. 570-576; book page = scan page minus 49). The roll
 opens: "U borbi za slobodu i za vlast radnog naroda u toku drugog svetskog rata dali su svoje živote i mnogi članovi
@@ -35,7 +35,7 @@ sys.path.insert(0, str(HERE))
 from poreklo_text import load, viewer_url  # noqa: E402
 
 BOOK, PREFIX, OFFSET = 'botic', '9213', 49
-TITLE = 'Istorija Saveza BOTIČ'
+TITLE = 'Savez bankarskih, osiguravajućih, trgovačkih i industrijskih činovnika Jugoslavije (BOTIČ) 1902–1941'
 
 INDEX = """
 604a|Adžija, dr Božidar, narodni heroj; rođen 24. XII 1890. u Drnišu; partijski radnik; streljan 9. VII 1941. u Zagrebu.

@@ -4059,6 +4059,24 @@ export const sources: PdfSource[] = [
     description: 'Spomenica stogodišnjice Treće beogradske gimnazije. Iz nje: dva učenika Treće muške gimnazije poginula u partizanskim redovima 1942–1943. (str. 94). Knjiga nije vezana za jednu jedinicu. Gde je sigurno da je reč o borcu koji je već na sajtu, ono što knjiga piše o njemu dodali smo njegovom zapisu. Ostali su među Borcima drugih jedinica.'
   },
   {
+    id: 'botic',
+    title: 'Savez bankarskih, osiguravajućih, trgovačkih i industrijskih činovnika Jugoslavije (BOTIČ) 1902–1941',
+    author: 'Milorad Ašković, Jerko Radmilović i Novica Petrović',
+    pdfPath: 'poreklo:botic',
+    thumbnail: '/images/pdf-thumbs/botic.jpg',
+    brigadeName: '',
+    description: 'Istorija sindikata bankarskih i trgovačkih činovnika. Iz nje: članovi Saveza pali u NOB-u i streljani aktivisti, s kratkim životopisom u registru imena (str. 555–570), i spisak palih članova koji u knjizi nisu pomenuti, po podružnicama: Beograd, Zagreb, Novi Sad (str. 570–576). Za umrle u logorima i one za koje knjiga ne kaže kako su stradali njen je tekst dodat samo zapisima koji su već na sajtu; žrtve fašizma i poginuli u aprilskom ratu nisu uneti. Knjiga nije vezana za jednu jedinicu. Gde je sigurno da je reč o borcu koji je već na sajtu, ono što knjiga piše o njemu dodali smo njegovom zapisu. Ostali su među Borcima drugih jedinica.'
+  },
+  {
+    id: 'ulice-beograda',
+    title: 'Znamenite ličnosti na ulicama Beograda',
+    author: 'Dušan Pavlović',
+    pdfPath: 'poreklo:ulice-beograda',
+    thumbnail: '/images/pdf-thumbs/ulice-beograda.jpg',
+    brigadeName: '',
+    description: 'Životopisi ljudi po kojima su nazvane ulice Beograda, Zemuna, Batajnice, Surčina, Borče, Krnjače, Železnika, Žarkova, Rakovice i Resnika, stanje iz 1998. Iz knjige je uzeto oko pet stotina učesnika NOB-a (str. 19–359): narodni heroji, borci, i, označeni kao aktivisti, ilegalci i članovi KPJ i SKOJ-a streljani na Banjici i u Jajincima. Duži životopisi su skraćeni. Ljudi poznati po onome što su radili pre ili posle rata, žrtve i poginuli u aprilskom ratu nisu uneti. Knjiga nije vezana za jednu jedinicu. Gde je sigurno da je reč o borcu koji je već na sajtu, ono što knjiga piše o njemu dodali smo njegovom zapisu. Ostali su među Borcima drugih jedinica.'
+  },
+  {
     // Trajkovski's survey of Macedonia's memorials (archive.org, CC BY-NC-ND 4.0): its second part's names, read from
     // archive.org's scan, which stays there (nothing derived from it on the site but the entries)
     id: 'trajkovski-1986',
