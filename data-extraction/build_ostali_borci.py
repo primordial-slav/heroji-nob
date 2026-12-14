@@ -515,6 +515,7 @@ MERGED_IDS = {
     # to 0043900044 held the census's second entry of him (9022033377, b. 1928, Ivan sedlo), a census record of its own
     # since; a second run found no holder and dropped the address (05's check of chain81, 2026-12-01)
     '0122963483': '0043900044',
+    '0122963297': '0122963250',   # Milić Đokov Labud (Kuči): his line among the holders of the Spomenica joined his own entry (board 96, 2026-12-14)
     '0122930284': '0122010961',   # Sotirović Velina Mirko: the two hero books' records, joined through Crna Trava's
     '0122010673': '0122930277',   # Milenović Jeftimije Sinadin: the same
     # the records whose man a unit's record holds through a Poreklo book's entry (the builder leaves their entries out,
