@@ -281,7 +281,7 @@ YEAR = r'(?:18|19)\d\d'
 DATE = (rf'(?:(?:\d{{1,2}}|00)\.\s?(?:\d{{1,2}}|[IVX]{{1,4}})\.?\s?{YEAR}'      # 17. 01. 1945 / 1.11.1944 / 16. IV 1944
         rf'|\d{{1,2}}\.?\s?(?:{MONTHS})\s{YEAR}'                              # 3. decembra 1944 / 4 januara 1945
         rf'|(?:(?:krajem|početkom|sredinom|polovinom|koncem|tokom|u toku|u)\s)?(?:{MONTHS})\s(?:mj?esec[au]\s)?{YEAR}'   # aprila 1945
-        rf'|(?:(?:krajem|početkom|sredinom|polovinom|koncem|tokom|u toku|[Pp]roljeće|[Pp]roleće|[Ll]jeto|[Ll]eto|[Jj]esen|[Zz]ima)\s)?{YEAR})'
+        rf'|(?:(?:(?<![a-zčćžšđ])|(?<=\bu))(?:krajem|početkom|sredinom|polovinom|koncem|tokom|u toku|[Pp]roljeće|[Pp]roleće|[Ll]jeto|[Ll]eto|[Jj]esen|[Zz]ima)\s)?{YEAR})'
         rf'(?:\.?\s*god(?:ine|\.))?')
 DATE_RE = re.compile(DATE)
 MONTH_SET = set(MONTHS.split('|'))
@@ -540,7 +540,7 @@ def scan_slips(text: str) -> str:
 # kod Hadžića"), whose attack it was ("prilikom napada njemačkih jedinica na njen odred u Bučiku"), the offensive ("za
 # vrijeme 6. neprijateljske ofanzive, u borbama na području Karaule"), his unit told by "isti" or "njen", the half of a month
 _TO_PLACE = (r'(?:(?:selu|sela|selima|brdu|brda|vrhu|planini|planine|mjestu|mjesta|mestu|mesta|rejonu|reonu|području|okolini|predjelu|blizini|'
-             r'zaseoku|koti|visu|rijeci|reci|položaju|položajima|kosi|putu|mostu|frontu|s\.|željezničke\s+stanice|železničke\s+stanice)\s*)?')
+             r'zaseoku|koliba|kolibama|koti|visu|rijeci|reci|položaju|položajima|kosi|putu|mostu|frontu|s\.|željezničke\s+stanice|železničke\s+stanice)\s*)?')
 _AT_PLACE = rf'(?:u|v|na|kod|iznad|ispod|pod|oko|pored|preko|ispred|blizu|kraj|između|pri|za|sremskom)\s+{_TO_PLACE}(?-i:[{U}])'
 _FOUGHT = rf'(?:(?!\bprotivu?\b|\s{_AT_PLACE}|,\s+(?!{_ENEMY})(?-i:[{U}])|(?:{MONTHS})\.?,?\s+(?-i:[{U}])|[^\d\sIVX]\s*\.\s+(?-i:[{U}])).)'
 # (what, its stand-in, whether it goes also where a place stands before it: True, False, or 'after', there alone)
@@ -553,6 +553,8 @@ FIGHT_WORDS = (
     (re.compile(r',?\s*\bu\s+(?:toku\s+)?\d\.\s+(?:neprijateljsk(?:oj|e)\s+)?of[ae]nziv[ei]\b,?', re.I), ' ', True),
     (re.compile(r',?\s*\bu\s+(?:njen\w+\s+redovima|ist(?:oj|om)\s+(?:brigadi|jedinici|bataljonu|diviziji|odredu|četi))\b', re.I), ' ', True),
     (re.compile(r'\bu\s+(?:prvoj|drugoj)\s+polovini\b', re.I), ' ', True),
+    # "na Raduši u bici za ranjenike na Neretvi", "na Zelengori u bici na Sutjesci": the battle after the place it was at
+    (re.compile(rf',?\s*\bu\s+(?:početku\s+borbe|bit?ci)\s+(?:za\s+ranjeni\w+\s+)?na\s+(?:rijeci\s+)?(?-i:[{U}])\w+', re.I), '', 'after'),
     (re.compile(r'\bza\s+vr[ij]*eme\s+borb[ei]\b(?:\s+za\s+oslobođenje(?:\s+grada)?)?', re.I), ' ', True),
     (re.compile(r'^\s*,?\s*nesretnim\s+slučajem\b', re.I), ' ', True),
     (re.compile(r',?\s*\bna\s+dužnosti\b.*$|,?\s*\b(?:u\s+(?:završn\w+\s+)?borb\w+\s+)?za\s+oslobođenje\s+.*$'
@@ -560,6 +562,8 @@ FIGHT_WORDS = (
     (re.compile(rf',?\s*\bna\s+dužnosti\s+(?:(?-i:[{L}])\w*\s+){{1,4}}(?={_AT_PLACE})', re.I), ' ', False),
     (re.compile(r'\s*(?:\bUkopan\w*|\.\s+hranjen\w*|\bpri\s+odstupanju)\b.*$'), '', True),         # (the last sentence's period lost)
     (re.compile(rf'\b(?:u\s+blizini|nedaleko\s+od|u\s+predjelu|na\s+položajima\s+u\s+okolini)\s+(?={_TO_PLACE}(?-i:[{U}]))', re.I), 'kod ', True),
+    # the side of a village it was on is read as "kod": "južno od Mratinja", "kod sela Orah, severno od Nikšića"
+    (re.compile(rf'\b(?:(?:sj?evero|jugo)?(?:istočno|zapadno)|sj?everno|južno)\s+od\s+(?={_TO_PLACE}(?-i:[{U}]))', re.I), 'kod ', True),
 )
 _PLACE_BEFORE_RE = re.compile(rf'(?:^|[\s(]){_AT_PLACE}', re.I)
 
@@ -576,7 +580,7 @@ def fight_words(clause: str) -> str:
 
 # the kind of place before its name: "kod sela Ravanaca", "kod mesta Đurđevac", "na planini Ozren", "na brdu Mlađevcu";
 # a place it is near: "u području Kupresa", "u okolini Zvornika", "u kanjonu Pive", "ispred Slavonskog Broda", "preko Drave"
-_KIND_GEN = r'(?:sela|mesta|mjesta|grada|varoši|zaseoka|zaselka|planine|brda|rijeke|reke|vrha|kote|r\.|s\.)'
+_KIND_GEN = r'(?:sela|koliba|mesta|mjesta|grada|varoši|zaseoka|zaselka|planine|brda|rijeke|reke|vrha|kote|r\.|s\.)'
 NEAR_RE = re.compile(rf'\b(?:ispred|preko|iza|ispod|iznad|blizu|pored|kraj|(?:u|na)\s+(?:području|podrucju|okolini|okolici|'
                      rf'(?:širem\s+)?rejonu|reonu|prostoru|dolini|kanjonu))\s+(?=(?:{_KIND_GEN}\s*)?[{U}])')
 KIND_RE = re.compile(rf'\bkod\s+{_KIND_GEN}\s*(?=[{U}])')
@@ -680,6 +684,26 @@ CENSUS_UNIT_RE = re.compile(r'^(?:\d+\s*\.?\s*[^\W\d]*\s*(?:brigad|divizij|korpu
                             r'\s*(?:[,\s]\s*\d*\s*\.?\s*\w*\s*(?:korpus|divizij|brigad)\w*)?$', re.I)
 
 
+# (board 101, 2026-12-15) the fight, the enemy, the wound and the half of a month a place of death ran on into: "na Raduši u
+# bici za ranjenike na Neretvi", "na Bandri kod Gračanice-protiv Nemaca", "u Crnjelovu od četnika", "kod Otoka od nagazne
+# mine", "na Majevici ti borbi" (the scan's "u borbi"), "kod Šćepan Polja u drugoj polovini", "Mostar, podlegao ranama"
+_HOW_ENEMY = (r'(?:SS\W|četni\w+|ustaš\w+|Nemaca|Nijemaca|Bugara|Italijana|Talijana|bugarsk\w+|njemačk\w+|nemačk\w+|italijansk\w+|'
+              r'talijansk\w+|n[j]?em\.|ostataka|neprijatelj\w*)')
+HOW_TAIL_RE = re.compile(
+    r'[\s,.;—–-]*(?:\bu\s+(?:početku\s+)?(?:bici|bitci|borbe)\s+(?:za|na)\b|\bu\s+(?:prvoj|drugoj)\s+(?:p|io\s)\s?o?lovini\b|'
+    r'(?:\b(?:u|i|y|ti|blizu)|\.\s*B\s+y)\s+borb(?:i|ama)\b(?!\s+(?:u|na|kod|za|oko)\s)|(?:(?<=[aeiou])u)?\s+borb(?:i|ama)$|'
+    r'(?:\bu\s+)?\b(?:protivu?|pritiv|irotiv|protvi|progivu)\s+\S|\bu\s+(?:protivudaru|prodoru)\b|'
+    r"\bod\s+" + _HOW_ENEMY + r"|\bs[a]?\s+(?:Nijemcima|Nemcima|četnicima|ustašama|(?:\w+\s+)?ostacima)\b|"
+    r'\bod\s+(?:nagazne\s+)?(?:mine|granate|bombe|bacača)\b|\bod\s+(?:zadobi\w+\s+rana|(?:ratn\w+\s+)?[pi]osl?j?edica?\w*\s+(?:ranjavanja|rata)?)|'
+    r'\bpodlega[ol]\w*\s+ranama\b|\bu\s+koloni\s|\bu\s+poteri\b|\bza\s+vr[ij]*eme\s+rata\b|\bneposredno\s+po\b|\bčisteći\b|'
+    r'\b(?:ostata?ka|ostacima|odmetničke\s+zasjede|avijacije)$|-(?:i\s+belogard|fašis)\w+$|\bnavodno\b|\s(?:od\s+|i\s+antikomunističke\s+)?bande$|,\s*(?:ubijen|poginu|umr[ol]|strij?eljan)\w*$|\bna\s+njemačkog\s+generala\b|\bi\s+bačen\w*\b(?!.*,\s*(?-i:[A-ZČĆŠŽĐ]))|[.\W]*\bIzveštaj\s+Saniteta\b|'
+    r"'?\bs[ae][hn]ranj?e?n?\w*\b|\(\s*(?:podleg|umr[ol]|ranjen|uhvaćen|zarobljen|strij?eljan)).*$", re.I)
+# nothing of a place in it: a grave ("Sahranjen u Iloku": where he lies is not where he fell), the enemy's attack on his
+# hospital, "Četnici", the report the list was made from
+GRAVE_RE = re.compile(r'^(?:S[ae][hn]ran\w*\b.*|(?:Nemaca|Nijemaca|Italijana)\b.*\bna\s+bolnicu|(?:Nemaca|Nijemaca)\s+i\s.*|Četnici|'
+                      r'Izveštaj\s+Saniteta\b.*|Porodica\s+ga\s+prenela\b.*|Zar(?:ob)?\s*(?:[.,]+\s*(?:i\s+)?(?:stre\w*|ubij\w*|obje\w*|nest\w*|ilikv)?|[.,]*\s*-\s*(?:stre\w*|ubij\w*|obje\w*|nest\w*|ilikv))\.?(?:velj\.?)?)$', re.I)
+
+
 def tidy_death_place(value: str) -> str:
     """A place of death without what the bio ran on with after it (DEATH_TAIL_RE, TAIL_ANYWHERE_RE): each part from the
     first that is no place is cut, the place itself stays; a value that is nothing but a unit or a sentence of the bio
@@ -702,8 +726,14 @@ def tidy_death_place(value: str) -> str:
         if not v.strip(' ,.;'):
             return ''                   # nothing but the bracket: "(V crnogorska brigada)"
     v = UNIT_FIRST_RE.sub('', v)
-    if NO_PLACE_RE.match(v.strip()):
+    if NO_PLACE_RE.match(v.strip()) or GRAVE_RE.match(v.strip()):
         return ''
+    v = re.sub(r'^u\s+bici\s+(?:za\s+ranjenike\s+)?(?=na\s)', '', v, flags=re.I)      # "u bici za ranjenike na Neretvi"
+    v = re.sub(rf'(?<=[a-zčćžšđ]{{3}})rejon\s+(?=[{U}])', ', rejon ', v)                # glued: "na Bandrirejon Gračanice"
+    v = re.sub(r'\b(kod)\s+kod\b', r'\1', re.sub(r',\s*-\s+(?=u\s)', ', ', v))
+    m = HOW_TAIL_RE.search(v)
+    if m and len(v[:m.start()].strip(' ,.;—–-(')) >= 3:
+        v = v[:m.start()].strip(' ,.;—–-')
     m = TAIL_ANYWHERE_RE.search(v)
     if m and m.start() >= 3:
         cut = re.sub(r'(?:\s+\.\s*\S{0,2})+$', '', v[:m.start()])          # "na Banjici . g. Bio komesar čete"

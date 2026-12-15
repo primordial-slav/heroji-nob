@@ -3596,7 +3596,6 @@
     "birth_place": "Donji Branetići, Gornji Milanovac",
     "occupation": "zemljoradnik",
     "death_type": "umro",
-    "death_place": "Sahranjen u Sremskoj Mitrovici",
     "rank": "borac",
     "unit_detail": "1. četa, 2. bataljon",
     "other_sources": [
@@ -4312,7 +4311,6 @@
     "death_type": "umro",
     "rank": "zamenik komandira",
     "unit_detail": "2. četa, 3. bataljon",
-    "death_place": "Sahranjen u Iloku",
     "other_sources": [
       {
         "soldier_id": "9014009693",
@@ -4338,9 +4336,11 @@
     "ethnicity": "Srbin",
     "borrowed": [
       "death_date",
+      "death_place",
       "ethnicity"
     ],
     "death_date": "1945",
+    "death_place": "Šarengrad, Srem",
     "variants": {
       "born": [
         "1929"
@@ -4387,7 +4387,6 @@
     "death_type": "umro",
     "rank": "borac",
     "unit_detail": "2. bataljon",
-    "death_place": "Sahranjen u Ilok",
     "other_sources": [
       {
         "soldier_id": "9014009695",
@@ -7100,7 +7099,8 @@
     "death_type": "umro",
     "rank": "borac",
     "unit_detail": "4. bataljon",
-    "death_place": "Sahranjen u Iloku",
+    "death_date": "1945",
+    "death_place": "Ilok",
     "other_sources": [
       {
         "soldier_id": "9014009401",
@@ -7280,7 +7280,8 @@
     "death_type": "umro",
     "rank": "borac",
     "unit_detail": "1. četa, 3. bataljon",
-    "death_place": "Sahranjen u istom selu",
+    "death_date": "18.10.1944",
+    "death_place": "Leštane, Beograd",
     "other_sources": [
       {
         "soldier_id": "9025011549",
@@ -7306,10 +7307,8 @@
     ],
     "ethnicity": "Srbin",
     "borrowed": [
-      "death_date",
       "ethnicity"
     ],
-    "death_date": "1944",
     "variants": {
       "born": [
         "1919"
@@ -12809,7 +12808,8 @@
     "death_type": "umro",
     "rank": "borac",
     "unit_detail": "1. četa, 4. bataljon",
-    "death_place": "Sahranjen na groblju u Mitrovici"
+    "death_date": "12.1944",
+    "death_place": "Sremska Mitrovica"
   },
   {
     "soldier_id": "0127009008",
@@ -15853,7 +15853,7 @@
     "occupation": "zemljoradnik",
     "death_type": "poginuo",
     "death_date": "02.1944",
-    "death_place": "na Malom Jastrepcu od bugarskih aviona"
+    "death_place": "na Malom Jastrepcu"
   },
   {
     "last_name": "Mišić",
@@ -17555,7 +17555,7 @@
       "ethnicity"
     ],
     "death_date": "1944",
-    "death_place": "Na drini",
+    "death_place": "Drina",
     "variants": {
       "born": [
         "1926"
@@ -17854,7 +17854,7 @@
     "death_type": "umro",
     "rank": "borac",
     "unit_detail": "2. četa, 2. bataljon",
-    "death_place": "Sahranjen u istom selu",
+    "death_place": "Leštane, Beograd",
     "other_sources": [
       {
         "soldier_id": "9025002602",
@@ -19777,7 +19777,8 @@
     "death_type": "umro",
     "rank": "borac",
     "unit_detail": "2. bataljon",
-    "death_place": "Sahranjen u selu Leštane, Beograd"
+    "death_date": "18.10.1944",
+    "death_place": "Leštane, Beograd"
   },
   {
     "last_name": "Petronić",
@@ -20096,7 +20097,7 @@
     "death_type": "umro",
     "rank": "borac",
     "unit_detail": "3. četa, 1. bataljon",
-    "death_place": "Sahranjen u selu Leštani"
+    "death_date": "10.1944"
   },
   {
     "last_name": "Petrović",
@@ -22202,7 +22203,8 @@
     "death_type": "umro",
     "rank": "borac",
     "unit_detail": "2. bataljon",
-    "death_place": "Sahranjena na varoškom groblju",
+    "death_date": "12.1944",
+    "death_place": "Sremska Mitrovica",
     "other_sources": [
       {
         "soldier_id": "9025001122",
@@ -22215,10 +22217,8 @@
     ],
     "ethnicity": "Srbin",
     "borrowed": [
-      "death_date",
       "ethnicity"
     ],
-    "death_date": "1944",
     "variants": {
       "born": [
         "1920"
@@ -24185,7 +24185,8 @@
     "death_type": "umro",
     "rank": "borac",
     "unit_detail": "2. bataljon",
-    "death_place": "Sahranjen u Iloku",
+    "death_date": "01.1945",
+    "death_place": "Ilok",
     "other_sources": [
       {
         "soldier_id": "9025026884",
@@ -24198,10 +24199,8 @@
     ],
     "ethnicity": "Srbin",
     "borrowed": [
-      "death_date",
       "ethnicity"
     ],
-    "death_date": "1945",
     "variants": {
       "born": [
         "1923"
@@ -24594,13 +24593,12 @@
       }
     ],
     "occupation": "zemljoradnik",
-    "death_place": "Sahranjen na groblju u Sremskoj Mitrovidži",
+    "death_date": "12.1944",
+    "death_place": "Sremska Mitrovica",
     "ethnicity": "Srbin",
     "borrowed": [
-      "death_date",
       "ethnicity"
-    ],
-    "death_date": "1944"
+    ]
   },
   {
     "last_name": "Simić",
@@ -25587,7 +25585,8 @@
     "death_type": "umro",
     "rank": "borac",
     "unit_detail": "4. bataljon",
-    "death_place": "Sahranjen u istom selu"
+    "death_date": "18.10.1944",
+    "death_place": "Leštane, Beograd"
   },
   {
     "last_name": "Stefanović",
@@ -28016,7 +28015,6 @@
     "death_type": "umro",
     "rank": "borac",
     "unit_detail": "2. bataljon",
-    "death_place": "Sahranjen u Iloku",
     "other_sources": [
       {
         "soldier_id": "9014009689",
@@ -29546,7 +29544,7 @@
     "death_type": "umro",
     "rank": "vodnik",
     "unit_detail": "1. četa, 2. bataljon",
-    "death_place": "Sahranjen u zajedničkoj grobnici u Iloku",
+    "death_date": "01.1945",
     "other_sources": [
       {
         "soldier_id": "9014009315",
@@ -29571,10 +29569,10 @@
     ],
     "ethnicity": "Srbin",
     "borrowed": [
-      "death_date",
+      "death_place",
       "ethnicity"
     ],
-    "death_date": "1945"
+    "death_place": "Srem"
   },
   {
     "last_name": "Vuković",

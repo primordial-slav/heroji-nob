@@ -2337,10 +2337,8 @@
     ],
     "ethnicity": "Srbin",
     "borrowed": [
-      "death_place",
       "ethnicity"
-    ],
-    "death_place": "Posledica rata"
+    ]
   },
   {
     "last_name": "Denić",
@@ -9689,8 +9687,8 @@
     "unit_detail": "1. bataljon",
     "pdf_x_end": 350.4,
     "party": "KPJ",
-    "birth_year": "1918",
     "death_place": "Kravlje, Niš",
+    "birth_year": "1918",
     "other_sources": [
       {
         "soldier_id": "9025000873",
@@ -11324,7 +11322,8 @@
     "rank": "borac",
     "unit_detail": "2. bataljon",
     "pdf_x_end": 348.7,
-    "birth_place": "Smoljinac, Požarevac"
+    "birth_place": "Smoljinac, Požarevac",
+    "death_place": "kod sela Fejzovići, kod Gračanice"
   },
   {
     "last_name": "Miljenović",
@@ -13419,7 +13418,8 @@
     "rank": "borac",
     "unit_detail": "3. bataljon",
     "pdf_x_end": 342.6,
-    "death_date": "18.10.1944"
+    "death_date": "18.10.1944",
+    "death_place": "Avala, Beograd"
   },
   {
     "last_name": "Mišić",
@@ -15103,7 +15103,15 @@
     "ethnicity": "Srbin",
     "borrowed": [
       "ethnicity"
-    ]
+    ],
+    "variants": {
+      "death": [
+        {
+          "date": "1945",
+          "place": "Drina"
+        }
+      ]
+    }
   },
   {
     "last_name": "Nirić",
@@ -23828,6 +23836,7 @@
     "pdf_x_end": 343.0,
     "birth_place": "Tepljuh, Drniš",
     "death_date": "18.10.1944",
+    "death_place": "Avala, Beograd",
     "other_sources": [
       {
         "soldier_id": "9021008302",
@@ -23840,10 +23849,16 @@
     ],
     "ethnicity": "Srbin",
     "borrowed": [
-      "death_place",
       "ethnicity"
     ],
-    "death_place": "Knin"
+    "variants": {
+      "death": [
+        {
+          "date": "1944",
+          "place": "Knin"
+        }
+      ]
+    }
   },
   {
     "last_name": "Čavić",

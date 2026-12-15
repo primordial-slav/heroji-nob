@@ -4808,7 +4808,7 @@
     "pdf_file": "4-srpska.pdf",
     "soldier_id": "0021000207",
     "pdf_x_end": 341.1,
-    "death_place": "u Divizijskoj bolnicp u selu Nijemcima",
+    "death_place": "u Divizijskoj bolnici u selu Nijemcima",
     "birth_place": "Bukor",
     "occupation": "zemljoradnik",
     "death_type": "umro",
@@ -6902,10 +6902,10 @@
     "pdf_file": "4-srpska.pdf",
     "soldier_id": "0021000299",
     "pdf_x_end": 357.5,
-    "death_place": "kod Kosmače u Kosanici, od četnika",
     "occupation": "krojač",
     "death_type": "poginuo",
     "death_date": "08.11.1945",
+    "death_place": "kod Kosmače u Kosanici",
     "unit_detail": "3. četa, 1. bataljon"
   },
   {
@@ -9920,7 +9920,7 @@
       "death": [
         {
           "date": "09.04.1945",
-          "place": "Sremski front"
+          "place": "Sot"
         }
       ]
     }
@@ -27873,7 +27873,7 @@
     "occupation": "građevinski radnik",
     "death_type": "poginuo",
     "death_date": "1945",
-    "death_place": "Kosovo",
+    "death_place": "Prizren",
     "rank": "zamenik komandanta",
     "unit_detail": "3. bataljon",
     "other_sources": [
@@ -34933,7 +34933,7 @@
     "occupation": "zemljoradnik",
     "death_type": "poginuo",
     "death_date": "22.12.1944",
-    "death_place": "kod Otoka od nagazne mine",
+    "death_place": "kod Otoka",
     "rank": "vodnik",
     "unit_detail": "1. četa, 1. bataljon"
   },
@@ -41005,7 +41005,7 @@
     "birth_place": "Gornji Zagarač, Danilovgrad",
     "death_type": "poginuo",
     "death_date": "02.05.1945",
-    "death_place": "kod Novske od nagazne mine",
+    "death_place": "kod Novske",
     "other_sources": [
       {
         "soldier_id": "9035004003",
@@ -45025,9 +45025,9 @@
     "birth_place": "Konjarnik, Žitorađa",
     "death_type": "poginuo",
     "death_date": "11.1944",
-    "death_place": "u Laćark",
     "rank": "politički komesar",
     "unit_detail": "1. četa, 4. bataljon",
+    "death_place": "Laćarak",
     "other_sources": [
       {
         "soldier_id": "9025039879",
@@ -46867,7 +46867,7 @@
     "pdf_x_end": 361.8,
     "birth_place": "Šoštanj",
     "death_type": "streljan",
-    "death_place": "u selu Jasika od četnika",
+    "death_place": "u selu Jasika",
     "rank": "desetar",
     "unit_detail": "3. četa, 1. bataljon"
   },
@@ -50026,7 +50026,7 @@
     "birth_place": "Banovo Polje",
     "death_type": "poginuo",
     "death_date": "04.1945",
-    "death_place": "u Đakov",
+    "death_place": "Đakovo",
     "other_sources": [
       {
         "soldier_id": "0003000640",
@@ -50054,7 +50054,15 @@
         "pdf_y_end": 246.8,
         "unit_file": "druga-licka-soldiers.json"
       }
-    ]
+    ],
+    "variants": {
+      "death": [
+        {
+          "date": "08.04.1945",
+          "place": "Vrbanja"
+        }
+      ]
+    }
   },
   {
     "last_name": "Lukić",
@@ -73422,7 +73430,7 @@
     "pdf_file": "4-srpska.pdf",
     "soldier_id": "0021003110",
     "pdf_x_end": 361.2,
-    "death_place": "u Divizijskoj bo.lnici u Sremskoj Mitrovici",
+    "death_place": "u Divizijskoj bolnici u Sremskoj Mitrovici",
     "birth_place": "Vraćevšnica, Gornji Milanovac",
     "occupation": "zemljoradnik",
     "death_type": "umro",
@@ -76493,7 +76501,6 @@
     "soldier_id": "0021003249",
     "pdf_x_end": 359.0,
     "death_type": "umro",
-    "death_place": "Izveštaj Saniteta Divizije",
     "unit_detail": "2. četa, 2. bataljon"
   },
   {
@@ -79323,7 +79330,7 @@
     "pdf_x_end": 365.2,
     "death_type": "umro",
     "death_date": "12.02.1945",
-    "death_place": "u Divizijskoj bolnšš u Iloku",
+    "death_place": "u Divizijskoj bolnici u Iloku",
     "unit_detail": "3. četa, 1. bataljon",
     "other_sources": [
       {
@@ -87827,12 +87834,12 @@
     "pdf_file": "4-srpska.pdf",
     "soldier_id": "0021003714",
     "pdf_x_end": 358.3,
-    "death_place": "u selu Kupci od četnika",
     "birth_place": "Kupci",
     "occupation": "zemljoradnik",
     "death_type": "poginuo",
     "death_date": "11.1945",
-    "unit_detail": "1. bataljon"
+    "unit_detail": "1. bataljon",
+    "death_place": "Kupci"
   },
   {
     "last_name": "Pavlović",
@@ -100201,7 +100208,7 @@
     "birth_place": "Mušićgg",
     "occupation": "kovač",
     "death_type": "umro",
-    "death_place": "u Divizijskoj bolnicgg u Sotu",
+    "death_place": "u Divizijskoj bolnici u Sotu",
     "unit_detail": "1. četa, 3. bataljon",
     "other_sources": [
       {
@@ -107677,7 +107684,7 @@
     "soldier_id": "0021004537",
     "pdf_x_end": 356.8,
     "birth_place": "Šibenik",
-    "death_place": "u selu Nije.mcn u Divizijskoj bolnicn",
+    "death_place": "u Divizijskoj bolnici u selu Nijemcima",
     "unit_detail": "1. bataljon",
     "occupation": "bravar",
     "death_type": "umro",
@@ -108712,13 +108719,12 @@
         "unit_file": "5-srpska-soldiers.json"
       }
     ],
-    "death_place": "Sahranjen na groblju u Sremskoj Mitrovidži",
+    "death_date": "12.1944",
+    "death_place": "kod Martinaca",
     "ethnicity": "Srbin",
     "borrowed": [
-      "death_date",
       "ethnicity"
-    ],
-    "death_date": "1944"
+    ]
   },
   {
     "last_name": "Simić",
@@ -113618,7 +113624,7 @@
     "pdf_file": "4-srpska.pdf",
     "soldier_id": "0021004787",
     "pdf_x_end": 361.2,
-    "death_place": "u Divizijskoj bolnnci u Itoku",
+    "death_place": "u Divizijskoj bolnici u Iloku",
     "death_type": "umro",
     "death_date": "25.01.1945",
     "unit_detail": "1. četa, 4. bataljon"
@@ -117348,7 +117354,7 @@
     "pdf_x_end": 363.8,
     "birth_place": "Krušje, Aleksinac",
     "death_type": "umro",
-    "death_place": "u Divizijskoj bolnici u se.lu Nijemci",
+    "death_place": "u Divizijskoj bolnici u selu Nijemcima",
     "rank": "vodnik",
     "unit_detail": "1. četa, 1. bataljon",
     "other_sources": [

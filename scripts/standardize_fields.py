@@ -883,6 +883,48 @@ def column_slips(v: str) -> str:
     return v
 
 
+# a phrase where the census's column, or an entry, should have a place of death (board 101, 2026-12-15): what names a place
+# keeps it, by a table read by hand ("Poginuo na visu" Vis, "U borbi na tuzl" Tuzla, "Od šapca do bgd" od Šapca do
+# Beograda; the key in any case and punctuation); what tells only the fate, the unit, the cause, or that nobody knows
+# ("U borbi", "Kao borac noba", "Od tbc", "Nepoz. jedinica") is none. Where he was wounded or caught ("Ranjen u sremu")
+# isn't where he died. A hospital, a refuge ("zbeg"), a camp, his own house ("kod kuće") and a ship stay: they tell where
+def phrase_key(value: str) -> str:
+    return re.sub(r'[\W_]+', ' ', value.lower()).strip()
+
+
+DEATH_READ = {phrase_key(k): v for k, v in json.loads(
+    (Path(__file__).resolve().parent.parent / 'data-extraction' / 'places' / 'death_phrases.json').read_text(encoding='utf-8')).items()}
+_NOB = r'(?:nob\w?|no[vr]|nor a|nop|n o [bvr](?: [aeju])?|no vojsci|nove?j?)'
+_CAUSE = (r'(?:od (?:tbc|tifusa|peg\w*|dez\w*|gladi|ran[ae]|ranjavanja|granat\w*|bolesti|obolj\w*|uboja|balista|bele garde|ne?ma[cč]\w*|'
+          r'nijem\w*|njem\w*|talij\w*|ital\w*|ustaš\w*|četnik\w*|čet|bugar\w*|ss|str|strane|črne roke|trojk\w*|posl\w*|zad\w*|'
+          r'keserović)\b.*|posl?j?edic\w*(?: .*)?|tbc(?: posledica.*)?|tifus|bombardovanje|eksplozija)')
+_UNIT = (r'(?:(?:u )?(?:ne ?poz\w* |vojna |voj |partiz\w* |savezničkoj |romanska |lička |borben |vodič )*'
+         r'(?:jed|jedin|jedinic\w*|jedinis\w*|vojsci|formacija|odre?d?|je)(?: .*(?:nepoz\w*|n demonje|nov|mesto))?)')
+_IN_FIGHT = (rf'(?:(?:u|v|y|i) ?bor(?:b\w*)?(?: (?:{_NOB}|na položaju|od .*|sa .*|protiv.*|pr .*|na klad|pokoj))?|u partiz\w*(?: u b)?|'
+             rf'u of[ae]nzivi|na ustanku|na položaju|(?:u )?{_NOB}|na pohodu|kod (?:gen|poč)|u polite|šekića|cankareva br)')
+_FATE = (r'(?:poginu(?:o|la)?|pogin|pog|umr(?:o|la|l|li)|nesta(?:o|la)|stre?ljan[aoi]?|strijeljan[aoi]?|ubijen\w*|ubi|zakla\w*|zarobljen\w*|'
+         r'ranjav\w*|ranjen\w*|obješen\w*|obešen\w*|udavi\w* se|utopi\w*(?: se)?(?: na sa)?|odatle nestao(?: i)?)')
+NO_PLACE = re.compile(
+    rf'(?:(?:i )?{_FATE}(?: (?:{_IN_FIGHT}|{_CAUSE}|kao .*|od .*|na straži))?|{_IN_FIGHT}|{_CAUSE}|{_UNIT}|borb(?:a|e|en|i)|'
+    rf'kao .*|borac(?: (?:12|7|komande) .*)?|bor(?:ac)? {_NOB}|bor (?:h|sa) .*|prip(?:ad|adnik|adnica)?(?: .*)?|partizan|partizank\w*|'
+    rf'(?:u )?{_NOB} (?:i )?(?:poj|nepoz\w* .*|poginula|išao .*)|(?:ranjen|zarobljen)\w* .*|'
+    r'ne ?poz(?:n\w*|a\w*|\w{0,3})?(?: (?:jed\w*|mj?esto|vojna .*|krajiška .*|akmo))?|ne ?zna(?:n\w?)?(?: .*)?|mj?esto nepoz\w*|'
+    r'(?:na )?(?:vojnom )?(?:polož|položaj|položaju)(?: (?:14d|t|nad vas))?|(?:na )?front(?:u)?|na (?:straži|putu)|gerilska straža|'
+    r'taoc|stražar|radnik|kurir(?: (?:nov|koro\w* .*))?|kurirglavnog .*|komandir(?: .*)?|komandant(?: .*)?|engl komanda|'
+    r'komanda(?: (?:mj?esta|područja(?: piz)?|drvarska))?|gl štab nob|glavni štab za srb|oblasni nod .*|izgubio se trag|uhvatili .*|'
+    r'uh od .*|izvršila samoubistvo|pod navalom .*|po dolasku .*|vratio se .*|otišao .*|oteran od kuće|proglašen .*|nac prilikom .*|'
+    r'pril transporta|za vreme (?:4 ne o|rata)|zadobi\w* rana.*|u (?:samom ustanku|sremski partizanim)|sahranjen\w* .*|'
+    r'godina od .*|5 s nov|mj?esto pogibije .*|u nov ne ?poznato mj?esto .*|podatak dobijen .*|bivša yu vojska|umro kao .*|pog u (?:par red|kvislin .*))')
+
+
+def death_phrase(value: str) -> str | None:
+    """The place a phrase names, None for a phrase that names none, the value itself where it is no such phrase"""
+    k = phrase_key(value)
+    if k in DEATH_READ:
+        return DEATH_READ[k] or None
+    return None if NO_PLACE.fullmatch(k) else value
+
+
 def place_form(value: str) -> str | None:
     """A place in the site's form, the steps below repeated until nothing changes: a later step can leave a form an
     earlier one reads (the census's "Crna gora-5 ofa": the offensive's cut leaves "Crna gora", which PLACE_READ writes
@@ -900,7 +942,9 @@ def place_form(value: str) -> str | None:
 
 
 def _place_form_once(value: str) -> str | None:
-    v = re.sub('­\\s*', '', value).strip()
+    v = death_phrase(re.sub('­\\s*', '', value).strip())
+    if v is None:
+        return None
     v = LJ_CAPS.sub(lambda m: m.group(1) + 'j', PLACE_READ.get(v, v))
     v = LJ_SCAN_RE.sub(lambda m: LJ_SCAN[m.group(0)], v)
     v = YEAR_WORD_TAIL.sub('', v).strip(' ,.')

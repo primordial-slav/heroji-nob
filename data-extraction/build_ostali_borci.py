@@ -195,6 +195,7 @@ LEFT_OUT = {
                     # our own side killed, no fighter (0043900040, 2026-12-14)
     '9119000076',   # Draganić Gojov Đorđije of Broćanac, in the movement until May 1942, "kada pristupa četnicima", hid after the
                     # liberation and took his own life when found (0122961281; board 100, 2026-12-14)
+    '9020006058',   # Hebain Ivan Marjan, "Pog u kvislin formac": fell in a quisling formation (0131006058, 2026-12-15)
 }
 
 
@@ -497,6 +498,7 @@ ONE_MAN_PAIRS = {frozenset(p[:2]) for p in ONE_MAN}
 # the IDs two records of 122 had before ONE_MAN joined them: the one that went still opens the man's card (old 122 ID
 # -> the record's, written into moved-ids.json with the men moved to a unit), since links to it may be out
 MERGED_IDS = {
+    '0122963241': '0001001132',   # Božović Spaeo: his entry 9160000308 went into 9160000026, a reference of the 1. proleterska's (2026-12-15)
     '0122010532': '0122957805',   # Kupres Marka Miloš: the hero book's record, joined to Kožuhe's (2026-11-21)
     # Bijelo Polje's records, joined to the Spomenica's (2026-11-22): the four Ćorović of Lozna and Ivanje, Bulatović Milena
     # readers' reports of 2026-11-22: U rovovima Srema's "Erar Jovo" is the 1. krajiška's Eror Jeke Jovo (a reference);

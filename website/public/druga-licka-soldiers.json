@@ -2273,7 +2273,6 @@
     "birth_place": "Pokir",
     "death_type": "umro",
     "death_date": "01.1945",
-    "death_place": "Sahranjen u s. Adaševci, Šid",
     "pdf_x_end": 484.4,
     "other_sources": [
       {
@@ -2299,7 +2298,8 @@
         "pdf_y_end": 836.0,
         "ref_book": "sremski-front-poginuli"
       }
-    ]
+    ],
+    "death_place": "Adaševci, Šid"
   },
   {
     "soldier_id": "0003000051",
@@ -7721,11 +7721,11 @@
     "pdf_x": 119.1,
     "pdf_y_end": 207.1,
     "pdf_file": "druga-licka-spisak.pdf",
-    "death_place": "kod Ilinaca u Srem",
     "pdf_x_end": 477.6,
     "birth_place": "Pećani, T. Korenica",
     "death_type": "poginuo",
     "death_date": "12.1944",
+    "death_place": "kod Ilinaca u Sremu",
     "rank": "intendant",
     "unit_detail": "2. bataljon",
     "other_sources": [
@@ -11958,7 +11958,6 @@
     "pdf_file": "druga-licka-spisak.pdf",
     "death_type": "poginuo",
     "death_date": "02.1942",
-    "death_place": "u Donjem Lapc",
     "rank": "borac",
     "unit_detail": "1. bataljon",
     "pdf_x_end": 481.3,
@@ -11987,7 +11986,8 @@
         "ref_book": "hak-10-korenica-udbina"
       }
     ],
-    "birth_place": "Vedašić"
+    "birth_place": "Vedašić",
+    "death_place": "Donji Lapac"
   },
   {
     "soldier_id": "0003000250",
@@ -12749,9 +12749,9 @@
         "unit_file": "soldiers.json"
       }
     ],
+    "death_place": "Piva",
     "death_type": "poginuo",
     "death_date": "1944",
-    "death_place": "Crna Gora",
     "rank": "borac",
     "ethnicity": "Srbin",
     "borrowed": [
@@ -21351,7 +21351,7 @@
         "unit_file": "soldiers.json"
       }
     ],
-    "death_place": "Sremski front",
+    "death_place": "Fruška gora",
     "ethnicity": "Srbin",
     "borrowed": [
       "ethnicity"
@@ -28114,7 +28114,6 @@
     "birth_place": "Široka Kula, Gospić",
     "death_type": "poginuo",
     "death_date": "05.1942",
-    "death_place": "na Ljubov",
     "rank": "borac",
     "unit_detail": "2. bataljon",
     "pdf_x_end": 476.2,
@@ -28142,7 +28141,8 @@
         "pdf_y_end": 561.8,
         "ref_book": "hak-20-gospic-perusic"
       }
-    ]
+    ],
+    "death_place": "Ljubovo"
   },
   {
     "soldier_id": "0003000566",
@@ -31862,7 +31862,15 @@
     "birth_year": "1910",
     "borrowed": [
       "birth_year"
-    ]
+    ],
+    "variants": {
+      "death": [
+        {
+          "date": "04.1945",
+          "place": "Đakovo"
+        }
+      ]
+    }
   },
   {
     "soldier_id": "0003000641",
@@ -50440,7 +50448,7 @@
         "unit_file": "4-srpska-soldiers.json"
       }
     ],
-    "death_place": "Sremski front",
+    "death_place": "Đakovo",
     "birth_year": "1926",
     "occupation": "kovač",
     "ethnicity": "Srbin",
@@ -52192,7 +52200,6 @@
     "birth_place": "Beograd",
     "death_type": "umro",
     "death_date": "22.01.1945",
-    "death_place": "Sahranjen u s. Adaševci",
     "rank": "borac",
     "unit_detail": "2. četa, 2. bataljon",
     "pdf_x_end": 480.2,
@@ -52219,7 +52226,8 @@
         "pdf_x_end": 195.4,
         "pdf_y_end": 103.2
       }
-    ]
+    ],
+    "death_place": "Adaševci, Šid"
   },
   {
     "soldier_id": "0003001051",
@@ -53510,10 +53518,10 @@
     "birth_place": "Kuzmanovača, Široka Kula Gospić",
     "death_type": "poginuo",
     "death_date": "11.1942",
-    "death_place": "na Ćank",
     "rank": "borac",
     "unit_detail": "2. bataljon",
     "pdf_x_end": 478.4,
+    "death_place": "Čanak",
     "birth_year": "1899",
     "other_sources": [
       {
@@ -54236,7 +54244,7 @@
     "birth_place": "Gaine, D. Lapac",
     "death_type": "poginuo",
     "death_date": "1944",
-    "death_place": "Bosna",
+    "death_place": "Zelengora",
     "rank": "borac",
     "unit_detail": "3. četa, 4. bataljon",
     "pdf_x_end": 478.7,
@@ -56070,7 +56078,6 @@
     "birth_place": "Široka Kula, Gospić",
     "death_type": "poginuo",
     "death_date": "04.1943",
-    "death_place": "na Široku Kul",
     "rank": "borac",
     "pdf_x_end": 485.8,
     "other_sources": [
@@ -56085,7 +56092,8 @@
         "pdf_x_end": 383.2,
         "pdf_y_end": 395.2
       }
-    ]
+    ],
+    "death_place": "Široka Kula"
   },
   {
     "soldier_id": "0003001126",
@@ -56389,10 +56397,10 @@
         "ref_book": "zrtve-rata-1964-hrv"
       }
     ],
-    "death_place": "na Ljubov",
     "birth_place": "Široka Kula, Gospić",
     "death_type": "poginuo",
     "death_date": "03.1943",
+    "death_place": "Ljubovo",
     "rank": "borac",
     "unit_detail": "2. bataljon",
     "ethnicity": "Srpkinja",
@@ -61014,7 +61022,15 @@
       }
     ],
     "unit_detail": "3. bataljon",
-    "death_place": "Sremski front"
+    "death_place": "Fruška gora",
+    "variants": {
+      "death": [
+        {
+          "date": "1944",
+          "place": "Ilinci, Srem"
+        }
+      ]
+    }
   },
   {
     "soldier_id": "0003001224",
@@ -61082,7 +61098,7 @@
         "unit_file": "1-krajiska-soldiers.json"
       }
     ],
-    "death_place": "Sremski front",
+    "death_place": "Mikluševci, Vukovar",
     "ethnicity": "Srbin",
     "occupation": "radnik"
   },
@@ -67033,7 +67049,6 @@
     "birth_place": "Široka Kula, Gospić",
     "death_type": "poginuo",
     "death_date": "02.1942",
-    "death_place": "na Donjem Lapc",
     "rank": "borac",
     "unit_detail": "2. bataljon",
     "pdf_x_end": 489.4,
@@ -67049,7 +67064,8 @@
         "pdf_x_end": 369.2,
         "pdf_y_end": 212.6
       }
-    ]
+    ],
+    "death_place": "Donji Lapac"
   },
   {
     "soldier_id": "0003001343",
@@ -67065,7 +67081,6 @@
     "pdf_y_end": 423.2,
     "pdf_file": "druga-licka-spisak.pdf",
     "birth_year": "",
-    "death_place": "na Donjem Lapc",
     "pdf_x_end": 489.4,
     "other_sources": [
       {
@@ -67083,6 +67098,7 @@
     "birth_place": "Široka Kula, Gospić",
     "death_type": "poginuo",
     "death_date": "02.1942",
+    "death_place": "Donji Lapac",
     "rank": "borac",
     "unit_detail": "2. bataljon"
   },
@@ -67392,7 +67408,7 @@
     "birth_place": "Homoljac, T. Korenica",
     "death_type": "poginuo",
     "death_date": "1943",
-    "death_place": "u Bosni u koloni teških ranjenika",
+    "death_place": "u Bosni",
     "rank": "borac",
     "unit_detail": "2. bataljon",
     "pdf_x_end": 490.3,
@@ -68958,7 +68974,6 @@
     "birth_place": "Mihailovac, T. Korenica",
     "death_type": "poginuo",
     "death_date": "09.1944",
-    "death_place": "kod Iloka u Srem",
     "rank": "borac",
     "pdf_x_end": 478.9,
     "other_sources": [
@@ -68994,6 +69009,7 @@
         "ref_book": "zrtve-rata-1964-hrv"
       }
     ],
+    "death_place": "kod Iloka u Sremu",
     "ethnicity": "Srbin",
     "borrowed": [
       "ethnicity"
@@ -69686,7 +69702,7 @@
         "unit_file": "3-licka-soldiers.json"
       }
     ],
-    "death_place": "Sremski front"
+    "death_place": "Soljani"
   },
   {
     "soldier_id": "0003001395",
@@ -70978,7 +70994,6 @@
     "birth_place": "Bunić, T. Korenica",
     "death_type": "poginuo",
     "death_date": "09.1942",
-    "death_place": "u Čank",
     "rank": "borac",
     "unit_detail": "2. bataljon",
     "pdf_x_end": 477.8,
@@ -71006,7 +71021,8 @@
         "pdf_y_end": 498.2,
         "ref_book": "hak-10-korenica-udbina"
       }
-    ]
+    ],
+    "death_place": "Čanak"
   },
   {
     "soldier_id": "0003001421",
@@ -77639,11 +77655,11 @@
     "soldier_id": "0003010163",
     "birth_place": "Kruzi, D. Lapac",
     "death_type": "umro",
-    "death_date": "zima 1982",
-    "death_place": "u Kru",
     "rank": "borac",
     "unit_detail": "1. bataljon",
-    "pdf_x_end": 386.4
+    "pdf_x_end": 386.4,
+    "death_date": "1982",
+    "death_place": "Kruzi"
   },
   {
     "last_name": "Balać",
@@ -80166,10 +80182,10 @@
     "soldier_id": "0003010288",
     "birth_place": "Kruzi, D. Lapac",
     "death_type": "umro",
-    "death_date": "zima 1985",
-    "death_place": "u Kru",
     "rank": "borac",
-    "pdf_x_end": 374.8
+    "pdf_x_end": 374.8,
+    "death_date": "1985",
+    "death_place": "Kruzi"
   },
   {
     "last_name": "Blanuša",
@@ -80298,10 +80314,10 @@
     "soldier_id": "0003010295",
     "birth_place": "Kruzi, D. Lapac",
     "death_type": "umro",
-    "death_date": "zima 1971",
-    "death_place": "u Kru",
     "rank": "borac",
-    "pdf_x_end": 200.8
+    "pdf_x_end": 200.8,
+    "death_date": "1971",
+    "death_place": "Kruzi"
   },
   {
     "last_name": "Blanuša-Zobenica",
@@ -105388,10 +105404,10 @@
     "soldier_id": "0003011494",
     "birth_place": "Kruzi, D. Lapac",
     "death_type": "umro",
-    "death_date": "zima 1977",
-    "death_place": "u Kru",
     "rank": "borac",
-    "pdf_x_end": 212.6
+    "pdf_x_end": 212.6,
+    "death_date": "1977",
+    "death_place": "Kruzi"
   },
   {
     "last_name": "Kovaćević",
@@ -110559,10 +110575,10 @@
     "birth_place": "Dobroselo, D. Lapac",
     "death_type": "poginuo",
     "death_date": "07.1945",
-    "death_place": "u Zidanom Most",
     "rank": "komandir voda",
     "unit_detail": "2. bataljon",
     "pdf_x_end": 215.1,
+    "death_place": "Zidani Most",
     "other_sources": [
       {
         "soldier_id": "9021006607",
@@ -170869,10 +170885,10 @@
     "birth_place": "Dobroselo, D. Lapac",
     "death_type": "umro",
     "death_date": "04.1943",
-    "death_place": "u Trnovc",
     "rank": "borac",
     "unit_detail": "1. bataljon",
     "pdf_x_end": 213.3,
+    "death_place": "Trnovac",
     "other_sources": [
       {
         "soldier_id": "9009000141",
@@ -171459,7 +171475,7 @@
     "birth_place": "Dobroselo, D. Lapac",
     "death_type": "streljan",
     "death_date": "02.1944",
-    "death_place": "u Opaćić Dolini od četnika",
+    "death_place": "u Opaćić Dolini",
     "rank": "borac",
     "unit_detail": "1. bataljon",
     "pdf_x_end": 368.5,
@@ -171797,11 +171813,11 @@
     "soldier_id": "0003020149",
     "birth_place": "Kruzi, D. Lapac",
     "death_type": "poginuo",
-    "death_date": "zima 1943",
-    "death_place": "u Kru",
     "rank": "borac",
     "unit_detail": "1. bataljon",
     "pdf_x_end": 384.6,
+    "death_date": "1943",
+    "death_place": "Kruzi",
     "other_sources": [
       {
         "soldier_id": "9009000529",
@@ -172820,10 +172836,10 @@
     "birth_place": "Cepaćuše, D. Lapac",
     "death_type": "poginuo",
     "death_date": "08.1943",
-    "death_place": "u Dobrosel",
     "rank": "borac",
     "unit_detail": "1. bataljon",
     "pdf_x_end": 212.6,
+    "death_place": "Dobroselo",
     "other_sources": [
       {
         "soldier_id": "9009000610",
@@ -176603,13 +176619,13 @@
     "pdf_y_end": 557.5,
     "pdf_file": "druga-licka-sjecanja-poginuli.pdf",
     "soldier_id": "0003020500",
-    "death_place": "u Mišljenovc",
     "pdf_x_end": 385.6,
     "birth_place": "Glavica, D. Lapac",
     "death_type": "umro",
     "death_date": "03.1943",
     "rank": "borac",
     "unit_detail": "1. bataljon",
+    "death_place": "Mišljenovac",
     "other_sources": [
       {
         "soldier_id": "9009000453",
@@ -178919,10 +178935,10 @@
     "birth_place": "Dobroselo, D. Lapac",
     "death_type": "umro",
     "death_date": "03.1943",
-    "death_place": "u Dobrosel",
     "rank": "vodni delegat",
     "unit_detail": "1. bataljon",
     "pdf_x_end": 380.4,
+    "death_place": "Dobroselo",
     "other_sources": [
       {
         "soldier_id": "9009000145",
@@ -182218,10 +182234,10 @@
     "birth_place": "Mesarci",
     "death_type": "poginuo",
     "death_date": "04.1945",
-    "death_place": "u Đakov",
     "rank": "borac",
     "unit_detail": "3. bataljon",
     "pdf_x_end": 212.4,
+    "death_place": "Đakovo",
     "other_sources": [
       {
         "soldier_id": "9025036922",
@@ -185406,10 +185422,10 @@
     "birth_place": "Gaine, D. Lapac",
     "death_type": "poginuo",
     "death_date": "01.1943",
-    "death_place": "na Ljubov",
     "rank": "borac",
     "unit_detail": "1. bataljon",
     "pdf_x_end": 394.4,
+    "death_place": "Ljubovo",
     "other_sources": [
       {
         "soldier_id": "9009000427",
@@ -185464,10 +185480,10 @@
     "birth_place": "G. Štrbci, D. Lapac",
     "death_type": "poginuo",
     "death_date": "04.1943",
-    "death_place": "u Centralnoj radionici GŠH u Vrel",
     "rank": "borac",
     "unit_detail": "1. bataljon",
     "pdf_x_end": 193.6,
+    "death_place": "u Centralnoj radionici GŠH u Vrelu",
     "other_sources": [
       {
         "soldier_id": "9009000468",
@@ -185729,9 +185745,9 @@
     "birth_place": "U Trnovcu, T. Korenica",
     "death_type": "poginuo",
     "death_date": "01.1943",
-    "death_place": "na Ljubov",
     "rank": "borac",
-    "pdf_x_end": 219.8
+    "pdf_x_end": 219.8,
+    "death_place": "Ljubovo"
   },
   {
     "last_name": "Lukić",
@@ -186497,13 +186513,13 @@
     "pdf_y_end": 461.7,
     "pdf_file": "druga-licka-sjecanja-poginuli.pdf",
     "soldier_id": "0003021067",
-    "death_place": "u Dobrosel",
     "pdf_x_end": 213.4,
     "birth_place": "Dobroselo, D. Lapac",
     "death_type": "umro",
     "death_date": "03.1943",
     "rank": "borac",
     "unit_detail": "1. bataljon",
+    "death_place": "Dobroselo",
     "other_sources": [
       {
         "soldier_id": "9009000159",
@@ -188025,10 +188041,10 @@
     "birth_place": "Brezovac, D. Lapac",
     "death_type": "umro",
     "death_date": "06.1943",
-    "death_place": "u Brezovc",
     "rank": "borac",
     "unit_detail": "1. bataljon",
     "pdf_x_end": 368.2,
+    "death_place": "Brezovac",
     "other_sources": [
       {
         "soldier_id": "9009000032",
@@ -195044,10 +195060,10 @@
     "birth_place": "Seoca, D. Lapac",
     "death_type": "poginuo",
     "death_date": "08.1944",
-    "death_place": "u Seoc",
     "rank": "borac",
     "unit_detail": "1. bataljon",
     "pdf_x_end": 393.4,
+    "death_place": "Seoca",
     "other_sources": [
       {
         "soldier_id": "9009000635",
@@ -200319,10 +200335,10 @@
     "birth_place": "Kuzmanovači, Široka Kula, Gospić",
     "death_type": "poginuo",
     "death_date": "11.1942",
-    "death_place": "na Čank",
     "rank": "borac",
     "unit_detail": "2. bataljon",
-    "pdf_x_end": 196.5
+    "pdf_x_end": 196.5,
+    "death_place": "Čanak"
   },
   {
     "last_name": "Rapaić",
@@ -200893,10 +200909,10 @@
     "birth_place": "G. Srb, D. Lapac",
     "death_type": "poginuo",
     "death_date": "01.1943",
-    "death_place": "na Ljubov",
     "unit_detail": "1. bataljon",
     "pdf_x_end": 195.4,
-    "rank": "kurir"
+    "rank": "kurir",
+    "death_place": "Ljubovo"
   },
   {
     "last_name": "Rađenović",
@@ -207724,9 +207740,9 @@
     "birth_place": "Široka Kula, Gospić",
     "death_type": "poginuo",
     "death_date": "12.1941",
-    "death_place": "na Ljubov",
     "rank": "borac",
-    "pdf_x_end": 212.5
+    "pdf_x_end": 212.5,
+    "death_place": "Ljubovo"
   },
   {
     "last_name": "Uzelac",
@@ -208271,9 +208287,9 @@
     "birth_place": "Oplapiću",
     "death_type": "poginuo",
     "death_date": "04.1945",
-    "death_place": "u Vrbovc",
     "rank": "borac",
-    "pdf_x_end": 367.7
+    "pdf_x_end": 367.7,
+    "death_place": "Vrbovec"
   },
   {
     "last_name": "Veselinović",

@@ -4433,7 +4433,7 @@
     "soldier_id": "0097000124",
     "pdf_x_end": 357.9,
     "death_date": "1943",
-    "death_place": "Lika",
+    "death_place": "Vrhovine",
     "other_sources": [
       {
         "soldier_id": "0060010019",
@@ -12853,8 +12853,7 @@
     "birth_year": "1912",
     "birth_place": "Horvati, Remetinec",
     "death_date": "09.06.1944",
-    "death_type": "poginuo",
-    "death_place": "Zar., Streljan",
+    "death_type": "streljan",
     "unit_detail": "brigada „Franjo Ogulinac Seljo“",
     "rank": "borac",
     "pdf_page": 9,
@@ -13135,8 +13134,7 @@
     "birth_year": "1917",
     "birth_place": "Zaborsko Selo, Netretić",
     "death_date": "10.06.1944",
-    "death_type": "poginuo",
-    "death_place": "Zarob. ilikv",
+    "death_type": "ubijen",
     "unit_detail": "Karlovačka brigada",
     "pdf_page": 9,
     "pdf_y": 261.7879999999999,
@@ -13169,8 +13167,10 @@
     ],
     "ethnicity": "Hrvat",
     "borrowed": [
+      "death_place",
       "ethnicity"
-    ]
+    ],
+    "death_place": "Sveta ana"
   },
   {
     "last_name": "Hlebetinaj",
@@ -13406,8 +13406,7 @@
     "birth_year": "1919",
     "birth_place": "Zagreb",
     "death_date": "01.06.1944",
-    "death_type": "poginuo",
-    "death_place": "Zarob., Stre",
+    "death_type": "streljan",
     "unit_detail": "brigada „Franjo Ogulinac Seljo“",
     "rank": "vodnik",
     "pdf_page": 9,
@@ -13428,8 +13427,7 @@
     "birth_year": "1925",
     "birth_place": "Grdanjci, Samobor",
     "death_date": "15.02.1945",
-    "death_type": "poginuo",
-    "death_place": "Zar., Streljan",
+    "death_type": "streljan",
     "unit_detail": "Žumberačka brigada",
     "rank": "borac",
     "pdf_page": 9,
@@ -13742,8 +13740,7 @@
     "birth_year": "1917",
     "birth_place": "Lug,Samobor",
     "death_date": "15.02.1945",
-    "death_type": "poginuo",
-    "death_place": "Zarob., Stre",
+    "death_type": "streljan",
     "unit_detail": "Žumberačka brigada",
     "rank": "borac",
     "pdf_page": 9,
@@ -14398,8 +14395,7 @@
     "birth_year": "1924",
     "birth_place": "Plešivica, Jastrebarsko",
     "death_date": "15.02.1945",
-    "death_type": "poginuo",
-    "death_place": "Zar., Streljan",
+    "death_type": "streljan",
     "unit_detail": "Žumberačka brigada",
     "rank": "borac",
     "pdf_page": 10,
@@ -22425,8 +22421,7 @@
     "additional_info": "borac, ŽB, 1923. Rakitje, Samobor, poginuo Zarob. i streljana.",
     "birth_year": "1923",
     "birth_place": "Rakitje, Samobor",
-    "death_type": "poginuo",
-    "death_place": "Zarob. i streljana",
+    "death_type": "streljan",
     "unit_detail": "Žumberačka brigada",
     "rank": "borac",
     "pdf_page": 15,
@@ -27002,8 +26997,7 @@
     "birth_year": "1929",
     "birth_place": "M. Buna, Vel. Gorica",
     "death_date": "06.03.1944",
-    "death_type": "poginuo",
-    "death_place": "Zar. i strelj",
+    "death_type": "streljan",
     "unit_detail": "brigada „Franjo Ogulinac Seljo“",
     "rank": "borac",
     "pdf_page": 17,
@@ -27369,7 +27363,7 @@
     "birth_place": "Mihalić Selo, Barilović",
     "death_date": "27.03.1945",
     "death_type": "poginuo",
-    "death_place": "Banija",
+    "death_place": "Gora, Banija",
     "unit_detail": "brigada „Franjo Ogulinac Seljo“",
     "rank": "vezist",
     "pdf_page": 16,
@@ -29175,8 +29169,7 @@
     "birth_year": "1902",
     "birth_place": "Dubravci, Netretić",
     "death_date": "23.04.1945",
-    "death_type": "poginuo",
-    "death_place": "Zar., Strelj",
+    "death_type": "streljan",
     "unit_detail": "Karlovačka brigada",
     "rank": "borac",
     "pdf_page": 18,
@@ -29233,18 +29226,12 @@
         "unit_file": "karlovacka-soldiers.json"
       }
     ],
-    "ethnicity": "Hrvat",
+    "death_place": "Duga Resa",
     "borrowed": [
+      "death_place",
       "ethnicity"
     ],
-    "variants": {
-      "death": [
-        {
-          "date": "1945",
-          "place": "Karlovac"
-        }
-      ]
-    }
+    "ethnicity": "Hrvat"
   },
   {
     "last_name": "Novosel",
@@ -30521,8 +30508,7 @@
     "birth_year": "1927",
     "birth_place": "Repišće, Jastrebarsko",
     "death_date": "15.02.1945",
-    "death_type": "poginuo",
-    "death_place": "Zarob., Strelj",
+    "death_type": "streljan",
     "unit_detail": "Žumberačka brigada",
     "rank": "borac",
     "pdf_page": 21,
@@ -30783,8 +30769,7 @@
     "additional_info": "borac, KB, 1911. Rosopajnik, Netretić, u NOB 1943,, poginuo Zarob.-ubij., 12.04,44",
     "birth_year": "1911",
     "birth_place": "Rosopajnik, Netretić",
-    "death_type": "poginuo",
-    "death_place": "Zarob., Ubij",
+    "death_type": "ubijen",
     "unit_detail": "Karlovačka brigada",
     "rank": "borac",
     "pdf_page": 20,
@@ -30819,8 +30804,10 @@
     ],
     "ethnicity": "Hrvat",
     "borrowed": [
+      "death_place",
       "ethnicity"
-    ]
+    ],
+    "death_place": "Nemački logor"
   },
   {
     "last_name": "Pelek",
@@ -32143,8 +32130,7 @@
     "birth_year": "1925",
     "birth_place": "Zagreb",
     "death_date": "06.03.1944",
-    "death_type": "poginuo",
-    "death_place": "Zarob., Nest",
+    "death_type": "nestao",
     "unit_detail": "brigada „Franjo Ogulinac Seljo“",
     "rank": "borac",
     "pdf_page": 21,
@@ -32404,8 +32390,7 @@
     "birth_year": "",
     "birth_place": "Blato, Remetinec",
     "death_date": "15.02.1945",
-    "death_type": "poginuo",
-    "death_place": "Zarob., Strelj",
+    "death_type": "streljan",
     "unit_detail": "Žumberačka brigada",
     "rank": "borac",
     "pdf_page": 21,
@@ -33420,8 +33405,7 @@
     "birth_year": "1920",
     "birth_place": "Horvati, Remetinec, Zgb",
     "death_date": "15.02.1945",
-    "death_type": "poginuo",
-    "death_place": "Zarob., Strelj",
+    "death_type": "streljan",
     "unit_detail": "Žumberačka brigada",
     "rank": "borac",
     "pdf_page": 21,
@@ -41632,8 +41616,7 @@
     "birth_year": "1925",
     "birth_place": "Veselić, Ribnik",
     "death_date": "02.07.1944",
-    "death_type": "poginuo",
-    "death_place": "Zarob. obješ",
+    "death_type": "ubijen",
     "unit_detail": "brigada „Franjo Ogulinac Seljo“",
     "rank": "borac",
     "pdf_page": 28,
@@ -41679,10 +41662,12 @@
         "unit_file": "karlovacka-soldiers.json"
       }
     ],
-    "ethnicity": "Hrvat",
+    "death_place": "Stative",
     "borrowed": [
+      "death_place",
       "ethnicity"
-    ]
+    ],
+    "ethnicity": "Hrvat"
   },
   {
     "last_name": "Veseljko",
@@ -42282,8 +42267,7 @@
     "birth_year": "1919",
     "birth_place": "Blato, Zagreb",
     "death_date": "15.02.1945",
-    "death_type": "poginuo",
-    "death_place": "Zarob. strelj",
+    "death_type": "streljan",
     "unit_detail": "Žumberačka brigada",
     "rank": "borac",
     "pdf_page": 28,
@@ -43119,8 +43103,7 @@
     "birth_year": "1919",
     "birth_place": "Vuksani, Jaškovo",
     "death_date": "25.04.1944",
-    "death_type": "poginuo",
-    "death_place": "Zar., Obješen",
+    "death_type": "ubijen",
     "unit_detail": "Karlovačka brigada",
     "rank": "borac",
     "pdf_page": 28,
@@ -43130,6 +43113,10 @@
     "pdf_file": "34-divizija.pdf",
     "soldier_id": "0097001248",
     "pdf_x_end": 343.8,
+    "death_place": "Ribnik",
+    "borrowed": [
+      "death_place"
+    ],
     "other_sources": [
       {
         "soldier_id": "0094000857",
@@ -43546,8 +43533,7 @@
     "additional_info": "borac, ŽB, 1925. Beter, Jastrebarsko, poginuo Zarob. obješ., 1944",
     "birth_year": "1925",
     "birth_place": "Beter, Jastrebarsko",
-    "death_type": "poginuo",
-    "death_place": "Zarob. obješ",
+    "death_type": "ubijen",
     "unit_detail": "Žumberačka brigada",
     "rank": "borac",
     "pdf_page": 29,
@@ -45177,8 +45163,7 @@
     "full_name": "Šabarić F Franjo",
     "additional_info": "borac, ŽB, Samobor, poginuo Zarob-obješen",
     "birth_place": "Samobor",
-    "death_type": "poginuo",
-    "death_place": "Zarob, Obješen",
+    "death_type": "ubijen",
     "unit_detail": "Žumberačka brigada",
     "rank": "borac",
     "pdf_page": 26,
@@ -45202,10 +45187,12 @@
     "borrowed": [
       "birth_year",
       "death_date",
+      "death_place",
       "ethnicity"
     ],
     "birth_year": "1922",
-    "death_date": "1944"
+    "death_date": "1944",
+    "death_place": "Trgovišće zagor"
   },
   {
     "last_name": "Šaina",
@@ -48186,8 +48173,7 @@
     "additional_info": "borac, ŽB, 1918. Tisovac, Samobor, poginuo Zarob. obješ.velj., 45",
     "birth_year": "1918",
     "birth_place": "Tisovac, Samobor",
-    "death_type": "poginuo",
-    "death_place": "Zarob. obješ.velj",
+    "death_type": "ubijen",
     "unit_detail": "Žumberačka brigada",
     "rank": "borac",
     "pdf_page": 30,

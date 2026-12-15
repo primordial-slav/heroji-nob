@@ -1545,7 +1545,7 @@
     ],
     "birth_place": "Jasenak, Obrenovac",
     "death_type": "nestao",
-    "death_place": "Sremski front",
+    "death_place": "Đakovo",
     "death_date": "15.04.1945",
     "borrowed": [
       "death_date",
@@ -1971,7 +1971,7 @@
     "occupation": "zemljoradnik",
     "death_type": "streljan",
     "death_date": "05.01.1942",
-    "death_place": "Klenak, Šabac, od Nemaca",
+    "death_place": "Klenak, Šabac",
     "rank": "komandir voda",
     "pdf_x_end": 343.2,
     "party": "KPJ 1941"
@@ -7959,7 +7959,7 @@
     "pdf_file": "posavski-odred.pdf",
     "soldier_id": "0110000288",
     "death_type": "streljan",
-    "death_place": "u selu Kaonice - Teočin, Gornji Milanovac, od četnika",
+    "death_place": "u selu Kaonice - Teočin, Gornji Milanovac",
     "rank": "bolničarka",
     "pdf_x_end": 375.0,
     "occupation": "tekstilna radnica",
@@ -16301,7 +16301,6 @@
     "birth_place": "Mali Borak, Lajkovac",
     "occupation": "zemljoradnik",
     "death_type": "umro",
-    "death_place": "Sahranjen u s. Radanovci, Sječja reka",
     "pdf_x_end": 373.8,
     "other_sources": [
       {
@@ -16317,10 +16316,12 @@
     "borrowed": [
       "birth_year",
       "death_date",
+      "death_place",
       "ethnicity"
     ],
     "birth_year": "1922",
-    "death_date": "1941"
+    "death_date": "1941",
+    "death_place": "Bukova"
   },
   {
     "last_name": "Jeremić",
@@ -16882,8 +16883,8 @@
     "occupation": "zemljoradnik",
     "death_type": "streljan",
     "death_date": "12.1941",
-    "death_place": "u Šapc",
-    "pdf_x_end": 342.6
+    "pdf_x_end": 342.6,
+    "death_place": "Šabac"
   },
   {
     "last_name": "Jevtić",
@@ -17312,7 +17313,7 @@
     "death_date": "12.1944",
     "rank": "borac",
     "pdf_x_end": 376.7,
-    "death_place": "Sremski front",
+    "death_place": "Vukovar",
     "other_sources": [
       {
         "soldier_id": "0082001158",
@@ -17551,7 +17552,7 @@
     "occupation": "zemljoradnik",
     "death_type": "poginuo",
     "death_date": "04.1945",
-    "death_place": "Sremski front",
+    "death_place": "Gorjani, Đakovo",
     "pdf_x_end": 344.3,
     "ethnicity": "Srbin",
     "borrowed": [
@@ -26815,7 +26816,7 @@
     "occupation": "zemljoradnik",
     "death_type": "poginuo",
     "death_date": "01.1945",
-    "death_place": "Bosna",
+    "death_place": "Donji Dragaljevac, Bijeljina",
     "rank": "borac",
     "pdf_x_end": 382.0,
     "party": "KPJ 1939",
@@ -27211,7 +27212,7 @@
     "soldier_id": "0110000986",
     "occupation": "zemljoradnik",
     "death_type": "streljan",
-    "death_place": "u s. Vukona od četnika",
+    "death_place": "u s. Vukona",
     "rank": "borac",
     "pdf_x_end": 375.6
   },
@@ -27888,7 +27889,7 @@
     "occupation": "zemljoradnik",
     "death_type": "poginuo",
     "death_date": "03.1945",
-    "death_place": "Bosna",
+    "death_place": "Obriježje, Janja (Bijeljina)",
     "rank": "borac",
     "pdf_x_end": 341.6,
     "other_sources": [
@@ -29229,10 +29230,10 @@
     "occupation": "opančarski radnik",
     "death_type": "ubijen",
     "death_date": "03.1942",
-    "death_place": "u Šapc",
     "rank": "komandir čete",
     "pdf_x_end": 373.8,
     "party": "KPJ",
+    "death_place": "Šabac",
     "other_sources": [
       {
         "soldier_id": "0109000729",
@@ -29246,7 +29247,8 @@
     "variants": {
       "death": [
         {
-          "date": "02.02.1942"
+          "date": "02.02.1942",
+          "place": "Šabac"
         }
       ]
     }
@@ -30653,7 +30655,6 @@
     "occupation": "zemljoradnik",
     "death_type": "nestao",
     "death_date": "11.1941",
-    "death_place": "na Oglaćenovc",
     "pdf_x_end": 375.7,
     "other_sources": [
       {
@@ -30678,6 +30679,7 @@
         "unit_file": "prva-proleterska-soldiers.json"
       }
     ],
+    "death_place": "Oglaćenovac",
     "ethnicity": "Srbin",
     "borrowed": [
       "ethnicity"
@@ -42037,7 +42039,7 @@
     "soldier_id": "0110001529",
     "death_type": "streljan",
     "death_date": "13.10.1941",
-    "death_place": "u Stepojevcu od Nemaca",
+    "death_place": "u Stepojevcu",
     "pdf_x_end": 377.3,
     "occupation": "berberin"
   },
@@ -65269,7 +65271,7 @@
     "occupation": "obućarski radnik",
     "death_type": "streljan",
     "death_date": "30.11.1941",
-    "death_place": "Palisad, Zlatibor, od Nemaca",
+    "death_place": "Palisad, Zlatibor",
     "pdf_x_end": 341.5
   },
   {
