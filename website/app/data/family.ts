@@ -2149,6 +2149,34 @@ export const familyContributions: FamilyContribution[] = [
     from: 'S. Nožinić, unuk',
     date: '2026-12',
   },
+  {
+    soldierId: '0133021314', // Džalto Mate Perica of Livno (the census's Pero; Porodična arhiva 9990000151, same_as 9022021314): his grandson's
+    // form of 2026-12-16 15:46 (text and name yes, no photo); his son is Tomislav 0112000105 of the Vrhovni štab. His words, his ijekavica
+    text: 'U mladosti HSS-ovac, zatim jedan od prijeratnih sekretara KPJ, vlasnik krojačkog obrta i član KUD-a Dinara u glazbenoj i dramskoj sekciji. Poslije ubistva Stjepana Radića bio je politički zatvorenik u Kraljevini Jugoslaviji. Pod ustaškom okupacijom djelovao je u Livnu u organizaciji pokreta otpora. U jesen 1943. uhapšen je i odveden u koncentracijski logor Jasenovac, gdje je u proljeće 1944. ubijen. Nosilac Partizanske spomenice. Pravo ime mu nije bilo Pero, nego Perica.',
+    from: 'D. Vidović, unuk',
+    date: '2026-12',
+  },
+  {
+    soldierId: '0112000105', // Džalto Petra Tomislav of Livno, Vrhovni štab: his nephew's form of 2026-12-16 15:52 (text and name yes)
+    text: 'Otac mu se zvao Perica, a ne Petar. Perica je 1944. ubijen u koncentracijskom logoru Jasenovac.',
+    from: 'D. Vidović, nećak',
+    date: '2026-12',
+  },
+  {
+    soldierId: '0122961431', // Volf Antuna Josip of Tršće (Porodična arhiva 9990000112): his sister Nevenka's son's form of 2026-12-16 13:04
+    // (text, photo and name yes); the photo is the portrait
+    photo: '0122961431-1.jpg',
+    text: 'Sahranjen je u Tršću.',
+    from: 'S. Brozović, sestrić',
+    date: '2026-12',
+  },
+  {
+    soldierId: '0007002302', // Kardum Šimuna Slavko of Dugopolje, 2. dalmatinska: his grand-nephew's mail of 2026-12-15 (a reply, no permission
+    // lines: unsigned; "slobodno izrežite ili uredite fotografiju"); the clock's reflection at the foot cut away
+    photo: '0007002302-1.jpg',
+    from: 'iz porodične arhive',
+    date: '2026-12',
+  },
 ]
 
 export function contributionsFor(soldierId: string, otherIds: (string | undefined)[] = []): FamilyContribution[] {
