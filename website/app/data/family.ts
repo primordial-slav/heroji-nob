@@ -2177,6 +2177,15 @@ export const familyContributions: FamilyContribution[] = [
     from: 'iz porodične arhive',
     date: '2026-12',
   },
+  {
+    soldierId: '0164003446', // Živič Jožefa "Pepca" of Globoko, the Kozjanski odred's cook: her own oil painting (signed "J. Komadina - Živič")
+    // of the odred crossing the Sotla, April 1945, photographed by Dr. T. Teropšič in 2003, sent 2026-12-17; the user, 12-17: "Yes, on her
+    // card". Not her portrait: in her album only (a piece, no photo), his caption
+    pieces: [{ kind: 'photo', file: '0164003446-1.jpg', caption: 'Jožefa Živič - Pepca. Prehod Kozjancev čez Sotlo pri vasi Dekmanca v aprilu 1945. Foto Tomaž Teropšič, 2003.' }],
+    from: 'dr Tomaž Teropšič, vojni istoričar',
+    origin: 'visitor',
+    date: '2026-12',
+  },
 ]
 
 export function contributionsFor(soldierId: string, otherIds: (string | undefined)[] = []): FamilyContribution[] {
