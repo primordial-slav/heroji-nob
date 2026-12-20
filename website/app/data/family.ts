@@ -2186,6 +2186,29 @@ export const familyContributions: FamilyContribution[] = [
     origin: 'visitor',
     date: '2026-12',
   },
+  {
+    soldierId: '0117000597', // Viđak Arnira Milan of Split (the book's "VIDAK Arnira MILAJM"), Centralna bolnica, fell at the Sutjeska: a
+    // neighbour's form of 2026-12-19 08:30 (A. Krstulović; text yes, name yes); the photo he announced never arrived; name by 344090
+    text: 'Njegovo ime nalazi se u spomen-kosturnici palih boraca na splitskom groblju Lovrinac.',
+    from: 'A. Krstulović, sused',
+    origin: 'visitor',
+    date: '2026-12',
+  },
+  {
+    soldierId: '0132047056', // Viđak Arnira Rajka of Split (the census's "Vidak (Arnina)"), census part Hrvatska, Milan's sister: the same
+    // neighbour's form of 2026-12-19 08:33; the photo he announced never arrived; name patched (ostali_overrides)
+    text: 'Njeno ime i ime njenog brata Milana, koji je poginuo na Sutjesci, nalaze se u spomen-kosturnici palih boraca na splitskom groblju Lovrinac.',
+    from: 'A. Krstulović, sused',
+    origin: 'visitor',
+    date: '2026-12',
+  },
+  {
+    soldierId: '0138002389', // Pavlov Đurica Živan of Kikinda, census part Vojvodina: his grandson's form of 2026-12-20 18:48 (text yes,
+    // name yes); the place of death patched, Pleternica for the census's "Pokternica"
+    text: 'Otac Đurica došao je po njegove ostatke kako bi ga pokopao u Kikindi.',
+    from: 'I. Pavlov, unuk',
+    date: '2026-12',
+  },
 ]
 
 export function contributionsFor(soldierId: string, otherIds: (string | undefined)[] = []): FamilyContribution[] {
