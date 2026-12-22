@@ -1342,6 +1342,15 @@ BRIGADE_CONFIGS = {
         'fathers_name_form': None,
         'original_casing': 'title',
     },
+    173: {
+        'name': 'Nemačka partizanska četa „Ernest Telman“',
+        'json_file': 'ernst-telman-soldiers.json',
+        'language': 'hr',
+        'name_format': 'standard',    # typed from the story, the fields set by hand (parse_telmanovci.py)
+        'has_fathers_name': False,
+        'fathers_name_form': None,
+        'original_casing': 'title',
+    },
     # not units either: the fallen partisans of the 1964 census (Žrtve rata 1941-1945) who have no record of a unit,
     # one part per volume of the census, a republic or province (build_ostali_borci.py, CENSUS_VOLUMES)
     **{code: {

@@ -1,24 +1,29 @@
 """
 The German partisan company "Ernest Telman" (Slavonia, August 1943 - November 1944), from Nail Redžić, Telmanovci, zapisi o
 njemačkoj partizanskoj četi »Ernest Telman« (NIU Narodna armija, Beograd 1984; znaci.org 00001/127.pdf, the site's PDF
-website/public/pdfs/telmanovci.pdf): a book across units.
+website/public/pdfs/telmanovci.pdf): the unit 173, and a book across units.
 
 The company was formed on 15 August 1943 in Slatinski Drenovac by the staff of the 2. (later 6.) korpus of Slavonia's
 Germans and of men who had left the Wehrmacht; it fought with the Podravski odred, the 18. slavonska and the 25. brodska
 brigada, and was dissolved on 14 November 1944. More than a hundred passed through it and, the book says, one in ten
 survived. The book prints no roll: it tells their story and names them as it goes, so each entry here is our short account
-of one person in the book's words, typed with the page open (2026-12-14), boxed at the line that names him.
+of one person in the book's words, typed with the page open (2026-12-14), boxed at the paragraph that names him (until that
+evening at the name alone: the card showed four words of the story).
 
-  list 1   the company's own people: fighters, commanders, nurses;
-  list 2   their families and those of other units the book tells something of.
+  list 1   the company's own people: fighters, commanders, nurses. Since the company has a page of its own (the user,
+           2026-12-14) they are the unit's records (brigade code 173, 0173 + the place in the list: a row added later
+           goes to the end), with the fields set here by hand (PARSER_FIELDS of the field extractor);
+  list 2   their families and those of other units the book tells something of: entries of a book across units.
 
 Out are those the book knows by a given name or a byname alone (Irma, Gerd, Kurt, Karlo, Franc, Cuncika), the corps'
 commanders it only mentions, and the author's informants.
 
-Who is in another book of the site (the 1964 census knows Beta Štumberger's fate, which the author looked for in vain) or in
-a unit, read by hand the same day, is in SAME and in the corrections.
+Who of list 2 is in another book of the site or in a unit, read by hand the same day, is in SAME and in the corrections; who
+of the company is (the 1964 census knows Beta Štumberger's fate, which the author looked for in vain), in the corrections:
+links to the records of the brigades they came from or went to, references of the books across units.
 
-Output: data-extraction/znaci/telmanovci-entries.json (IDs 9212 + the list, three digits, and the place in it, three).
+Output: website/public/ernst-telman-soldiers.json (list 1), then the pipeline for unit 173;
+        data-extraction/znaci/telmanovci-entries.json (list 2; IDs 9212 + the list, three digits, and the place in it, three).
 Usage: python data-extraction/parse_telmanovci.py
 """
 from __future__ import annotations
@@ -31,16 +36,20 @@ sys.stdout.reconfigure(encoding='utf-8')
 HERE = Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE))
 import pdfplumber  # noqa: E402
+from _parser_scaffold import _record  # noqa: E402
 from parse_boj_belokranjcev import Page, boxed  # noqa: E402
 
 BOOK = 'telmanovci'
 PDF = HERE.parent / 'website' / 'public' / 'pdfs' / f'{BOOK}.pdf'
 OUT = HERE / 'znaci' / f'{BOOK}-entries.json'
 PREFIX = '9212'
-LIST = {1: 'Njemačka partizanska četa „Ernest Telman“', 2: 'Uz njemačku partizansku četu „Ernest Telman“'}
+UNIT, UNIT_FILE = '0173', HERE.parent / 'website' / 'public' / 'ernst-telman-soldiers.json'
+AROUND_LIST = 2
+LIST = 'Uz njemačku partizansku četu „Ernest Telman“'
 
 # page | the name as the page has it, where the box goes | surname, given name, byname | role | born: year, place |
 # death: type, day or month or year, place | the account
+# (the company's accounts: the duty, trade, people, party and platoon of each are in DUTIES)
 COMPANY = """
 10|Johan Ivan Muker|Muker, Johan, Deda||1889, Daruvar||prvi politički komesar čete, po godinama najstariji u njoj. Rođen 1889. godine u Daruvaru. U Beču je završio višu zanatsku školu i postao član Socijaldemokratske partije; hapšen dvadeset puta. U Osamnaestoj slavonskoj brigadi bio je komesar čete kad je pozvan na dogovor o formiranju njemačke čete. Krajem 1943. upućen u Glavni štab Hrvatske, gdje je postao politički komesar grupe avijatičara, s kojom je prešao u Italiju i Egipat.
 10|Rudolf Vaupotiš|Vaupotiš, Rudolf, ||,||prvi komandir čete, od septembra 1943. zamjenik komandira. Teže ranjen 12. februara 1944. u selu Vrhovci Gradski i upućen u partizansku bolnicu, gdje je, izgleda, ostao do kraja rata. Prvih godina poslije rata bio je u Zagrebu na liječenju.
@@ -131,45 +140,179 @@ AROUND = """
 60|Đuro Fon|Fon, Đuro, ||,|poginuo, 1944-11, Zvornik|iz Ratne dopisne službe Našice–Valpovo. Krajem juna 1944. upućen u četu „Ernest Telman“, ali se radije vratio u svoju staru jedinicu i s njom u oktobru učestvovao u oslobođenju Beograda. Poginuo mjesec dana kasnije u Bosni, nedaleko od Zvornika.
 62|Branka Skorupana|Skorupan, Branko, ||,||početkom 1945. ranjenik u partizanskoj bolnici na Papuku, smješten s teško ranjenim desetarom čete „Ernest Telman“, s kojim je ranije bio u istoj jedinici.
 """
+# the place in COMPANY | duty | trade | people | party | platoon: what the account says, "borac" where it names no duty; none
+# for those of whom the author knew the name alone
+DUTIES = """
+1|politički komesar čete
+2|komandir čete
+3|zamjenik komandira čete|||| 1. vod
+4|politički komesar čete|||KPJ
+5|komandir čete
+6|politički delegat voda
+7|borac
+8|borac
+9|borac
+10|borac
+11|politički komesar čete|metalostrugar||SKOJ
+12|politički komesar čete|mašinski tehničar||SKOJ
+13|bolničarka|pletilja||KPJ
+14|borac|krojačica||SKOJ
+15|borac
+16|borac|studentkinja||SKOJ
+17|komandir čete|ugostiteljski radnik
+18|politički komesar čete|zidar||KPJ
+19|zamjenik komesara čete||Nijemac
+20|borac||Nijemac
+21|borac|zemljoradnik
+22|politički komesar čete|radnik||KPJ
+23|borac
+24|borac
+25|borac
+26|borac
+27|borac
+28|borac
+29|borac
+30|borac|radnik
+31|borac|||| 2. vod
+32|borac|metalostrugar
+33|borac
+34|borac
+35|borac
+36|borac
+37|politički delegat voda
+38|borac
+39|izviđač||Italijan
+40|komandir čete
+41|politički delegat
+42|borac
+43|borac
+44|borac
+45|borac||Mađar
+46|borac
+47|borac
+48|zamjenik komesara čete
+49|
+50|komandir voda|||| 2. vod
+51|borac
+52|borac
+53|
+54|
+55|
+56|
+57|
+58|desetar
+59|desetar
+60|borac
+61|borac
+"""
 SAME: dict[str, str | list[str]] = {
-    'Kop Đuro': '9021029401', 'Šmid Hinko': '9021042662', 'Štumberger Beta': '9021042666', 'Majer Emilija': ['9061002827', '9022008042'],
-    'Majer Adela': '9061002824', 'Majer Samuel': '9061002838', 'Andelfinger Johan': '9061000336', 'Pihler Hans': ['9061003338', '9077000063'],
-    'Muker Ivan': '9002000796', 'Mesić Ivan': '9021027582', 'Levnajić Branko': '9064000653', 'Marinković Jovan': '9002000659',
-    'Biškup Petar': '9002000084',
+    'Majer Adela': '9061002824', 'Majer Samuel': '9061002838', 'Muker Ivan': '9002000796', 'Mesić Ivan': '9021027582',
+    'Levnajić Branko': '9064000653', 'Marinković Jovan': '9002000659', 'Biškup Petar': '9002000084',
 }
 
 
+MOST_LINES = 12     # of a long paragraph: from two lines over the name
+
+
+def paragraph(words: list[dict], box: tuple) -> tuple:
+    """The box of the paragraph that holds this name: from the indented line over it to the next one, or to a gap (a caption,
+    the page's end)"""
+    lines: list[list[dict]] = []
+    for w in sorted(words, key=lambda w: w['bottom']):
+        if lines and abs(w['bottom'] - lines[-1][0]['bottom']) < 4:
+            lines[-1].append(w)
+        else:
+            lines.append([w])
+    left = [min(w['x0'] for w in l) for l in lines]
+    foot = [max(w['bottom'] for w in l) for l in lines]
+    margin = sorted(left)[len(left) // 2]
+    at = min(range(len(lines)), key=lambda i: abs(foot[i] - box[3] + 1))
+    right = [max(w['x1'] for w in l) for l in lines]
+    edge = sorted(right)[len(right) // 2]
+    opens = [x - margin >= 9 and abs((x - margin) - (edge - y)) > 12 for x, y in zip(left, right)]     # a line as short at its end is a caption's, centred
+    a = b = at
+    while a and not opens[a] and foot[a] - foot[a - 1] < 12:
+        a -= 1
+    while b + 1 < len(lines) and not opens[b + 1] and foot[b + 1] - foot[b] < 12:
+        b += 1
+    if b - a >= MOST_LINES:
+        a = max(a, min(at - 2, b - MOST_LINES + 1))
+        b = min(b, a + MOST_LINES - 1)
+    held = [w for l in lines[a:b + 1] for w in l]
+    return (min(w['x0'] for w in held) - 2, min(w['top'] for w in held) - 2, max(w['x1'] for w in held) + 2, max(w['bottom'] for w in held) + 2)
+
+
+def rows(table: str, pages: dict, pdf) -> list[tuple]:
+    """(place, page, the boxes of the name, surname, given name, byname, role, birth year, birthplace, the death, the account)"""
+    out = []
+    for k, row in enumerate(table.strip().split('\n'), 1):
+        page, shown, who, role, born, died, text = row.split('|')
+        last, given, nick = (x.strip() for x in who.split(','))
+        year, _, place = (x.strip() for x in born.partition(','))
+        n = int(page)
+        if n not in pages:
+            pages[n] = Page(pdf.pages[n - 1])
+        rects = pages[n].anywhere(shown)
+        assert rects, (n, shown)
+        rects = [paragraph(pages[n].words, rects[0])]
+        fate = {}
+        if died:
+            kind, when, where = (x.strip() for x in died.split(',', 2))
+            fate = {'death_type': kind, 'death_year': when[:4], 'when': when, 'death_place': where}
+        out.append((k, n, rects, last, given, nick, role, year, place, fate, text))
+    return out
+
+
+def company(people: list[tuple]) -> list[dict]:
+    duties = {int(c[0]): [x.strip() for x in c[1:]] + [''] * (6 - len(c)) for c in (l.split('|') for l in DUTIES.strip().split('\n'))}
+    assert sorted(duties) == [p[0] for p in people]
+    out = []
+    for k, n, rects, last, given, nick, _role, year, place, fate, text in people:
+        duty, trade, nation, party, platoon = duties[k]
+        # the text opens with the byname ("zvani Žan; ..."), the birth year and place where the account doesn't say them
+        s = _record(last, given, '', (f'zvani {nick}; ' if nick else '') + text)
+        s['birth_year'] = year
+        day = '.'.join(reversed(fate.get('when', '').split('-'))) if fate else ''
+        s.update({f: v for f, v in (('birth_place', place), ('ethnicity', nation), ('occupation', trade), ('rank', duty),
+                                    ('unit_detail', platoon), ('party', party), ('death_type', fate.get('death_type')),
+                                    ('death_date', day), ('death_place', fate.get('death_place'))) if v})
+        boxed(s, n, rects)
+        s['pdf_file'] = f'{BOOK}.pdf'
+        s['soldier_id'] = f'{UNIT}{k:06d}'
+        out.append(s)
+    return out
+
+
+def around(people: list[tuple]) -> list[dict]:
+    out = []
+    for k, n, rects, last, given, nick, role, year, place, fate, text in people:
+        e = {'soldier_id': f'{PREFIX}{AROUND_LIST:03d}{k:03d}', 'name': f'{last} {given}'.strip(), 'last_name': last, 'also': [],
+             'first_name': given, 'nick': nick, 'fathers_name': '', 'birth_year': year, 'born_in': place, 'death_year': '',
+             'units': [], 'list': LIST, 'additional_info': f'{LIST}: {text}'}
+        if role:
+            e['role'] = role
+        if fate:
+            when = fate['when']
+            e.update(death_type=fate['death_type'], death_year=fate['death_year'], **({'death_date': when} if '-' in when else {}),
+                     death_place=fate['death_place'])
+        if e['name'] in SAME:
+            e['same_as'] = SAME[e['name']]
+        out.append(boxed(e, n, rects))
+        out[-1]['pdf_file'] = f'{BOOK}.pdf'
+    return out
+
+
 def main() -> None:
-    out: list[dict] = []
     with pdfplumber.open(PDF) as pdf:
         pages: dict[int, Page] = {}
-        for no, rows in ((1, COMPANY), (2, AROUND)):
-            for k, row in enumerate(rows.strip().split('\n'), 1):
-                page, shown, who, role, born, died, text = row.split('|')
-                last, given, nick = (x.strip() for x in who.split(','))
-                year, _, place = (x.strip() for x in born.partition(','))
-                n = int(page)
-                if n not in pages:
-                    pages[n] = Page(pdf.pages[n - 1])
-                e = {'soldier_id': f'{PREFIX}{no:03d}{k:03d}', 'name': f'{last} {given}'.strip(), 'last_name': last, 'also': [],
-                     'first_name': given, 'nick': nick, 'fathers_name': '', 'birth_year': year, 'born_in': place, 'death_year': '',
-                     'units': [], 'list': LIST[no], 'additional_info': f'{LIST[no]}: {text}'}
-                if role:
-                    e['role'] = role
-                if died:
-                    kind, when, where = (x.strip() for x in died.split(',', 2))
-                    e.update(death_type=kind, death_year=when[:4], **({'death_date': when} if '-' in when else {}), death_place=where)
-                if e['name'] in SAME:
-                    e['same_as'] = SAME[e['name']]
-                rects = pages[n].anywhere(shown)
-                assert rects, (n, shown)
-                out.append(boxed(e, n, rects))
-                out[-1]['pdf_file'] = f'{BOOK}.pdf'
-    ids, names = [e['soldier_id'] for e in out], {e['name'] for e in out}
+        own, others = company(rows(COMPANY, pages, pdf)), around(rows(AROUND, pages, pdf))
+    ids, names = [e['soldier_id'] for e in own + others], {e['name'] for e in others}
     assert len(ids) == len(set(ids)) and not set(SAME) - names, set(SAME) - names
-    OUT.write_text(json.dumps(out, ensure_ascii=False, indent=1), encoding='utf-8')
-    print(f"{len(out)} people ({sum(e['soldier_id'][4:7] == '001' for e in out)} of the company): {sum('role' not in e for e in out)} fighters, "
-          f"{sum('role' in e for e in out)} activists, {sum('same_as' in e for e in out)} in another book")
+    UNIT_FILE.write_text(json.dumps(own, ensure_ascii=False, indent=2), encoding='utf-8')
+    OUT.write_text(json.dumps(others, ensure_ascii=False, indent=1), encoding='utf-8')
+    print(f"the company: {len(own)} people, {sum('death_type' in s for s in own)} with their death; around it {len(others)}: "
+          f"{sum('role' not in e for e in others)} fighters, {sum('role' in e for e in others)} activists, "
+          f"{sum('same_as' in e for e in others)} in another book")
 
 
 if __name__ == '__main__':

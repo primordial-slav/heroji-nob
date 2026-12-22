@@ -244,7 +244,7 @@
     "occupation": "zemljoradnik",
     "death_date": "08.08.1944",
     "pdf_x_end": 415.0,
-    "death_place": "u selu Buštranje metka prilikom upisivanja u jedinačni spisak čete"
+    "death_place": "u selu Buštranje metka"
   },
   {
     "last_name": "Antić",
@@ -616,7 +616,7 @@
     "rank": "borac",
     "unit_detail": "2. četa, 1. bataljon",
     "pdf_x_end": 416.2,
-    "death_place": "Batrovci",
+    "death_place": "u šumi Narači, Vinkovci",
     "other_sources": [
       {
         "soldier_id": "9013002427",
@@ -667,7 +667,15 @@
         "unit_detail": "10. srpska brigada",
         "unit_file": "22-divizija-soldiers.json"
       }
-    ]
+    ],
+    "variants": {
+      "death": [
+        {
+          "date": "12.04.1945",
+          "place": "Batrovci"
+        }
+      ]
+    }
   },
   {
     "last_name": "Anđelković",
@@ -3233,7 +3241,7 @@
     "death_date": "07.10.1944",
     "unit_detail": "1. četa, 1. bataljon",
     "pdf_x_end": 461.9,
-    "death_place": "Jastrebac",
+    "death_place": "Ramni Del, Vlasotince",
     "rank": "komandir čete",
     "other_sources": [
       {
@@ -3430,8 +3438,7 @@
     "occupation": "zemljoradnik",
     "rank": "komandir odeljenja",
     "unit_detail": "1. četa, 3. bataljon",
-    "pdf_x_end": 417.7,
-    "death_place": "(Mesto pogibije i vreme nepoznati.)"
+    "pdf_x_end": 417.7
   },
   {
     "last_name": "Jovanović",
@@ -4060,7 +4067,7 @@
     "rank": "borac",
     "unit_detail": "protivtenkovska četa",
     "pdf_x_end": 422.7,
-    "death_place": "Oštro koplje",
+    "death_place": "Smailjavić, Podujevo",
     "other_sources": [
       {
         "soldier_id": "0096000285",
@@ -4235,7 +4242,7 @@
     "pdf_file": "10-srpska.pdf",
     "soldier_id": "0088000111",
     "pdf_x_end": 422.7,
-    "death_place": "Oštro koplje",
+    "death_place": "Smailjavić, Podujevo",
     "birth_place": "Petrovac, Pirot",
     "ethnicity": "Srbin",
     "occupation": "pekarski radnik",
@@ -4410,7 +4417,7 @@
     "rank": "borac",
     "unit_detail": "protivtenkovska četa",
     "pdf_x_end": 465.0,
-    "death_place": "Oštro koplje",
+    "death_place": "Smailjavić, Podujevo",
     "other_sources": [
       {
         "soldier_id": "0096000319",
@@ -4917,7 +4924,6 @@
     "full_name": "Lepojević R Ratko",
     "additional_info": "rođen u Vlasotincu, Srbin, radnik u NOB od druge polovine avgusta 1944, u Brigadi od 26. 8. 1944, komandir odeljenja u 1. četi 4. bataljona, poginuo 8. 2. 1945. prilikom napada na Ilića brdo (kod sela Donje Trešnjice), Mali Zvornik. Sahranjen na položaju pod Ilića brdom, Mali Zvornik.",
     "birth_year": "",
-    "death_type": "poginuo",
     "pdf_page": 23,
     "pdf_y": 256.7,
     "pdf_x": 154.6,
@@ -4926,12 +4932,13 @@
     "birth_place": "Vlasotince",
     "soldier_id": "0088000127",
     "ethnicity": "Srbin",
-    "death_date": "08.02.1945",
     "rank": "komandir odeljenja",
     "unit_detail": "1. četa, 4. bataljon",
     "pdf_x_end": 460.5,
-    "death_place": "Sakar",
     "occupation": "radnik",
+    "death_place": "Ilića brdo, Donja Trešnjica, Mali Zvornik",
+    "death_type": "poginuo",
+    "death_date": "08.02.1945",
     "other_sources": [
       {
         "soldier_id": "0096000352",
@@ -5488,7 +5495,7 @@
     "death_date": "12.04.1945",
     "rank": "borac",
     "pdf_x_end": 467.1,
-    "death_place": "Sakar",
+    "death_place": "u šumi Narači, Vinkovci",
     "other_sources": [
       {
         "soldier_id": "9025010516",
@@ -5515,10 +5522,6 @@
     "birth_date": "10.04.1923",
     "variants": {
       "death": [
-        {
-          "date": "1945",
-          "place": "Vinkovci"
-        },
         {
           "date": "08.02.1945",
           "place": "Sakar"
@@ -5981,7 +5984,6 @@
     "full_name": "Milošević Đorđa Mirko",
     "additional_info": "rođen 20. 9. 1919. u selu Gornja Kupinovica, Leskovac, Srbin, zemljoradnik, u NOB od prve polovine oktobra 1944, u Brigadi od 10. 10. 1944, borac 1. čete 4. bataljona, poginuo 8. 2. 1945. prilikom napada na Ilića brdo (kod sela Donje Trešnjice), Mali Zvornik. Sahranjen kod crkve sela Donje Trešnjice, Mali Zvornik.",
     "birth_year": "1919",
-    "death_type": "poginuo",
     "pdf_page": 26,
     "pdf_y": 496.4,
     "pdf_x": 109.1,
@@ -5991,7 +5993,6 @@
     "soldier_id": "0088000157",
     "ethnicity": "Srbin",
     "occupation": "zemljoradnik",
-    "death_date": "08.02.1945",
     "rank": "borac",
     "unit_detail": "1. četa, 4. bataljon",
     "pdf_x_end": 415.4,
@@ -6018,13 +6019,15 @@
         "unit_file": "22-divizija-soldiers.json"
       }
     ],
-    "death_place": "Budišić",
+    "death_place": "Ilića brdo, Donja Trešnjica, Mali Zvornik",
+    "death_type": "poginuo",
+    "death_date": "08.02.1945",
     "birth_date": "20.09.1919",
     "variants": {
       "death": [
         {
           "date": "09.02.1945",
-          "place": "Budišić"
+          "place": "Ilića brdo, Donja Trešnjica, Mali Zvornik"
         }
       ]
     }
@@ -6674,7 +6677,8 @@
     "death_date": "11.1944",
     "rank": "borac",
     "unit_detail": "2. četa, 1. bataljon",
-    "pdf_x_end": 466.4
+    "pdf_x_end": 466.4,
+    "death_place": "Pirot"
   },
   {
     "last_name": "Mišić",
@@ -6853,7 +6857,8 @@
     "occupation": "zemljoradnik",
     "death_date": "05.1944",
     "rank": "borac",
-    "pdf_x_end": 421.7
+    "pdf_x_end": 421.7,
+    "death_place": "Kukavica, Vranje"
   },
   {
     "last_name": "Mladenović",
@@ -6983,10 +6988,10 @@
     "soldier_id": "0088000182",
     "ethnicity": "Srbin",
     "occupation": "seoski sluga",
-    "death_date": "1944",
     "rank": "kurir",
     "unit_detail": "2. bataljon",
     "pdf_x_end": 422.0,
+    "death_date": "07.1944",
     "other_sources": [
       {
         "soldier_id": "9025037922",
@@ -7405,7 +7410,15 @@
         "rank": "borac",
         "unit_file": "12-srpska-soldiers.json"
       }
-    ]
+    ],
+    "variants": {
+      "death": [
+        {
+          "date": "18.06.1944",
+          "place": "kod Oruglicace, Jablanica"
+        }
+      ]
+    }
   },
   {
     "last_name": "Momčilović",
@@ -7651,7 +7664,7 @@
     "death_date": "25.02.1945",
     "unit_detail": "3. četa, 1. bataljon",
     "pdf_x_end": 464.4,
-    "death_place": "Amulić",
+    "death_place": "Amajić, Mali Zvornik",
     "other_sources": [
       {
         "soldier_id": "0096000535",
@@ -7795,7 +7808,6 @@
     "full_name": "Nikolić Milana Pavle",
     "additional_info": "rođen 15. 6. 1920. u selu Stara Brezovica, Vranje, Srbin, zemljoradnik, u NOB od 1. 8. 1944, u Brigadi od 7. 8. 1944, borac 3. čete 3. bataljona, poginuo 12- 4. 1945, u 6 časova ujutro, prilikom forsiranja reke Spačve u šumi Narači (Sremski front). Sahranjen u zajedničkoj grobnici u šumi Narači, Vinkovci.",
     "birth_year": "1920",
-    "death_type": "poginuo",
     "pdf_page": 33,
     "pdf_y": 491.4,
     "pdf_x": 158.6,
@@ -7805,11 +7817,9 @@
     "soldier_id": "0088000202",
     "ethnicity": "Srbin",
     "occupation": "zemljoradnik",
-    "death_date": "1945",
     "rank": "borac",
     "unit_detail": "3. četa, 3. bataljon",
     "pdf_x_end": 465.2,
-    "death_place": "Spačva (Srem)",
     "other_sources": [
       {
         "soldier_id": "9013002451",
@@ -7848,6 +7858,12 @@
         "unit_detail": "10. srpska brigada",
         "unit_file": "22-divizija-soldiers.json"
       }
+    ],
+    "death_type": "poginuo",
+    "death_date": "12.04.1945",
+    "death_place": "Spačva (Srem)",
+    "borrowed": [
+      "death_place"
     ],
     "birth_date": "15.06.1920"
   },
@@ -8391,7 +8407,7 @@
     "rank": "komandir odeljenja",
     "unit_detail": "1. bataljon, mitraljeska četa",
     "pdf_x_end": 421.5,
-    "death_place": "Batrovci",
+    "death_place": "u šumi Narači, Vinkovci",
     "other_sources": [
       {
         "soldier_id": "9013002453",
@@ -8508,8 +8524,8 @@
     "variants": {
       "death": [
         {
-          "date": "1945",
-          "place": "Vinkovci"
+          "date": "12.04.1945",
+          "place": "Batrovci"
         }
       ]
     }
@@ -8798,7 +8814,7 @@
     "rank": "borac",
     "unit_detail": "3. četa, 4. bataljon",
     "pdf_x_end": 465.2,
-    "death_place": "u Užicu",
+    "death_place": "Užice",
     "other_sources": [
       {
         "soldier_id": "0096000600",
@@ -8844,7 +8860,7 @@
     "death_date": "09.1944",
     "rank": "borac",
     "pdf_x_end": 420.5,
-    "death_place": "Malošište",
+    "death_place": "Severno od Vlasotinca",
     "other_sources": [
       {
         "soldier_id": "0087000311",
@@ -9165,9 +9181,9 @@
     "soldier_id": "0088000231",
     "ethnicity": "Srbin",
     "occupation": "rudarski radnik",
-    "death_date": "1944",
     "rank": "borac",
-    "pdf_x_end": 465.3
+    "pdf_x_end": 465.3,
+    "death_date": "05.1944"
   },
   {
     "last_name": "Purić",
@@ -9685,6 +9701,7 @@
     "rank": "borac",
     "unit_detail": "1. četa, 4. bataljon",
     "pdf_x_end": 419.2,
+    "death_place": "Užice",
     "other_sources": [
       {
         "soldier_id": "9025017504",
@@ -9697,11 +9714,17 @@
     ],
     "ethnicity": "Srbin",
     "borrowed": [
-      "death_place",
       "ethnicity"
     ],
-    "death_place": "Mali Zvornik",
-    "birth_date": "15.08.1920"
+    "birth_date": "15.08.1920",
+    "variants": {
+      "death": [
+        {
+          "date": "1945",
+          "place": "Mali Zvornik"
+        }
+      ]
+    }
   },
   {
     "last_name": "Savić",
@@ -9917,7 +9940,7 @@
     "rank": "borac",
     "unit_detail": "2. četa, 3. bataljon",
     "pdf_x_end": 415.9,
-    "death_place": "Klinovac",
+    "death_place": "Rosuljak, Buštranje, Vranje",
     "birth_year": "1924",
     "borrowed": [
       "birth_year"
@@ -9966,11 +9989,11 @@
       "death": [
         {
           "date": "16.02.1944",
-          "place": "Klinovac"
+          "place": "Rosuljak, Buštranje, Vranje"
         },
         {
           "date": "21.07.1944",
-          "place": "Klinovac"
+          "place": "Rosuljak, Buštranje, Vranje"
         }
       ]
     }
@@ -10234,7 +10257,7 @@
     "rank": "borac",
     "unit_detail": "3. četa, 3. bataljon",
     "pdf_x_end": 415.9,
-    "death_place": "Klinovac",
+    "death_place": "Rosuljak, Buštranje, Vranje",
     "other_sources": [
       {
         "soldier_id": "0087000350",
@@ -11282,7 +11305,7 @@
     "rank": "komandir voda",
     "unit_detail": "protivtenkovska četa",
     "pdf_x_end": 457.8,
-    "death_place": "Oštro koplje",
+    "death_place": "Smailjavić, Podujevo",
     "other_sources": [
       {
         "soldier_id": "0096000743",
@@ -11769,7 +11792,7 @@
     "rank": "borac",
     "unit_detail": "protivtenkovska četa",
     "pdf_x_end": 466.5,
-    "death_place": "Oštro koplje",
+    "death_place": "Smailjavić, Podujevo",
     "other_sources": [
       {
         "soldier_id": "0096000811",
@@ -12490,7 +12513,7 @@
     "rank": "borac",
     "unit_detail": "2. četa, 3. bataljon",
     "pdf_x_end": 459.7,
-    "death_place": "Klinovac",
+    "death_place": "Rosuljak, Vranje",
     "other_sources": [
       {
         "soldier_id": "0096000869",
@@ -13518,7 +13541,7 @@
     "rank": "borac",
     "unit_detail": "2. četa, 1. bataljon",
     "pdf_x_end": 422.0,
-    "death_place": "Strezimirovci",
+    "death_place": "Tumba, Crna Trava",
     "other_sources": [
       {
         "soldier_id": "0087000526",
@@ -13660,10 +13683,10 @@
     "soldier_id": "0088000354",
     "ethnicity": "Srbin",
     "occupation": "rudarski radnik",
-    "death_date": "1944",
     "rank": "borac",
     "unit_detail": "2. bataljon",
-    "pdf_x_end": 461.4
+    "pdf_x_end": 461.4,
+    "death_date": "08.1944"
   },
   {
     "last_name": "Đorić",

@@ -743,6 +743,7 @@
     "birth_place": "Erdevik, Sid",
     "soldier_id": "0083000031",
     "pdf_x_end": 319.1,
+    "death_date": "22.10.1944",
     "other_sources": [
       {
         "soldier_id": "9013004322",
@@ -1295,6 +1296,8 @@
     "birth_place": "Čalma, Sremska Mitrovica",
     "soldier_id": "0083000054",
     "pdf_x_end": 324.9,
+    "death_date": "22.10.1944",
+    "death_place": "Sava",
     "other_sources": [
       {
         "soldier_id": "9027007934",
@@ -1319,12 +1322,8 @@
     ],
     "ethnicity": "Srbin",
     "borrowed": [
-      "death_date",
-      "death_place",
       "ethnicity"
-    ],
-    "death_date": "1944",
-    "death_place": "Skela kod obren"
+    ]
   },
   {
     "last_name": "Dzetvaj",
@@ -1929,7 +1928,9 @@
     "pdf_file": "6-vojvodjanska.pdf",
     "birth_place": "Stara Pazova",
     "soldier_id": "0083000081",
-    "pdf_x_end": 325.9
+    "pdf_x_end": 325.9,
+    "death_date": "22.10.1944",
+    "death_place": "Sava, Umka"
   },
   {
     "last_name": "Ikqnig",
@@ -3447,6 +3448,8 @@
     "birth_place": "Grgurevci, Sremska Mitrovica",
     "soldier_id": "0083000138",
     "pdf_x_end": 320.3,
+    "death_date": "22.10.1944",
+    "death_place": "Sava, Umka",
     "other_sources": [
       {
         "soldier_id": "9027008090",
@@ -3471,12 +3474,8 @@
     ],
     "ethnicity": "Srbin",
     "borrowed": [
-      "death_date",
-      "death_place",
       "ethnicity"
-    ],
-    "death_date": "1944",
-    "death_place": "Umka"
+    ]
   },
   {
     "last_name": "Lekić",
@@ -5255,7 +5254,9 @@
     "pdf_file": "6-vojvodjanska.pdf",
     "birth_place": "Šuljam, Sremska Mitrovica",
     "soldier_id": "0083000212",
-    "pdf_x_end": 356.6
+    "pdf_x_end": 356.6,
+    "death_date": "22.10.1944",
+    "death_place": "Sava, Umka"
   },
   {
     "last_name": "Petro",
@@ -7033,7 +7034,9 @@
     "pdf_file": "6-vojvodjanska.pdf",
     "birth_place": "Laćarak, Sremska Mitrovica",
     "soldier_id": "0083000282",
-    "pdf_x_end": 323.6
+    "pdf_x_end": 323.6,
+    "death_date": "22.10.1944",
+    "death_place": "Sava, Umka"
   },
   {
     "last_name": "Stojič",
@@ -7886,7 +7889,9 @@
     "pdf_file": "6-vojvodjanska.pdf",
     "birth_place": "Stare Sove",
     "soldier_id": "0083000317",
-    "pdf_x_end": 345.1
+    "pdf_x_end": 345.1,
+    "death_date": "22.10.1944",
+    "death_place": "Sava, Umka"
   },
   {
     "last_name": "Vozar",
@@ -8006,6 +8011,8 @@
     "birth_place": "Šašinci, Sremska Mitrovica",
     "soldier_id": "0083000321",
     "pdf_x_end": 344.7,
+    "death_date": "22.10.1944",
+    "death_place": "Sava, Umka",
     "other_sources": [
       {
         "soldier_id": "9027008752",
@@ -8018,12 +8025,8 @@
     ],
     "ethnicity": "Srbin",
     "borrowed": [
-      "death_date",
-      "death_place",
       "ethnicity"
-    ],
-    "death_date": "1944",
-    "death_place": "Obrenovac"
+    ]
   },
   {
     "last_name": "Vukšani",
@@ -11595,7 +11598,6 @@
     "fathers_name": "",
     "full_name": "Obradović Vlada",
     "additional_info": "zvani Kameni; Spisak štabova i komandi 6. vojvođanske brigade: komandant 2. bataljona; komandant 3. bataljona.",
-    "birth_year": "",
     "pdf_page": 2,
     "pdf_y": 293.9,
     "pdf_x": 240.8,
@@ -11624,7 +11626,29 @@
       ]
     ],
     "soldier_id": "0083010129",
-    "rank": "komandant bataljona"
+    "rank": "komandant bataljona",
+    "other_sources": [
+      {
+        "soldier_id": "9214276020",
+        "name": "Obradović Vlada, Kameni",
+        "additional_info": "OBRADOVIĆ Vlada – Kameni (Ašanja, 1920 – Šimanovci, 1944), čobanin. U NOB stupio 1942. godine. Istakavši se hrabrošću postavljen za komandira čete, a zatim za komandanta bataljona koji je vodio borbe u Sremu. Poginuo za mitraljezom koji je tek bio zaplenio. Narodni heroj.",
+        "source_url": "https://biblioteka.poreklo.rs/ResCarta/jsp/RcWebImageViewer.jsp?doc_id=6b106046-9636-495b-a1d2-ee797e7c60e3/00000001/00000001/00007956&pg_seq=276",
+        "source_page": 274,
+        "ref_book": "ulice-beograda"
+      }
+    ],
+    "birth_place": "Ašanja",
+    "borrowed": [
+      "birth_place",
+      "birth_year",
+      "death_date",
+      "death_place",
+      "death_type"
+    ],
+    "birth_year": "1920",
+    "death_type": "poginuo",
+    "death_date": "1944",
+    "death_place": "Šimanovci"
   },
   {
     "last_name": "Obsić",

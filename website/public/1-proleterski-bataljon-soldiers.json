@@ -1186,7 +1186,7 @@
     "soldier_id": "0120000041",
     "birth_place": "Šibenik",
     "death_type": "poginuo",
-    "death_date": "1944",
+    "death_date": "12.1944",
     "death_place": "kod Lovinca u Lici",
     "other_sources": [
       {
@@ -2033,7 +2033,6 @@
     "soldier_id": "0120000063",
     "birth_place": "Betina, Šibenik",
     "death_type": "poginuo",
-    "death_date": "1942",
     "ethnicity": "Hrvat",
     "occupation": "ribar",
     "death_place": "Livno",
@@ -2064,6 +2063,10 @@
         "since": "1942-10-03",
         "unit_file": "2-dalmatinska-soldiers.json"
       }
+    ],
+    "death_date": "12.1942",
+    "borrowed": [
+      "death_date"
     ]
   },
   {
@@ -2684,7 +2687,7 @@
     "soldier_id": "0120000087",
     "birth_place": "Zlarin, Šibenik",
     "death_type": "poginuo",
-    "death_date": "1943",
+    "death_date": "09.1943",
     "other_sources": [
       {
         "soldier_id": "9206000891",
@@ -2709,6 +2712,7 @@
     ],
     "ethnicity": "Hrvat",
     "borrowed": [
+      "death_date",
       "ethnicity"
     ],
     "variants": {
@@ -3386,8 +3390,8 @@
     "soldier_id": "0120000114",
     "birth_place": "Šepurine, Šibenik",
     "death_type": "poginuo",
-    "death_date": "1943",
     "death_place": "Sutjeska",
+    "death_date": "06.1943",
     "other_sources": [
       {
         "soldier_id": "9206001359",
@@ -3401,6 +3405,9 @@
         "pdf_y_end": 320.5,
         "ref_book": "sibenik-zrtvama-do-pobjede-i-slobode"
       }
+    ],
+    "borrowed": [
+      "death_date"
     ]
   },
   {
@@ -3935,6 +3942,14 @@
         "source_url": "https://biblioteka.poreklo.rs/ResCarta/jsp/RcWebImageViewer.jsp?doc_id=6b106046-9636-495b-a1d2-ee797e7c60e3/00000001/00000001/00001279&pg_seq=292",
         "source_page": 270,
         "ref_book": "zbornik-heroja-1957"
+      },
+      {
+        "soldier_id": "9214345010",
+        "name": "Ivetić Vojislav",
+        "additional_info": "IVETIĆ Vojislav (Prilika, Livno, 1920–1943), rođen u selu Prilika kod Livna, BiH. Kada je buknuo ustanak jula 1941. stavlja se na čelo ustaničke čete protiv ustaša u selu Kazanaca. Postaje politički komesar Prve partizanske jedinice u selu Gornji Kazanci septembra 1941. godine, vodeći borbu protiv Italijana i četnika u Livanjskom polju u Dalmaciji.",
+        "source_url": "https://biblioteka.poreklo.rs/ResCarta/jsp/RcWebImageViewer.jsp?doc_id=6b106046-9636-495b-a1d2-ee797e7c60e3/00000001/00000001/00007956&pg_seq=345",
+        "source_page": 343,
+        "ref_book": "ulice-beograda"
       }
     ],
     "ethnicity": "Srbin",
@@ -4165,7 +4180,6 @@
     "soldier_id": "0120000135",
     "birth_place": "Vodice, Šibenik",
     "death_type": "poginuo",
-    "death_date": "1942",
     "death_place": "kod Krašića na Žumberku",
     "other_sources": [
       {
@@ -4214,8 +4228,10 @@
         "unit_file": "13-proleterska-soldiers.json"
       }
     ],
+    "death_date": "12.1942",
     "ethnicity": "Hrvat",
     "borrowed": [
+      "death_date",
       "ethnicity"
     ]
   },
@@ -5245,8 +5261,8 @@
     "soldier_id": "0120000175",
     "birth_place": "Savar, Zadar",
     "death_type": "poginuo",
-    "death_date": "1942",
-    "death_place": "u selu Stojdraga na Žumberku",
+    "death_date": "11.1942",
+    "death_place": "kod Stojdrage u Žumberku",
     "other_sources": [
       {
         "soldier_id": "0006003034",
@@ -5260,7 +5276,15 @@
         "pdf_y_end": 598.5,
         "unit_file": "13-proleterska-soldiers.json"
       }
-    ]
+    ],
+    "variants": {
+      "death": [
+        {
+          "date": "12.1942",
+          "place": "kod Stojdrage u Žumberku"
+        }
+      ]
+    }
   },
   {
     "last_name": "Kovačević",
@@ -7187,7 +7211,7 @@
     ],
     "birth_year": "1922",
     "death_type": "poginuo",
-    "death_date": "1942",
+    "death_date": "07.1942",
     "death_place": "Sela kod j.polj"
   },
   {
@@ -7506,7 +7530,15 @@
         "pdf_y_end": 450.8,
         "unit_file": "13-proleterska-soldiers.json"
       }
-    ]
+    ],
+    "variants": {
+      "death": [
+        {
+          "date": "02.01.1943",
+          "place": "Krašić"
+        }
+      ]
+    }
   },
   {
     "last_name": "Milošević",
@@ -9994,7 +10026,6 @@
     "soldier_id": "0120000346",
     "birth_place": "Betina, Šibenik",
     "death_type": "poginuo",
-    "death_date": "1943",
     "death_place": "Sutjeska",
     "ethnicity": "Hrvat",
     "occupation": "zemljoradnik",
@@ -10054,6 +10085,10 @@
         "pdf_x_left": 25.6,
         "unit_file": "1-dalmatinska-soldiers.json"
       }
+    ],
+    "death_date": "05.1943",
+    "borrowed": [
+      "death_date"
     ],
     "variants": {
       "death": [
@@ -13240,7 +13275,8 @@
     "soldier_id": "0120000463",
     "birth_place": "Karlovac",
     "death_type": "poginuo",
-    "death_date": "1944"
+    "death_date": "03.1944",
+    "death_place": "Prilišće"
   },
   {
     "last_name": "Šaša",

@@ -145,10 +145,14 @@ COLUMN_BOOKS = {'dotrscina-strijeljani',            # (a life a page, its facts 
                 'boj-belokranjcev',            # a guard platoon's roster and Bela krajina's assembly members: village, no fate
                 'zagreb-zbornik-sjecanja-1982',  # the First Zagreb detachment, the saboteurs of 1941, the city committee: the fate where it says
                 'telmanovci',                  # the German company in Slavonia: our account of each man in the book's words
+                'botic',                       # the clerks' union's dead: a line a person, its facts typed by hand (parse_botic.py)
+                'ulice-beograda',              # the people of Belgrade's streets: the facts typed by hand (parse_ulice_beograda.py)
+                'ulice-zrenjanina',            # the people of Zrenjanin's streets: the same (parse_ulice_zrenjanina.py)
                 'kamnik-zbornik'}              # Kamnik's dead by village: birth, death, where, how, by whom, activity
 # a column book that lists the living with the dead and leaves many with no fate at all (the Pohorje roster's "Arh
 # Matevž, 1926, Prevalje"): no death where the entry gives none, rather than the lists of the fallen's "poginuo"
-FATE_UNSTATED = {'pohorski-partizani-1943', 'boj-belokranjcev', 'zagreb-zbornik-sjecanja-1982', 'telmanovci'}
+FATE_UNSTATED = {'pohorski-partizani-1943', 'boj-belokranjcev', 'zagreb-zbornik-sjecanja-1982', 'telmanovci', 'botic',
+                 'ulice-beograda', 'ulice-zrenjanina'}
 # a book of which one list only is a table: its other lists' entries are read as text (Crna Trava's heroes, whose
 # paragraphs give the birth and the death in words: "rođen 1924. u selu Mačkatici")
 COLUMN_LISTS = {'crna-trava': 'Oni koji su u naše danas i sutra ugradili svoje živote'}
@@ -187,6 +191,11 @@ PRINTS_TWICE = {'spomenica-crnogorskim-antifasistima'}
 LEFT_OUT = {
     '9019000982',   # Vukas Pere Đuro of Močila, "Strijeljan kao dezerter kod Močila 11. 4. 1945." (0060002337, 2026-10-30)
     '9036000261',   # Debeljak Josip, one of the seven secretaries of the SKOJ, killed in Zagreb on 15. 10. 1931: not this war (2026-12-13)
+    '9119000041',   # Vujačić Todorov Petar of Riječani, taken from his village and killed by the 10. hercegovačka in 1943: a man
+                    # our own side killed, no fighter (0043900040, 2026-12-14)
+    '9119000076',   # Draganić Gojov Đorđije of Broćanac, in the movement until May 1942, "kada pristupa četnicima", hid after the
+                    # liberation and took his own life when found (0122961281; board 100, 2026-12-14)
+    '9020006058',   # Hebain Ivan Marjan, "Pog u kvislin formac": fell in a quisling formation (0131006058, 2026-12-15)
 }
 
 
@@ -476,6 +485,8 @@ ONE_MAN = [
     ('9003000727', '9022033377', 'Crnogorac Jovanov Gojko: Trebinjci and the census, Tulje 1928, Ivan sedlo 1945'),
     ('9060000056', '9148000011', 'Vemić Matije Nikola of Pljevlja, b. 1914, airman, fell 5. 4. 1945 at Plitvice: Prilog u '
                                  'krvi and Verni, which unit_named read as the 19. sjevernodalmatinska (0079900191; board 82)'),
+    ('9057000057', '9061001562', 'Griner Simon, b. 1897, a doctor of Sarajevo, took his own life in Italy in 1944: the '
+                                 'doctors\' list and Jevreji Jugoslavije (board 100, 2026-12-14)'),
 ]
 # pairs a reading found, two records of 122 or the census parts a letter or a name form apart, which no block by name
 # brings together (the deeper search of 2026-12-04, quality/deep_dups.py, written on the user's "fix them yourself"):
@@ -487,6 +498,7 @@ ONE_MAN_PAIRS = {frozenset(p[:2]) for p in ONE_MAN}
 # the IDs two records of 122 had before ONE_MAN joined them: the one that went still opens the man's card (old 122 ID
 # -> the record's, written into moved-ids.json with the men moved to a unit), since links to it may be out
 MERGED_IDS = {
+    '0122963241': '0001001132',   # Božović Spaeo: his entry 9160000308 went into 9160000026, a reference of the 1. proleterska's (2026-12-15)
     '0122010532': '0122957805',   # Kupres Marka Miloš: the hero book's record, joined to Kožuhe's (2026-11-21)
     # Bijelo Polje's records, joined to the Spomenica's (2026-11-22): the four Ćorović of Lozna and Ivanje, Bulatović Milena
     # readers' reports of 2026-11-22: U rovovima Srema's "Erar Jovo" is the 1. krajiška's Eror Jeke Jovo (a reference);
@@ -509,6 +521,7 @@ MERGED_IDS = {
     # to 0043900044 held the census's second entry of him (9022033377, b. 1928, Ivan sedlo), a census record of its own
     # since; a second run found no holder and dropped the address (05's check of chain81, 2026-12-01)
     '0122963483': '0043900044',
+    '0122963297': '0122963250',   # Milić Đokov Labud (Kuči): his line among the holders of the Spomenica joined his own entry (board 96, 2026-12-14)
     '0122930284': '0122010961',   # Sotirović Velina Mirko: the two hero books' records, joined through Crna Trava's
     '0122010673': '0122930277',   # Milenović Jeftimije Sinadin: the same
     # the records whose man a unit's record holds through a Poreklo book's entry (the builder leaves their entries out,
@@ -545,10 +558,41 @@ MERGED_IDS = {
     # Ivo Lola Ribar (ONE_MAN and the hero books' rule, the user, 2026-11-28): the 1982 hero book's record and the census's,
     # joined to the 1957 book's (its entry loads first; his portrait re-keyed to it)
     '0122021009': '0122010921', '0136005353': '0122010921',
+    # the company Ernest Telman's men, a unit of their own since 2026-12-14 (173): 122's records of the lead's chain e5119b3e
+    '0122927476': '0173000022', '0122928990': '0173000013', '0122929323': '0173000017', '0122973199': '0173000002',
+    '0122973200': '0173000003', '0122973201': '0173000005', '0122973202': '0173000006', '0122973203': '0173000007',
+    '0122973204': '0173000008', '0122973205': '0173000009', '0122973206': '0173000010', '0122973207': '0173000015',
+    '0122973208': '0173000016', '0122973209': '0173000018', '0122973210': '0173000019', '0122973211': '0173000020',
+    '0122973212': '0173000021', '0122973213': '0173000024', '0122973214': '0173000025', '0122973215': '0173000026',
+    '0122973216': '0173000027', '0122973217': '0173000028', '0122973218': '0173000029', '0122973219': '0173000030',
+    '0122973220': '0173000031', '0122973221': '0173000032', '0122973222': '0173000033', '0122973223': '0173000034',
+    '0122973224': '0173000036', '0122973225': '0173000037', '0122973226': '0173000041', '0122973227': '0173000043',
+    '0122973228': '0173000044', '0122973229': '0173000049', '0122973230': '0173000050', '0122973231': '0173000051',
+    '0122973232': '0173000052', '0122973233': '0173000053', '0122973234': '0173000054', '0122973235': '0173000055',
+    '0122973236': '0173000056', '0122973237': '0173000057', '0122973238': '0173000058', '0122973239': '0173000059',
+    '0122973240': '0173000060', '0122973241': '0173000061',
 }
 # entries checked by hand to be two men, where the rules would join them (a hero and an entry that names no father,
 # of one name and birth year)
 TWO_MEN = [
+    ('9006000275', '9002000925', 'Popović Branko of Kazanci (Nikšić), 4. proleterska, fallen at Kupres on 14. 8. 1942, is '
+                                 'not the narodni heroj Popović Obrada Branko of Verići (Banja Luka), drowned in the '
+                                 'Sana in July 1944 (board 98, 2026-12-14)'),
+    ('9006000275', '9001000845', 'the same, against the Zbornik of 1957'),
+    ('9142000014', '9025025539', 'the narodni heroj Živković Radosava Živko of Buče (Berane), a general after the war, is '
+                                 'not the census\'s Živković (Milan) Živko of Trnjane (Požarevac), fallen at Gračanica in 1944'),
+    ('9142000014', '9005001886', 'nor the Živković Živko of Makce (Veliko Gradište) who came home with the Medalja za hrabrost'),
+    ('9002001313', '9005001886', 'the same, against Narodni heroji Jugoslavije'),
+    ('9042004772', '9022010578', 'Zorić Mile Dušan of Otiš (Sanski Most), a holder of the Spomenica, is not the census\'s '
+                                 'Zorić (Milan) Dušan of Prkosi (Bosanski Petrovac), fallen in 1945'),
+    ('9086000244', '9022008702', 'Stupar Jovana Mile-Mijo of Skakavac (Bosanski Petrovac), fallen on Zelengora in June 1943, '
+                                 'is not the census\'s Stupar (Jovo) Mile of Kršlje (Bosanski Novi), dead at Bosanski Novi'),
+    ('9007001456', '9022004217', 'Čović Dmitra Nikola of Široka Kula, alive in Belgrade after the war, is not the census\'s '
+                                 'Čović (Dragutin) Nikola of Donji Jelovac (Bosanska Dubica), fallen at Belgrade in 1944'),
+    ('9160000391', '9021027430', 'Mitrović Mirkov Milan of Gornja Kržanja (Kuči), died in 1986, is not the census\'s Mitrović '
+                                 '(Mirko) Milan of Donje Predrijevo (Orahovica), fallen in 1943'),
+    ('9016001815', '9025023124', 'Jovanović Milosava Života of Preljina, shot at Čačak on 11. 12. 1941, is not the census\'s '
+                                 'Jovanović (Milosav) Života of Obrenovac, fallen at Obrenovac in 1944'),
     ('9085000107', '9001000745', 'Nikolić Živojin-Žoja of Stubline (Obrenovac), killed at Han Pijesak in January 1942, '
                                  'is not the narodni heroj Nikolić Vujice Živojin-Brka of Stol (Babušnica)'),
     ('9085000107', '9002000819', 'the same, against Narodni heroji Jugoslavije\'s entry of Brka'),

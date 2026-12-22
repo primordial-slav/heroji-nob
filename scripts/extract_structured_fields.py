@@ -68,11 +68,12 @@ FIELDS = ['birth_place', 'ethnicity', 'occupation', 'rank', 'unit_detail', 'deat
 # Units whose parser sets the fields itself and whose text is written from them, not printed: Druga proleterska's
 # list gives only names under a place and date ("poginuo 1. juna 1943, Tjentište (Sutjeska); ..."), and read again
 # its campaign's period would be a death date, "poginuo ili nestao" a death
-PARSER_FIELDS = {39, 121, 150, 170, 171, 172}   # Druga proleterska; the pioneer company (its 1990s deaths are no
+PARSER_FIELDS = {39, 121, 150, 170, 171, 172, 173}   # Druga proleterska; the pioneer company (its 1990s deaths are no
                                            # falls); the protection battalion (its bases are the unit detail, its
                                            # birth dates read as deaths); the Cankarjev bataljon (its deserters and
                                            # men who fell on the other side); the Kokrški odred (its section
-                                           # headings in each entry read as places)
+                                           # headings in each entry read as places); the company „Ernest
+                                           # Telman“ (accounts of ours from its story, the fields typed with them)
 # the books of those units that print a bio all the same, read as any other: the Druga proleterska's Borci Sutjeske
 # chapter and its Požega company's dead (2026-10-24: 1,234 records, and the 195 of its own list that merged a Borci
 # Sutjeske entry, had gone unread with the unit)
@@ -88,7 +89,13 @@ LOCATIVE_PLACES = {'Manjači': 'Manjača', 'Peći': 'Peć', 'Jajcu': 'Jajce', '�
                    'Somborn': 'Sombor', 'Somboru': 'Sombor', 'Zadr': 'Zadar', 'Zadru': 'Zadar', 'Sabac': 'Šabac',
                    'Šapcu': 'Šabac', 'Sapcu': 'Šabac', 'Stoca': 'Stolac', 'Sremeka Mitrovica': 'Sremska Mitrovica',
                    'Žumberk': 'Žumberak', 'Žumberku': 'Žumberak',     # (the vote's "na Žumberku" -> Žumberk)
-                   'Ibra': 'Ibar', 'Ibru': 'Ibar'}
+                   'Ibra': 'Ibar', 'Ibru': 'Ibar',
+                   # the rivers men drowned in (2026-12-14)
+                   'Korane': 'Korana', 'Korani': 'Korana', 'Une': 'Una', 'Uni': 'Una', 'Drave': 'Drava', 'Vrbasa': 'Vrbas',
+                   'Vrbasu': 'Vrbas', 'Jezavi': 'Jezava', 'Plitvičkim Jezerima': 'Plitvička jezera',
+                   'Plitvičkim jezerima': 'Plitvička jezera',
+                   # "kod Pljevalja" stood on 174 cards as the town's name (2026-12-14)
+                   'Pljevalja': 'Pljevlja', 'Jajc': 'Jajce', 'Pelješc': 'Pelješac', 'Pelješcu': 'Pelješac'}
 
 
 def fix_place(value: str) -> str:
@@ -273,8 +280,8 @@ MONTHS = ('januara|februara|marta|aprila|maja|juna|jula|avgusta|augusta|septembr
 YEAR = r'(?:18|19)\d\d'
 DATE = (rf'(?:(?:\d{{1,2}}|00)\.\s?(?:\d{{1,2}}|[IVX]{{1,4}})\.?\s?{YEAR}'      # 17. 01. 1945 / 1.11.1944 / 16. IV 1944
         rf'|\d{{1,2}}\.?\s?(?:{MONTHS})\s{YEAR}'                              # 3. decembra 1944 / 4 januara 1945
-        rf'|(?:(?:krajem|početkom|sredinom|polovinom|koncem|tokom|u toku|u)\s)?(?:{MONTHS})\s(?:mesecu\s|mjesecu\s)?{YEAR}'   # aprila 1945
-        rf'|(?:(?:krajem|početkom|sredinom|polovinom|koncem|tokom|u toku|[Pp]roljeće|[Pp]roleće|[Ll]jeto|[Ll]eto|[Jj]esen|[Zz]ima)\s)?{YEAR})'
+        rf'|(?:(?:krajem|početkom|sredinom|polovinom|koncem|tokom|u toku|u)\s)?(?:{MONTHS})\s(?:mj?esec[au]\s)?{YEAR}'   # aprila 1945
+        rf'|(?:(?:(?<![a-zčćžšđ])|(?<=\bu))(?:krajem|početkom|sredinom|polovinom|koncem|tokom|u toku|[Pp]roljeće|[Pp]roleće|[Ll]jeto|[Ll]eto|[Jj]esen|[Zz]ima)\s)?{YEAR})'
         rf'(?:\.?\s*god(?:ine|\.))?')
 DATE_RE = re.compile(DATE)
 MONTH_SET = set(MONTHS.split('|'))
@@ -284,19 +291,46 @@ BIRTH_DATE_RE = re.compile(rf'^(?:[Rr]ođen[a]?\s+(?:je\s+)?)?(?:{DATE}|[\s.,]*\
 DEATH_KW = {
     'poginuo': 'poginuo', 'poginula': 'poginuo', 'padel': 'poginuo', 'padla': 'poginuo', 'pal': 'poginuo',
     'umro': 'umro', 'umrla': 'umro', 'umrl': 'umro', 'preminuo': 'umro', 'podlegao': 'umro', 'podlegla': 'umro',
-    'nestao': 'nestao', 'nestala': 'nestao', 'pogrešan': None,
+    'nestao': 'nestao', 'nestala': 'nestao',
+    # "utopio se u Savi aprila 1945", "udavio se u Drimu 24. IV 1945", "smrznuo se na maršu" (2026-12-14, board 94): the
+    # kind the units' parsers give it; after the war it is "umro" (death)
+    'utopio': 'poginuo', 'utopila': 'poginuo', 'udavio': 'poginuo', 'udavila': 'poginuo',
+    'smrznuo se': 'poginuo', 'smrznula se': 'poginuo', 'podlegel': 'umro',
     'streljan': 'streljan', 'streljana': 'streljan', 'strijeljan': 'streljan', 'strijeljana': 'streljan', 'ustreljen': 'streljan',
     'ubijen': 'ubijen', 'ubijena': 'ubijen', 'zaklan': 'ubijen', 'zaklana': 'ubijen',
     'obješen': 'ubijen', 'obješena': 'ubijen', 'obešen': 'ubijen', 'obešena': 'ubijen', 'ubit': 'ubijen', 'ubita': 'ubijen',
 }
-DEATH_RE = re.compile(r'\b(' + '|'.join(k for k, v in DEATH_KW.items() if v) + r')\b', re.I)
+# the Slovene lists' missing ("pogrešan od 20. julija 1944", "(pogrešan 14.2. 1945)", "pogrešan na pohodu"), as their
+# parsers set them; not the Serbo-Croatian "pogrešan podatak"
+MISSING = r'pogrešana?(?=\s*(?:od|na|pri|v|ob|kot|leta|\d|[),.;]|$))'
+DEATH_RE = re.compile(r'\b(' + '|'.join(DEATH_KW) + rf')\b|\b({MISSING})', re.I)
+# the scan's slips in the verb itself, which hid the whole death (board 94): "poginuc kod Klisa", "pogi nuo na Braču", "pog
+# nuo", "poginuou Šolti", "poginu« 17. 12. 1944", "po-ginuo"; "poginu 4. 6. 1943" is the aorist
+#  (a whole "poginuo" stays as printed, its capital and all: the sentences and "Nestao (poginuo)" are told by them)
+VERB_SLIPS = ((re.compile(r'\b(p)oginu-\s?la\b', re.I), r'\1oginula'),
+              (re.compile(r'\b(p)oginuou\s*(?=\w)', re.I), r'\1oginuo u '),
+              (re.compile(r'\b(p)oginuoje\b', re.I), r'\1oginuo je'),
+              (re.compile(r'\b(p)o(?:\.\sginuo|ginuto(?=\s\d))\b', re.I), r'\1oginuo'),             # "Po. ginuo marta 1945"
+              (re.compile(r'\b(p)oginuob\.\s*(?=\d|[a-z])', re.I), r'\1oginuo 6. '),       # "poginuob. 4. 1945": a 6
+              (re.compile(r'\b(p)(?:(?!oginuo)ogi\s?nu[oc]|og\s?nu[oc]|o[ -]ginuo|oginu(?:c|oo|ö)?(?![\w])|oginu0(?=\W|\d)|oginuo(?=[«*\'"„^\d]|i\b)i?)'
+                          r'[«*\'"„(^]*\s*', re.I), r'\1oginuo '),
+              # "pognnuo 5. aprila 1945", "poganuo", "pogpnuo", "pogiginuo", "pogi nula" (the 4., 18. and 21. srpska's scans)
+              (re.compile(r'\b(p)og(?!inu[ol])(?:\w{0,4}|i?\w? )nuo(?=\W|\d|$)\s*', re.I), r'\1oginuo '),
+              (re.compile(r'\b(p)og(?!inu[ol])(?:\w{0,4}|i?\w? )nula(?=\W|\d|$)\s*', re.I), r'\1oginula '),
+              # "Do sada vođen kao da se utopio u Savi ... U stvari preplivao Savu, zarobljen od ustaša i ubijen"
+              (re.compile(r'\bkao da (?:se |je )?(?:utopio|poginuo|nestao)\b[^;]*?(?=(?-i:\.\s*[A-ZČĆŽŠĐ])|;|$)', re.I), ' '))
 # a relative's death told in the man's entry, no death of his: "Jedan je brat poginuo", "Sestra Stana poginula mu je u lipnju
 # 1943", "brata koji je kao partizan poginuo 1942", "sin Danilo poginuo je jula 1943" (2026-11-04). Not a duty ("medicinska
 # sestra poginula"), the brigade "Braća Radić", nor a man described so with a comma before his death ("sin Videna ..., poginuo")
 KIN_DEATH_RE = re.compile(
     r'(?<!medicinska\s)(?<!bolnička\s)(?<!med\.\s)\b(?:[Bb]rat|[Bb]rata|[Bb]raća(?!\s+Radi)|[Ss]estra|[Ss]estru|[Oo]tac|[Oo]ca|[Ss]in|[Ss]ina'
     r'|[Ss]inovi|[Kk]ći|[Kk]ćer|[Kk]ćerka|[Mm]ajka|[Mm]ajku|[Mm]už|[Mm]uža)\b'
-    r'[^.;,]{0,40}?\b(?:poginu\w+|str[ie]+ljan\w*|ubijen\w*|umr[oli]\w*|nesta[oli]\w*)\b[^.;]*')
+    r'[^.;,]{0,40}?\b(?:poginu\w+|str[ie]+ljan\w*|ubijen\w*|umr[oli]\w*|nesta[oli]\w*|utopi[ol]\w*|udavi[ol]\w*)\b[^.;]*')
+# the same told after the name: "njen muž Miljenko-Brico, koji je također poginuo u V ofanzivi", "(žena sveštenika Jovana
+# Miodragovića, koji je poginuo u Miljevini)": two women stood as fallen (2026-12-14). Not "sin Petra, koji je": that may be he
+KIN_WHO_RE = re.compile(
+    r'\b(?:muž|brat|otac|majka|sestr[aeu]|žena\s+\w+)\b[^.;]{0,70}?\bkoj[iae]\s+(?:je|su)\s+(?:\w+\s+){0,3}?'
+    r'(?:poginu\w+|str[ie]+ljan\w*|ubijen\w*|umr[oli]\w*|nesta[oli]\w*)\b[^.;]*', re.I)
 # a death told in the active voice, the soldier its object: "strijeljali ga Nijemci u Užicu", "uhvatili ga četnici i
 # zaklali", "koji su ga streljali kod VTZ u Čačku", "ubili su je ustaše" (not "ubio je": he did the killing)
 _ACTIVE_VERB = r'(?:streljal|strijeljal|ubil|zaklal|objesil|obesil|zaklao|ubio)[a-z]*'
@@ -304,6 +338,16 @@ _ACTIVE_VERB = r'(?:streljal|strijeljal|ubil|zaklal|objesil|obesil|zaklao|ubio)[
 ACTIVE_DEATH_RE = re.compile(rf'\b(?:(?:ga|ju|su\s+je)\s+(?:[\w-]+\s+){{0,3}}?(?P<v1>{_ACTIVE_VERB})'
                              rf'|(?P<v2>{_ACTIVE_VERB})\s+(?:su\s+)?(?:ga|ju)\b'
                              rf'|(?P<v3>{_ACTIVE_VERB})\s+su\s+je\b|(?P<v4>(?:streljal|strijeljal|ubil|zaklal|objesil|obesil)i)\s+je\b)', re.I)
+# the same with the capture told first: "zarobili ga četnici i poslije zvjerskog mučenja ubili u Makovištu", "uhvatili je
+# četnici u Bogatiću i zaklali", "zarobili ga Nijemci kao ranjenika i strijeljali na Palisadu" (2026-12-14, board 94: 50 fallen
+# of the Užički and Dragačevski lists without a death on their cards). Within one sentence (a figure's full stop ends
+# none), with no one else's death ("ubili mu brata") between
+_CAPTURED = r'(?:uhvatil|zarobil|pronašl|otkril|mučil|napal|uhapsil|ranil|izdal|odvel)i'
+CAPTURED_THEN_RE = re.compile(
+    rf'\b(?:{_CAPTURED}\s+(?:su\s+)?(?:ga|je|ju)|(?:ga|ju|su\s+je)\s+{_CAPTURED})\b'
+    r'(?P<mid>(?:[^.;]|(?<=\d)\.){0,140}?)'
+    r'(?:\bi|\bpa|\bte|\bzatim|,)\s+(?P<how>(?:[^.;,](?!\b(?:mu|joj|im)\b)){0,45}?)\b'
+    r'(?P<v5>(?:streljal|strijeljal|ubil|zaklal|objesil|obesil)i)\b(?!\s+(?:mu|joj|im|još)\b)', re.I)
 ACTIVE_KIND = {'streljal': 'streljan', 'strijeljal': 'streljan', 'ubil': 'ubijen', 'zaklal': 'ubijen', 'objesil': 'ubijen',
                'obesil': 'ubijen', 'zaklao': 'ubijen', 'ubio': 'ubijen'}
 # who did it, after the verb: "strijeljali ga Nijemci na Banjici", "ubili su ga bugarski vojnici kod Vlasotinca"
@@ -359,12 +403,94 @@ _ENEMY = (r'(?:Nijem|Njem|Nem|četni|ustaš|domobran|Talijan|Italijan|Bugar|Mađ
           r'njemačk|nemačk|ustašk|četničk|bugarsk|talijansk|italijansk|mađarsk|domobransk|neprijateljsk|fašističk)[\w-]*')
 # whose men they were: "četnici DM", "protiv četnika Draže Mihailovića"
 _LEADER = r'(?:\s+(?:DM|D\.\s?M\.|Draže\s+Mihailovića|Draže|Ljotića|Nedića|Pavelića))?'
-ENEMY_RE = re.compile(rf'\b(?:protiv|sa?|od)\s+{_ENEMY}{_LEADER}(?:(?:\s*,\s*|\s+i\s+|\s+)(?:{_ENEMY}){_LEADER})*')
+ENEMY_RE = re.compile(rf'\b(?:protivu?|sa?|od)\s+{_ENEMY}{_LEADER}(?:(?:\s*,\s*|\s+i\s+|\s+)(?:{_ENEMY}){_LEADER})*')
 # a battle, an attack, a crossing named before its place: "u bici na Sutjesci", "u bici za ranjenike na Neretvi", "u
 # borbama kod Bijeljine", "pri napadu na Kotor Varoš", "pri prelasku preko Drave", "u toku bitke na Neretvi"
 BATTLE_RE = re.compile(r'\b(?:u\s+(?:bici|bitci|bitki|borbama|jednoj\s+od\s+borbi(?:\s+brigade)?|okršaju|sukobu|zasjedi|zasedi|pokretu|'
                        r'toku\s+(?:bitke|borbi|borbe))(?:\s+za\s+ranjenike)?|(?:pri|prilikom)\s+(?:napadu|napada|prelasku|'
                        r'prelaska|proboju|proboja|povlačenju|povlačenja)|na\s+položaju|na\s+položajima)\b\s*', re.I)
+
+
+# two villages' lists of their fallen that print only the years or the month beside the name, the heading saying the rest
+# (2026-12-14, 40 men without a death on their cards): "Poginuli borci, Piskavica: Bukša Đure Milutin (1915–1944), borac 11.
+# krajiške brigade", "Poginuli Srbi iz Duvna u NOR-u 1941–1945, Baljci: 85. Ćevap Stevana Đorđe, 1903, 04—1943. Piva borac 5. ..."
+FALLEN_LIST_RE = re.compile(
+    r'^Poginuli borci, [^:]+: [^(;]+\(1[89]\d\d\s*[–—-]\s*(?P<died>194[1-5])\), borac\b'
+    r'|^Poginuli Srbi iz Duvna[^:]*: (?:\d+\. )?[^,]+, 1[89]\d\d, (?:(?P<month>0\d|1[0-2])\s?[–—.-]\s?)?(?P<year>194[1-5])[.,]?\s*(?P<place>.*?)\s+borac\b')
+MONTH_SLIPS = {'juno': 'juna', 'novemb': 'novembra', 'febmara': 'februara', 'maria': 'marta'}
+
+
+# A man who took his own life (board 100, 2026-12-14: 50 cards had no death, a score more the census's): "izvršio samoubistvo",
+# "ubio se", "sam se ubio", "se je sam ustrelil"; an attempt is none ("pokušao izvršiti", "u nameri da izvrši")
+SELF_KILLED_RE = re.compile(
+    r'\bi[sz]t?vrši(?:o|la)\s+(?:je\s+)?(?P<mid>(?:19\d\d\.?\s+)?)samou\w+'
+    r'|\b(?:(?:sam|sama|nehotice|nehotično|slučajno)\s+)?se\s+(?:je\s+)?(?:(?:sam|sama|nehotice|slučajno)\s+)?(?:ubi(?:o|la)|ustreli?la?)\b(?!\s+(?:ga|je|ju)\b)'
+    r'|\bubi(?:o|la)\s+(?:je\s+)?se\b(?:\s+(?:slučajno|nehotice))?', re.I)
+# so as not to be taken alive, hunted, wounded, or by accident: the books' "poginuo"; in prison, ill, or in despair: "umro"
+_NOT_TAKEN = re.compile(r'\bda\s[^.;]{0,60}?\bruk[eu]\b|\buruke\b|\bopkol|zarobljavanj|predavši|došli da ga|otkri(?:li|ven|vanj)|bezizlazn|nehoti|slučaj', re.I)
+_IN_DESPAIR = re.compile(r'depresi|rastrojst|obol[ei]|razbol|\btifus|mučen|\bzatvor|\blogor|nepoznatih razloga', re.I)
+_HUNTED = re.compile(r'ranjen|ranjav|ranil|\bruke\b|četni|ustaš|N[ij]*em[ac]|neprijat|teror|proganjan|proboj|borb|žandar|mađar|bugar|[Ii]talijan', re.I)
+# "da ne bi živ pao u ruke neprijatelju 8-IV-1944 u Kavadaru", "da ne padne ustašama u ruke u Rastoci": out of the way of the
+# day and the place after it; so the weapon, a commissar's duty, the terror that drove him
+_LEST_RE = re.compile(r'\s*,?\s*\bda\s+(?:[^\s.;,\d]+\s+){1,7}?(?:u\s?ruke|[^\s.;,\d]+(?:ke|ve)\s+ruke)\b(?:\s+(?:n\w*p\w*ij\w*|gestapo\w*|(?:agent\w*\s+)?Specijaln\w+\s+polici\w+|'
+                      r'N[ij]*emcima|N[ij]*emaca|četnicima|ustašama|fašistima|nedićevcima))?\s*,?', re.I)
+_SELF_HOW_RE = re.compile(r'\s*,?\s*\b(?:(?:ručnom\s+)?bombom|trovanjem|v[j]?ešanjem|iz\s+puške|kao\s+teški\s+ranjenik(?:\s+na\s+nosilima)?|obol[ij]\w*\s+od\s+tifusa|'
+                          r'pod\s+pritiskom\s+[^.;,\d]*?terora|(?:od|zbog)\s+terora\s+[^.;,\d]*|u\s+bijegu\s+pred\s+\w+|u\s+(?:psihičkom|nervnom)\s+rastrojstvu|'
+                          r'u\s+(?:teškoj\s+)?depresi\w+(?:\s+stanju)?|u\s+agoniji|iz\s+nepoznatih\s+razloga)\b', re.I)
+_DAY_BEFORE_RE = re.compile(rf'(?P<day>(?:\d{{1,2}}\.\s?(?:\d{{1,2}}\.|[IVX]{{1,4}}\.?|(?:{MONTHS}))\s?|(?:(?:krajem|početkom|sredinom)\s+)?(?:{MONTHS})\s)194\d)'
+                            r'\.?\d?\s*(?:god(?:ine|\.))?\s*,?\s*(?:je\s+)?$', re.I)
+
+
+_HYPHEN_DATE_RE = re.compile(r'(?<![\w-])([l\d]?\d)\s?-\s?((?:[IVXl1]\s?){1,5})-\s?(194\d)(?!\d)')
+
+
+def hyphen_dates(text: str) -> str:
+    """"Poginuo 29-X-1941 u Šujici", as the books of the national heroes print their days (2026-12-14: 125 of them showed the
+    year alone, and the census's place): "29. X 1941", the month's I also where the scan read 1 or l ("15-111-1945")"""
+    def day(m):
+        month = re.sub(r'\s', '', m.group(2)).replace('1', 'I').replace('l', 'I')
+        if month not in ('I', 'II', 'III', 'IV', 'V', 'VI', 'VII', 'VIII', 'IX', 'X', 'XI', 'XII'):
+            return m.group(0)
+        return f"{m.group(1).replace('l', '1')}. {month} {m.group(3)}"
+    return re.sub(r',(?=\s+Za\s+narodnog\s+heroja\b)', '.', _HYPHEN_DATE_RE.sub(day, text))
+
+
+def self_killed(text: str) -> str:
+    """The entry with his suicide told as the books tell any other death, "poginuo" or "umro", the day printed before it
+    ("u decembru 1943. godine izvršio samoubistvo", "5. prosinca 1944. ubila se") behind it, for death() to read"""
+    m = SELF_KILLED_RE.search(text)
+    if not m or DEATH_RE.search(text[:m.start()]):
+        return text
+    before, after = text[:m.start()], text[m.end():]
+    ends = [s.end() for s in re.finditer(rf'(?<=[{L}]{{3}})\.\s+(?=[{U}])|(?<=19\d\d)\.\s+(?=[{U}])|;\s', before)]
+    here = before[ends[-1] if ends else 0:]                             # his sentence, and the one before it
+    near = before[ends[-2] if len(ends) > 1 else 0:]
+    stop = re.search(rf'^\s*\.\s+(?=[{U}])|(?<=[{L}]{{2}})\.\s+(?=[{U}])|;\s|(?<=19\d\d)\.\s+(?=[{U}])|,\s+(?=Za\s+narod)', after)
+    rest, tail = (after[:stop.start()], after[stop.start():]) if stop else (after, '')
+    told = here + m.group(0) + rest
+    year = re.search(r'19(?:4[6-9]|[5-9]\d)', rest) or re.search(r'po(?:sle|slije)\s+(?:rata|oslobođenja)', here + rest)
+    if year or not _NOT_TAKEN.search(told) and (_IN_DESPAIR.search(near + rest) and not re.search(r'ranjeni[kc]|teško ranjen', near + rest)
+                                                or not _HUNTED.search(near + rest)):
+        verb = 'umrla' if re.search(r'ila\b', m.group(0)) else 'umro'
+    else:
+        verb = 'poginula' if re.search(r'ila\b', m.group(0)) else 'poginuo'
+    rest = _SELF_HOW_RE.sub('', _LEST_RE.sub(' ', rest))
+    day = None if DATE_RE.search(rest) else _DAY_BEFORE_RE.search(re.sub(
+        rf'\bu\s+({_LOC_MONTHS})\s+(?=194\d)', lambda l: _GENITIVE_MONTH[l.group(1).lower()] + ' ', before))
+    when = m.group('mid') or (day.group('day') + '. ' if day else '')
+    return f'{before}{verb} {when}{rest.strip()}{tail}'
+
+
+SAME_YEAR_RE = re.compile(r'\b((?:poginu|umr|streljan|strijeljan|ubijen|nesta)\w*(?:\s+je)?\s+(?:[^\s.,;]+\.?\s+){0,3}?)iste\s+god(?:ine\b|\.)')
+
+
+def same_year(text: str) -> str:
+    """"U NOVJ od 27. X 1944, poginuo 27. XII iste godine kod sela Tojšići": the year is the last one named before it (the
+    14. srpska dates its fallen so; 70 cards had the place and no date, 2026-12-14)"""
+    def year(m):
+        years = re.findall(r'(?<!\d)19[34]\d(?!\d)', text[:m.start()])
+        return f'{m.group(1)}{years[-1]}. godine' if years else m.group(0)
+    return SAME_YEAR_RE.sub(year, text)
 
 
 def scan_slips(text: str) -> str:
@@ -373,22 +499,90 @@ def scan_slips(text: str) -> str:
     "u jaruzi Usovičkog Potoka kod Tjentišta" (2026-11-04)"""
     t = re.sub(r'\b((?:18|19)\d\d)\s*,\s*(god(?:ine|\.))', r'\1. \2', text)
     t = re.sub(r'\bgo[dđ][a-zčćžšđ]{2,3}[ec]\b(?<!godine)', 'godine', t)
+    t = re.sub(r'\bu\s?(?=(?:prolj?eće|lj?eto|jesen)\s+19[34]\d)', '', t)        # "u Rastoci u jesen 1944", "uproleće 1944"
     t = re.sub(r'\bubici\b', 'u bici', t)
     t = re.sub(r'\bu\s+napdu\b', 'u napadu', t)
+    # (board 94) a month in the locative is the date's ("poginuo kod Travnika u maju 1944": it stood at the place's end, and
+    # the card kept the year alone); a date's dots the scan made commas or dropped ("7. 3, 1945", "30 4. 1945", "27 IX 1943")
+    t = re.sub(rf'\bu\s+({_LOC_MONTHS})\s+(?=(?:18|19)\d\d)', lambda m: _GENITIVE_MONTH[m.group(1).lower()] + ' ', t, flags=re.I)
+    t = re.sub(r'(?<![\d./-])(\d{1,2})(?:[.,]\s?|\s)(0?[1-9]|1[0-2]|[IVX]{1,4})[.,]\s?(?=19\d\d)', r'\1. \2. ', t)
+    t = re.sub(r'(?<![\d./-])(\d{1,2})\s([IVX]{1,4})\s(?=19\d\d)', r'\1. \2 ', t)
+    # (board 95) the year in two digits: "poginuo 25. 9. 42. pri napadu na Jajce", "poginuo 20. 4. 45. god."
+    t = re.sub(r'(?<![\d./-])(\d{1,2}\.\s?(?:0?[1-9]|1[0-2]|[IVX]{1,4})\.\s?)(4[1-5])\.?(?=[\s,;]|$)(?!\s?\d)', r'\g<1>19\2.', t)
+    # the day the scan made letters: "poginuo I. veljače 1945", "umro u Moroviću U. 04. 1945" (the 11th: his second entry prints
+    # "11. 04. 1945"), "II. 07. 1944"; a month with its capital ("Juna 1943"), which the date's pattern doesn't know
+    t = re.sub(rf'\b(U|II|I)\.\s?(?=(?:[IVX]{{1,4}}\.?|(?:0?[1-9]|1[0-2])\.|{MONTHS})\s?194[1-5])',
+               lambda m: {'I': '1. '}.get(m.group(1), '11. '), t)
+    t = re.sub(rf'\b({MONTHS.title()})(?=\s19[34]\d)', lambda m: m.group(1).lower(), t)
     t = re.sub(r'\bu\s+jaruzi\s+[^,.;]*?\s+(?=kod\s)', '', t)
+    # what is left of "godine" after the year stood at the place's end ("na Grkavcu . godin", "kod Medka . god", "na Drvaru .
+    # godne"), and so did a month cut short or misread before it ("na Braču juno 1944", "kod Knina novemb 1944")
+    t = re.sub(r'(?<=\b19[34]\d)[\s.]*\b(?:godin|go\sdine|godne|gocline|goline|gorttnp|godgae|odine|uodinc|ine|god(?=\s*$|\si\she\b))\b\.?', '. godine', t)
+    t = re.sub(r'(?<=\b19[34]\d)\.\s\.(?=godine\b)', '. ', t)
+    t = re.sub(r'\b(juno|novemb|febmara|maria)(?=\s19[34]\d)', lambda m: MONTH_SLIPS[m.group(1)], t)
+    # "u" the scan or the book made a capital or a "V": "Poginuo V borbi protiv Nijemaca", "umro u bolnici V Zemunu", "1943.U
+    # Brodarevu" (never after a full stop and a space, where a new sentence starts: "U Brigadi od 1944")
+    t = re.sub(r"(?<!\.\s)(?<![\w.])V'?\s(?=(?:borb|bici|rejonu|pokretu|širem|Zemunu)\w*)", 'u ', t)
+    t = re.sub(rf'(?:(?<=\b19[34]\d\.)|(?<=[a-zčćžšđ,]\s)|(?<=^\s))U\s(?=borb|š[iu]\w|konc|[{U}][a-zčćžšđ])', ' u ', t)
+    t = re.sub(r'\b(Krajem|Početkom|Sredinom)(?=\s(?:[a-zčćžšđ]+\s)?19[34]\d)', lambda m: m.group(1).lower(), t)
 
     def month(m):
         word = m.group(2)
         if word in MONTH_SET:
             return m.group(0)
         near = difflib.get_close_matches(word, MONTH_WORDS, n=1, cutoff=0.72)
+        if near == ['marta'] and word[0] == 'a':   # (board 95) "15. aprpta 1945", "13. apršta": April, not March
+            near = ['aprila']
         return f'{m.group(1)}{near[0]}{m.group(3)}' if near else m.group(0)
     return re.sub(r'(\b\d{1,2}\.\s*)([a-zčćžšđ]{4,10})(\s+(?:18|19)\d\d)', month, t)
+# (board 97, 2026-12-14) what stands between the verb and the place in the longer books: whom the fight was against ("u
+# borbi protiv njemačkih i četničkih snaga u selu Dolima", "protiv njemačkih snaga, dijelovi 7. SS „Princ Eugen“ divizije,
+# kod Hadžića"), whose attack it was ("prilikom napada njemačkih jedinica na njen odred u Bučiku"), the offensive ("za
+# vrijeme 6. neprijateljske ofanzive, u borbama na području Karaule"), his unit told by "isti" or "njen", the half of a month
+_TO_PLACE = (r'(?:(?:selu|sela|selima|brdu|brda|vrhu|planini|planine|mjestu|mjesta|mestu|mesta|rejonu|reonu|području|okolini|predjelu|blizini|'
+             r'zaseoku|koliba|kolibama|koti|visu|rijeci|reci|položaju|položajima|kosi|putu|mostu|frontu|s\.|željezničke\s+stanice|železničke\s+stanice)\s*)?')
+_AT_PLACE = rf'(?:u|v|na|kod|iznad|ispod|pod|oko|pored|preko|ispred|blizu|kraj|između|pri|za|sremskom)\s+{_TO_PLACE}(?-i:[{U}])'
+_FOUGHT = rf'(?:(?!\bprotivu?\b|\s{_AT_PLACE}|,\s+(?!{_ENEMY})(?-i:[{U}])|(?:{MONTHS})\.?,?\s+(?-i:[{U}])|[^\d\sIVX]\s*\.\s+(?-i:[{U}])).)'
+# (what, its stand-in, whether it goes also where a place stands before it: True, False, or 'after', there alone)
+FIGHT_WORDS = (
+    (re.compile(rf'\b(?:u\s+)?(?:(?:žestokoj\s+|teškoj\s+)?borb(?:i|ama)\s+)?\bprotivu?\s+{_FOUGHT}{{3,120}}(?=,?\s{_AT_PLACE}|,\s+(?-i:[{U}]))', re.I), ', ', False),
+    (re.compile(rf'\b(?:prilikom|pri|u|za\s+vr[ij]*eme)\s+napad[au]\s+{_ENEMY}(?:\s+i\s+{_ENEMY})*(?:\s+(?:snaga|jedinica|trupa|avijacije|aviona))?'
+                rf'(?:\s+na\s+(?-i:[{L}])\w*(?:\s+(?!u\b|na\b|kod\b)(?-i:[{L}])\w*)?)?(?=[\s,.]|$)', re.I), ' ', False),
+    (re.compile(rf'\b(?:prilikom|pri|u)\s+napad[au]\s+na\s+(?:{_ENEMY}\s+)?(?:uporište|garnizon|položaj\w*|kolonu|posadu)\s+(?=(?:u\s+|kod\s+|na\s+)?(?-i:[{U}]))', re.I), ' ', False),
+    (re.compile(r',?\s*\b(?:za|u)\s+vr[ij]*eme\s+(?:trajanja\s+)?(?:[IVX]+\.?|\d\.|prve|druge|treće|četvrte|pete|šeste|sedme)\s+(?:neprijateljske\s+)?of[ae]nzive\b,?', re.I), ' ', True),
+    (re.compile(r',?\s*\bu\s+(?:toku\s+)?\d\.\s+(?:neprijateljsk(?:oj|e)\s+)?of[ae]nziv[ei]\b,?', re.I), ' ', True),
+    (re.compile(r',?\s*\bu\s+(?:njen\w+\s+redovima|ist(?:oj|om)\s+(?:brigadi|jedinici|bataljonu|diviziji|odredu|četi))\b', re.I), ' ', True),
+    (re.compile(r'\bu\s+(?:prvoj|drugoj)\s+polovini\b', re.I), ' ', True),
+    # "na Raduši u bici za ranjenike na Neretvi", "na Zelengori u bici na Sutjesci": the battle after the place it was at
+    (re.compile(rf',?\s*\bu\s+(?:početku\s+borbe|bit?ci)\s+(?:za\s+ranjeni\w+\s+)?na\s+(?:rijeci\s+)?(?-i:[{U}])\w+', re.I), '', 'after'),
+    (re.compile(r'\bza\s+vr[ij]*eme\s+borb[ei]\b(?:\s+za\s+oslobođenje(?:\s+grada)?)?', re.I), ' ', True),
+    (re.compile(r'^\s*,?\s*nesretnim\s+slučajem\b', re.I), ' ', True),
+    (re.compile(r',?\s*\bna\s+dužnosti\b.*$|,?\s*\b(?:u\s+(?:završn\w+\s+)?borb\w+\s+)?za\s+oslobođenje\s+.*$'
+                r'|\s*[—–-]\s*prim\.?\s*red\b.*$', re.I), '', 'after'),
+    (re.compile(rf',?\s*\bna\s+dužnosti\s+(?:(?-i:[{L}])\w*\s+){{1,4}}(?={_AT_PLACE})', re.I), ' ', False),
+    (re.compile(r'\s*(?:\bUkopan\w*|\.\s+hranjen\w*|\bpri\s+odstupanju)\b.*$'), '', True),         # (the last sentence's period lost)
+    (re.compile(rf'\b(?:u\s+blizini|nedaleko\s+od|u\s+predjelu|na\s+položajima\s+u\s+okolini)\s+(?={_TO_PLACE}(?-i:[{U}]))', re.I), 'kod ', True),
+    # the side of a village it was on is read as "kod": "južno od Mratinja", "kod sela Orah, severno od Nikšića"
+    (re.compile(rf'\b(?:(?:sj?evero|jugo)?(?:istočno|zapadno)|sj?everno|južno)\s+od\s+(?={_TO_PLACE}(?-i:[{U}]))', re.I), 'kod ', True),
+)
+_PLACE_BEFORE_RE = re.compile(rf'(?:^|[\s(]){_AT_PLACE}', re.I)
+
+
+def fight_words(clause: str) -> str:
+    whole = clause
+    for rx, to, always in FIGHT_WORDS:
+        clause = rx.sub(lambda m: to if always is True or bool(_PLACE_BEFORE_RE.search(m.string[:m.start()])) == (always == 'after')
+                        else m.group(0), clause)
+    if clause.count('(') > clause.count(')') and ')' not in clause and re.search(r'prim\.?\s*red', whole):
+        clause = clause.rstrip(' .') + ')'              # the editors' own guess: "kod Zvornika (moguće kod Vlasenice — prim. red.)"
+    return re.sub(r'\)\s*\.?\s*$', '', clause) if '(' not in clause else clause
+
+
 # the kind of place before its name: "kod sela Ravanaca", "kod mesta Đurđevac", "na planini Ozren", "na brdu Mlađevcu";
 # a place it is near: "u području Kupresa", "u okolini Zvornika", "u kanjonu Pive", "ispred Slavonskog Broda", "preko Drave"
-_KIND_GEN = r'(?:sela|mesta|mjesta|grada|varoši|zaseoka|zaselka|planine|brda|rijeke|reke|vrha|kote|r\.|s\.)'
+_KIND_GEN = r'(?:sela|koliba|mesta|mjesta|grada|varoši|zaseoka|zaselka|planine|brda|rijeke|reke|vrha|kote|r\.|s\.)'
 NEAR_RE = re.compile(rf'\b(?:ispred|preko|iza|ispod|iznad|blizu|pored|kraj|(?:u|na)\s+(?:području|podrucju|okolini|okolici|'
-                     rf'rejonu|reonu|prostoru|dolini|kanjonu))\s+(?=(?:{_KIND_GEN}\s*)?[{U}])')
+                     rf'(?:širem\s+)?rejonu|reonu|prostoru|dolini|kanjonu))\s+(?=(?:{_KIND_GEN}\s*)?[{U}])')
 KIND_RE = re.compile(rf'\bkod\s+{_KIND_GEN}\s*(?=[{U}])')
 ON_KIND_RE = re.compile(rf'\b(na|u)\s+(?:brdu|planini|kosi|koti|vrhu|uzvišici|rijeci|reci|r\.)\s*(?=[{U}])')
 REGION_RE = re.compile(rf'\b(u|na)\s+(istočn|zapadn|centraln|srednj|južn|sjevern|severn|sjeveroistočn|severoistočn|jugoistočn|'
@@ -400,6 +594,9 @@ REGION_RE = re.compile(rf'\b(u|na)\s+(istočn|zapadn|centraln|srednj|južn|sjeve
 # Debele Međe")
 _LOC_MONTHS = ('januaru|februaru|martu|aprilu|maju|junu|julu|avgustu|augustu|septembru|oktobru|novembru|decembru|'
                'siječnju|veljači|ožujku|travnju|svibnju|lipnju|srpnju|kolovozu|rujnu|listopadu|studenom|studenome|prosincu')
+_GENITIVE_MONTH = dict(zip(_LOC_MONTHS.split('|'), (
+    'januara|februara|marta|aprila|maja|juna|jula|avgusta|augusta|septembra|oktobra|novembra|decembra|'
+    'siječnja|veljače|ožujka|travnja|svibnja|lipnja|srpnja|kolovoza|rujna|listopada|studenog|studenog|prosinca').split('|')))
 DEATH_NOISE_RE = re.compile(          # (a season or a month as a whole word: not "u Jesenju", "u Majuru", "Zimić")
     rf'\b(?:(?:u\s+(?:zimu|proljeće|proleće|jesen|ljeto|leto)|ujesen|zimi|(?:u\s+)?(?:{_LOC_MONTHS}))(?!\w)|'
     rf'(?:\d{{1,2}}\.\s*)?(?:[IVX]{{1,4}}\.?\s+|(?:{MONTHS})\s+)?iste\s+godine|sutradan|istog\s+dana|narednog\s+dana|'
@@ -480,17 +677,41 @@ NO_PLACE_RE = re.compile(r'^(?:' + _UNIT_PHRASE + r'|[(]?\S+\s+(?:dalmatinska|cr
                          r'V\s+borbama\b.*|Bio\b.*|Po\s+oslobađanju\b.*|;.*|iz\s+[KM]PO\b.*|'
                          # the brigade alone ("Brigadi", "U Brigadi može biti od", "u Brigadi, datum i mjesto
                          # nepoznati"), the hero's proclamation, a date (2026-10-31); "na putu za Srbiju" stays
-                         r'(?:u\s+)?Brigadi\b.*|(?:Za\s+narodnog\s+heroja|Proglašen)\b.*|[\d.\s]+)$', re.I)
+                         r'(?:u\s+)?KNOJ(?:-?[ua])?(?:[\s,.]+godine\b.*)?|(?:u\s+)?Brigadi\b.*|(?:Za\s+narodnog\s+heroja|Proglašen)\b.*|[\d.\s]+)$', re.I)
 # the census's column holding a unit where its place of death should be ("21.brigada,3.korpus", "1 brigada 1 divizija",
 # "Prešernova brigada"): no place to keep or cut
 CENSUS_UNIT_RE = re.compile(r'^(?:\d+\s*\.?\s*[^\W\d]*\s*(?:brigad|divizij|korpus|odred)\w*|[A-ZČĆŽŠĐ]\w+\s+(?:brigad|divizij|odred)\w*)'
                             r'\s*(?:[,\s]\s*\d*\s*\.?\s*\w*\s*(?:korpus|divizij|brigad)\w*)?$', re.I)
 
 
+# (board 101, 2026-12-15) the fight, the enemy, the wound and the half of a month a place of death ran on into: "na Raduši u
+# bici za ranjenike na Neretvi", "na Bandri kod Gračanice-protiv Nemaca", "u Crnjelovu od četnika", "kod Otoka od nagazne
+# mine", "na Majevici ti borbi" (the scan's "u borbi"), "kod Šćepan Polja u drugoj polovini", "Mostar, podlegao ranama"
+_HOW_ENEMY = (r'(?:SS\W|četni\w+|ustaš\w+|Nemaca|Nijemaca|Bugara|Italijana|Talijana|bugarsk\w+|njemačk\w+|nemačk\w+|italijansk\w+|'
+              r'talijansk\w+|n[j]?em\.|ostataka|neprijatelj\w*)')
+HOW_TAIL_RE = re.compile(
+    r'[\s,.;—–-]*(?:\bu\s+(?:početku\s+)?(?:bici|bitci|borbe)\s+(?:za|na)\b|\bu\s+(?:prvoj|drugoj)\s+(?:p|io\s)\s?o?lovini\b|'
+    r'(?:\b(?:u|i|y|ti|blizu)|\.\s*B\s+y)\s+borb(?:i|ama)\b(?!\s+(?:u|na|kod|za|oko)\s)|(?:(?<=[aeiou])u)?\s+borb(?:i|ama)$|'
+    r'(?:\bu\s+)?\b(?:protivu?|pritiv|irotiv|protvi|progivu)\s+\S|\bu\s+(?:protivudaru|prodoru)\b|'
+    r"\bod\s+" + _HOW_ENEMY + r"|\bs[a]?\s+(?:Nijemcima|Nemcima|četnicima|ustašama|(?:\w+\s+)?ostacima)\b|"
+    r'\bod\s+(?:nagazne\s+)?(?:mine|granate|bombe|bacača)\b|\bod\s+(?:zadobi\w+\s+rana|(?:ratn\w+\s+)?[pi]osl?j?edica?\w*\s+(?:ranjavanja|rata)?)|'
+    r'\bpodlega[ol]\w*\s+ranama\b|\bu\s+koloni\s|\bu\s+poteri\b|\bza\s+vr[ij]*eme\s+rata\b|\bneposredno\s+po\b|\bčisteći\b|'
+    r'\b(?:ostata?ka|ostacima|odmetničke\s+zasjede|avijacije)$|-(?:i\s+belogard|fašis)\w+$|\bnavodno\b|\s(?:od\s+|i\s+antikomunističke\s+)?bande$|,\s*(?:ubijen|poginu|umr[ol]|strij?eljan)\w*$|\bna\s+njemačkog\s+generala\b|\bi\s+bačen\w*\b(?!.*,\s*(?-i:[A-ZČĆŠŽĐ]))|[.\W]*\bIzveštaj\s+Saniteta\b|'
+    r"'?\bs[ae][hn]ranj?e?n?\w*\b|\(\s*(?:podleg|umr[ol]|ranjen|uhvaćen|zarobljen|strij?eljan)).*$", re.I)
+# nothing of a place in it: a grave ("Sahranjen u Iloku": where he lies is not where he fell), the enemy's attack on his
+# hospital, "Četnici", the report the list was made from
+GRAVE_RE = re.compile(r'^(?:S[ae][hn]ran\w*\b.*|(?:Nemaca|Nijemaca|Italijana)\b.*\bna\s+bolnicu|(?:Nemaca|Nijemaca)\s+i\s.*|Četnici|'
+                      r'Izveštaj\s+Saniteta\b.*|Porodica\s+ga\s+prenela\b.*|Zar(?:ob)?\s*(?:[.,]+\s*(?:i\s+)?(?:stre\w*|ubij\w*|obje\w*|nest\w*|ilikv)?|[.,]*\s*-\s*(?:stre\w*|ubij\w*|obje\w*|nest\w*|ilikv))\.?(?:velj\.?)?)$', re.I)
+
+
 def tidy_death_place(value: str) -> str:
     """A place of death without what the bio ran on with after it (DEATH_TAIL_RE, TAIL_ANYWHERE_RE): each part from the
     first that is no place is cut, the place itself stays; a value that is nothing but a unit or a sentence of the bio
     is no place at all (''); one that is nothing but the other words is left as it is"""
+    # the 34. divizija's and the census's "Zavr. oper.", "Zavr.oper.trst": the war's last operations, then the place
+    value = re.sub(r'^Zavr\.\s?(?:oper|borbe)\b[\s.,]*', '', value)
+    if not value:
+        return ''
     parts = [p.strip() for p in value.split(',')]
     if CENSUS_UNIT_RE.match(value.strip()):
         return value                    # the census's column holding a unit ("21.brigada,3.korpus"): no place to keep
@@ -505,8 +726,14 @@ def tidy_death_place(value: str) -> str:
         if not v.strip(' ,.;'):
             return ''                   # nothing but the bracket: "(V crnogorska brigada)"
     v = UNIT_FIRST_RE.sub('', v)
-    if NO_PLACE_RE.match(v.strip()):
+    if NO_PLACE_RE.match(v.strip()) or GRAVE_RE.match(v.strip()):
         return ''
+    v = re.sub(r'^u\s+bici\s+(?:za\s+ranjenike\s+)?(?=na\s)', '', v, flags=re.I)      # "u bici za ranjenike na Neretvi"
+    v = re.sub(rf'(?<=[a-zčćžšđ]{{3}})rejon\s+(?=[{U}])', ', rejon ', v)                # glued: "na Bandrirejon Gračanice"
+    v = re.sub(r'\b(kod)\s+kod\b', r'\1', re.sub(r',\s*-\s+(?=u\s)', ', ', v))
+    m = HOW_TAIL_RE.search(v)
+    if m and len(v[:m.start()].strip(' ,.;—–-(')) >= 3:
+        v = v[:m.start()].strip(' ,.;—–-')
     m = TAIL_ANYWHERE_RE.search(v)
     if m and m.start() >= 3:
         cut = re.sub(r'(?:\s+\.\s*\S{0,2})+$', '', v[:m.start()])          # "na Banjici . g. Bio komesar čete"
@@ -674,7 +901,7 @@ def higher_unit(text: str) -> str:
 DUTY_AFTER_PLACE = re.compile(
     r',\s*(?:[a-z]\s+)?(?:(?:politi\w+|zamjenik\w*|zamenik\w*|pomoćnik\w*|pompćnik\w*)\s+)*'
     r'(?:komandir\w*|komandant\w*|komesar\w*|vodnik|desetar|ekonom|četn\w+\s+bolničar\w*|bolničar\w*|borac|kurir|'
-    r'intendant\w*|\w*mitraljez\w*)\b[^A-ZČĆŽŠĐ]*$')
+    r'intendant\w*|\w*mitraljez\w*|(?:(?:omladinsk|skojevsk|partijsk)\w+\s+)?rukovodilac)\b[^A-ZČĆŽŠĐ]*$')
 # ("u mestu" first: "poginuo ... u mestu Bačevac", 51. divizija's Savić, names the place in the nominative)
 PREP = r'(?:u mestu|u mjestu|u|na|kod|v|pri|nad|pod|iznad|ispod|blizu|kraj|pored|oko|između|izmedu|prema|pred|za|iz|na putu za|u selu|u s\.|s\.|selo|u rejonu|rejon)'
 STOP_PLACE = re.compile(r'^(?:u NOB|u NOV|u NOVJ|u NOR|u brigadi|u \d|član|stupio|stupila|borac od|od \d|od [a-z]|sa |iz |zvan[ai]|ili |'
@@ -1266,10 +1493,13 @@ class Extractor:
         out = {}
         m = DEATH_RE.search(text)
         active = ACTIVE_DEATH_RE.search(text)
+        taken = CAPTURED_THEN_RE.search(text)
+        if taken and not (active and active.start() < taken.end()):
+            active = taken
         verb_at = None
         mesto = re.search(r'mesto smrti\s*:\s*([^,;.]+(?:\s\([^)]*\))?)', text, re.I)
         if active and (not m or active.start() < m.start()):
-            verb = next(v for v in active.group('v1', 'v2', 'v3', 'v4') if v).lower()
+            verb = next(v for k, v in active.groupdict().items() if v and re.fullmatch(r'v\d', k)).lower()
             out['death_type'] = next(k for stem, k in ACTIVE_KIND.items() if verb.startswith(stem))
             rest = AGENT_RE.sub('', text[active.end():], count=1)
             rest = re.sub(rf'^\s*[{U}]\w+\s+[{U}]\w+\s+(?=(?:u|na|kod|pri)\s)', '', rest)    # "Zaklao ga ustaša Adam Pištrić u Kuplenskom"
@@ -1280,9 +1510,11 @@ class Extractor:
                 out = self.dagger(text)
             return out
         else:
-            kw = m.group(1).lower()
-            out['death_type'] = DEATH_KW[kw]
+            kw = (m.group(1) or '').lower()
+            out['death_type'] = DEATH_KW.get(kw, 'nestao')
             rest = text[m.end():]
+            if kw[:5] in ('utopi', 'udavi'):
+                rest = re.sub(r'^\s+se\b,?', '', rest)               # "utopio se, jula 1944, ...": the river follows
             verb_at = m
         # "poginuo i sahranjen u Čazmi", "umro i sahranjen u Ruševu": the place he was buried is where he died;
         # "podlegao ranama u ...": the wounds are no place
@@ -1315,6 +1547,14 @@ class Extractor:
             after = re.sub(r'^\.?\s*g(?:od)?\b\.?', '', clause[dm.end():])   # "1944. god s. Bukovice", "1942. g. na Motajici"
             if re.match(r'\.\s*\(', after) or (dm.group(0).endswith('godine') and after.startswith('.')):
                 after = ''     # a remark: "Oruglica 29/30. jula 1944. (raznela ga bugarska granata)", "... 1942. godine. z"
+            if clause[:start].strip():          # "u Korani 20. 6. 1943. kod Slunja": one place, not "u Korani . kod Slunja"
+                after = re.sub(rf'^\.\s+(?={PREP}\s)', ' ', after)
+                # how he fell, or on what way, said after the day: "kod katuna Zagorke 11. juna 1943. od avionske bombe", "u
+                # selu Međaš, kod Kalesije, juna 1943. u povratku sa Sutjeske", "na Visu aprila 1944., pad aviona"
+                #  (where a place stands before the day: not "1944. godine od avionske bombe kod Sokolca")
+                if re.search(rf'\b{PREP}\s+(?:\w+\s+)?[{U}]', clause[:start]) and (
+                        re.match(r'^[\s.,]*u\s+povratku\b', after) or not re.search(rf'\b(?!za\s){PREP}\s+(?:\w+\s+)?[{U}]|,\s*[{U}]', after)):
+                    after = re.sub(r'^[\s.,]*(?:od\s|u\s+povratku\b|nesretnim\b|pad\s+aviona\b|borbi\s).*$', '', after)
             night = re.search(r'\d{1,2}\s?/\s?$', clause[:start])         # "u noći 28/29. decembra 1943": the day it ended
             either = re.search(r'\d{1,2}\.\s+ili\s+$', clause[:start])    # "10. ili 12. maja 1945": as printed
             if night:
@@ -1330,6 +1570,9 @@ class Extractor:
             pre = before_verb_date(text[:verb_at.start()], text[verb_at.end():])
             if pre:
                 out['death_date'] = pre
+        if verb_at is not None and kw[:5] in ('utopi', 'udavi') and re.search(r'19(?:4[6-9]|[5-9]\d)', out.get('death_date') or ''):
+            out['death_type'] = 'umro'                  # "utopio se 1948"
+        clause = fight_words(clause)
         # how he was killed, before the place: "ubijen vješanjem u Rasinji", "ubijen nožem kod Pakraca"
         clause = re.sub(r'^\s*,?\s*(?:vješanjem|vešanjem|klanjem|nožem|kamom|batinama|maljem|sjekirom|sekirom)\b', ' ', clause)
         # "poginuo kao ranjenik u Centralnoj bolnici na Sutjesci": the words go, not the place
@@ -1361,6 +1604,10 @@ class Extractor:
         # take "od njemačke" alone and leave "zasjede" as the place's tail)
         clause = re.sub(rf'\s+od\s+{_ENEMY}{_LEADER}\s+(?:zasjed|zased|napad|bombardiran|metk|granat|min|avion|patrol)\w*[.,]?\s*$',
                         '', clause)
+        # what was going on there, said after the place: "u Moravi prilikom borbe", "u Savi pri prelasku za Slavoniju", "u Limu u poterama bandi"
+        going = re.search(r'[\s,.(]+(?:poginu\w+\s+)?(?:(?:i\s+to\s+)?prilikom|nesretnim|nesrećnim|pri\s+(?:povratku|prelasku|prebacivanju)|u\s+poterama)\b', clause)
+        if going and re.search(rf'(?:\b{PREP}\s+(?:\w+\s+)?|^[\s.,–—-]*)[{U}]\w', clause[:going.start()]):
+            clause = clause[:going.start()]
         clause = BATTLE_RE.sub(' ', clause)
         clause = ENEMY_RE.sub(' ', clause)
         # another version after "ili" ("u Komletincima ili 23. januara kod Mohova"), the unit after "u sastavu" or "iz"
@@ -1381,8 +1628,9 @@ class Extractor:
         # a hospital is where, not a place: "u Vojnoj bolnici u Šapcu", "u Divizijskoj bolnici"; not a town's ("u
         # Zagrebačkoj bolnici" names the town)
         clause = re.sub(r'\b(?:u|v)\s+(?:(?:Centraln|Divizijsk|Vojn|Korpusn|Oblasn|Brigadn|Partizansk|Armijsk)\w*\s+)?bolnici\b'
-                        r'(?:\s+br\.\s*\d+)?(?:\s+(?:NOVJ|NOV(?:\s+i\s+POJ)?|VŠ|(?:[IVX]+\.?\s+)?\w+\s+(?:armije|divizije|korpusa|brigade)|'
+                        r'(?:\s+br\.\s*\d+)?(?:\s+(?:NOVJ|NOV(?:\s+i\s+POJ)?|VŠ|(?:[IVX]+\.?\s+)?(?:\w+\s+)?(?:armije|divizije|korpusa|brigade)|'
                         r'[IVX]+\.\s*\w+|\w+\s+vojnog\s+područja))?\s*(?:u\s+MSB\b)?', '', clause, flags=re.I)
+        clause = re.sub(r'\(\s*(?:V[SŠ])?\s*\)', '', clause)                    # "na Sutjesci (u Centralnoj bolnici VŠ)"
         # "u bolnici" went with the words of a battle above, its army's name stays: "NOVJ u Jelsi, Hvar"
         clause = re.sub(r'^\s*(?:NOVJ|NOV(?:\s+i\s+POJ)?|VŠ)\b\s*', '', clause.strip())
         clause = re.sub(r'\b(?:S|SH)VPB(?:-\w+)?\b[,\s]*', '', clause)           # the Slovene partisan hospitals' codes
@@ -1394,13 +1642,13 @@ class Extractor:
         # and the cause after the place, with whatever follows it (where he was wounded, by whom): "u Šapcu od posledica
         # ranjavanja", "u selu Koprivni kod Modriče od zadobijenih rana", "Knin od rana zadobijenih na Runjevici",
         # "u Šapcu od strane Nemaca", "Tuzla, ili je umro od tifusa"
-        clause = re.sub(r'[\s,.]*(?:\(?\s*(?:ili\s+je\s+)?umr[oal]\w*\s+)?\b(?:od|usled|uslijed|zbog)\s+(?:posledic|posljedic|zadob|rana\b|rane\b|'
-                        r'ranjav|teškog|tešk|tifus|bolest|ratnih|rata\b|unutrašnj|iscrplj|smrzav|promrzav|kontuz|oboljen|trovanj|'
-                        r'logorsk|strane\b|Igmanskog)\w*.*$', '', clause, flags=re.I)
+        clause = re.sub(r'[\s,.(]*(?:(?:ili\s+je\s+)?umr[oal]\w*\s+)?\b(?:od|usled|uslijed|zbog)\s+(?:posledic|posljedic|zadob|rana\b|rane\b|'
+                        r'ranjav|teškog|tešk|tifus|p[j]?egav|bolest|ratnih|rata\b|unutrašnj|iscrplj|smrzav|promrzav|kontuz|oboljen|trovanj|'
+                        r'logorsk|strane\b|Igmanskog|avionsk|pada\b|gladi\b|meningit|difterij)\w*.*$', '', clause, flags=re.I)
         place = DUTY_AFTER_PLACE.sub('', clause)                            # "s. Topola kod Banja Luke, ekonom čete"
         if not re.search(r'\b[A-ZČĆŽŠĐ]{3,}\b', place):                     # unless the next entry's NAME is glued on
             clause = place
-        clause = clean_segment(re.sub(r'\s+', ' ', clause))
+        clause = clean_segment(re.sub(r'\s+(\))', r'\1', re.sub(r'\s+', ' ', clause)))
         clause = TRAILING_MONTH_RE.sub('', clause)                          # "na Neretvi februar—mart 1943": its first month
         # the place as the reader can convert it ("kod sela Ravanaca" is "kod Ravanaca"); where the site doesn't know
         # it, the place is kept as printed
@@ -1408,6 +1656,7 @@ class Extractor:
         if mesto:
             out['death_place'] = clean_segment(mesto.group(1))
         elif (conv and len(conv) <= 70 and not re.search(r'\d', conv)
+              and not re.fullmatch(r'(?:[uU]\s+)?NO[BRV]\w*', conv)                # "poginuo 1943. u NOBu, U 4. ofanzivi": the war, no place
               # no unit: "prilikom napada II krajiške brigade i Romanijskog partizanskog odreda na Brezu"
               and not re.search(r'\b(?:brigad|odred|bataljon|divizij|korpus)\w*', conv, re.I)
               # every part a place: not "u Centralnoj , bolnici u Sandžaku", "Sombor, uisled i teških rana"; nor, in a clause a
@@ -1538,6 +1787,8 @@ class Extractor:
         words = phrase.split()
         if not words or len(words) > 4:
             return None
+        if phrase == 'Pljevalja':
+            return 'Pljevlja'                                             # "kod Pljevalja": no rule below makes it that
         n0 = self.places.get(phrase, 0)
         if n0 and not locative:
             return phrase                                                 # already a known nominative
@@ -1688,7 +1939,7 @@ class Extractor:
             return {}
         text = NICK_PREFIX.sub('', info or '').strip()
         text = re.sub(r'\s*\((?:općina [^)]*|ČSSR)\)$', '', text)          # 17. slavonska: section the soldier was listed under
-        text = re.sub(r'\s+', ' ', text)
+        text = same_year(re.sub(r'\s+', ' ', text))
         if not text or len(text) < 3:
             return {}
         # a list's span of years, an end of it often lost, and nothing else ("Kanižarica —1944", "Sela, 1927—", the
@@ -1729,6 +1980,17 @@ class Extractor:
             text = re.sub(r'\bpog\.', 'poginuo', text)                    # 12. dalmatinska's abbreviation
             # its day and month without a year ("poginuo 27. 4. kod Klane"; the parser dated it by the heading)
             text = re.sub(r'\b(poginu[ol]a?|umr[ol]a?)\s+\d{1,2}[.,]\s*\d{1,2}\.(?!\s*19)\s*', r'\1 ', text)
+        if code == 22:
+            # 7. vojvođanska abbreviates its fallen, which the reader passed over until 2026-12-14 (678 men, 436 of them
+            # with no death of their own on the card): "pog. 7.03.1945, Bolman.", "pog, 20.01.1945, Adolfovac."
+            text = re.sub(r'\bpog\s*[.,]\s*', 'poginuo ', text)
+            text = re.sub(r',\s*7\.\s?VUB(?:/P)?\.?$', '', text)          # "pog. 7.03.1945, Bolman, 7. VUB/P.": the brigade
+            text = re.sub(r'\bŠvap\.\s+(?=Bazij)', 'Švapsko ', text)        # "Švap. Bazije", in full in ten other entries
+            # a date before the death is the day he joined: "Gospođinci, 24.10.1944, borac, pog. u borbi", "Čurug, borac,
+            # 20.10.1944, pog. na virovitičkom mostobranu" (the bridgehead was in February 1945)
+            text = re.sub(rf'(^|,)\s*\d{{1,2}}\.\s?\d{{1,2}}\.?\s?194\d\s*,(?=\s*(?:[{L}][^,;.]*,\s*)?poginuo\b)', r'\1', text)
+            # the place after a full stop or a semicolon: "pog. 27.03.1945. Bolman.", "pog. 20.01.1945; Bazije."
+            text = re.sub(rf'(\bpoginuo\s(?:\d{{1,2}}\.\s?){{2}}194\d)[.;]\s+(?=[{U}])', r'\1, ', text)
         if code == 10:
             # the brigade's roster (zbornik, knj. 3) abbreviates "rođ.", which the OCR also reads "rod."
             text = re.sub(r'^-?ro[dđ]\.,?\s*', 'rođen ', text)
@@ -1774,7 +2036,10 @@ class Extractor:
         if code == 109:
             # Mačvanski odred: the heading the entry stands under leads ("Banja Koviljača (Jadranski srez): ")
             text = re.sub(r'^[^:;]{2,80}:\s*(?:(?:zvan[ai]|dr\.)[^;]{0,60};\s*)*', '', text)
-        text = KIN_DEATH_RE.sub(' ', text)
+        fallen = FALLEN_LIST_RE.match(text)
+        for slip, word in VERB_SLIPS:
+            text = slip.sub(word, text)
+        text = KIN_WHO_RE.sub(' ', KIN_DEATH_RE.sub(' ', text))
         dm = DEATH_RE.search(text) or re.search('†', text)
         life_text = text[:dm.start()] if dm else text
         out = self.life(life_text, code, group_heading)
@@ -1784,12 +2049,27 @@ class Extractor:
         # the next entry glued on before the first death: "... krajem rata politički komesar bolničke čete. iRCEGOVIĆ Stipe
         # ANTE, borac ..., poginuo na Zelengori": that death is the other soldier's
         if not (dm and GLUED_RE.search(text[:dm.start()])):
-            out.update(self.death(text, place_re, converted_only))
+            out.update(self.death(self_killed(hyphen_dates(text)), place_re, converted_only))
+        if code == 37 and not out.get('death_type') and 'Iz spiska poginulih boraca' in text:
+            out['death_type'] = 'poginuo'       # 16. omladinska's list of its fallen "u Pokuplju i na Žumberku": 77 names alone
+        if fallen and not out.get('death_type'):
+            year, month = fallen.group('year') or fallen.group('died'), fallen.group('month')
+            out['death_type'], out['death_date'] = 'poginuo', f'{month}.{year}' if month else year
+            spot = re.sub(r'\s*[—–-]\s*', ', ', (fallen.group('place') or '').strip(' .,')).replace('_jubuša', 'Ljubuša')
+            if spot and spot != 'Nepoznato':
+                out['death_place'] = 'Sutjeska, Tjentište' if spot == 'Tjentište, Sutjeska' else spot
         if code == 97:
             # 34. divizija: the last column is the date of death, printed as the parser could not always read it
             date = self.date_34_division(text.split(', ')[-1])
             if date:
                 out['death_date'] = date
+        if code == 79 and not out.get('death_date'):
+            # 19. sjevernodalmatinska: "iz Tetova, u borbi za Lužane, 5. V 1945.", a list of the fallen without a verb;
+            # its parser read the day, but not where the scan had cut the year, which the texts have had since (301 men
+            # whose cards had no date of death, 2026-12-14)
+            day = re.match(r'iz\s.*?\b(\d{1,2})[.,-]?\s?([IVX]{1,4})[.,]?\s?(194[1-5])\b', text)
+            if day:
+                out['death_date'] = f'{day[1]}. {day[2]} {day[3]}'
         rank_text = (head + ' ' if head else '') + text
         if code in DUTY_BEFORE_WAR_END or duty_first:
             rank_text = re.split(r'\bkrajem rata\b', rank_text)[0]
@@ -2262,6 +2542,8 @@ def read_all(ex: Extractor, s: dict, code: int, told: dict | None = None) -> dic
     if got.get('death_place'):
         # cut first too: "u Prijepolju u jurišu na most" is read as Prijepolje only without what follows it
         got['death_place'] = tidy_death_place(fix_place(tidy_death_place(got['death_place']) or got['death_place']))
+        if not got['death_place']:
+            del got['death_place']
     if got.get('birth_place'):
         got['birth_place'] = clean_birthplace(got['birth_place'])
         if not got['birth_place']:

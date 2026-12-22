@@ -168,3 +168,4 @@ These units keep their current image (the book's first page, or a photo flagged 
 | Novosadski partizanski odred | Nothing in the gallery; the book's one photo of the odred's men (2851.pdf p. 80, "Smotra boraca Novosadskog partizanskog odreda") is a small, murky crop of three men. The card shows the roll's page. |
 | Cankarjev bataljon | Nothing in the gallery names the battalion, and its book on znaci.org (00003/1080) has no captioned group photo. The card shows the list of its fallen. |
 | Viški dobrovoljački bataljon | Nothing in the gallery names the battalion, nor does its book (Huljić, Vis 1941-1945): the photos of the 3. (viški) bataljon of the XII brigade show another unit. The card shows its roll's page. |
+| Nemačka partizanska četa „Ernest Telman“ | Nothing in the gallery names the company, nor does a group of its people stand in its book (Redžić, Telmanovci: single portraits) or on the web (searched 2026-12-14). The card shows the book's title page. |

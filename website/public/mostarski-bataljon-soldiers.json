@@ -1536,7 +1536,6 @@
     "pdf_y_end": 289.4,
     "pdf_file": "mostarski-bataljon.pdf",
     "soldier_id": "0125000055",
-    "death_place": "na Ovojcima kod Mostara",
     "pdf_x_end": 287.1,
     "other_sources": [
       {
@@ -1563,12 +1562,13 @@
       }
     ],
     "ethnicity": "Musliman",
-    "death_date": "leto 1943",
     "party": "SKOJ 1939, KPJ 1940",
     "birth_place": "Nevesinje",
     "occupation": "student",
-    "death_type": "ubijen",
     "rank": "komesar čete",
+    "death_type": "ubijen",
+    "death_date": "08.1943",
+    "death_place": "na Ovojcima kod Mostara",
     "variants": {
       "born": [
         "1917"
@@ -1758,7 +1758,7 @@
     "pdf_y_end": 583.4,
     "pdf_file": "mostarski-bataljon.pdf",
     "soldier_id": "0125000063",
-    "death_place": "na Kobiljoj glavi maja",
+    "death_place": "Kobilja glava",
     "pdf_x_end": 265.6,
     "party": "SKOJ 1941",
     "birth_place": "Konjic",
@@ -1787,7 +1787,7 @@
       "death": [
         {
           "date": "1942",
-          "place": "na Kobiljoj glavi maja"
+          "place": "Kobilja glava"
         }
       ]
     }
@@ -1992,10 +1992,10 @@
     "soldier_id": "0125000071",
     "death_type": "poginuo",
     "death_date": "proljeće 1945",
-    "death_place": "kod Doboja",
     "rank": "borac",
     "pdf_x_end": 478.9,
-    "birth_place": "Mostar"
+    "birth_place": "Mostar",
+    "death_place": "Doboj"
   },
   {
     "last_name": "Bem",
@@ -3063,8 +3063,8 @@
     "occupation": "đak",
     "death_type": "poginuo",
     "death_date": "jesen 1944",
-    "death_place": "kod Nevesinja",
     "pdf_x_end": 293.2,
+    "death_place": "Nevesinje",
     "other_sources": [
       {
         "soldier_id": "0081000168",
@@ -3884,7 +3884,7 @@
     "other_sources": [
       {
         "soldier_id": "0043000211",
-        "name": "Cilić Osmana Fehim",
+        "name": "Čilić Osmana Fehim",
         "additional_info": "puškomitraljezac 2. čete 3. bataljona, rođen 1925, Đevor, Jablanica, radnik, Musliman, u NOB od februara 1943. godine.",
         "pdf_file": "borci-sutjeske-10-hercegovacka.pdf",
         "pdf_page": 11,
@@ -6337,7 +6337,7 @@
       }
     ],
     "ethnicity": "Srbin",
-    "death_place": "Krekovi, Tjentište",
+    "death_place": "Kalinovik",
     "party": "KPJ",
     "variants": {
       "death": [
@@ -6347,7 +6347,7 @@
         },
         {
           "date": "13.06.1943",
-          "place": "Krekovi, Tjentište"
+          "place": "Kalinovik"
         }
       ]
     }
@@ -6516,6 +6516,12 @@
     "variants": {
       "born": [
         "1907"
+      ],
+      "death": [
+        {
+          "date": "03.1943",
+          "place": "Nevesinje"
+        }
       ]
     }
   },
@@ -7771,7 +7777,7 @@
     "pdf_y_end": 376.2,
     "pdf_file": "mostarski-bataljon.pdf",
     "soldier_id": "0125000263",
-    "death_place": "na Morinama kod Nevesinja maja",
+    "death_place": "Morine, Nevesinje",
     "pdf_x_end": 272.8,
     "party": "SKOJ 1942",
     "birth_place": "Rečice, Čapljina",
@@ -12269,10 +12275,10 @@
     "occupation": "student medicine",
     "death_type": "poginuo",
     "death_date": "jesen 1943",
-    "death_place": "u Visokom",
     "rank": "komesar čete",
     "pdf_x_end": 276.6,
-    "party": "KPJ 1940"
+    "party": "KPJ 1940",
+    "death_place": "Visoko"
   },
   {
     "last_name": "Lakisić",
@@ -12909,8 +12915,8 @@
     "occupation": "radnik",
     "death_type": "poginuo",
     "death_date": "jesen 1943",
-    "death_place": "u Spiljanima kod Konjica",
-    "rank": "borac"
+    "rank": "borac",
+    "death_place": "Spiljani, Konjic"
   },
   {
     "last_name": "Lojpur",
@@ -14213,7 +14219,7 @@
         "unit_file": "12-hercegovacka-soldiers.json"
       }
     ],
-    "death_place": "Mostara od četničke odmetničke zasjede",
+    "death_place": "Bijelo Polje, Mostar",
     "party": "KPJ 1942",
     "birth_place": "Vrpolje, Trebinje",
     "occupation": "radnik",
@@ -14348,7 +14354,6 @@
     "pdf_y_end": 519.3,
     "pdf_file": "mostarski-bataljon.pdf",
     "soldier_id": "0125000466",
-    "death_place": "na Javoru maja",
     "pdf_x_end": 267.2,
     "ethnicity": "Srbin",
     "death_date": "25.05.1943",
@@ -14356,6 +14361,7 @@
     "occupation": "radnik",
     "death_type": "poginuo",
     "rank": "zamjenik komandira čete",
+    "death_place": "Javor",
     "other_sources": [
       {
         "soldier_id": "0043000821",
@@ -17085,7 +17091,7 @@
     "pdf_y_end": 600.5,
     "pdf_file": "mostarski-bataljon.pdf",
     "soldier_id": "0125000553",
-    "death_place": "na Kobiljoj glavi kod Gacka maja",
+    "death_place": "Kobilja glava, Gacko",
     "pdf_x_end": 292.1,
     "birth_place": "Lizoperci, Prozor",
     "occupation": "zemljoradnik",
@@ -17582,10 +17588,10 @@
     "occupation": "službenik",
     "death_type": "poginuo",
     "death_date": "ljeto 1942",
-    "death_place": "na Borcima kod Konjica",
     "rank": "komandir čete",
     "pdf_x_end": 483.9,
     "party": "KPJ 1942",
+    "death_place": "Borci, Konjic",
     "other_sources": [
       {
         "soldier_id": "9022023293",
@@ -19743,7 +19749,7 @@
     "pdf_y_end": 462.6,
     "pdf_file": "mostarski-bataljon.pdf",
     "soldier_id": "0125000635",
-    "death_place": "na Morinama kod Nevesinja maja",
+    "death_place": "Morine, Nevesinje",
     "pdf_x_end": 287.8,
     "birth_place": "Tasovčići, Čapljina",
     "occupation": "radnik",
@@ -22945,7 +22951,6 @@
     "pdf_y_end": 619.7,
     "pdf_file": "mostarski-bataljon.pdf",
     "soldier_id": "0125000741",
-    "death_place": "u Mostaru u ljeto",
     "pdf_x_end": 264.0,
     "party": "SKOJ 1940",
     "birth_place": "Mostar",
@@ -22953,6 +22958,7 @@
     "death_type": "umro",
     "death_date": "ljeto 1943",
     "rank": "borac",
+    "death_place": "Mostar",
     "other_sources": [
       {
         "soldier_id": "9022023379",
@@ -23530,7 +23536,15 @@
       "ethnicity"
     ],
     "death_date": "leto 1943",
-    "death_place": "kod Nevesinja"
+    "death_place": "Nevesinje",
+    "variants": {
+      "death": [
+        {
+          "date": "1943",
+          "place": "Boračko jezero"
+        }
+      ]
+    }
   },
   {
     "last_name": "Ćemalović",
@@ -23715,7 +23729,7 @@
     "other_sources": [
       {
         "soldier_id": "0043000209",
-        "name": "Ciber Osmana Mustafa",
+        "name": "Čiber Osmana Mustafa",
         "additional_info": "zvani Muja; borac 1. čete 3. bataljona, rođen 1911, Mostar, radnik, Musliman, u NOB od 1941, član KPJ od 1939. godine.",
         "pdf_file": "borci-sutjeske-10-hercegovacka.pdf",
         "pdf_page": 11,
@@ -24473,10 +24487,10 @@
     "occupation": "radnik",
     "death_type": "poginuo",
     "death_date": "jesen 1943",
-    "death_place": "u Ljubomiru",
     "rank": "borac",
     "pdf_x_end": 263.4,
-    "party": "SKOJ 1940"
+    "party": "SKOJ 1940",
+    "death_place": "Ljubomir"
   },
   {
     "last_name": "Đukić",

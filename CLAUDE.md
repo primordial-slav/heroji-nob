@@ -1,7 +1,7 @@
 # Knjiga Boraca - WWII Yugoslav Partisan Soldier Database
 
 ## Project Overview
-Historical archive website for searching ~509,000 WWII Yugoslav partisan soldiers across 152 units (106 brigades, fourteen divisions, nineteen detachments, seven battalions, the 1. and 2. eskadrila NOVJ, a naval coastal sector, a company, a corps' artillery, the Vrhovni štab and the Centralna bolnica), and the soldiers of the books across units whose unit is not on the site ("Ostali borci", code 122, and the 1964 census's fallen partisans in eight parts, 131-138). Next.js frontend with Python data extraction pipeline. Data comes from OCR'd PDF books ("Knjiga boraca").
+Historical archive website for searching ~509,000 WWII Yugoslav partisan soldiers across 153 units (106 brigades, fourteen divisions, nineteen detachments, seven battalions, the 1. and 2. eskadrila NOVJ, a naval coastal sector, two companies, a corps' artillery, the Vrhovni štab and the Centralna bolnica), and the soldiers of the books across units whose unit is not on the site ("Ostali borci", code 122, and the 1964 census's fallen partisans in eight parts, 131-138). Next.js frontend with Python data extraction pipeline. Data comes from OCR'd PDF books ("Knjiga boraca").
 
 ## How these notes are kept
 
@@ -139,7 +139,7 @@ Languages, unit photos, band posters, medals, the map pages: `docs/claude/site.m
 
 A list published only as a web page (1. Dalmatinska, Mačvanski odred) has no `pdf_*` fields; its records carry `source_url` instead, which the soldier dialog links, and its source in `sources.ts` has that URL as `pdfPath` (the Sources page then offers "Otvori spisak" rather than a PDF).
 
-Soldier IDs: 10 digits — first 4 = brigade code (0001-0172), last 6 = sequence.
+Soldier IDs: 10 digits — first 4 = brigade code (0001-0173), last 6 = sequence.
 
 ## Project Structure
 

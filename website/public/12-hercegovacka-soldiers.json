@@ -813,6 +813,7 @@
     "birth_place": "Trebinje",
     "soldier_id": "0101000024",
     "pdf_x_end": 351.8,
+    "death_place": "Bileća",
     "other_sources": [
       {
         "soldier_id": "9003000085",
@@ -1712,8 +1713,8 @@
     "birth_year": "1921",
     "death_type": "poginuo",
     "rank": "komandir voda",
-    "death_date": "1945",
-    "death_place": "Vran, planini u borbi protiv ustaških ostataka",
+    "death_date": "06.1945",
+    "death_place": "Vran planina",
     "pdf_page": 13,
     "pdf_y": 72.9,
     "pdf_x": 26.6,
@@ -2576,7 +2577,6 @@
     "death_type": "poginuo",
     "rank": "borac",
     "death_date": "07.1946",
-    "death_place": "Širokog Brijega u borbi protiv ustaških ostataka",
     "pdf_page": 7,
     "pdf_y": 119.0,
     "pdf_x": 24.2,
@@ -2584,7 +2584,8 @@
     "pdf_file": "12-hercegovacka.pdf",
     "birth_place": "Bijenja, Nevesinje",
     "soldier_id": "0101000077",
-    "pdf_x_end": 355.2
+    "pdf_x_end": 355.2,
+    "death_place": "kod Širokog Brijega"
   },
   {
     "last_name": "Jazvin",
@@ -3479,11 +3480,11 @@
     "pdf_x": 36.5,
     "pdf_y": 431.8,
     "birth_place": "Janjač",
-    "death_type": "poginuo",
-    "death_date": "1944",
     "rank": "borac",
     "pdf_x_end": 366.7,
     "pdf_y_end": 452.1,
+    "death_type": "poginuo",
+    "death_date": "06.04.1944",
     "death_place": "Klobuk",
     "other_sources": [
       {
@@ -3507,7 +3508,6 @@
     "death_type": "poginuo",
     "rank": "borac",
     "death_date": "1946",
-    "death_place": "Gorancima kod Mostara u borbi sa ustaškim ostacima",
     "pdf_page": 4,
     "pdf_y": 248.7,
     "pdf_x": 37.9,
@@ -3515,7 +3515,8 @@
     "pdf_file": "12-hercegovacka.pdf",
     "birth_place": "Strane, Kalinovik",
     "soldier_id": "0101000107",
-    "pdf_x_end": 368.4
+    "pdf_x_end": 368.4,
+    "death_place": "Goranci, Mostar"
   },
   {
     "last_name": "Kozić",
@@ -4395,7 +4396,8 @@
     "pdf_file": "12-hercegovacka.pdf",
     "birth_place": "Dlakoše, Bileća",
     "soldier_id": "0101000130",
-    "pdf_x_end": 368.3
+    "pdf_x_end": 368.3,
+    "death_place": "Kiseljak"
   },
   {
     "last_name": "Milidragović",
@@ -4415,7 +4417,8 @@
     "pdf_file": "12-hercegovacka.pdf",
     "birth_place": "Dlakoše, Bileća",
     "soldier_id": "0101000131",
-    "pdf_x_end": 368.1
+    "pdf_x_end": 368.1,
+    "death_place": "Neum, Žaba"
   },
   {
     "last_name": "Milidragović",
@@ -4510,7 +4513,6 @@
     "death_type": "poginuo",
     "rank": "komandant 12. hercegovačke brigade",
     "death_date": "01.06.1945",
-    "death_place": "Mostara od četničke odmetničke zasjede",
     "pdf_page": 11,
     "pdf_y": 218.2,
     "pdf_x": 21.2,
@@ -4553,6 +4555,7 @@
     ],
     "occupation": "radnik",
     "party": "KPJ 1942",
+    "death_place": "kod Mostara",
     "birth_date": "27.12.1912"
   },
   {
@@ -5109,11 +5112,11 @@
     "pdf_y": 202.3,
     "birth_place": "Biograd",
     "death_type": "poginuo",
-    "death_date": "1945",
     "death_place": "Konjic",
     "rank": "borac",
     "pdf_x_end": 355.0,
     "pdf_y_end": 222.6,
+    "death_date": "03.1945",
     "other_sources": [
       {
         "soldier_id": "9022023896",
@@ -5551,7 +5554,8 @@
     "soldier_id": "0101000162",
     "pdf_x_end": 368.0,
     "death_type": "poginuo",
-    "death_date": "ljeto 1945"
+    "death_date": "ljeto 1945",
+    "death_place": "Sarajevo"
   },
   {
     "soldier_id": "0101009004",
@@ -5659,7 +5663,15 @@
         "rank": "zamenik komandanta bataljona",
         "unit_file": "10-hercegovacka-soldiers.json"
       }
-    ]
+    ],
+    "variants": {
+      "death": [
+        {
+          "date": "15.11.1943",
+          "place": "Krnji Kamen, Ljubinje"
+        }
+      ]
+    }
   },
   {
     "last_name": "Porobić",
@@ -5672,7 +5684,6 @@
     "death_type": "poginuo",
     "rank": "borac",
     "death_date": "09.02.1947",
-    "death_place": "Teslića u borbi protiv četničkih ostataka",
     "pdf_page": 11,
     "pdf_y": 490.9,
     "pdf_x": 21.2,
@@ -5681,6 +5692,7 @@
     "birth_place": "Gorogaše, Trebinje",
     "soldier_id": "0101000165",
     "pdf_x_end": 351.7,
+    "death_place": "kod Teslića",
     "other_sources": [
       {
         "soldier_id": "9003000531",
@@ -8185,7 +8197,8 @@
     "pdf_file": "12-hercegovacka.pdf",
     "birth_place": "Hadžići, Bileća",
     "soldier_id": "0101000234",
-    "pdf_x_end": 355.5
+    "pdf_x_end": 355.5,
+    "death_place": "Visoko"
   },
   {
     "last_name": "Vuković",
@@ -8450,7 +8463,7 @@
     "death_type": "poginuo",
     "rank": "borac",
     "death_date": "16.10.1945",
-    "death_place": "Studenci, Ljubuški u borbi protiv ustaških ostataka",
+    "death_place": "Studenci, Ljubuški",
     "pdf_page": 10,
     "pdf_y": 75.6,
     "pdf_x": 36.0,
@@ -9712,7 +9725,8 @@
     "death_date": "29.03.1944",
     "rank": "vodni delegat",
     "unit_detail": "2. četa, 3. bataljon",
-    "party": "KPJ"
+    "party": "KPJ",
+    "death_place": "Rikalo, Trebinje"
   },
   {
     "soldier_id": "0101900005",
@@ -9793,7 +9807,8 @@
     "death_date": "19.08.1944",
     "rank": "komandir voda",
     "unit_detail": "2. četa, 3. bataljon",
-    "party": "KPJ"
+    "party": "KPJ",
+    "death_place": "Zalom, Nevesinje"
   },
   {
     "soldier_id": "0101900007",
@@ -9834,7 +9849,8 @@
     "death_type": "poginuo",
     "death_date": "11.02.1945",
     "rank": "borac",
-    "unit_detail": "1. bataljon"
+    "unit_detail": "1. bataljon",
+    "death_place": "na brdu Humcu kod sela Donja Jasenica, Mostar"
   },
   {
     "soldier_id": "0101900009",
@@ -9852,9 +9868,10 @@
     ],
     "birth_place": "Nevadi, Bobani",
     "death_type": "poginuo",
-    "death_date": "1944",
     "rank": "borac",
-    "unit_detail": "2. bataljon"
+    "unit_detail": "2. bataljon",
+    "death_date": "12.1944",
+    "death_place": "Čapljina"
   },
   {
     "soldier_id": "0101900006",
@@ -9954,6 +9971,7 @@
     "death_date": "28.01.1944",
     "rank": "politički komesar čete",
     "unit_detail": "1. četa, 3. bataljon",
-    "party": "KPJ"
+    "party": "KPJ",
+    "death_place": "na Kamenom brdu, Kobilja Glava, Gacko"
   }
 ]

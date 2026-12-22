@@ -162,6 +162,7 @@ const TABLE: Record<string, [UnitKind, UnitLand[]]> = {
   'cankarjev-bataljon': ['ostalo', ['slovenija']],
   'kokrski-odred': ['odred', ['slovenija']],
   'viski-bataljon': ['ostalo', ['hrvatska']],
+  'ernst-telman': ['ostalo', ['hrvatska']],
 }
 
 export function unitKind(id: string): UnitKind {

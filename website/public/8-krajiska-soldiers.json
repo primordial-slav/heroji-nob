@@ -4942,8 +4942,7 @@
         "pdf_y_end": 396.4,
         "pdf_x_end": 406.6
       }
-    ],
-    "death_place": "(Mesto pogibije nepoznato)"
+    ]
   },
   {
     "last_name": "Bursać",
@@ -6272,6 +6271,9 @@
     "soldier_id": "0014000163",
     "birth_place": "Bos. Doljani, Bihać",
     "pdf_x_end": 364.0,
+    "death_place": "Grmuša, Bosanska Krupa",
+    "death_type": "poginuo",
+    "death_date": "09.1943",
     "other_sources": [
       {
         "soldier_id": "9022001288",
@@ -6284,14 +6286,8 @@
     ],
     "ethnicity": "Srbin",
     "borrowed": [
-      "death_date",
-      "death_place",
-      "death_type",
       "ethnicity"
-    ],
-    "death_type": "poginuo",
-    "death_date": "1943",
-    "death_place": "Bihać"
+    ]
   },
   {
     "last_name": "Dizdarević",
@@ -10130,9 +10126,9 @@
     "birth_place": "Vranjsko, Bosanska Krupa",
     "death_type": "poginuo",
     "death_date": "04.11.1942",
-    "death_place": "Gomile, prilikom napada na Bihać",
     "rank": "vodnik",
     "pdf_x_end": 342.2,
+    "death_place": "Gomile",
     "other_sources": [
       {
         "soldier_id": "0013000415",
@@ -10176,7 +10172,7 @@
       "death": [
         {
           "date": "02.11.1942",
-          "place": "Gomile, prilikom napada na Bihać"
+          "place": "Gomile"
         }
       ]
     }
@@ -11556,7 +11552,6 @@
     "soldier_id": "0014000307",
     "birth_place": "Bjelaj, Bosanski Petrovac",
     "death_type": "poginuo",
-    "death_date": "1944",
     "rank": "politički komesar bataljona",
     "pdf_x_end": 345.5,
     "other_sources": [
@@ -11594,13 +11589,23 @@
         "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/BiH.pdf#page=966",
         "source_page": 966,
         "ref_book": "zrtve-rata-1964-bih"
+      },
+      {
+        "soldier_id": "9214122030",
+        "name": "Ibrahimović Mahmut, Mašo",
+        "additional_info": "IBRAHIMOVIĆ Mahmut – Mašo (Bjelaj, Bosanski Petrovac, 1922 – Ripanj, 17. 10. 1944), učenik Učiteljske škole. Član KPJ od 1942. godine. U NOB stupio 1941. godine. Kao učenik Učiteljske škole u Banjaluci ustaše ga hapse (1941) i zatvaraju u tamnicu – Bihaćku kulu. Osuđen na smrt, uspeo da pobegne. Stupa u Bihaćku četu u sastavu Osme krajiške brigade.",
+        "source_url": "https://biblioteka.poreklo.rs/ResCarta/jsp/RcWebImageViewer.jsp?doc_id=6b106046-9636-495b-a1d2-ee797e7c60e3/00000001/00000001/00007956&pg_seq=122",
+        "source_page": 120,
+        "ref_book": "ulice-beograda"
       }
     ],
     "death_place": "Beograd",
     "birth_year": "1922",
+    "death_date": "17.10.1944",
     "ethnicity": "Musliman",
     "borrowed": [
       "birth_year",
+      "death_date",
       "ethnicity"
     ]
   },
@@ -12788,7 +12793,6 @@
     "birth_place": "Veliki Radić",
     "death_type": "poginuo",
     "death_date": "1945",
-    "death_place": "u KNOJ-u, godine, nesretnim slučajem",
     "rank": "vodnik",
     "pdf_x_end": 344.8,
     "other_sources": [
@@ -12803,7 +12807,8 @@
         "pdf_y_end": 353.6,
         "pdf_x_end": 409.3
       }
-    ]
+    ],
+    "death_place": ""
   },
   {
     "last_name": "Jerković",
@@ -14479,7 +14484,6 @@
     "birth_place": "Lipa, Bihać",
     "death_type": "umro",
     "death_date": "04.1943",
-    "death_place": "Mišljenovac, D. Lapac, od pjegavog tifusa",
     "rank": "puškomitraljezac",
     "pdf_x_end": 343.4,
     "other_sources": [
@@ -14494,7 +14498,8 @@
         "pdf_y_end": 272.8,
         "pdf_x_end": 410.1
       }
-    ]
+    ],
+    "death_place": "Mišljenovac, D. Lapac"
   },
   {
     "last_name": "Karanović",
@@ -16213,7 +16218,6 @@
     "soldier_id": "0014000430",
     "birth_place": "D. Gata, Cazin",
     "death_type": "poginuo",
-    "death_date": "1943",
     "pdf_x_end": 349.6,
     "other_sources": [
       {
@@ -16228,7 +16232,8 @@
         "pdf_x_end": 407.0
       }
     ],
-    "death_place": "Rujnica, Cazin"
+    "death_place": "Rujnica, Cazin",
+    "death_date": "06.1943"
   },
   {
     "last_name": "Končar",
@@ -23757,14 +23762,7 @@
     "pdf_y_end": 175.7,
     "pdf_file": "8-krajiska.pdf",
     "soldier_id": "0014000620",
-    "death_type": "poginuo",
-    "death_date": "04.1944",
-    "rank": "komandant bataljona",
     "pdf_x_end": 346.6,
-    "birth_place": "Ahmatovići, Bosanski Novi",
-    "ethnicity": "Srbin",
-    "occupation": "zemljoradnik",
-    "death_place": "Dragotinja",
     "other_sources": [
       {
         "soldier_id": "0014010589",
@@ -23776,29 +23774,12 @@
         "pdf_y": 225.7,
         "pdf_y_end": 251.1,
         "pdf_x_end": 391.8
-      },
-      {
-        "soldier_id": "0107000345",
-        "name": "Mijić N Dušan",
-        "additional_info": "rođ. u s. Ahmatovići, Srbin, zemlj. Stupio u NOV 1941. Poginuo 13. VII. 1944. u s. Dragotinja.",
-        "pdf_file": "11-krajiska-poginuli.pdf",
-        "pdf_page": 9,
-        "pdf_x": 92.1,
-        "pdf_y": 405.4,
-        "pdf_x_end": 351.3,
-        "pdf_y_end": 423.1,
-        "pdf_x_left": 70.5,
-        "unit_file": "11-krajiska-soldiers.json"
       }
     ],
-    "variants": {
-      "death": [
-        {
-          "date": "13.07.1944",
-          "place": "Dragotinja"
-        }
-      ]
-    }
+    "death_type": "poginuo",
+    "death_date": "04.1944",
+    "rank": "komandant bataljona",
+    "birth_place": "Podgomila, Cazin"
   },
   {
     "last_name": "Mikulić",
@@ -38709,11 +38690,19 @@
         "ref_book": "cazinska-krajina-pali-borci"
       }
     ],
-    "death_place": "Pećigrad, Kladuša",
+    "death_place": "Nadarevići, Cazin",
     "ethnicity": "Musliman",
     "borrowed": [
       "ethnicity"
-    ]
+    ],
+    "variants": {
+      "death": [
+        {
+          "date": "1943",
+          "place": "Pecigrad, Kladuša"
+        }
+      ]
+    }
   },
   {
     "last_name": "Vuković",
@@ -39399,8 +39388,8 @@
     "birth_place": "Bihać",
     "death_type": "umro",
     "death_date": "04.1943",
-    "death_place": "Kestenovac, D. Lapac, od pjegavog tifuša",
-    "pdf_x_end": 377.0
+    "pdf_x_end": 377.0,
+    "death_place": "Kestenovac, D. Lapac"
   },
   {
     "last_name": "Zjakić",
@@ -41932,7 +41921,6 @@
     "birth_place": "Zenica",
     "death_type": "poginuo",
     "death_date": "03.1945",
-    "death_place": "na Kaknj",
     "pdf_x_end": 355.1,
     "other_sources": [
       {
@@ -41946,7 +41934,8 @@
         "pdf_y_end": 194.1,
         "pdf_x_end": 397.2
       }
-    ]
+    ],
+    "death_place": "Kakanj"
   },
   {
     "last_name": "Čamdžić",
@@ -43675,12 +43664,9 @@
     "pdf_file": "8-krajiska.pdf",
     "soldier_id": "0014001146",
     "birth_place": "Vranjska, Bosanska Krupa",
-    "death_type": "poginuo",
-    "death_date": "20.04.1944",
     "pdf_x_end": 346.8,
     "ethnicity": "Srbin",
     "occupation": "zemljoradnik",
-    "death_place": "Lisina, Mrkonjić Grad",
     "other_sources": [
       {
         "soldier_id": "0014011078",
@@ -43721,12 +43707,11 @@
         "unit_file": "6-krajiska-soldiers.json"
       }
     ],
+    "death_type": "poginuo",
+    "death_date": "20.04.1944",
+    "death_place": "Prijedor",
     "variants": {
       "death": [
-        {
-          "date": "20.04.1944",
-          "place": "Prijedor"
-        },
         {
           "date": "28.05.1944",
           "place": "Lisina, Mrkonjić Grad"
@@ -43832,7 +43817,7 @@
     "death_type": "poginuo",
     "death_date": "04.11.1942",
     "pdf_x_end": 347.2,
-    "death_place": "Cazin",
+    "death_place": "Bihać",
     "other_sources": [
       {
         "soldier_id": "0014011081",
@@ -43863,7 +43848,7 @@
       "death": [
         {
           "date": "03.11.1942",
-          "place": "Cazin"
+          "place": "Bihać"
         }
       ]
     }
@@ -44076,7 +44061,7 @@
       "death": [
         {
           "date": "08.09.1943",
-          "place": "Šator planina"
+          "place": "Teslić"
         }
       ]
     }
@@ -44390,7 +44375,10 @@
         "pdf_x_end": 781.9,
         "pdf_y_end": 259.1
       }
-    ]
+    ],
+    "death_type": "poginuo",
+    "death_date": "09.1942",
+    "death_place": "Una"
   },
   {
     "last_name": "Šušilović",
@@ -44475,7 +44463,6 @@
     "birth_place": "Bihać",
     "death_type": "umro",
     "death_date": "1943",
-    "death_place": "Majkić Japra, Bosanska Krupa od pjegavog tifusa",
     "rank": "vodnik",
     "pdf_x_end": 373.4,
     "other_sources": [
@@ -44490,7 +44477,8 @@
         "pdf_y_end": 514.0,
         "pdf_x_end": 402.3
       }
-    ]
+    ],
+    "death_place": "Majkić Japra, Bosanska Krupa"
   },
   {
     "last_name": "Žardin",
@@ -44679,7 +44667,6 @@
     "birth_place": "Račić, Bihać",
     "death_type": "umro",
     "death_date": "1944",
-    "death_place": "Račić od pjegavog tifusa",
     "pdf_x_end": 373.4,
     "other_sources": [
       {
@@ -44693,7 +44680,8 @@
         "pdf_y_end": 168.7,
         "pdf_x_end": 785.0
       }
-    ]
+    ],
+    "death_place": "Račić"
   },
   {
     "last_name": "Žigmund",
@@ -44965,6 +44953,7 @@
     "death_type": "poginuo",
     "death_date": "02.1943",
     "pdf_x_end": 782.6,
+    "death_place": "Grmeč, Bos. Krupa",
     "other_sources": [
       {
         "soldier_id": "9022001982",
@@ -44990,11 +44979,9 @@
     "ethnicity": "Musliman",
     "borrowed": [
       "birth_year",
-      "death_place",
       "ethnicity"
     ],
     "birth_year": "1923",
-    "death_place": "Grmeč",
     "variants": {
       "death": [
         {
@@ -45072,8 +45059,8 @@
     "soldier_id": "0014010207",
     "death_type": "poginuo",
     "death_date": "25.07.1943",
-    "death_place": "kod Grahova (uhvaćena od četnika i streljana)",
-    "pdf_x_end": 403.2
+    "pdf_x_end": 403.2,
+    "death_place": "Grahovo"
   },
   {
     "last_name": "Grbić",
@@ -46235,7 +46222,15 @@
       "0122030059"
     ],
     "occupation": "žandarm",
-    "rank": "borac"
+    "rank": "borac",
+    "variants": {
+      "death": [
+        {
+          "date": "ljeto 1943",
+          "place": "Velika Kladuša"
+        }
+      ]
+    }
   },
   {
     "soldier_id": "0014900007",
@@ -46291,7 +46286,8 @@
     "birth_place": "Tuzla",
     "death_type": "poginuo",
     "death_date": "krajem 1944",
-    "rank": "borac"
+    "rank": "borac",
+    "death_place": "Ravno, Busovača"
   },
   {
     "soldier_id": "0014900002",

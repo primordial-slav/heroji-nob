@@ -232,7 +232,7 @@ export const WARTIME_PORTRAITS: string[] = [
   // the Gradnikova's heroes, Križani, and captioned photos of commanders and fighters in the units' own books (fourth batch)
   '0004002405',
   '0010100428',
-  '0040001272',
+  '0040030193',
   '0052000339',
   '0054000504',
   '0054001192',
@@ -514,7 +514,7 @@ export const WARTIME_PORTRAITS: string[] = [
   '0109001011',
   '0112000440',
   '0117000221',
-  '0040001367',
+  '0040030207',
   '0001013613',
   // the portrait pass of 2026-10-28: the fallen whose portraits came from the 1982 hero book, the Kruševac gallery, the Karlovac
   // volumes' biographies, Ludbreg and the znaci gallery (one id a person; faded prints left out)

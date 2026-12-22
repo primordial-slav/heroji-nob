@@ -428,58 +428,18 @@
     "fathers_name": "",
     "full_name": "Barić Nikola",
     "additional_info": "iz Novigrada, poginuo u borbi kod Ur~ kiča 31. VIII 1944. god.",
-    "death_type": "poginuo",
     "pdf_page": 1,
     "pdf_y": 364.2,
     "pdf_x": 226.2,
     "pdf_y_end": 390.9,
     "pdf_file": "6-dalmatinska.pdf",
-    "birth_place": "Novigrad",
     "soldier_id": "0103000017",
     "pdf_x_end": 353.2,
+    "birth_year": "",
+    "birth_place": "Novigrad",
+    "death_type": "poginuo",
     "death_date": "31.08.1944",
-    "death_place": "kod Kalinovika u Bosni",
-    "birth_year": "1923",
-    "borrowed": [
-      "birth_year",
-      "occupation"
-    ],
-    "occupation": "zemljoradnik",
-    "other_sources": [
-      {
-        "soldier_id": "0006000362",
-        "name": "Barić Nikola",
-        "additional_info": "Novi Vinodolski, Crikvenica. Poginuo 2. VII. 1944. kod Kalinovika u Bosni, sahranjen na položaju.",
-        "pdf_file": "13-proleterska-spisak.pdf",
-        "pdf_page": 8,
-        "pdf_x": 291.0,
-        "pdf_y": 449.3,
-        "pdf_x_end": 463.4,
-        "pdf_y_end": 473.4,
-        "unit_file": "13-proleterska-soldiers.json"
-      },
-      {
-        "soldier_id": "0082004107",
-        "name": "Šarić Nikola",
-        "additional_info": "1923, Novi Slankamen, Stara Pazova, zemljoradnik, borac, poginuo 1944. u istočnoj Bosni.",
-        "pdf_file": "5-vojvodjanska.pdf",
-        "pdf_page": 135,
-        "pdf_x": 66.6,
-        "pdf_y": 281.9,
-        "pdf_x_end": 347.2,
-        "pdf_y_end": 300.8,
-        "rank": "borac",
-        "unit_file": "5-vojvodjanska-soldiers.json"
-      }
-    ],
-    "variants": {
-      "death": [
-        {
-          "date": "02.07.1944",
-          "place": "kod Kalinovika u Bosni"
-        }
-      ]
-    }
+    "death_place": "kod Urkiča"
   },
   {
     "last_name": "Barišić",
@@ -1023,7 +983,14 @@
         "pdf_y_end": 233.8,
         "unit_file": "19-sjevernodalmatinska-soldiers.json"
       }
-    ]
+    ],
+    "variants": {
+      "death": [
+        {
+          "date": "26.11.1944"
+        }
+      ]
+    }
   },
   {
     "last_name": "Borašić",
@@ -1604,7 +1571,14 @@
         "pdf_y_end": 293.5,
         "unit_file": "19-sjevernodalmatinska-soldiers.json"
       }
-    ]
+    ],
+    "variants": {
+      "death": [
+        {
+          "date": "18.11.1944"
+        }
+      ]
+    }
   },
   {
     "last_name": "Cuprić",
@@ -2443,8 +2417,9 @@
     "pdf_file": "6-dalmatinska.pdf",
     "soldier_id": "0103000093",
     "pdf_x_end": 341.8,
-    "death_date": "1945",
-    "birth_place": "Privlaka"
+    "death_date": "04.1945",
+    "birth_place": "Privlaka",
+    "death_place": "Senj"
   },
   {
     "last_name": "Glavaš",
@@ -3464,11 +3439,8 @@
     "birth_place": "Benkovac",
     "soldier_id": "0103000134",
     "pdf_x_end": 185.4,
-    "death_date": "1944",
-    "death_place": "Oćestovo",
-    "borrowed": [
-      "death_place"
-    ],
+    "death_date": "31.10.1944",
+    "death_place": "Očestovo",
     "other_sources": [
       {
         "soldier_id": "0079000443",
@@ -4052,7 +4024,15 @@
         "pdf_y_end": 612.5,
         "unit_file": "19-sjevernodalmatinska-soldiers.json"
       }
-    ]
+    ],
+    "variants": {
+      "death": [
+        {
+          "date": "20.11.1944",
+          "place": "Mokro Polje"
+        }
+      ]
+    }
   },
   {
     "soldier_id": "0103009006",
@@ -5421,7 +5401,7 @@
       "death": [
         {
           "date": "06.04.1944",
-          "place": "Očestovo"
+          "place": "Rahić, istočna Bosna"
         }
       ]
     }
@@ -7605,7 +7585,15 @@
         "pdf_y_end": 505.8,
         "unit_file": "19-sjevernodalmatinska-soldiers.json"
       }
-    ]
+    ],
+    "variants": {
+      "death": [
+        {
+          "date": "13.02.1945",
+          "place": "Mostar"
+        }
+      ]
+    }
   },
   {
     "last_name": "Sancar",
@@ -8389,7 +8377,15 @@
         "pdf_y_end": 382.6,
         "unit_file": "19-sjevernodalmatinska-soldiers.json"
       }
-    ]
+    ],
+    "variants": {
+      "death": [
+        {
+          "date": "18.11.1944",
+          "place": "Mokro Polje"
+        }
+      ]
+    }
   },
   {
     "last_name": "Stanković",
@@ -9706,7 +9702,15 @@
         "pdf_y_end": 328.5,
         "unit_file": "19-sjevernodalmatinska-soldiers.json"
       }
-    ]
+    ],
+    "variants": {
+      "death": [
+        {
+          "date": "23.04.1945",
+          "place": "Sušak"
+        }
+      ]
+    }
   },
   {
     "last_name": "Škorić",

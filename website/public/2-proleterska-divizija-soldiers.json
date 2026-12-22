@@ -17,7 +17,10 @@
     "ethnicity": "Crnogorka",
     "occupation": "domaćica",
     "rank": "bolničarka",
-    "pdf_x_end": 212.6
+    "pdf_x_end": 212.6,
+    "death_type": "ubijen",
+    "death_date": "krajem juna 1943",
+    "death_place": "Rakova Noga, Olovo"
   },
   {
     "last_name": "Palaversa",
@@ -72,7 +75,14 @@
         "unit_file": "mosorski-odred-soldiers.json"
       }
     ],
-    "birth_date": "19.04.1920"
+    "birth_date": "19.04.1920",
+    "variants": {
+      "death": [
+        {
+          "date": "26.05.1944"
+        }
+      ]
+    }
   },
   {
     "last_name": "Palaversa",
@@ -203,6 +213,14 @@
         "pdf_x_end": 230.7,
         "pdf_y_end": 306.4,
         "ref_book": "2-korpus-stabovi"
+      },
+      {
+        "soldier_id": "9214144040",
+        "name": "Bakić Mitar",
+        "additional_info": "BAKIĆ Mitar (Borislavci, Podgorica, 1908–1960), pravnik, političar. Gimnaziju završio u Podgorici, a Pravni fakultet u Beogradu. Odlazi (1936) u Crnu Goru radi formiranja „Crvene pomoći“. Krajem 1941. godine postao je član Glavnog štaba NOV za Crnu Goru i član Izvršnog odbora Glavnog štaba NOV za Srbiju.",
+        "source_url": "https://biblioteka.poreklo.rs/ResCarta/jsp/RcWebImageViewer.jsp?doc_id=6b106046-9636-495b-a1d2-ee797e7c60e3/00000001/00000001/00007956&pg_seq=144",
+        "source_page": 142,
+        "ref_book": "ulice-beograda"
       },
       {
         "soldier_id": "0040030006",
@@ -1596,6 +1614,12 @@
     "variants": {
       "born": [
         "1916"
+      ],
+      "death": [
+        {
+          "date": "08.1943",
+          "place": "Foča"
+        }
       ]
     }
   },
@@ -2296,7 +2320,14 @@
         "unit_file": "mosorski-odred-soldiers.json"
       }
     ],
-    "birth_date": "04.01.1920"
+    "birth_date": "04.01.1920",
+    "variants": {
+      "death": [
+        {
+          "date": "1976"
+        }
+      ]
+    }
   },
   {
     "last_name": "Marin",
@@ -2385,12 +2416,9 @@
     "birth_place": "Mali Iž, Zadar",
     "ethnicity": "Hrvat",
     "occupation": "zemljoradnik",
-    "death_type": "poginuo",
-    "death_date": "07.06.1943",
     "rank": "borac",
     "unit_detail": "prateća četa",
     "pdf_x_end": 398.6,
-    "death_place": "Zelengora",
     "other_sources": [
       {
         "soldier_id": "9021056848",
@@ -2415,6 +2443,9 @@
       }
     ],
     "party": "SKOJ 1942",
+    "death_type": "poginuo",
+    "death_date": "07.06.1943",
+    "death_place": "Sutjeska",
     "variants": {
       "born": [
         "12.12.1924"
@@ -2584,6 +2615,9 @@
     "rank": "bolničarka",
     "pdf_x_end": 188.7,
     "party": "KPJ 1942",
+    "death_type": "ubijen",
+    "death_date": "krajem juna 1943",
+    "death_place": "Rakova Noga, Olovo",
     "other_sources": [
       {
         "soldier_id": "9035008120",
@@ -2610,16 +2644,12 @@
         "ref_book": "niksicki-odred-pali-borci"
       }
     ],
-    "death_type": "poginuo",
-    "borrowed": [
-      "death_date",
-      "death_place",
-      "death_type"
-    ],
-    "death_date": "1942",
-    "death_place": "Kladanj",
     "variants": {
       "death": [
+        {
+          "date": "1942",
+          "place": "Rakova Noga, Olovo"
+        },
         {
           "date": "1943",
           "place": "Majevica"
@@ -3171,6 +3201,18 @@
         "pdf_y": 339.8,
         "pdf_x_end": 463.0,
         "pdf_y_end": 356.7,
+        "unit_file": "4-proleterska-soldiers.json"
+      },
+      {
+        "soldier_id": "0040000522",
+        "name": "Jovović-Perović Sava Nena",
+        "additional_info": "bolničarka u brigadnom sanitetu, rođena 1920, Košić, Danilovgrad, domaćica, Crnogorka, u NOB od 1941, član KPJ od 1942. godine.",
+        "pdf_file": "borci-sutjeske-4-proleterska.pdf",
+        "pdf_page": 38,
+        "pdf_x": 96.5,
+        "pdf_y": 574.3,
+        "pdf_x_end": 267.4,
+        "pdf_y_end": 626.7,
         "unit_file": "4-proleterska-soldiers.json"
       }
     ]
@@ -3813,7 +3855,10 @@
     "occupation": "zemljoradnik",
     "rank": "kurir",
     "pdf_x_end": 188.0,
-    "party": "KPJ 1943"
+    "party": "KPJ 1943",
+    "death_type": "poginuo",
+    "death_date": "08.1943",
+    "death_place": "Ozren"
   },
   {
     "last_name": "Spasić",
@@ -4165,7 +4210,10 @@
     "ethnicity": "Crnogorka",
     "occupation": "domaćica",
     "rank": "bolničarka",
-    "pdf_x_end": 223.7
+    "pdf_x_end": 223.7,
+    "death_type": "ubijen",
+    "death_date": "25.06.1943",
+    "death_place": "Rakova Noga, Olovo"
   },
   {
     "last_name": "Vukasović",
@@ -4563,7 +4611,15 @@
         "unit_file": "cacanski-odred-soldiers.json"
       }
     ],
-    "birth_date": "07.07.1920"
+    "birth_date": "07.07.1920",
+    "variants": {
+      "death": [
+        {
+          "date": "početkom 1944",
+          "place": "Foča"
+        }
+      ]
+    }
   },
   {
     "last_name": "Đukić",

@@ -13322,7 +13322,7 @@
     "occupation": "zemljoradnik",
     "death_type": "poginuo",
     "death_date": "02.1943",
-    "death_place": "na Raduši u bici za ranjenike na Neretvi",
+    "death_place": "Raduša",
     "party": "KPJ",
     "variants": {
       "born": [
@@ -32939,7 +32939,31 @@
     "occupation": "zemljoradnik",
     "death_date": "06.1943",
     "death_place": "Sutjeska",
+    "party": "SKOJ",
+    "borrowed": [
+      "party"
+    ],
     "other_sources": [
+      {
+        "soldier_id": "0044900003",
+        "name": "Stoisavljević Stevan Ljuban",
+        "additional_info": "Spisak palih boraca u Cazinskoj krajini, Banjani, opština Bosanska Krupa: Stoisavljević Stevan Ljuban, 1923–1943",
+        "pdf_file": "cazinska-krajina-pali-borci.pdf",
+        "pdf_page": 7,
+        "pdf_x": 409.9,
+        "pdf_y": 602.6,
+        "pdf_x_end": 558.2,
+        "pdf_y_end": 611.6,
+        "unit_file": "7-banijska-soldiers.json"
+      },
+      {
+        "soldier_id": "9022006455",
+        "name": "Stoisavljević (Stevan) Ljuban",
+        "additional_info": "rođen 1923, Banjani (Bosanska Krupa). Srbin, poginuo 1943. u NOBu, 7 banijska brigada",
+        "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/BiH.pdf#page=689",
+        "source_page": 689,
+        "unit_file": "7-banijska-soldiers.json"
+      },
       {
         "soldier_id": "0045010801",
         "name": "Stojisavljević Stevana Ljuban",
@@ -32950,10 +32974,29 @@
         "pdf_y": 414.9,
         "pdf_x_end": 463.9,
         "pdf_y_end": 467.1,
+        "unit_detail": "2. bataljon",
         "rank": "borac",
         "unit_file": "8-banijska-soldiers.json"
+      },
+      {
+        "soldier_id": "0045000637",
+        "name": "Stoisavljević Stevana Ljuban",
+        "additional_info": "desetar u 2. bataljonu, rođen 1921, Banjani, Bosanska Krupa, zemljoradnik, Srbin, u NOB od 1941, član SKOJ-a, poginuo 1943. u bici na Sutjesci.",
+        "pdf_file": "borci-sutjeske-8-banijska.pdf",
+        "pdf_page": 32,
+        "pdf_x": 185.3,
+        "pdf_y": 518.5,
+        "pdf_x_end": 355.4,
+        "pdf_y_end": 571.9,
+        "unit_file": "8-banijska-soldiers.json"
       }
-    ]
+    ],
+    "variants": {
+      "born": [
+        "1923",
+        "1921"
+      ]
+    }
   },
   {
     "last_name": "Stojisavljević",
@@ -36380,7 +36423,7 @@
     "occupation": "zemljoradnik",
     "death_type": "poginuo",
     "death_date": "02.1943",
-    "death_place": "na Raduši u bici za ranjenike na Neretvi",
+    "death_place": "na Raduši",
     "party": "SKOJ",
     "other_sources": [
       {

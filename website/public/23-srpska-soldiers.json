@@ -290,7 +290,7 @@
     "additional_info": "1916, Senjski Rudnik, Ćuprija, domaćica. U NOVJ od oktobra 1944, bolničarka 1. čete 3. bataljona. U borbama kod Užica bila teško ranjena, prenesena u divizijsku bolnicu u Valjevu i tu, 30. novembra iste godine, podlegla ranama. Sahranjena u krugu bivše vojne bolnice u Valjevu.",
     "birth_year": "1916",
     "birth_place": "Senjski Rudnik, Ćuprija",
-    "death_type": "poginuo",
+    "death_type": "umro",
     "pdf_page": 2,
     "pdf_y": 195.6,
     "pdf_x": 56.7,
@@ -298,10 +298,11 @@
     "pdf_file": "23-srpska.pdf",
     "soldier_id": "0089000010",
     "pdf_x_end": 362.8,
-    "death_place": "Sahranjena u krugu bivše vojne bolnice u Valjevu",
     "occupation": "domaćica",
     "rank": "bolničarka",
-    "unit_detail": "1. četa, 3. bataljon"
+    "unit_detail": "1. četa, 3. bataljon",
+    "death_date": "30.11.1944",
+    "death_place": "Valjevo"
   },
   {
     "last_name": "Arsić",
@@ -655,10 +656,11 @@
     "pdf_file": "23-srpska.pdf",
     "soldier_id": "0089000024",
     "occupation": "radnik",
-    "death_place": "Sahranjen na položaju",
     "rank": "komandir čete, zamenik komandanta",
     "unit_detail": "4. bataljon",
-    "pdf_x_end": 384.1
+    "pdf_x_end": 384.1,
+    "death_date": "21.12.1944",
+    "death_place": "kod Janje"
   },
   {
     "last_name": "Božinović",
@@ -1257,7 +1259,7 @@
     "additional_info": "1923, Niš, krojački radnik. U NOVJ od oktobra 1944, borac u 2. bataljonu. Ranjen 21. decembra 1944. kod Grujinog kamena, na Drini. Podlegao ranama. Sahranjen u selu Grošnica, kraj Drine.",
     "birth_year": "1923",
     "birth_place": "Niš",
-    "death_type": "poginuo",
+    "death_type": "umro",
     "pdf_page": 7,
     "pdf_y": 192.1,
     "pdf_x": 80.6,
@@ -1268,7 +1270,6 @@
     "rank": "borac",
     "unit_detail": "2. bataljon",
     "pdf_x_end": 386.4,
-    "death_place": "Sahranjen u selu Grošnica, Drina",
     "other_sources": [
       {
         "soldier_id": "9025021988",
@@ -1282,9 +1283,11 @@
     "ethnicity": "Srbin",
     "borrowed": [
       "death_date",
+      "death_place",
       "ethnicity"
     ],
-    "death_date": "1944"
+    "death_date": "1944",
+    "death_place": "Selo karan"
   },
   {
     "last_name": "Dobrosavljević",
@@ -1904,7 +1907,7 @@
     "additional_info": "1923, Bošnjaci, Glina, Hrvatska, radnik. U NOVJ, od 5. septembra 1944. godine. Bio zamenik komandira 4. čete 2. bataljona. Ranjen u borbama kod Karana, Užička Požega, 28. novembra 1944. Prenesen u brigadnu ambulantu i odmah podlegao ranama. Sahranjen u Kosjeriću.",
     "birth_year": "1923",
     "birth_place": "Bošnjaci, Hrvatska",
-    "death_type": "poginuo",
+    "death_type": "umro",
     "pdf_page": 6,
     "pdf_y": 134.2,
     "pdf_x": 52.1,
@@ -1915,7 +1918,7 @@
     "rank": "zamenik komandira",
     "unit_detail": "4. četa, 2. bataljon",
     "pdf_x_end": 357.5,
-    "death_place": "Sahranjen u Kosjeriću"
+    "death_date": "28.11.1944"
   },
   {
     "last_name": "Ignjatović",
@@ -2236,12 +2239,8 @@
       ],
       "death": [
         {
-          "date": "1945",
-          "place": "Doboj"
-        },
-        {
           "date": "03.1945",
-          "place": "Kakmuži"
+          "place": "Doboj"
         }
       ]
     }
@@ -3699,6 +3698,7 @@
     "rank": "zamenik komandira",
     "unit_detail": "2. četa, 2. bataljon",
     "pdf_x_end": 360.9,
+    "death_date": "15.11.1944",
     "other_sources": [
       {
         "soldier_id": "9025027697",
@@ -3711,11 +3711,9 @@
     ],
     "ethnicity": "Srbin",
     "borrowed": [
-      "death_date",
       "death_place",
       "ethnicity"
     ],
-    "death_date": "1944",
     "death_place": "Rekavac"
   },
   {
@@ -4006,7 +4004,7 @@
     "full_name": "Kosovac Radoslav",
     "additional_info": "zemljoradnik. U NOVJ od oktobra 1944, borac 3. čete 1. bataljona. Podlegao ranama 8. januara 1945. u divizijskom Medikosanitetskom bataljonu. Sahranjen na groblju u selu Nupići, Zvornik.",
     "birth_year": "",
-    "death_type": "poginuo",
+    "death_type": "umro",
     "pdf_page": 15,
     "pdf_y": 103.6,
     "pdf_x": 75.4,
@@ -4018,10 +4016,6 @@
     "death_date": "08.01.1945",
     "rank": "borac",
     "unit_detail": "3. četa, 1. bataljon",
-    "death_place": "Sahranjen na groblju u Zvorniku",
-    "borrowed": [
-      "death_place"
-    ],
     "other_sources": [
       {
         "soldier_id": "0091000157",
@@ -4368,6 +4362,7 @@
     "rank": "borac",
     "unit_detail": "1. četa, 2. bataljon",
     "pdf_x_end": 359.2,
+    "death_place": "Majevica",
     "other_sources": [
       {
         "soldier_id": "9025027929",
@@ -4380,10 +4375,8 @@
     ],
     "ethnicity": "Srbin",
     "borrowed": [
-      "death_place",
       "ethnicity"
-    ],
-    "death_place": "Pl majevica, Bosna"
+    ]
   },
   {
     "last_name": "Lazarević",
@@ -4697,6 +4690,7 @@
     "rank": "desetar",
     "unit_detail": "3. četa, 2. bataljon",
     "pdf_x_end": 360.2,
+    "death_place": "Sunja",
     "other_sources": [
       {
         "soldier_id": "9025000252",
@@ -4709,10 +4703,8 @@
     ],
     "ethnicity": "Srbin",
     "borrowed": [
-      "death_place",
       "ethnicity"
-    ],
-    "death_place": "Drljače, Sisak"
+    ]
   },
   {
     "last_name": "Marić",
@@ -4988,7 +4980,8 @@
     "death_date": "18.12.1944",
     "rank": "borac",
     "unit_detail": "3. bataljon",
-    "pdf_x_end": 393.7
+    "pdf_x_end": 393.7,
+    "death_place": "Badovinci, Bogatić"
   },
   {
     "last_name": "Marković",
@@ -5651,78 +5644,20 @@
     "full_name": "Milenković Ilije Živojin",
     "additional_info": "1920, Sibnica, Jagodina (Svetozarevo), zemljoradnik. U NOVJ od 10. novembra 1944, borac u 4. bataljonu. Poginuo 13. aprila 1945. kod sela Ševarlije, Doboj. Sahranjen na Kamilu.",
     "birth_year": "1920",
-    "birth_place": "Sibnica",
-    "death_type": "poginuo",
     "pdf_page": 18,
     "pdf_y": 428.7,
     "pdf_x": 58.6,
     "pdf_y_end": 455.0,
     "pdf_file": "23-srpska.pdf",
     "soldier_id": "0089000197",
-    "occupation": "zemljoradnik",
-    "death_date": "13.04.1945",
-    "rank": "borac",
-    "unit_detail": "4. bataljon",
     "pdf_x_end": 365.1,
+    "birth_place": "Sibnica, Jagodina (Svetozarevo)",
+    "occupation": "zemljoradnik",
+    "death_type": "poginuo",
+    "death_date": "13.04.1945",
     "death_place": "Ševarlije, Doboj",
-    "other_sources": [
-      {
-        "soldier_id": "0019000382",
-        "name": "Milenković Ilije Živojin",
-        "additional_info": "borac 2. čete 1. bataljona 19. srpske brigade, rođen 1920. god. u selu Velikom Popovcu kod Petrovca na Mlavi, poginuo 20. marta 1945. god. kod sela Zelinja blizu Gradačca u borbi protiv četnika.",
-        "pdf_file": "25-srpska-divizija.pdf",
-        "pdf_page": 54,
-        "pdf_x": 83.6,
-        "pdf_y": 195.7,
-        "pdf_x_end": 342.9,
-        "pdf_y_end": 230.2,
-        "pdf_x_left": 62.4,
-        "unit_detail": "2. četa, 1. bataljon, 19. srpska brigada",
-        "rank": "borac",
-        "unit_file": "25-srpska-divizija-soldiers.json"
-      },
-      {
-        "soldier_id": "0073001505",
-        "name": "Milenković Ilije Živojin",
-        "additional_info": "borac 2. čete 1. bataljona, rođen 1920. u selu Veliki Popovac kod Petrovca na Mlavi, poginuo 20. marta 1945. kod sela Zelinja blizu Gradačca u borbi protiv četnika.",
-        "pdf_file": "19-srpska.pdf",
-        "pdf_page": 7,
-        "pdf_x": 50.0,
-        "pdf_y": 437.9,
-        "pdf_x_end": 355.3,
-        "pdf_y_end": 463.8,
-        "unit_detail": "2. četa, 1. bataljon",
-        "rank": "borac",
-        "unit_file": "19-srpska-soldiers.json"
-      },
-      {
-        "soldier_id": "0087000227",
-        "name": "Milenković Ilije Živojin",
-        "additional_info": "rođen 1919. godine, Klisurica, Vranje; poginuo 12.04.1945, Batrovci na reci Bosutu.",
-        "pdf_file": "8-srpska.pdf",
-        "pdf_page": 16,
-        "pdf_x": 51.0,
-        "pdf_y": 232.7,
-        "pdf_x_end": 357.1,
-        "pdf_y_end": 252.8,
-        "unit_file": "8-srpska-soldiers.json"
-      }
-    ],
-    "variants": {
-      "born": [
-        "1919"
-      ],
-      "death": [
-        {
-          "date": "20.03.1945",
-          "place": "Zelinja, Gradačac"
-        },
-        {
-          "date": "12.04.1945",
-          "place": "Batrovci"
-        }
-      ]
-    }
+    "rank": "borac",
+    "unit_detail": "4. bataljon"
   },
   {
     "last_name": "Milenović",
@@ -7531,7 +7466,7 @@
     "additional_info": "1927, Ostrovica, Niš, radnik. U NOVJ od oktobra 1944, borac 3. čete 3. bataljona. U borbama kod sela Kakmuža 12. februara 1945. bio teško ranjen i prenesen u Medikosanitetski bataljon divizije, gde je podlegao ranama. Sahranjen u selu Krtovo, Gračanica.",
     "birth_year": "1927",
     "birth_place": "Ostrovica, Niš",
-    "death_type": "poginuo",
+    "death_type": "umro",
     "pdf_page": 23,
     "pdf_y": 210.6,
     "pdf_x": 86.0,
@@ -7542,7 +7477,7 @@
     "rank": "borac",
     "unit_detail": "3. četa, 3. bataljon",
     "pdf_x_end": 391.6,
-    "death_place": "Sahranjen u selu Krtovo, Gračanica",
+    "death_date": "1945",
     "other_sources": [
       {
         "soldier_id": "9025022296",
@@ -7555,10 +7490,16 @@
     ],
     "ethnicity": "Srbin",
     "borrowed": [
-      "death_date",
       "ethnicity"
     ],
-    "death_date": "1944"
+    "variants": {
+      "death": [
+        {
+          "date": "1944",
+          "place": "S. Krtova"
+        }
+      ]
+    }
   },
   {
     "last_name": "Nikodijević",
@@ -7982,7 +7923,7 @@
     "additional_info": "1925, Labukovo, Lalinac, Svrljig, zemljoradnik. U NOVJ od 2. novembra 1944, borac 3. čete 2. bataljona. U borbi protiv četnika kod Milinog Sela, Puračić, Bosna, teško ranjen, prenesen u vojnu bolnicu u Tuzlu i tamo podlegao ranama. Sahranjen na groblju u Tuzli.",
     "birth_year": "1925",
     "birth_place": "Labukovo, Svrljig",
-    "death_type": "poginuo",
+    "death_type": "umro",
     "pdf_page": 24,
     "pdf_y": 211.3,
     "pdf_x": 58.4,
@@ -7993,7 +7934,7 @@
     "rank": "borac",
     "unit_detail": "3. četa, 2. bataljon",
     "pdf_x_end": 365.2,
-    "death_place": "Sahranjen na groblju u Tuzli",
+    "death_place": "Tuzla",
     "other_sources": [
       {
         "soldier_id": "9005001744",
@@ -8725,7 +8666,6 @@
     "full_name": "Petrović Jovana Aleksandar",
     "additional_info": "1923, Isakovo, Ćuprija, zemljoradnik. U NOVJ od novembra 1944, borac u 1. bataljonu. Poginuo 26. januara 1945. kod sela Turije, Gračanica. Sahranjen u istom selu, pored druma.",
     "birth_year": "1923",
-    "birth_place": "Isakovo, Ćuprija",
     "pdf_page": 26,
     "pdf_y": 220.4,
     "pdf_x": 58.6,
@@ -8733,36 +8673,13 @@
     "pdf_file": "23-srpska.pdf",
     "soldier_id": "0089000293",
     "pdf_x_end": 363.9,
+    "birth_place": "Isakovo, Ćuprija",
     "occupation": "zemljoradnik",
     "death_type": "poginuo",
     "death_date": "26.01.1945",
     "death_place": "Turija, Gračanica",
     "rank": "borac",
-    "unit_detail": "1. bataljon",
-    "other_sources": [
-      {
-        "soldier_id": "0027000638",
-        "name": "Petrović Jovana Aleksandar",
-        "additional_info": "(1923, Kladušnica, srez ključki, Negotin). U NOVJ od 27. X 1944, poginuo 6. I 1945. kod Gračanice kao borac 2/3. bataljona.",
-        "pdf_file": "14-srpska.pdf",
-        "pdf_page": 59,
-        "pdf_x": 65.0,
-        "pdf_y": 459.6,
-        "pdf_x_end": 346.8,
-        "pdf_y_end": 486.2,
-        "unit_detail": "3. bataljon",
-        "rank": "borac",
-        "unit_file": "14-srpska-soldiers.json"
-      }
-    ],
-    "variants": {
-      "death": [
-        {
-          "date": "06.01.1945",
-          "place": "Turija, Gračanica"
-        }
-      ]
-    }
+    "unit_detail": "1. bataljon"
   },
   {
     "last_name": "Petrović",
@@ -8840,7 +8757,7 @@
     "additional_info": "1927, Berčinac, Niš, živeo u Gornjoj Toponici, učenik. U NOVJ od oktobra 1944, borac 2. čete 4. bataljona. U borbama kod Užica bio teško ranjen u trbuh, prenesen u divizijsku bolnicu u Valjevu, gde je 25. novembra 1944. podlegao ranama. Sahranjen u krugu vojne bolnice u Valjevu.",
     "birth_year": "1927",
     "birth_place": "Berčinac, Niš",
-    "death_type": "poginuo",
+    "death_type": "umro",
     "pdf_page": 26,
     "pdf_y": 399.4,
     "pdf_x": 58.8,
@@ -8851,8 +8768,8 @@
     "rank": "borac",
     "unit_detail": "2. četa, 4. bataljon",
     "pdf_x_end": 364.5,
-    "death_place": "Sahranjen u krugu vojne bolnice u Valjevu",
     "death_date": "25.11.1944",
+    "death_place": "Valjevo",
     "other_sources": [
       {
         "soldier_id": "9097000040",
@@ -9180,10 +9097,10 @@
     "pdf_file": "23-srpska.pdf",
     "soldier_id": "0089000309",
     "occupation": "zemljoradnik",
-    "death_place": "Sahranjen na pravoslavnom groblju u Gračanici",
     "rank": "desetar",
     "unit_detail": "1. četa, 3. bataljon",
     "pdf_x_end": 384.4,
+    "death_date": "12.04.1945",
     "other_sources": [
       {
         "soldier_id": "9025000737",
@@ -9196,10 +9113,10 @@
     ],
     "ethnicity": "Srbin",
     "borrowed": [
-      "death_date",
+      "death_place",
       "ethnicity"
     ],
-    "death_date": "1945",
+    "death_place": "Doboj",
     "variants": {
       "born": [
         "1923"
@@ -9912,7 +9829,8 @@
     "rank": "borac",
     "unit_detail": "4. bataljon",
     "pdf_x_end": 382.0,
-    "death_place": "Sahranjen na bolničkog groblju u Valjevu",
+    "death_date": "12.1944",
+    "death_place": "Valjevo",
     "other_sources": [
       {
         "soldier_id": "0091000438",
@@ -10726,10 +10644,11 @@
     "pdf_file": "23-srpska.pdf",
     "soldier_id": "0089000361",
     "occupation": "đak",
-    "death_place": "Sahranjen kod crkve u selu Boljanić, Gračanica",
     "rank": "politički delegat",
     "unit_detail": "3. četa, 3. bataljon",
-    "pdf_x_end": 383.1
+    "pdf_x_end": 383.1,
+    "death_date": "16.04.1945",
+    "death_place": "na putu za Boljanić"
   },
   {
     "last_name": "Stanković",
@@ -11277,7 +11196,8 @@
     "death_place": "Sarajevo",
     "rank": "borac",
     "unit_detail": "1. četa, 1. bataljon",
-    "pdf_x_end": 391.4
+    "pdf_x_end": 391.4,
+    "death_date": "06.1945"
   },
   {
     "last_name": "Stojanović",
@@ -11578,7 +11498,7 @@
     "additional_info": "1927, Zvornik. U NOVJ od januara 1945. godine, borac u 4. bataljonu. Teško ranjen u grudi, 16. aprila 1945. kod sela Bolja-1 nića, Gračanica. Prenesen u divizijski medikosanitetski bataljon i idućeg dana podlegao ranama. Sahranjen u selu Boljaniću, Gračanica.",
     "birth_year": "1927",
     "birth_place": "Zvornik",
-    "death_type": "poginuo",
+    "death_type": "umro",
     "pdf_page": 33,
     "pdf_y": 427.6,
     "pdf_x": 86.4,
@@ -11588,7 +11508,7 @@
     "rank": "borac",
     "unit_detail": "4. bataljon",
     "pdf_x_end": 393.0,
-    "death_place": "Sahranjen u selu Boljaniću, Gračanica",
+    "death_date": "17.04.1945",
     "other_sources": [
       {
         "soldier_id": "9022037188",
@@ -11601,10 +11521,10 @@
     ],
     "ethnicity": "Musliman",
     "borrowed": [
-      "death_date",
+      "death_place",
       "ethnicity"
     ],
-    "death_date": "1945"
+    "death_place": "Gračanica"
   },
   {
     "last_name": "Subljin",
@@ -12383,10 +12303,10 @@
     "pdf_file": "23-srpska.pdf",
     "soldier_id": "0089000422",
     "occupation": "zemljoradnik",
-    "death_place": "Sahranjen na pravoslavnom groblju u Gračanici",
     "rank": "politički delegat",
     "unit_detail": "2. četa, 1. bataljon",
     "pdf_x_end": 354.9,
+    "death_date": "11.04.1945",
     "other_sources": [
       {
         "soldier_id": "9025021938",
@@ -12399,10 +12319,10 @@
     ],
     "ethnicity": "Srbin",
     "borrowed": [
-      "death_date",
+      "death_place",
       "ethnicity"
     ],
-    "death_date": "1945",
+    "death_place": "Majevica",
     "variants": {
       "born": [
         "1915"
@@ -12772,7 +12692,7 @@
     "full_name": "Vuković Slobodan",
     "additional_info": "Mostar, radnik. U NOVJ od novembra 1944, borac 1. čete 3. bataljona. Ranjen u borbama kod Užica, prenesen u vojnu bolnicu u Valjevu i 1. decembra 1944. podlegao ranama. Sahranjen na bolničkom groblju.",
     "birth_place": "Mostar",
-    "death_type": "poginuo",
+    "death_type": "umro",
     "pdf_page": 5,
     "pdf_y": 142.7,
     "pdf_x": 80.2,
@@ -12783,8 +12703,8 @@
     "rank": "borac",
     "unit_detail": "1. četa, 3. bataljon",
     "pdf_x_end": 385.7,
-    "death_place": "Sahranjen na bolničkom groblju",
     "death_date": "01.12.1944",
+    "death_place": "Valjevo",
     "other_sources": [
       {
         "soldier_id": "9022023373",
@@ -13104,7 +13024,7 @@
     "additional_info": "1924, Cikot, Rekovac, zemljoradnik. U NOVJ od 26. novembra 1944, borac u 4. bataljonu. Ranjen u grudi na položaju Mala Metaljka, Užička Požega, 29. novembra 1944. i podlegao ranama. Sahranjen u selu Psunje kod Karana.",
     "birth_year": "1924",
     "birth_place": "Cikot, Rekovac",
-    "death_type": "poginuo",
+    "death_type": "umro",
     "pdf_page": 8,
     "pdf_y": 41.8,
     "pdf_x": 52.6,
@@ -13114,8 +13034,7 @@
     "occupation": "zemljoradnik",
     "rank": "borac",
     "unit_detail": "4. bataljon",
-    "pdf_x_end": 359.7,
-    "death_place": "Sahranjen u selu Psunje, Karan"
+    "pdf_x_end": 359.7
   },
   {
     "last_name": "Đuretić",
@@ -13172,7 +13091,7 @@
     "additional_info": "1916, Bračin, Ražanj, zemljoradnik. U NOVJ od 8. septembra 1944, borac protivkolske čete 3. bataljona. Ranjen u borbama kod Čakovine, Užice, 28. novembra 1944. Prenesen u divizijsku bolnicu u Valjevo i posle dva dana podlegao ranama. Porodica ga prenela u rodno mesto.",
     "birth_year": "1916",
     "birth_place": "Bračin, Ražanj",
-    "death_type": "poginuo",
+    "death_type": "umro",
     "pdf_page": 36,
     "pdf_y": 485.8,
     "pdf_x": 51.6,
@@ -13183,7 +13102,8 @@
     "rank": "borac",
     "unit_detail": "3. bataljon",
     "pdf_x_end": 356.8,
-    "death_place": "Porodica ga prenela u rodno mesto"
+    "death_date": "30.11.1944",
+    "death_place": "Valjevo"
   },
   {
     "last_name": "Šiljkut",
@@ -13806,7 +13726,7 @@
     "birth_place": "Vlaško Polje",
     "death_type": "poginuo",
     "death_date": "01.1945",
-    "death_place": "u Bosni. B y borbi"
+    "death_place": "u Bosni"
   },
   {
     "soldier_id": "0089900040",
@@ -14685,6 +14605,7 @@
     "birth_place": "Grezna",
     "occupation": "zemljoradnik",
     "death_type": "poginuo",
-    "death_date": "12.1945"
+    "death_date": "12.1945",
+    "death_place": "kod sela Amaj lije"
   }
 ]

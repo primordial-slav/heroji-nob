@@ -6288,7 +6288,6 @@
     "pdf_file": "karlovacka.pdf",
     "soldier_id": "0094000190",
     "death_date": "jesen 1944",
-    "death_place": "kod Zdenčine",
     "rank": "borac",
     "unit_detail": "3. bataljon",
     "pdf_x_end": 466.6,
@@ -6318,7 +6317,8 @@
         "rank": "borac",
         "unit_file": "34-divizija-soldiers.json"
       }
-    ]
+    ],
+    "death_place": "Zdenčina"
   },
   {
     "last_name": "Franković",
@@ -6920,13 +6920,13 @@
         "unit_file": "34-divizija-soldiers.json"
       }
     ],
-    "death_date": "02.10.1944",
     "pdf_x_end": 263.9,
-    "death_place": "D. Kupčina",
     "birth_place": "Zvečaj, Duga Resa",
-    "death_type": "poginuo",
     "rank": "zamjenik komesara",
     "unit_detail": "1. bataljon",
+    "death_type": "poginuo",
+    "death_date": "26.09.1944",
+    "death_place": "Donja Kupčina",
     "ethnicity": "Hrvat",
     "borrowed": [
       "ethnicity"
@@ -6934,8 +6934,7 @@
     "variants": {
       "death": [
         {
-          "date": "26.09.1944",
-          "place": "D. Kupčina"
+          "date": "02.10.1944"
         }
       ]
     }
@@ -7659,7 +7658,6 @@
     "additional_info": "1915, Bubnjarci, Ribnik. Stupio u NOV proljeća 1943, komandir 2. čete 2. bat. Poginuo kod Bosanaca 12. 3, 1944.",
     "birth_year": "1915",
     "birth_place": "Bubnjarci, Ribnik",
-    "death_type": "poginuo",
     "pdf_page": 26,
     "pdf_y": 587.9,
     "pdf_x": 98.2,
@@ -7731,10 +7729,11 @@
         "unit_file": "34-divizija-soldiers.json"
       }
     ],
-    "death_date": "1944",
     "unit_detail": "2. četa, 2. bataljon",
     "pdf_x_end": 265.1,
     "rank": "komandir čete",
+    "death_type": "poginuo",
+    "death_date": "12.03.1944",
     "death_place": "Bosanci"
   },
   {
@@ -7786,11 +7785,11 @@
     "pdf_y_end": 661.5,
     "pdf_file": "karlovacka.pdf",
     "soldier_id": "0094000228",
-    "death_date": "1945",
     "rank": "borac",
     "unit_detail": "1. bataljon",
     "pdf_x_end": 259.1,
     "death_place": "Rečica",
+    "death_date": "04.03.1945",
     "other_sources": [
       {
         "soldier_id": "0097000313",
@@ -7876,7 +7875,6 @@
     "pdf_y_end": 699.1,
     "pdf_file": "karlovacka.pdf",
     "soldier_id": "0094000230",
-    "death_date": "1945",
     "rank": "borac",
     "pdf_x_end": 262.8,
     "death_place": "Vinski Vrh",
@@ -7904,6 +7902,7 @@
         "unit_file": "34-divizija-soldiers.json"
       }
     ],
+    "death_date": "02.05.1945",
     "ethnicity": "Hrvat",
     "borrowed": [
       "ethnicity"
@@ -9699,17 +9698,17 @@
     "additional_info": "1929, Odra, Velika Gorica. Stupio u NOV 1944, borac brig. Poginuo kod Donje Kupčine 7. 3, 1945.",
     "birth_year": "1929",
     "birth_place": "Odra, Velika Gorica",
-    "death_type": "poginuo",
     "pdf_page": 27,
     "pdf_y": 538.0,
     "pdf_x": 126.7,
     "pdf_y_end": 572.4,
     "pdf_file": "karlovacka.pdf",
     "soldier_id": "0094000286",
-    "death_date": "1945",
     "rank": "borac",
     "pdf_x_end": 291.2,
-    "death_place": "D. Kupčina",
+    "death_type": "poginuo",
+    "death_date": "07.03.1945",
+    "death_place": "Donja Kupčina",
     "other_sources": [
       {
         "soldier_id": "0097000422",
@@ -11012,10 +11011,11 @@
     "pdf_y_end": 608.2,
     "pdf_file": "karlovacka.pdf",
     "soldier_id": "0094000327",
-    "death_date": "1945",
     "rank": "borac",
     "unit_detail": "2. bataljon",
-    "pdf_x_end": 470.6
+    "pdf_x_end": 470.6,
+    "death_date": "07.03.1945",
+    "death_place": "Donja Kupčina"
   },
   {
     "last_name": "Jurinac",
@@ -14364,13 +14364,13 @@
         "unit_file": "34-divizija-soldiers.json"
       }
     ],
-    "death_place": "kod Zažine",
     "unit_detail": "3. bataljon",
     "pdf_x_end": 306.6,
     "birth_place": "Hrašće, Jaškovo",
-    "death_type": "poginuo",
-    "death_date": "1944",
     "rank": "delegat voda",
+    "death_type": "poginuo",
+    "death_date": "15.09.1944",
+    "death_place": "Zažina",
     "ethnicity": "Hrvat",
     "borrowed": [
       "ethnicity"
@@ -17815,11 +17815,11 @@
     "pdf_file": "karlovacka.pdf",
     "soldier_id": "0094000531",
     "pdf_x_end": 443.7,
-    "death_date": "30.12.1944",
     "birth_place": "Sopči Vrh, Ribnik",
-    "death_type": "poginuo",
-    "death_place": "Donja Kupčina",
     "rank": "borac",
+    "death_type": "poginuo",
+    "death_date": "27.12.1944",
+    "death_place": "Donja Kupčina",
     "other_sources": [
       {
         "soldier_id": "0097000788",
@@ -17835,7 +17835,15 @@
         "rank": "borac",
         "unit_file": "34-divizija-soldiers.json"
       }
-    ]
+    ],
+    "variants": {
+      "death": [
+        {
+          "date": "30.12.1944",
+          "place": "Donja Kupčina"
+        }
+      ]
+    }
   },
   {
     "last_name": "Modrgin",
@@ -18415,8 +18423,6 @@
     "soldier_id": "0094000551",
     "pdf_x_end": 443.3,
     "ethnicity": "Hrvat",
-    "death_date": "06.02.1945",
-    "death_place": "Bogodol, Mostar",
     "other_sources": [
       {
         "soldier_id": "9021029184",
@@ -18454,16 +18460,18 @@
       }
     ],
     "birth_place": "Novaki, Ozalj",
-    "death_type": "poginuo",
     "rank": "borac",
+    "death_type": "poginuo",
+    "death_date": "04.03.1945",
+    "death_place": "Rečica",
     "variants": {
       "born": [
         "1926"
       ],
       "death": [
         {
-          "date": "04.03.1945",
-          "place": "Rečica"
+          "date": "06.02.1945",
+          "place": "Mostar"
         }
       ]
     }
@@ -19052,7 +19060,7 @@
     "additional_info": "1902, Dubravci, Netretić. Stupio u NOV 10. 2. 1944, borac brig. Zarobile ga ustaše 23. 4. 1945. kod Vukove Gorice i zatim ubile u Dugoj Resi.",
     "birth_year": "1902",
     "birth_place": "Dubravci, Netretić",
-    "death_type": "poginuo",
+    "death_type": "ubijen",
     "pdf_page": 31,
     "pdf_y": 293.1,
     "pdf_x": 138.0,
@@ -19109,7 +19117,7 @@
     "rank": "borac",
     "pdf_x_end": 306.6,
     "death_date": "23.04.1945",
-    "death_place": "Zar., Strelj",
+    "death_place": "Duga Resa",
     "ethnicity": "Hrvat",
     "borrowed": [
       "ethnicity"
@@ -20756,7 +20764,6 @@
     "additional_info": "1910, Bakar, Sušak. Stupio u NOV 16. 5. 1942, borac 1. bat. Poginuo kod Donje Kupčine 29. 12, 1944.",
     "birth_year": "1910",
     "birth_place": "Bakar, Sušak",
-    "death_type": "poginuo",
     "pdf_page": 31,
     "pdf_y": 549.7,
     "pdf_x": 322.1,
@@ -20790,11 +20797,12 @@
         "unit_file": "34-divizija-soldiers.json"
       }
     ],
-    "death_date": "1944",
     "rank": "borac",
     "unit_detail": "1. bataljon",
-    "death_place": "Donja Kupčina",
-    "pdf_x_end": 479.7
+    "pdf_x_end": 479.7,
+    "death_type": "poginuo",
+    "death_date": "29.12.1944",
+    "death_place": "Donja Kupčina"
   },
   {
     "last_name": "Planinac",
@@ -21182,12 +21190,12 @@
         "unit_file": "34-divizija-soldiers.json"
       }
     ],
-    "death_place": "na Zumberku lipnja",
     "pdf_x_end": 257.9,
     "death_date": "06.1944",
     "birth_place": "Slapno, Ozalj",
     "death_type": "poginuo",
-    "rank": "borac"
+    "rank": "borac",
+    "death_place": "Zumberak"
   },
   {
     "last_name": "Pogačič",
@@ -24941,17 +24949,17 @@
     "additional_info": "1927, Belinsko Selo, Ozalj. Stupio u NOV 1944, borac brig. Poginuo kod Donje Kupčine 7. 3, 1945.",
     "birth_year": "1927",
     "birth_place": "Belinsko Selo, Ozalj",
-    "death_type": "poginuo",
     "pdf_page": 33,
     "pdf_y": 659.9,
     "pdf_x": 140.7,
     "pdf_y_end": 693.6,
     "pdf_file": "karlovacka.pdf",
     "soldier_id": "0094000750",
-    "death_date": "1945",
     "rank": "borac",
     "pdf_x_end": 306.9,
-    "death_place": "D. Kupčina",
+    "death_type": "poginuo",
+    "death_date": "07.03.1945",
+    "death_place": "Donja Kupčina",
     "other_sources": [
       {
         "soldier_id": "0097001099",
@@ -27242,7 +27250,7 @@
     "additional_info": "1925, Veselić, Hibnik. Stupio u NOV 27. 9. 1943, borac Prateće čete brig. Zarobile ga ustaše 2. 7. 1944. na Bra jak Brdu i objesile u Stativama.",
     "birth_year": "1925",
     "birth_place": "Veselić, Hibnik",
-    "death_type": "poginuo",
+    "death_type": "ubijen",
     "pdf_page": 35,
     "pdf_y": 260.2,
     "pdf_x": 142.0,
@@ -27288,7 +27296,7 @@
     "unit_detail": "prateća četa",
     "pdf_x_end": 306.4,
     "death_date": "02.07.1944",
-    "death_place": "Zarob. obješ",
+    "death_place": "Stative",
     "ethnicity": "Hrvat",
     "borrowed": [
       "ethnicity"
@@ -28194,7 +28202,7 @@
     "additional_info": "1919, Vuksani, Jaškovo. Stupio u NOV kolovoza 1943, borac brig. Zarobile ga ustaše kod Lešća i objesile u Ribniku 25. 4. 1944.",
     "birth_year": "1919",
     "birth_place": "Vuksani, Jaškovo",
-    "death_type": "poginuo",
+    "death_type": "ubijen",
     "pdf_page": 35,
     "pdf_y": 498.3,
     "pdf_x": 141.3,
@@ -28232,7 +28240,7 @@
     "unit_detail": "4. bataljon",
     "pdf_x_end": 303.2,
     "death_date": "25.04.1944",
-    "death_place": "Zar., Obješen"
+    "death_place": "Ribnik"
   },
   {
     "last_name": "Vukmanić",
@@ -28532,7 +28540,6 @@
     "pdf_y_end": 199.1,
     "pdf_file": "karlovacka.pdf",
     "soldier_id": "0094000868",
-    "death_date": "1944",
     "rank": "komandir voda",
     "pdf_x_end": 497.6,
     "death_place": "Lazina",
@@ -28571,6 +28578,7 @@
         "unit_file": "34-divizija-soldiers.json"
       }
     ],
+    "death_date": "24.12.1944",
     "ethnicity": "Hrvat",
     "borrowed": [
       "ethnicity"
@@ -31221,17 +31229,17 @@
         "unit_file": "34-divizija-soldiers.json"
       }
     ],
-    "death_date": "28.12.1944",
-    "death_place": "Donja Kupčina",
     "pdf_x_end": 494.5,
     "birth_place": "Veselić, Ribnik",
-    "death_type": "umro",
     "rank": "komandir voda",
     "unit_detail": "1. bataljon",
+    "death_type": "umro",
+    "death_date": "30.12.1944",
+    "death_place": "Donja Kupčina",
     "variants": {
       "death": [
         {
-          "date": "30.12.1944",
+          "date": "28.12.1944",
           "place": "Donja Kupčina"
         }
       ]

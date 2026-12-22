@@ -2972,6 +2972,14 @@
         "pdf_y_end": 141.2,
         "pdf_x_left": 18.0,
         "ref_book": "cacanski-kraj-pali"
+      },
+      {
+        "soldier_id": "9214171020",
+        "name": "Jovanović Ratko",
+        "additional_info": "JOVANOVIĆ Ratko (1912 – Teslić, 1944), major pilot. Formirao prvu eskadrilu NOB i postao njen komandir. Poginuo pri napadu na oklopni voz, za vreme 22. borbenog leta. Pomogao saveznicima u Africi.",
+        "source_url": "https://biblioteka.poreklo.rs/ResCarta/jsp/RcWebImageViewer.jsp?doc_id=6b106046-9636-495b-a1d2-ee797e7c60e3/00000001/00000001/00007956&pg_seq=171",
+        "source_page": 169,
+        "ref_book": "ulice-beograda"
       }
     ],
     "birth_place": "Divulje, Trogir",
@@ -3429,6 +3437,22 @@
         "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/BiH.pdf#page=2362",
         "source_page": 2362,
         "ref_book": "zrtve-rata-1964-bih"
+      },
+      {
+        "soldier_id": "9214072050",
+        "name": "Kluz Franjo",
+        "additional_info": "KLUZ Franjo, pilot, narodni heroj (Jošik, Bosanska Dubica, 1913 – Omiš, 1944). Završio je vazduhoplovnu podoficirsku školu. Posle kapitulacije Jugoslavije primoran da stupi u domobransko vazduhoplovstvo, gde ostaje do maja 1942. godine. Prebegao je avionom u oslobođeni Prijedor, i izvršio veći broj borbenih letova.",
+        "source_url": "https://biblioteka.poreklo.rs/ResCarta/jsp/RcWebImageViewer.jsp?doc_id=6b106046-9636-495b-a1d2-ee797e7c60e3/00000001/00000001/00007956&pg_seq=72",
+        "source_page": 70,
+        "ref_book": "ulice-beograda"
+      },
+      {
+        "soldier_id": "9215060010",
+        "name": "Kluz Franjo",
+        "additional_info": "Kluz Franjo (1912–1944), prvi pilot partizanske avijacije u NOR-u. Dvadeset i prvog maja 1942, avionom «potez-25» domobranstva NDH, sleteo je na partizansko letelište Urije kod Prijedora i tako doprineo da partizani dobiju svoj prvi avion; taj dan je u Jugoslovenskoj narodnoj armiji (JNA) proslavljan kao Dan Jugoslovenskog ratnog vazduhoplovstva.",
+        "source_url": "https://biblioteka.poreklo.rs/ResCarta/jsp/RcWebImageViewer.jsp?doc_id=e78b302b-ac77-4bc4-85e5-0e8b39cdfe79/00000001/00000001/00005965&pg_seq=60",
+        "source_page": 60,
+        "ref_book": "ulice-zrenjanina"
       }
     ],
     "ethnicity": "Hrvat",
@@ -3436,8 +3460,16 @@
       "death_place",
       "ethnicity"
     ],
-    "death_place": "Split",
-    "birth_date": "18.09.1913"
+    "death_place": "Omiš",
+    "birth_date": "18.09.1913",
+    "variants": {
+      "death": [
+        {
+          "date": "14.09.1944",
+          "place": "Omiš"
+        }
+      ]
+    }
   },
   {
     "last_name": "Knafelc",
@@ -5580,25 +5612,31 @@
     "pdf_x_end": 357.8,
     "rank": "poručnik",
     "party": "KPJ",
-    "other_sources": [
-      {
-        "soldier_id": "9212001001",
-        "name": "Muker Johan",
-        "additional_info": "Njemačka partizanska četa „Ernest Telman“: prvi politički komesar čete, po godinama najstariji u njoj. Rođen 1889. godine u Daruvaru. U Beču je završio višu zanatsku školu i postao član Socijaldemokratske partije; hapšen dvadeset puta. U Osamnaestoj slavonskoj brigadi bio je komesar čete kad je pozvan na dogovor o formiranju njemačke čete. Krajem 1943. upućen u Glavni štab Hrvatske, gdje je postao politički komesar grupe avijatičara, s kojom je prešao u Italiju i Egipat.",
-        "pdf_file": "telmanovci.pdf",
-        "pdf_page": 10,
-        "pdf_x": 201.8,
-        "pdf_y": 381.4,
-        "pdf_x_end": 289.3,
-        "pdf_y_end": 391.9,
-        "ref_book": "telmanovci"
-      }
-    ],
     "birth_place": "Daruvar",
     "borrowed": [
       "birth_place"
     ],
-    "birth_date": "25.11.1899"
+    "other_sources": [
+      {
+        "soldier_id": "0173000001",
+        "name": "Muker Johan",
+        "additional_info": "zvani Deda; prvi politički komesar čete, po godinama najstariji u njoj. Rođen 1889. godine u Daruvaru. U Beču je završio višu zanatsku školu i postao član Socijaldemokratske partije; hapšen dvadeset puta. U Osamnaestoj slavonskoj brigadi bio je komesar čete kad je pozvan na dogovor o formiranju njemačke čete. Krajem 1943. upućen u Glavni štab Hrvatske, gdje je postao politički komesar grupe avijatičara, s kojom je prešao u Italiju i Egipat.",
+        "pdf_file": "telmanovci.pdf",
+        "pdf_page": 10,
+        "pdf_x": 88.6,
+        "pdf_y": 380.4,
+        "pdf_x_end": 335.5,
+        "pdf_y_end": 412.5,
+        "rank": "politički komesar čete",
+        "unit_file": "ernst-telman-soldiers.json"
+      }
+    ],
+    "birth_date": "25.11.1899",
+    "variants": {
+      "born": [
+        "1889"
+      ]
+    }
   },
   {
     "last_name": "Murovec",

@@ -1342,12 +1342,12 @@
         "unit_file": "7-vojvodjanska-soldiers.json"
       }
     ],
-    "ethnicity": "Srbin",
+    "death_date": "30.11.1944",
     "borrowed": [
       "death_date",
       "ethnicity"
     ],
-    "death_date": "1944"
+    "ethnicity": "Srbin"
   },
   {
     "last_name": "Atanacković",
@@ -2469,6 +2469,10 @@
     ],
     "variants": {
       "death": [
+        {
+          "date": "13.11.1944",
+          "place": "Batina"
+        },
         {
           "date": "12.11.1944",
           "place": "Batina"
@@ -8053,7 +8057,7 @@
       "death": [
         {
           "date": "13.04.1945",
-          "place": "Aleksandrovac"
+          "place": "Drava"
         }
       ]
     }
@@ -23571,6 +23575,10 @@
     "soldier_id": "0075001066",
     "birth_place": "Muševića (Karlovac)",
     "death_place": "Batina",
+    "death_date": "16.11.1944",
+    "borrowed": [
+      "death_date"
+    ],
     "other_sources": [
       {
         "soldier_id": "0022001642",
@@ -31559,7 +31567,7 @@
     "pdf_x_end": 416.2,
     "soldier_id": "0075001443",
     "birth_place": "Beograd",
-    "death_place": "Slavonija",
+    "death_place": "Čađavica",
     "death_date": "25.01.1945",
     "borrowed": [
       "death_date"
@@ -34737,7 +34745,15 @@
     "ethnicity": "Srbin",
     "borrowed": [
       "ethnicity"
-    ]
+    ],
+    "variants": {
+      "death": [
+        {
+          "date": "07.03.1945",
+          "place": "N. Bezdan"
+        }
+      ]
+    }
   },
   {
     "last_name": "Pejakov",
@@ -36786,7 +36802,7 @@
       "death": [
         {
           "date": "1944",
-          "place": "Pog. čaoljavic"
+          "place": "Čaoljavica"
         },
         {
           "date": "19.01.1945",
@@ -55674,7 +55690,7 @@
     "ethnicity": "Hrvat",
     "occupation": "radnik",
     "death_type": "poginuo",
-    "death_date": "1944",
+    "death_date": "22.11.1944",
     "rank": "borac"
   },
   {

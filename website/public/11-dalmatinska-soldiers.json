@@ -81,6 +81,9 @@
     "rank": "borac",
     "unit_detail": "2. bataljon",
     "pdf_x_end": 311.8,
+    "death_type": "umro",
+    "death_date": "15.04.1945",
+    "death_place": "Split",
     "other_sources": [
       {
         "soldier_id": "9021007660",
@@ -93,14 +96,8 @@
     ],
     "ethnicity": "Hrvat",
     "borrowed": [
-      "death_date",
-      "death_place",
-      "death_type",
       "ethnicity"
     ],
-    "death_type": "umro",
-    "death_date": "1945",
-    "death_place": "Bolnica split",
     "birth_date": "06.04.1921"
   },
   {
@@ -5223,36 +5220,12 @@
     "pdf_y_end": 169.4,
     "pdf_file": "11-dalmatinska.pdf",
     "soldier_id": "0053000204",
+    "pdf_x_end": 459.3,
     "birth_place": "Metohija, Dubrovnik",
     "occupation": "zemljoradnik",
     "rank": "borac",
     "unit_detail": "2. bataljon",
-    "pdf_x_end": 459.3,
-    "ethnicity": "Hrvat",
-    "death_type": "umro",
-    "death_date": "1978",
-    "other_sources": [
-      {
-        "soldier_id": "0148000261",
-        "name": "Bašić Martina Mate",
-        "additional_info": "borac Mosorskog PO. Rođen 1923, Dolac Donji, Omiš, zemljoradnik, Hrvat. U Mosorski PO stupio kolovoza 1944. Prekomandiran 8. listopada 1944. u 8. dalmatinsku brigadu. Umro 1978.",
-        "pdf_file": "mosorski-odred.pdf",
-        "pdf_page": 16,
-        "pdf_x": 240.2,
-        "pdf_y": 384.8,
-        "pdf_x_end": 581.1,
-        "pdf_y_end": 409.8,
-        "pdf_x_left": 223.7,
-        "rank": "borac",
-        "unit_file": "mosorski-odred-soldiers.json"
-      }
-    ],
-    "birth_date": "29.08.1924",
-    "variants": {
-      "born": [
-        "1923"
-      ]
-    }
+    "birth_date": "29.08.1924"
   },
   {
     "last_name": "Bašić",
@@ -11366,13 +11339,13 @@
     "pdf_file": "11-dalmatinska.pdf",
     "soldier_id": "0053000445",
     "pdf_x_end": 451.4,
-    "death_date": "04.1944",
-    "death_place": "na O. Korćula",
     "birth_place": "Velo Grablje, Hvar",
     "occupation": "konobar",
-    "death_type": "poginuo",
     "rank": "borac",
     "unit_detail": "4. bataljon, prateća četa",
+    "death_type": "poginuo",
+    "death_date": "23.04.1944",
+    "death_place": "Smokvica, Korčula",
     "other_sources": [
       {
         "soldier_id": "0036000316",
@@ -13775,6 +13748,9 @@
     "rank": "borac",
     "unit_detail": "2. bataljon",
     "pdf_x_end": 480.7,
+    "death_place": "Una, Bihać",
+    "death_type": "poginuo",
+    "death_date": "24.03.1945",
     "other_sources": [
       {
         "soldier_id": "9021008314",
@@ -13787,14 +13763,8 @@
     ],
     "ethnicity": "Hrvat",
     "borrowed": [
-      "death_date",
-      "death_place",
-      "death_type",
       "ethnicity"
     ],
-    "death_type": "poginuo",
-    "death_date": "1945",
-    "death_place": "Una, Bihać",
     "variants": {
       "born": [
         "1914"
@@ -14838,7 +14808,8 @@
     "death_date": "23.10.1943",
     "rank": "borac",
     "unit_detail": "1. četa, 1. bataljon",
-    "pdf_x_end": 481.5
+    "pdf_x_end": 481.5,
+    "death_place": "Umčani, Vrgorac"
   },
   {
     "last_name": "Demo",
@@ -27287,6 +27258,18 @@
         "pdf_y": 368.8,
         "pdf_x_end": 366.6,
         "pdf_y_end": 378.5
+      },
+      {
+        "soldier_id": "9061004557",
+        "name": "Inselt B. Melanka",
+        "additional_info": "Jevreji Jugoslavije, učesnici NOR: Inselt B. Melanka, učenica iz Osijeka, rođena 1925. Po dolasku ustaša na vlast prebegla u Split, odakle je stupila januara 1943. u NOV. Bolničarka u 4. bataljonu 11. dalmatinske brigade, a zatim komesar brigadnog previjališta te brigade.",
+        "pdf_file": "jevreji-jugoslavije-ucesnici-nor.pdf",
+        "pdf_page": 88,
+        "pdf_x": 111.8,
+        "pdf_y": 236.1,
+        "pdf_x_end": 279.3,
+        "pdf_y_end": 267.5,
+        "ref_book": "jevreji-jugoslavije-ucesnici-nor"
       }
     ],
     "rank": "politički komesar",
@@ -27922,7 +27905,8 @@
     "death_date": "11.03.1944",
     "rank": "borac",
     "unit_detail": "1. bataljon",
-    "pdf_x_end": 452.6
+    "pdf_x_end": 452.6,
+    "death_place": "Vis"
   },
   {
     "last_name": "Ivušić",
@@ -38104,11 +38088,11 @@
     "birth_place": "Smokvica, Korčula",
     "occupation": "zemljoradnik",
     "death_type": "poginuo",
-    "death_date": "1944",
     "rank": "borac",
     "unit_detail": "1. četa, 1. bataljon",
     "pdf_x_end": 484.7,
-    "party": "SKOJ 1943"
+    "party": "SKOJ 1943",
+    "death_date": "21.04.1944"
   },
   {
     "last_name": "Kunjašić",
@@ -42997,9 +42981,17 @@
         "unit_file": "prva-proleterska-soldiers.json"
       }
     ],
-    "death_place": "Biokovo, Makarska",
+    "death_place": "Pasičina, Kardeljevo",
     "party": "SKOJ 1940, KPJ 1941",
-    "birth_date": "13.05.1922"
+    "birth_date": "13.05.1922",
+    "variants": {
+      "death": [
+        {
+          "date": "25.05.1944",
+          "place": "Biokovo, Makarska"
+        }
+      ]
+    }
   },
   {
     "last_name": "Marević",
@@ -46718,7 +46710,8 @@
       }
     ],
     "rank": "zamjenik političkog komesara, politički komesar",
-    "party": "SKOJ 1942, KPJ 1943"
+    "party": "SKOJ 1942, KPJ 1943",
+    "death_place": "Široki Brijeg"
   },
   {
     "last_name": "Matić",
@@ -46795,39 +46788,14 @@
     "pdf_y_end": 535.1,
     "pdf_file": "11-dalmatinska.pdf",
     "soldier_id": "0053001843",
+    "pdf_x_end": 272.4,
     "birth_place": "Nova Sela, Sinj",
     "occupation": "zemljoradnik",
     "death_type": "poginuo",
     "death_date": "02.06.1944",
     "death_place": "kod Sumartina na Braču",
     "rank": "vodnik",
-    "unit_detail": "4. bataljon, prateća četa",
-    "pdf_x_end": 272.4,
-    "ethnicity": "Srbin",
-    "borrowed": [
-      "ethnicity"
-    ],
-    "other_sources": [
-      {
-        "soldier_id": "0005100524",
-        "name": "Marić Jove Mirko",
-        "additional_info": "borac 3. čete 1. bataljona, rođen 1920, Pecka, Mrkonjić Grad, zemljoradnik, Srbin, u NOB od 1942. godine.",
-        "pdf_file": "borci-sutjeske-treca-proleterska.pdf",
-        "pdf_page": 34,
-        "pdf_x": 12.7,
-        "pdf_y": 53.2,
-        "pdf_x_end": 182.3,
-        "pdf_y_end": 95.5,
-        "unit_detail": "3. četa, 1. bataljon",
-        "rank": "borac",
-        "unit_file": "treca-proleterska-soldiers.json"
-      }
-    ],
-    "variants": {
-      "born": [
-        "1920"
-      ]
-    }
+    "unit_detail": "4. bataljon, prateća četa"
   },
   {
     "last_name": "Matić",
@@ -48737,6 +48705,7 @@
     "pdf_x_end": 298.0,
     "occupation": "zemljoradnik",
     "party": "SKOJ 1942",
+    "death_place": "Lastovo",
     "other_sources": [
       {
         "soldier_id": "9021037074",
@@ -48761,10 +48730,8 @@
     ],
     "ethnicity": "Hrvat",
     "borrowed": [
-      "death_place",
       "ethnicity"
     ],
-    "death_place": "Lastavo",
     "birth_date": "24.03.1925"
   },
   {
@@ -54883,9 +54850,10 @@
     "birth_place": "Vinišće, Trogir",
     "occupation": "zemljoradnik",
     "death_type": "poginuo",
-    "death_date": "1945",
     "rank": "borac",
     "unit_detail": "2. četa, 4. bataljon",
+    "death_place": "Pliš, Rijeka",
+    "death_date": "30.04.1945",
     "birth_date": "19.01.1922"
   },
   {
@@ -62759,6 +62727,7 @@
     "pdf_x_end": 293.7,
     "occupation": "zemljoradnik",
     "party": "SKOJ 1942, KPJ",
+    "death_place": "Zastražišće, Hvar",
     "other_sources": [
       {
         "soldier_id": "9021055419",
@@ -62771,10 +62740,8 @@
     ],
     "ethnicity": "Hrvat",
     "borrowed": [
-      "death_place",
       "ethnicity"
     ],
-    "death_place": "Hvar",
     "birth_date": "18.11.1921"
   },
   {
@@ -72673,37 +72640,11 @@
     "pdf_file": "11-dalmatinska.pdf",
     "soldier_id": "0053002880",
     "pdf_x_end": 272.2,
-    "party": "SKOJ 1942, KPJ",
     "birth_place": "Blato, Korčula",
     "rank": "vodnik",
     "unit_detail": "četa za vezu",
-    "ethnicity": "Hrvat",
-    "borrowed": [
-      "ethnicity",
-      "occupation"
-    ],
-    "occupation": "zemljoradnik",
-    "other_sources": [
-      {
-        "soldier_id": "0148010186",
-        "name": "Čulić Ante Petar",
-        "additional_info": "rođen 1923, Nova Sela, Omiš, zemljoradnik, Hrvat. Bio je pripadnik radnog bataljona od rujna 1944.",
-        "pdf_file": "mosorski-odred-2.pdf",
-        "pdf_page": 17,
-        "pdf_x": 283.9,
-        "pdf_y": 379.4,
-        "pdf_x_end": 624.2,
-        "pdf_y_end": 396.2,
-        "pdf_x_left": 266.9,
-        "unit_file": "mosorski-odred-soldiers.json"
-      }
-    ],
-    "birth_date": "25.05.1922",
-    "variants": {
-      "born": [
-        "1923"
-      ]
-    }
+    "party": "SKOJ 1942, KPJ 1944",
+    "birth_date": "25.05.1922"
   },
   {
     "last_name": "Tulić-Barišić",
@@ -73685,14 +73626,14 @@
     "soldier_id": "0053002918",
     "birth_place": "Bratiškovci, Šibenik",
     "occupation": "zemljoradnik",
-    "death_type": "poginuo",
-    "death_date": "04.04.1945",
     "rank": "borac",
     "unit_detail": "4. bataljon",
     "pdf_x_end": 474.1,
     "ethnicity": "Srbin",
-    "death_place": "Sutjeska",
     "party": "SKOJ",
+    "death_type": "poginuo",
+    "death_date": "04.04.1945",
+    "death_place": "Budakovo Selo, Gospić",
     "other_sources": [
       {
         "soldier_id": "0036101153",
@@ -73708,7 +73649,15 @@
         "rank": "borac",
         "unit_file": "1-dalmatinska-soldiers.json"
       }
-    ]
+    ],
+    "variants": {
+      "death": [
+        {
+          "date": "04.04.1945",
+          "place": "Sutjeska"
+        }
+      ]
+    }
   },
   {
     "last_name": "Usorac-Musulin",
@@ -79312,6 +79261,7 @@
     "death_date": "30.12.1943",
     "rank": "borac",
     "unit_detail": "2. bataljon",
+    "death_place": "Vis",
     "birth_date": "10.04.1926"
   },
   {
@@ -88369,7 +88319,6 @@
     "birth_place": "Gornji Proložac, Imotski",
     "ethnicity": "Hrvat",
     "death_type": "umro",
-    "death_date": "1945",
     "death_place": "Knin",
     "from_columns": [
       "death_type",
@@ -88390,6 +88339,7 @@
     ],
     "occupation": "zemljoradnik",
     "rank": "borac",
+    "death_date": "05.1945",
     "birth_date": "18.03.1924",
     "variants": {
       "death": [

@@ -2385,8 +2385,8 @@ export const sources: PdfSource[] = [
     author: 'Nail Redžić',
     pdfPath: '/pdfs/telmanovci.pdf',
     thumbnail: '/images/pdf-thumbs/telmanovci.jpg',
-    brigadeName: '',
-    description: 'Priča o četi u kojoj su se protiv fašizma borili Nemci iz Slavonije i prebezi iz Vermahta (Narodna armija, Beograd 1984). Osnovana je 15. avgusta 1943. u Slatinskom Drenovcu i borila se uz Podravski odred, 18. slavonsku i 25. brodsku brigadu do novembra 1944. Kroz nju je prošlo više od stotinu boraca, a rat je preživeo tek svaki deseti. Knjiga nema spisak, pa smo iz priče izdvojili 86 ljudi: borce čete, njihove porodice i saborce iz drugih jedinica. Uz svakog stoji kratak prikaz onoga što knjiga piše o njemu. Ko je već na sajtu, tome smo to dodali uz zapis. Ostali su među Borcima drugih jedinica.',
+    brigadeName: 'Nemačka partizanska četa „Ernest Telman“',
+    description: 'Priča o četi u kojoj su se protiv fašizma borili Nemci iz Slavonije i prebezi iz Vermahta (Narodna armija, Beograd 1984). Osnovana je 15. avgusta 1943. u Slatinskom Drenovcu i borila se uz Podravski odred, 18. slavonsku i 25. brodsku brigadu do novembra 1944. Kroz nju je prošlo više od stotinu boraca, a rat je preživeo tek svaki deseti. Knjiga nema spisak, pa smo iz priče izdvojili 86 ljudi: 61 iz čete i 25 oko nje, porodice boraca i saborce iz drugih jedinica. Uz svakog stoji kratak prikaz onoga što knjiga piše o njemu. Saborci i porodice koji nisu bili u četi nalaze se u svojim jedinicama ili među Borcima drugih jedinica.',
   },
   {
     // znaci.org 00003/2866-2868 (one book in three files): the title page, the colophon and the four pages of names
@@ -3453,7 +3453,7 @@ export const sources: PdfSource[] = [
     pdfPath: 'poreklo:grabovica',
     thumbnail: '/images/pdf-thumbs/grabovica.jpg',
     brigadeName: '',
-    description: 'U poglavlju „Grabovica u NOR-u 1941–1945” (str. 123–131) ljudi sela Grabovice kod Šavnika koji su učestvovali u NOB-u, po porodicama Janjić i Janković, sa kratkom biografijom: učešćem u Trinaestojulskom ustanku, jedinicama, dužnostima i pogibijom. Uneti su borci i, označeni kao aktivisti, odbornici i oni koji su pomagali NOP. Knjiga nije vezana za jednu jedinicu. Gde je sigurno da je reč o borcu koji je već na sajtu, ono što knjiga piše o njemu dodali smo njegovom zapisu. Ostali su među Borcima drugih jedinica.'
+    description: 'U poglavlju „Grabovica u NOR-u 1941–1945” (str. 123–133) ljudi sela Grabovice kod Šavnika koji su učestvovali u NOB-u, po porodicama Janjić, Janković i Lasica, sa kratkom biografijom: učešćem u Trinaestojulskom ustanku, jedinicama, dužnostima i pogibijom. Uneti su borci i, označeni kao aktivisti, odbornici i oni koji su pomagali NOP. Knjiga nije vezana za jednu jedinicu. Gde je sigurno da je reč o borcu koji je već na sajtu, ono što knjiga piše o njemu dodali smo njegovom zapisu. Ostali su među Borcima drugih jedinica.'
   },
   {
     id: 'velika-mostanica',
@@ -4057,6 +4057,33 @@ export const sources: PdfSource[] = [
     thumbnail: '/images/pdf-thumbs/treca-gimnazija.jpg',
     brigadeName: '',
     description: 'Spomenica stogodišnjice Treće beogradske gimnazije. Iz nje: dva učenika Treće muške gimnazije poginula u partizanskim redovima 1942–1943. (str. 94). Knjiga nije vezana za jednu jedinicu. Gde je sigurno da je reč o borcu koji je već na sajtu, ono što knjiga piše o njemu dodali smo njegovom zapisu. Ostali su među Borcima drugih jedinica.'
+  },
+  {
+    id: 'botic',
+    title: 'Savez bankarskih, osiguravajućih, trgovačkih i industrijskih činovnika Jugoslavije (BOTIČ) 1902–1941',
+    author: 'Milorad Ašković, Jerko Radmilović i Novica Petrović',
+    pdfPath: 'poreklo:botic',
+    thumbnail: '/images/pdf-thumbs/botic.jpg',
+    brigadeName: '',
+    description: 'Istorija sindikata bankarskih i trgovačkih činovnika. Iz nje: članovi Saveza pali u NOB-u i streljani aktivisti, s kratkim životopisom u registru imena (str. 555–570), i spisak palih članova koji u knjizi nisu pomenuti, po podružnicama: Beograd, Zagreb, Novi Sad (str. 570–576). Za umrle u logorima i one za koje knjiga ne kaže kako su stradali njen je tekst dodat samo zapisima koji su već na sajtu; žrtve fašizma i poginuli u aprilskom ratu nisu uneti. Knjiga nije vezana za jednu jedinicu. Gde je sigurno da je reč o borcu koji je već na sajtu, ono što knjiga piše o njemu dodali smo njegovom zapisu. Ostali su među Borcima drugih jedinica.'
+  },
+  {
+    id: 'ulice-beograda',
+    title: 'Znamenite ličnosti na ulicama Beograda',
+    author: 'Dušan Pavlović',
+    pdfPath: 'poreklo:ulice-beograda',
+    thumbnail: '/images/pdf-thumbs/ulice-beograda.jpg',
+    brigadeName: '',
+    description: 'Životopisi ljudi po kojima su nazvane ulice Beograda, Zemuna, Batajnice, Surčina, Borče, Krnjače, Železnika, Žarkova, Rakovice i Resnika, stanje iz 1998. Iz knjige je uzeto oko pet stotina učesnika NOB-a (str. 19–359): narodni heroji, borci, i, označeni kao aktivisti, ilegalci i članovi KPJ i SKOJ-a streljani na Banjici i u Jajincima. Duži životopisi su skraćeni. Ljudi poznati po onome što su radili pre ili posle rata, žrtve i poginuli u aprilskom ratu nisu uneti. Knjiga nije vezana za jednu jedinicu. Gde je sigurno da je reč o borcu koji je već na sajtu, ono što knjiga piše o njemu dodali smo njegovom zapisu. Ostali su među Borcima drugih jedinica.'
+  },
+  {
+    id: 'ulice-zrenjanina',
+    title: 'Nazivi ulica grada Zrenjanina',
+    author: 'Petar Subić',
+    pdfPath: 'poreklo:ulice-zrenjanina',
+    thumbnail: '/images/pdf-thumbs/ulice-zrenjanina.jpg',
+    brigadeName: '',
+    description: 'Životopisi ljudi po kojima su nazvane ulice Zrenjanina (Velikog Bečkereka, Petrovgrada). Iz knjige je uzeto 112 učesnika NOB-a: narodni heroji, borci banatskih odreda i, označeni kao aktivisti, ilegalci i članovi KPJ i SKOJ-a iz grada i okoline, streljani 1941–1944. na Bagljašu, u Melencima, Kumanu, Dragutinovu i Novom Miloševu. Duži životopisi su skraćeni. Strana u zapisu je strana skena. Ljudi poznati po onome što su radili pre ili posle rata nisu uneti. Knjiga nije vezana za jednu jedinicu. Gde je sigurno da je reč o borcu koji je već na sajtu, ono što knjiga piše o njemu dodali smo njegovom zapisu. Ostali su među Borcima drugih jedinica.'
   },
   {
     // Trajkovski's survey of Macedonia's memorials (archive.org, CC BY-NC-ND 4.0): its second part's names, read from

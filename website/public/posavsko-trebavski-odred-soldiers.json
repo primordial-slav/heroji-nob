@@ -7219,10 +7219,10 @@
     "ethnicity": "Srbin",
     "occupation": "đak",
     "death_type": "umro",
-    "death_date": "1944",
     "rank": "borac",
     "pdf_x_end": 343.4,
     "death_place": "Derventa",
+    "death_date": "04.1944",
     "other_sources": [
       {
         "soldier_id": "9111000448",
@@ -17590,14 +17590,13 @@
     "pdf_file": "posavsko-trebavski-odred.pdf",
     "soldier_id": "0059000700",
     "pdf_x_end": 342.9,
-    "death_date": "1945",
-    "death_place": "Bukvik",
     "party": "SKOJ",
     "birth_place": "Bukvik",
     "ethnicity": "Srbin",
     "occupation": "zemljoradnik",
-    "death_type": "umro",
     "rank": "borac",
+    "death_type": "umro",
+    "death_date": "10.08.1947",
     "other_sources": [
       {
         "soldier_id": "0049010473",
@@ -17617,6 +17616,12 @@
     "variants": {
       "born": [
         "1926"
+      ],
+      "death": [
+        {
+          "date": "1945",
+          "place": "Bukvik"
+        }
       ]
     }
   },
@@ -18322,29 +18327,11 @@
     "pdf_y_end": 382.2,
     "pdf_file": "posavsko-trebavski-odred.pdf",
     "soldier_id": "0059000728",
+    "pdf_x_end": 341.2,
     "birth_place": "Tolisa",
     "ethnicity": "Srbin",
     "occupation": "zemljoradnik",
-    "rank": "borac",
-    "pdf_x_end": 341.2,
-    "death_type": "poginuo",
-    "other_sources": [
-      {
-        "soldier_id": "0123000733",
-        "name": "Knežević Tome Pero",
-        "additional_info": "rođen 1921. u Malom Cvjetniću, Drvar, Srbin, minerski radnik, u NOB od 27. 7. 1941, u brigadi od 3. 8. 1942, 2. četa, 3. bataljon, vodnik voda, poginuo 25. 9. 42. pri napadu na Jajce, gdje je i sahranjen",
-        "pdf_file": "1-krajiska.pdf",
-        "pdf_page": 43,
-        "pdf_x": 112.6,
-        "pdf_y": 565.4,
-        "pdf_x_end": 471.7,
-        "pdf_y_end": 592.1,
-        "unit_detail": "2. četa, 3. bataljon",
-        "rank": "borac",
-        "since": "1942-08-03",
-        "unit_file": "1-krajiska-soldiers.json"
-      }
-    ]
+    "rank": "borac"
   },
   {
     "last_name": "Knežević",
@@ -25885,11 +25872,11 @@
     "birth_place": "Miloševac",
     "ethnicity": "Srbin",
     "occupation": "zemljoradnik",
-    "death_type": "poginuo",
-    "death_date": "1944",
     "rank": "komandant bataljona",
     "pdf_x_end": 377.9,
-    "death_place": "Ljuba, Ilok",
+    "death_type": "poginuo",
+    "death_date": "04.1944",
+    "death_place": "Batkuša",
     "other_sources": [
       {
         "soldier_id": "0049010870",
@@ -25909,7 +25896,7 @@
       "death": [
         {
           "date": "02.1944",
-          "place": "Slatina, Bos. Samac"
+          "place": "Batkuša"
         }
       ]
     }
@@ -26761,8 +26748,6 @@
     "pdf_file": "posavsko-trebavski-odred.pdf",
     "soldier_id": "0059001070",
     "pdf_x_end": 338.9,
-    "death_date": "1944",
-    "death_place": "Caparde",
     "other_sources": [
       {
         "soldier_id": "9022012286",
@@ -26805,8 +26790,13 @@
     "birth_place": "Bukvik",
     "ethnicity": "Srbin",
     "occupation": "zemljoradnik",
+    "rank": "komandir čete",
     "death_type": "poginuo",
-    "rank": "komandir čete"
+    "death_date": "25.12.1944",
+    "death_place": "Caparde",
+    "borrowed": [
+      "death_place"
+    ]
   },
   {
     "last_name": "Mićić",
@@ -29108,10 +29098,9 @@
     "ethnicity": "Srbin",
     "occupation": "zemljoradnik",
     "death_type": "poginuo",
-    "death_date": "1944",
     "rank": "borac",
     "pdf_x_end": 391.4,
-    "death_place": "Crni vrh",
+    "death_place": "Stupine, Pljevlja",
     "other_sources": [
       {
         "soldier_id": "9022014160",
@@ -29146,9 +29135,16 @@
         "unit_file": "18-hrvatska-soldiers.json"
       }
     ],
+    "death_date": "07.1944",
     "variants": {
       "born": [
         "1926"
+      ],
+      "death": [
+        {
+          "date": "08.1944",
+          "place": "Crni vrh"
+        }
       ]
     }
   },
@@ -33143,7 +33139,9 @@
     "occupation": "zemljoradnik",
     "rank": "vodnik",
     "pdf_x_end": 374.2,
-    "party": "KPJ"
+    "party": "KPJ",
+    "death_type": "umro",
+    "death_date": "1948"
   },
   {
     "last_name": "Perić",
@@ -35819,36 +35817,11 @@
     "pdf_y_end": 288.4,
     "pdf_file": "posavsko-trebavski-odred.pdf",
     "soldier_id": "0059001423",
+    "pdf_x_end": 379.7,
     "birth_place": "D. Žabar",
     "ethnicity": "Srbin",
     "occupation": "zemljoradnik",
-    "rank": "borac",
-    "pdf_x_end": 379.7,
-    "death_type": "poginuo",
-    "death_date": "20.04.1945",
-    "death_place": "Slavonski Brod",
-    "other_sources": [
-      {
-        "soldier_id": "0123001475",
-        "name": "Ristić Dmitra Nikola",
-        "additional_info": "rođen 1923. u Velikoj Gredi, Plandište, Srbin, zemljoradnik, u NOB od 27. 9. 1944, u brigadi od 25. 10. 1944, 1. četa, 2. bataljon, desetar, poginuo 20. 4. 1945. kod Slavonskog Broda, nije sahranjen",
-        "pdf_file": "1-krajiska.pdf",
-        "pdf_page": 82,
-        "pdf_x": 79.7,
-        "pdf_y": 197.5,
-        "pdf_x_end": 438.2,
-        "pdf_y_end": 223.2,
-        "unit_detail": "1. četa, 2. bataljon",
-        "rank": "borac",
-        "since": "1944-10-25",
-        "unit_file": "1-krajiska-soldiers.json"
-      }
-    ],
-    "variants": {
-      "born": [
-        "1923"
-      ]
-    }
+    "rank": "borac"
   },
   {
     "last_name": "Ristić",
@@ -38512,10 +38485,10 @@
     "birth_place": "Osječani, Doboj",
     "ethnicity": "Srbin",
     "death_type": "poginuo",
-    "death_date": "1945",
     "rank": "komandant bataljona",
     "pdf_x_end": 342.4,
-    "death_place": "Kožuhe, Doboj"
+    "death_place": "Kožuhe, Doboj",
+    "death_date": "05.1945"
   },
   {
     "last_name": "Simičević",
@@ -45002,7 +44975,7 @@
     "death_date": "20.04.1946",
     "rank": "komandant odreda",
     "pdf_x_end": 388.4,
-    "death_place": "u Brčkom od bande",
+    "death_place": "u Brčkom",
     "party": "KPJ",
     "other_sources": [
       {
@@ -45065,11 +45038,11 @@
       "death": [
         {
           "date": "05.1946",
-          "place": "u Brčkom od bande"
+          "place": "u Brčkom"
         },
         {
           "date": "06.06.1946",
-          "place": "u Brčkom od bande"
+          "place": "u Brčkom"
         }
       ]
     }
@@ -47992,14 +47965,11 @@
     "ethnicity": "Srbin",
     "occupation": "zemljoradnik",
     "death_type": "poginuo",
-    "death_date": "1945",
     "rank": "zamjenik komandira čete",
     "pdf_x_end": 340.0,
     "party": "KPJ",
-    "death_place": "Snagovo, Zvornik",
-    "borrowed": [
-      "death_place"
-    ],
+    "death_date": "10.02.1945",
+    "death_place": "Lisina, Zvornik",
     "other_sources": [
       {
         "soldier_id": "0052000280",

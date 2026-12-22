@@ -151,6 +151,7 @@ def l_for_d(text: str, words: Counter) -> str:
 def post(soldiers: list[dict]) -> list[dict]:
     words = vocabulary()
     for s in soldiers:
+        s['additional_info'] = s['additional_info'].replace('aprida', 'aprila')    # 37 times: known to l_for_d's corpus
         s['additional_info'] = l_for_d(s['additional_info'], words)
     return repair_lj_ocr(restore_diacritics(repair_cyrillic_ocr(soldiers, ik_is_ic=True)))
 

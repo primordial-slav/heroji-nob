@@ -20562,14 +20562,6 @@
         "ref_book": "narodni-heroji-1982"
       },
       {
-        "soldier_id": "9020010557",
-        "name": "Kovačič (Janez) Ivan",
-        "additional_info": "rođen 1922, Novo Mesto. Slovenac, poginuo 1943. u NOBu, Ljubljana",
-        "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/Slo.pdf#page=374",
-        "source_page": 374,
-        "ref_book": "zrtve-rata-1964-slo"
-      },
-      {
         "soldier_id": "9107000062",
         "name": "Kovačič Ivan — Efenka",
         "additional_info": "Spisak komandnog sastava viših jedinica NOV i PO Slovenije: Ivan Kovačič Efenka: Četvrta (štajerska) operativna zona, zamenik komandanta, 25. 8. 1944 — 5. 2. 1945; Četrnaesta divizija, komandant, 5. 2. 1945 — 15. 5. 1945; Četrnaesta divizija, zamenik komandanta, sr. jula — 25. 8. 1944.",
@@ -20599,10 +20591,6 @@
     "death_type": "umro",
     "death_after_war": true,
     "death_date": "1963",
-    "ethnicity": "Slovenac",
-    "borrowed": [
-      "ethnicity"
-    ],
     "birth_date": "29.01.1921"
   },
   {
@@ -65121,7 +65109,22 @@
     "pdf_y_end": 330.1,
     "pdf_file": "tomsiceva-4.pdf",
     "soldier_id": "0070100399",
-    "pdf_x_end": 258.9
+    "pdf_x_end": 258.9,
+    "other_sources": [
+      {
+        "soldier_id": "9058001017",
+        "name": "Britovšek Rudolf",
+        "additional_info": "Koroško partizansko zdravstvo: Ranjenci in bolniki koroških in solčavskih partizanskih bolnišnic ter borci koroških enot, ki so se zdravili v drugih bolnišnicah: 17. BRITOVŠEK Rudolf Rojen 15. 4. 1923 v Topolšici pri Šoštanju. V NOV 26. 8. 1944 v 1. četo 3. bataljona Tomšičeve brigade (politdelegat). Ranjen 27. 11. 1944 v Oplotnici v desno nogo nad stopalom in desno ramo. V SVPB-SZC II od 12. 12. do 29. 12. 1944, nato SVPB-SZC 1 do 9. 1. 1945, od tam premeščen v P. E. 111. v Logarskem kotu, do 31. 1. 1945.",
+        "pdf_file": "korosko-zdravstvo.pdf",
+        "pdf_page": 9,
+        "pdf_x": 173.4,
+        "pdf_y": 441.9,
+        "pdf_x_end": 449.6,
+        "pdf_y_end": 535.0,
+        "source_page": 290,
+        "ref_book": "korosko-zdravstvo"
+      }
+    ]
   },
   {
     "last_name": "Brišnik",
@@ -65456,7 +65459,22 @@
     "pdf_y_end": 459.2,
     "pdf_file": "tomsiceva-4.pdf",
     "soldier_id": "0070100420",
-    "pdf_x_end": 254.8
+    "pdf_x_end": 254.8,
+    "other_sources": [
+      {
+        "soldier_id": "9058000050",
+        "name": "Buga Ivan",
+        "additional_info": "Koroško partizansko zdravstvo: Ranjenci in bolniki koroških in solčavskih partizanskih bolnišnic ter borci koroških enot, ki so se zdravili v drugih bolnišnicah: BUGA Ivan Rojen v Vinski oblasti, ZSSR, star okr. 20 let (1945). Borec 4. bataljona Tomšičeve brigade. Ranjen 5. 5. 1945 v Črni na Koroškem pod desno koleno. V P. E. pod Knezovo električno centralo od 6. 5. do 12. 5. 1945.",
+        "pdf_file": "korosko-zdravstvo.pdf",
+        "pdf_page": 9,
+        "pdf_x": 175.3,
+        "pdf_y": 589.9,
+        "pdf_x_end": 366.4,
+        "pdf_y_end": 619.8,
+        "source_page": 290,
+        "ref_book": "korosko-zdravstvo"
+      }
+    ]
   },
   {
     "last_name": "Buh",
@@ -78116,10 +78134,8 @@
     ],
     "ethnicity": "Slovenac",
     "borrowed": [
-      "death_place",
       "ethnicity"
-    ],
-    "death_place": "U borbi"
+    ]
   },
   {
     "last_name": "Hrovat",
@@ -90856,7 +90872,8 @@
     "pdf_y_end": 173.0,
     "pdf_file": "tomsiceva-4.pdf",
     "soldier_id": "0070102065",
-    "pdf_x_end": 250.4
+    "pdf_x_end": 250.4,
+    "death_type": "nestao"
   },
   {
     "last_name": "Kralj",
@@ -93185,7 +93202,8 @@
     "pdf_y_end": 200.5,
     "pdf_file": "tomsiceva-4.pdf",
     "soldier_id": "0070102209",
-    "pdf_x_end": 267.9
+    "pdf_x_end": 267.9,
+    "death_type": "nestao"
   },
   {
     "last_name": "Kumer",
@@ -94527,7 +94545,8 @@
     "pdf_y_end": 532.4,
     "pdf_file": "tomsiceva-4.pdf",
     "soldier_id": "0070102295",
-    "pdf_x_end": 274.2
+    "pdf_x_end": 274.2,
+    "death_type": "nestao"
   },
   {
     "last_name": "Lesar",
@@ -125251,7 +125270,15 @@
     "borrowed": [
       "ethnicity"
     ],
-    "birth_date": "10.08.1910"
+    "birth_date": "10.08.1910",
+    "variants": {
+      "death": [
+        {
+          "date": "12.1944",
+          "place": "Letuš"
+        }
+      ]
+    }
   },
   {
     "last_name": "Umek",
@@ -137479,7 +137506,9 @@
     "pdf_file": "tomsiceva-4.pdf",
     "soldier_id": "0070105012",
     "pdf_x_end": 349.0,
-    "birth_place": "Golovćevo"
+    "birth_place": "Golovćevo",
+    "death_type": "nestao",
+    "death_date": "1945"
   },
   {
     "last_name": "Štebih",
@@ -137532,7 +137561,8 @@
     "pdf_y_end": 330.6,
     "pdf_file": "tomsiceva-4.pdf",
     "soldier_id": "0070105017",
-    "pdf_x_end": 248.2
+    "pdf_x_end": 248.2,
+    "death_type": "nestao"
   },
   {
     "last_name": "Štefanćič",
@@ -138577,7 +138607,10 @@
     "pdf_y_end": 606.9,
     "pdf_file": "tomsiceva-4.pdf",
     "soldier_id": "0070105087",
-    "pdf_x_end": 284.9
+    "pdf_x_end": 284.9,
+    "death_type": "nestao",
+    "death_date": "1943",
+    "death_place": "Smuka"
   },
   {
     "last_name": "Šurbek",
@@ -143035,7 +143068,8 @@
     "pdf_file": "tomsiceva-1.pdf",
     "unit_detail": "1. slovenski proletarski udarni bataljon Toneta Tomšiča",
     "soldier_id": "0070200246",
-    "pdf_x_end": 374.4
+    "pdf_x_end": 374.4,
+    "death_type": "nestao"
   },
   {
     "last_name": "Tavčar",
@@ -143477,7 +143511,8 @@
     "pdf_file": "tomsiceva-1.pdf",
     "unit_detail": "Proletarska udarna četa",
     "soldier_id": "0070200298",
-    "pdf_x_end": 333.9
+    "pdf_x_end": 333.9,
+    "death_type": "nestao"
   },
   {
     "last_name": "Štupica",

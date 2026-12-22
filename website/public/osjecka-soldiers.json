@@ -2706,14 +2706,12 @@
     "birth_place": "Kastav, Rijeka",
     "death_type": "poginuo",
     "death_place": "Baranja",
-    "borrowed": [
-      "death_place"
-    ],
     "birth_date": "13.01.1912",
     "variants": {
       "death": [
         {
-          "date": "21.02.1945"
+          "date": "21.02.1945",
+          "place": "Baranja"
         }
       ]
     }
@@ -11937,8 +11935,8 @@
     "birth_place": "Ljeskovica, Slavonska Požega",
     "soldier_id": "0104000600",
     "pdf_x_end": 396.9,
-    "death_place": "u Đakovu",
-    "death_after_war": true
+    "death_after_war": true,
+    "death_place": "Đakovo"
   },
   {
     "last_name": "Kalin",
@@ -14575,7 +14573,6 @@
     "pdf_file": "osjecka.pdf",
     "soldier_id": "0104000728",
     "death_type": "umro",
-    "death_place": "Poslije Rata",
     "pdf_x_end": 284.5,
     "death_after_war": true
   },
@@ -15887,8 +15884,8 @@
     "birth_place": "Breznica, Slavonska Požega",
     "soldier_id": "0104000795",
     "pdf_x_end": 396.6,
-    "death_place": "u Kalinoviku",
-    "death_after_war": true
+    "death_after_war": true,
+    "death_place": "Kalinovik"
   },
   {
     "last_name": "Lasič",
@@ -17450,18 +17447,6 @@
         "ref_book": "zrtve-rata-1964-bih"
       },
       {
-        "soldier_id": "9212001014",
-        "name": "Majer Hilda",
-        "additional_info": "Njemačka partizanska četa „Ernest Telman“: krojačica, skojevka, borac Diljskog odreda, zatim čete „Ernest Telman“. Poginula u ljeto 1944. nedaleko od sela Grabarja: izletjela je iz zaklona i iz stojećeg stava pucala na neprijateljskog mitraljesca, pozivajući drugove da udare jače. Imala je tek dvadeset godina.",
-        "pdf_file": "telmanovci.pdf",
-        "pdf_page": 18,
-        "pdf_x": 97.2,
-        "pdf_y": 82.9,
-        "pdf_x_end": 155.8,
-        "pdf_y_end": 93.1,
-        "ref_book": "telmanovci"
-      },
-      {
         "soldier_id": "9061002829",
         "name": "Majer Samuela Hilda",
         "additional_info": "Jevreji Jugoslavije, učesnici NOR: Majer Samuela Hilda, učenica iz Slavonskog Broda. Član SKOJ-a od 1939. U NOV od aprila 1943. Radila po sektoru saniteta u ustanovama VI korpusa na Papuku. Poginula ujesen 1943. godine.",
@@ -17472,14 +17457,31 @@
         "pdf_x_end": 494.5,
         "pdf_y_end": 360.4,
         "ref_book": "jevreji-jugoslavije-ucesnici-nor"
+      },
+      {
+        "soldier_id": "0173000014",
+        "name": "Majer Emanuela Hilda",
+        "additional_info": "krojačica, skojevka, borac Diljskog odreda, zatim čete „Ernest Telman“. Poginula u ljeto 1944. nedaleko od sela Grabarja: izletjela je iz zaklona i iz stojećeg stava pucala na neprijateljskog mitraljesca, pozivajući drugove da udare jače. Imala je tek dvadeset godina.",
+        "pdf_file": "telmanovci.pdf",
+        "pdf_page": 18,
+        "pdf_x": 88.0,
+        "pdf_y": 62.3,
+        "pdf_x_end": 334.1,
+        "pdf_y_end": 104.0,
+        "rank": "borac",
+        "unit_file": "ernst-telman-soldiers.json"
       }
     ],
-    "ethnicity": "ostalo",
+    "occupation": "krojačica",
     "borrowed": [
       "death_place",
-      "ethnicity"
+      "ethnicity",
+      "occupation",
+      "party"
     ],
-    "death_place": "Požeška kotlina"
+    "death_place": "Grabarje",
+    "party": "SKOJ",
+    "ethnicity": "ostalo"
   },
   {
     "last_name": "Majkić",
@@ -26777,6 +26779,10 @@
     "soldier_id": "0104001346",
     "death_date": "1944",
     "pdf_x_end": 429.0,
+    "death_place": "Čačinci",
+    "borrowed": [
+      "death_place"
+    ],
     "other_sources": [
       {
         "soldier_id": "0037000782",
@@ -28734,18 +28740,23 @@
     "soldier_id": "0104001444",
     "death_type": "umro",
     "pdf_x_end": 394.7,
+    "party": "KPJ",
+    "borrowed": [
+      "party"
+    ],
     "other_sources": [
       {
-        "soldier_id": "9212001004",
-        "name": "Štajnbrikner Adam",
-        "additional_info": "Njemačka partizanska četa „Ernest Telman“: zamjenik komesara i sekretar partijske ćelije čete, a od avgusta 1944. njen politički komesar do rasformiranja u novembru 1944. Preživio rat i ostao da živi u Slavoniji.",
+        "soldier_id": "0173000004",
+        "name": "Štajnbrikner Andrija Adam",
+        "additional_info": "zvani Žan; zamjenik komesara i sekretar partijske ćelije čete, a od avgusta 1944. njen politički komesar do rasformiranja u novembru 1944. Preživio rat i ostao da živi u Slavoniji.",
         "pdf_file": "telmanovci.pdf",
         "pdf_page": 12,
-        "pdf_x": 91.2,
-        "pdf_y": 230.5,
-        "pdf_x_end": 178.2,
-        "pdf_y_end": 240.7,
-        "ref_book": "telmanovci"
+        "pdf_x": 89.4,
+        "pdf_y": 219.7,
+        "pdf_x_end": 336.9,
+        "pdf_y_end": 290.9,
+        "rank": "politički komesar čete",
+        "unit_file": "ernst-telman-soldiers.json"
       }
     ]
   },
@@ -37189,13 +37200,13 @@
       {
         "soldier_id": "9061004125",
         "name": "Švajger Marija",
-        "additional_info": "Jevreji Jugoslavije, učesnici NOR: Švajger Marija, učenica iz Kutjeva, gde je rođena 1923. U NOV od avgusta 1944. Borac u 2. bataljonu Osječke brigade. švalb Nikola, službenik iz Subotice, rođen 1905 Učesnik u revolucionarnom radničkom pokretu do rata i član KPJ. Pred rat je bio partijski instruktor. U NOP od početka ustanka.. Učestvovao u formiranju udarnih grupa i u vršenju sabotaža i diverzija. Mađarski fašisti su otkrili njegov rad i preki sud ga osudio na smrt. Obešen 18. XI 1941. u Subotici.",
+        "additional_info": "Jevreji Jugoslavije, učesnici NOR: Švajger Marija, učenica iz Kutjeva, gde je rođena 1923. U NOV od avgusta 1944. Borac u 2. bataljonu Osječke brigade.",
         "pdf_file": "jevreji-jugoslavije-ucesnici-nor.pdf",
         "pdf_page": 191,
         "pdf_x": 144.7,
         "pdf_y": 300.6,
-        "pdf_x_end": 312.3,
-        "pdf_y_end": 370.3,
+        "pdf_x_end": 312.1,
+        "pdf_y_end": 319.3,
         "ref_book": "jevreji-jugoslavije-ucesnici-nor"
       }
     ],
@@ -37428,8 +37439,8 @@
     "birth_place": "N. Mikanovci, Vinkovci",
     "soldier_id": "0104001878",
     "pdf_x_end": 388.2,
-    "death_place": "u Županji",
-    "death_after_war": true
+    "death_after_war": true,
+    "death_place": "Županja"
   },
   {
     "last_name": "Žužić",

@@ -191,7 +191,7 @@
     "rank": "borac",
     "birth_place": "Bjelajci, Mrkonjić",
     "pdf_x_end": 314.1,
-    "death_place": "u Topoli kod Bosanske Gradiške"
+    "death_place": "Topola, Bosanska Gradiška"
   },
   {
     "last_name": "Amidžić",
@@ -1393,11 +1393,11 @@
     "pdf_file": "13-krajiska.pdf",
     "soldier_id": "0124000067",
     "death_type": "poginuo",
-    "death_date": "1945",
     "rank": "komesar čete",
     "birth_place": "Ribnik, Ključ",
     "pdf_x_end": 397.4,
-    "party": "KPJ 1943"
+    "party": "KPJ 1943",
+    "death_date": "04.1945"
   },
   {
     "last_name": "Banjac",
@@ -6750,6 +6750,7 @@
     "rank": "borac",
     "birth_place": "Rudenica, Ključ",
     "pdf_x_end": 398.9,
+    "death_place": "Banjaluka",
     "other_sources": [
       {
         "soldier_id": "9022019695",
@@ -6763,11 +6764,9 @@
     "ethnicity": "Srbin",
     "borrowed": [
       "birth_year",
-      "death_place",
       "ethnicity"
     ],
-    "birth_year": "1925",
-    "death_place": "Piskovica"
+    "birth_year": "1925"
   },
   {
     "last_name": "Ivanović",
@@ -7034,10 +7033,11 @@
     "pdf_file": "13-krajiska.pdf",
     "soldier_id": "0124000309",
     "death_type": "poginuo",
-    "death_date": "1944",
     "rank": "borac",
     "birth_place": "Baraći",
-    "pdf_x_end": 439.8
+    "pdf_x_end": 439.8,
+    "death_date": "20.09.1944",
+    "death_place": "Banjaluka"
   },
   {
     "last_name": "Janjić",
@@ -8679,10 +8679,7 @@
     "ethnicity": "Srbin",
     "occupation": "zemljoradnik",
     "party": "KPJ",
-    "death_place": "Sitnica, Ključ",
-    "borrowed": [
-      "death_place"
-    ],
+    "death_place": "Sitnica, Zmijanje",
     "other_sources": [
       {
         "soldier_id": "0048011330",
@@ -10211,14 +10208,14 @@
     "pdf_y_end": 524.6,
     "pdf_file": "13-krajiska.pdf",
     "soldier_id": "0124000441",
-    "death_type": "poginuo",
-    "death_date": "18.02.1945",
     "rank": "desetar",
     "birth_place": "Treskavac, Ključ",
     "pdf_x_end": 437.8,
     "ethnicity": "Srbin",
     "occupation": "zemljoradnik",
-    "death_place": "Zenica",
+    "death_place": "Umac, Vlašić",
+    "death_type": "poginuo",
+    "death_date": "18.02.1945",
     "other_sources": [
       {
         "soldier_id": "0048011542",
@@ -20419,6 +20416,20 @@
     "occupation": "zemljoradnik",
     "other_sources": [
       {
+        "soldier_id": "0048013335",
+        "name": "Tepić Ostoje Simo",
+        "additional_info": "rođen 1923. Gornji Ribnik, Ključ. Srbin, zemljoradnik. U NOB-i od 1942. Desetar 2. čete 1. bataljona. Učesnik bitke na Neretvi i Sutjesci.",
+        "pdf_file": "7-krajiska-spisak.pdf",
+        "pdf_page": 195,
+        "pdf_x": 121.6,
+        "pdf_y": 572.4,
+        "pdf_x_end": 289.0,
+        "pdf_y_end": 617.4,
+        "unit_detail": "2. četa, 1. bataljon",
+        "rank": "desetar",
+        "unit_file": "7-krajiska-soldiers.json"
+      },
+      {
         "soldier_id": "0048000872",
         "name": "Tepić Ostoje Simo",
         "additional_info": "desetar u 2. četi 1. bataljona, rođen 1923, Gornji Ribnik, Ključ, zemljoradnik, Srbin, u NOB od 1942. godine.",
@@ -20428,8 +20439,6 @@
         "pdf_y": 440.0,
         "pdf_x_end": 381.1,
         "pdf_y_end": 482.4,
-        "unit_detail": "2. četa, 1. bataljon",
-        "rank": "desetar",
         "unit_file": "7-krajiska-soldiers.json"
       }
     ]

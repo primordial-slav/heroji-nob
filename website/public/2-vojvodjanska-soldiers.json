@@ -1593,7 +1593,7 @@
     "ethnicity": "Srbin",
     "occupation": "zemljoradnik",
     "death_date": "1944",
-    "death_place": "Srbija",
+    "death_place": "Morović",
     "rank": "borac",
     "pdf_x_end": 397.2,
     "pdf_x_left": 115.4,
@@ -3258,7 +3258,8 @@
     "death_date": "1943",
     "rank": "komandir čete",
     "pdf_x_end": 371.8,
-    "pdf_x_left": 91.5
+    "pdf_x_left": 91.5,
+    "death_place": "Istočna Bosna"
   },
   {
     "last_name": "Bobić",
@@ -3775,7 +3776,6 @@
     "fathers_name": "",
     "full_name": "Bogner Siniša",
     "additional_info": "rođen u Zemunu, učenik, stupio u NOVJ 1943, komesar čete, poginuo oktobra 1943. u napadu na Gunju kao komandir čete.",
-    "birth_year": "",
     "death_type": "poginuo",
     "pdf_page": 11,
     "pdf_y": 323.3,
@@ -3789,7 +3789,29 @@
     "death_place": "Gunja",
     "rank": "komesar čete, komandir čete",
     "pdf_x_end": 394.1,
-    "pdf_x_left": 113.1
+    "pdf_x_left": 113.1,
+    "other_sources": [
+      {
+        "soldier_id": "9214280050",
+        "name": "Bogner Siniša",
+        "additional_info": "BOGNER Siniša (Zemun, 1924 – Bijeljina, 1944), rođen u Zemunu. Kao gimnazijalac pristupa pokretu. Primljen je u SKOJ i postaje sekretar skojevske organizacije u školi. U partizane odlazi u proleće 1943. godine, a gine 1944. prilikom zauzimanja Bijeljine.",
+        "source_url": "https://biblioteka.poreklo.rs/ResCarta/jsp/RcWebImageViewer.jsp?doc_id=6b106046-9636-495b-a1d2-ee797e7c60e3/00000001/00000001/00007956&pg_seq=280",
+        "source_page": 278,
+        "ref_book": "ulice-beograda"
+      }
+    ],
+    "birth_year": "1924",
+    "borrowed": [
+      "birth_year"
+    ],
+    "variants": {
+      "death": [
+        {
+          "date": "1944",
+          "place": "Bijeljina"
+        }
+      ]
+    }
   },
   {
     "last_name": "Bogosavljević",
@@ -8982,10 +9004,6 @@
         "source_page": 450,
         "ref_book": "zrtve-rata-1964-voj"
       }
-    ],
-    "death_place": "Vojna jedinica",
-    "borrowed": [
-      "death_place"
     ]
   },
   {
@@ -20624,6 +20642,14 @@
         "ref_book": "zrtve-rata-1964-voj"
       },
       {
+        "soldier_id": "9214277020",
+        "name": "Matić Anka, Grozda",
+        "additional_info": "MATIĆ Jovana Anka – Grozda (Irig, 1918 – Zabrežje, 1944), domaćica. Član KPJ od aprila 1941. godine. U NOB stupa 1941. godine, u Podunavski partizanski odred „Fruška gora“. Novembra 1942. godine učestvuje u mnogim akcijama u istočnoj Bosni. Jednom je njena četa (bila je zamenik političkog komesara) zaposela put Caparde–Zvornik.",
+        "source_url": "https://biblioteka.poreklo.rs/ResCarta/jsp/RcWebImageViewer.jsp?doc_id=6b106046-9636-495b-a1d2-ee797e7c60e3/00000001/00000001/00007956&pg_seq=277",
+        "source_page": 275,
+        "ref_book": "ulice-beograda"
+      },
+      {
         "soldier_id": "0082001976",
         "name": "Matić Jovana Anka",
         "additional_info": "1919, Irig, domaćica, pomoćnik komesara čete, poginula oktobra 1944. kod Obrenovca.",
@@ -25116,30 +25142,7 @@
     "rank": "borac",
     "pdf_x_end": 368.8,
     "pdf_x_left": 88.2,
-    "birth_place": "Senta",
-    "other_sources": [
-      {
-        "soldier_id": "9027003210",
-        "name": "Nađ (Ištvan) Jožef",
-        "additional_info": "rođen 1920, Hetin (Nova Crnja). Mađar, poginuo 1944. u NOBu, Brčko",
-        "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/Voj.pdf#page=151",
-        "source_page": 151,
-        "ref_book": "zrtve-rata-1964-voj"
-      }
-    ],
-    "death_type": "poginuo",
-    "borrowed": [
-      "death_date",
-      "death_place",
-      "death_type"
-    ],
-    "death_date": "1944",
-    "death_place": "Brčko",
-    "variants": {
-      "born": [
-        "1920"
-      ]
-    }
+    "birth_place": "Senta"
   },
   {
     "last_name": "Nebrigić",
@@ -35560,7 +35563,7 @@
     "ethnicity": "Srbin",
     "occupation": "učenik",
     "death_date": "1944",
-    "death_place": "Bosna",
+    "death_place": "Sutjeska",
     "rank": "borac",
     "pdf_x_end": 394.1,
     "pdf_x_left": 113.0,
@@ -37061,7 +37064,7 @@
     "birth_place": "Karlovčić",
     "ethnicity": "Srbin",
     "death_date": "1944",
-    "death_place": "Srbija",
+    "death_place": "Loznica",
     "rank": "borac",
     "pdf_x_end": 366.5,
     "pdf_x_left": 84.4,
@@ -40335,7 +40338,17 @@
     "occupation": "zemljoradnik",
     "rank": "zamenik komandanta",
     "pdf_x_end": 370.4,
-    "pdf_x_left": 89.9
+    "pdf_x_left": 89.9,
+    "other_sources": [
+      {
+        "soldier_id": "9215241090",
+        "name": "Tanurdžić Marko, Šiptar",
+        "additional_info": "Tanurdžić Marko – Šiptar: komandant Štaba banatske operativne zone; proglasio je 14. oktobra 1944. kod Kikinde osnivanje 13. vojvođanske brigade i primio dužnost njenog komandanta.",
+        "source_url": "https://biblioteka.poreklo.rs/ResCarta/jsp/RcWebImageViewer.jsp?doc_id=e78b302b-ac77-4bc4-85e5-0e8b39cdfe79/00000001/00000001/00005965&pg_seq=241",
+        "source_page": 241,
+        "ref_book": "ulice-zrenjanina"
+      }
+    ]
   },
   {
     "last_name": "Tanurdžić",
@@ -40460,7 +40473,15 @@
         "source_page": 289,
         "ref_book": "zrtve-rata-1964-voj"
       }
-    ]
+    ],
+    "variants": {
+      "death": [
+        {
+          "date": "1945",
+          "place": "Drina"
+        }
+      ]
+    }
   },
   {
     "last_name": "Tatar",
@@ -48215,11 +48236,11 @@
     "soldier_id": "0018002046",
     "birth_place": "",
     "death_date": "1944",
-    "death_place": "na Drini pri prelasku u Srbiju",
     "rank": "borac",
     "pdf_x_end": 366.2,
     "pdf_x_left": 84.7,
-    "ethnicity": "Srpkinja"
+    "ethnicity": "Srpkinja",
+    "death_place": "Drina"
   },
   {
     "last_name": "Šajić",
@@ -48327,10 +48348,10 @@
     "ethnicity": "Srbin",
     "occupation": "zemljoradnik",
     "death_date": "1944",
-    "death_place": "u Bosni na Drini pri prelasku u Srbiju",
     "rank": "borac",
     "pdf_x_end": 384.4,
-    "pdf_x_left": 103.0
+    "pdf_x_left": 103.0,
+    "death_place": "u Bosni na Drini"
   },
   {
     "last_name": "Šandor",
@@ -50522,7 +50543,8 @@
     ],
     "birth_place": "Gornja Tuzla",
     "death_type": "poginuo",
-    "death_date": "sredinom oktobra 1943"
+    "death_date": "sredinom oktobra 1943",
+    "death_place": "Kovačica, Gornja Tuzla"
   },
   {
     "soldier_id": "0018900013",

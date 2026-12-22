@@ -261,8 +261,10 @@ def apply_edit(soldiers, correction):
     if sid in MERGED_IDS:
         # merged into another record: its entry's text lives in that record's other_sources (an edit that came
         # before the merge set it already; one that came after, such as trimming a glued entry, sets it there), and
-        # so does its place and box where the list's parser draws the boxes (entry_boxes.INLINE_ENTRIES: the Dalmatinci list)
-        kept = {k: v for k, v in fields.items() if k in ('additional_info', 'pdf_x', 'pdf_y') or k in entry_boxes.BOX_FIELDS}
+        # so does its place and box where the list's parser draws the boxes (entry_boxes.INLINE_ENTRIES: the Dalmatinci list),
+        # and `name`, the name the card prints over the entry (2026-12-14: 44 of Borci Sutjeske's cut surnames had been
+        # merged with the cut name, "Uković" over Vuković's entry)
+        kept = {k: v for k, v in fields.items() if k in ('name', 'additional_info', 'pdf_x', 'pdf_y') or k in entry_boxes.BOX_FIELDS}
         if kept:
             for s in soldiers:
                 if id(s) in _GONE:
@@ -412,6 +414,9 @@ def apply_references(refs, units, fills=None):
 # the link on both records with no other sign, so --apply stops on them unless --allow-link-skips (05, 2026-11-26:
 # the diacritics batch's first apply lost 23 links this way)
 LINK_NAME_SKIPPED = []
+# soldier_id -> the fields an edit marked keep_blank empties: no linked record lends them either (board 98: a man
+# his own book has fallen in 1944 at no known place was given the Sutjeska of another book's 1943)
+KEPT_BLANK = {}
 
 
 def apply_links(links, units):
@@ -478,6 +483,8 @@ def apply_links(links, units):
                 for k in LINK_FILL:
                     if k == 'death_place' and structured.another_year(s.get('death_date'), o.get('death_date')):
                         continue                # that record's place goes with its own death
+                    if k in KEPT_BLANK.get(s['soldier_id'], ()):
+                        continue                # read by hand to be left empty: that place goes with the other book's year
                     if not s.get(k) and o.get(k) and k not in lent:
                         record_sources.borrow(s, k, o[k])
                 for k in LINK_FATHER:
@@ -711,6 +718,8 @@ def main():
             for k, v in c.get('fields', {}).items():
                 blanked = structured.BLANKED.setdefault(c['soldier_id'], set())
                 (blanked.add if k in structured.FIELDS and v == '' else blanked.discard)(k)
+                if c.get('keep_blank') and v == '':
+                    KEPT_BLANK.setdefault(c['soldier_id'], set()).add(k)
         if c['action'] == 'edit':
             EDITED_FIELDS.setdefault(c['soldier_id'], set()).update(c['fields'])
         elif c['action'] == 'merge':
@@ -908,6 +917,9 @@ def main():
 
     # The day of birth from any entry, and the birth years and deaths the record's books give otherwise ("ili")
     by_id = {s['soldier_id']: (code, s) for code, soldiers in units.items() for s in soldiers}
+    dated = sum(record_sources.lend_dates(soldiers, by_id, SET_FIELDS, FAMILY_FIELDS)
+                for json_path, _, soldiers in results.values() if json_path.name in live_files)
+    print(f"\n  Months and days of death from the biographies' books (DATED_BOOKS): {dated}")
     told = {}
     for code, (json_path, _, soldiers) in results.items():
         if json_path.name in live_files:

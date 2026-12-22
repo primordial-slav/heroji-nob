@@ -2294,16 +2294,12 @@
     "fathers_name": "M",
     "full_name": "Jovanović M Milorad",
     "additional_info": "1. bataljon, rođen u slu Kostrač — Kuršumlija, poginuo u Drenici 10. 9. 1945. godine.",
-    "death_type": "poginuo",
     "pdf_page": 3,
     "pdf_y": 308.6,
     "pdf_x": 121.8,
     "pdf_y_end": 324.5,
     "pdf_file": "1-bokeljska.pdf",
     "soldier_id": "0102000046",
-    "death_date": "10.09.1945",
-    "death_place": "Drenica",
-    "unit_detail": "1. bataljon",
     "pdf_x_end": 474.2,
     "other_sources": [
       {
@@ -2316,38 +2312,15 @@
         "pdf_y": 305.0,
         "pdf_x_end": 475.7,
         "pdf_y_end": 315.2
-      },
-      {
-        "soldier_id": "0126000312",
-        "name": "Jovanović Milovana Milorad",
-        "additional_info": "zemljoradnik, rođen 1920. u Rakovi; borac Ljubićkog bataljona; oterali ga četnici na Jelovu goru, gde je poginuo 10. septembra 1944.",
-        "pdf_file": "cacanski-odred.pdf",
-        "pdf_page": 32,
-        "pdf_x": 60.3,
-        "pdf_y": 476.0,
-        "pdf_x_end": 394.2,
-        "pdf_y_end": 502.0,
-        "pdf_x_left": 35.0,
-        "rank": "borac",
-        "unit_file": "cacanski-odred-soldiers.json"
       }
     ],
+    "birth_year": "",
+    "death_type": "poginuo",
+    "death_date": "10.09.1945",
+    "death_place": "Drenica",
+    "unit_detail": "1. bataljon",
     "rank": "borac",
-    "birth_year": "1920",
-    "borrowed": [
-      "birth_place",
-      "birth_year",
-      "occupation"
-    ],
-    "birth_place": "Rakova",
-    "occupation": "zemljoradnik",
-    "variants": {
-      "death": [
-        {
-          "date": "10.09.1944"
-        }
-      ]
-    }
+    "birth_place": "Kostrač, Kuršumlija"
   },
   {
     "last_name": "Jovanović",
@@ -3636,7 +3609,6 @@
     "birth_place": "Kumbor, Herceg-Novi",
     "soldier_id": "0102000071",
     "death_date": "10.1944",
-    "death_place": "na Grkavc",
     "pdf_x_end": 473.1,
     "other_sources": [
       {
@@ -3664,10 +3636,19 @@
       }
     ],
     "rank": "borac",
+    "death_place": "Grkavac",
     "birth_year": "1921",
     "borrowed": [
       "birth_year"
-    ]
+    ],
+    "variants": {
+      "death": [
+        {
+          "date": "1944",
+          "place": "Krivošije"
+        }
+      ]
+    }
   },
   {
     "last_name": "Lazarević",
@@ -4252,9 +4233,9 @@
     "birth_place": "Sutorina, Herceg-Novi",
     "soldier_id": "0102000082",
     "death_date": "07.11.1944",
-    "death_place": "na Grkavcu . godin",
     "unit_detail": "2. bataljon",
     "pdf_x_end": 468.1,
+    "death_place": "Grkavac",
     "other_sources": [
       {
         "soldier_id": "9186000012",
@@ -6546,7 +6527,6 @@
     "birth_place": "Kotor",
     "soldier_id": "0102000127",
     "death_date": "23.10.1944",
-    "death_place": "na Poljicima . godin",
     "unit_detail": "3. bataljon",
     "pdf_x_end": 482.4,
     "other_sources": [
@@ -6583,12 +6563,21 @@
       }
     ],
     "rank": "borac",
+    "death_place": "Poljica",
     "ethnicity": "Crnogorka",
     "borrowed": [
       "birth_year",
       "ethnicity"
     ],
-    "birth_year": "1925"
+    "birth_year": "1925",
+    "variants": {
+      "death": [
+        {
+          "date": "1944",
+          "place": "Krivošije"
+        }
+      ]
+    }
   },
   {
     "last_name": "Perušković",
@@ -6607,9 +6596,9 @@
     "birth_place": "Kuti, Herceg-Novi",
     "soldier_id": "0102000128",
     "death_date": "14.10.1944",
-    "death_place": "u Sutorini . godin",
     "unit_detail": "2. bataljon",
-    "pdf_x_end": 482.6
+    "pdf_x_end": 482.6,
+    "death_place": "Sutorina"
   },
   {
     "last_name": "Petković",
@@ -6700,7 +6689,6 @@
     "birth_place": "Donja Lastva, Tivat",
     "soldier_id": "0102000130",
     "death_date": "18.12.1944",
-    "death_place": "u Titogradu . godin",
     "unit_detail": "3. bataljon",
     "pdf_x_end": 483.0,
     "other_sources": [
@@ -6729,6 +6717,7 @@
       }
     ],
     "rank": "borac",
+    "death_place": "Titograd",
     "birth_year": "1914",
     "borrowed": [
       "birth_year"
@@ -6751,9 +6740,9 @@
     "birth_place": "Virpazar, Bar",
     "soldier_id": "0102000131",
     "death_date": "10.11.1944",
-    "death_place": "na Grkavcu . godin",
     "unit_detail": "3. bataljon",
-    "pdf_x_end": 482.4
+    "pdf_x_end": 482.4,
+    "death_place": "Grkavac"
   },
   {
     "last_name": "Plamenac",
@@ -7772,7 +7761,8 @@
     "soldier_id": "0102000149",
     "death_date": "10.1944",
     "unit_detail": "4. bataljon",
-    "pdf_x_end": 468.7
+    "pdf_x_end": 468.7,
+    "death_place": "Zalazi"
   },
   {
     "last_name": "Samardžić",
@@ -8451,7 +8441,6 @@
     "birth_place": "Podi, Herceg-Novi",
     "soldier_id": "0102000165",
     "death_date": "26.03.1945",
-    "death_place": "u Đakovici . godin",
     "unit_detail": "1. bataljon",
     "pdf_x_end": 469.0,
     "other_sources": [
@@ -8467,7 +8456,8 @@
         "pdf_y_end": 313.5
       }
     ],
-    "rank": "borac"
+    "rank": "borac",
+    "death_place": "Đakovica"
   },
   {
     "last_name": "Tomičić",
@@ -9178,7 +9168,6 @@
     "birth_place": "Zvečevo, Kotor",
     "soldier_id": "0102000181",
     "death_date": "24.12.1944",
-    "death_place": "na Lomu kod Kolašina . godin",
     "unit_detail": "1. bataljon",
     "pdf_x_end": 464.8,
     "other_sources": [
@@ -9215,6 +9204,7 @@
       }
     ],
     "rank": "borac",
+    "death_place": "Lom, Kolašin",
     "ethnicity": "Crnogorac",
     "borrowed": [
       "birth_year",
@@ -9358,7 +9348,6 @@
     "birth_place": "Kotor",
     "soldier_id": "0102000185",
     "death_date": "10.11.1944",
-    "death_place": "na Grkavcu . godin",
     "unit_detail": "3. bataljon",
     "pdf_x_end": 464.8,
     "other_sources": [
@@ -9400,6 +9389,7 @@
       }
     ],
     "rank": "borac",
+    "death_place": "Grkavac",
     "birth_year": "1922",
     "borrowed": [
       "birth_year"
@@ -66429,10 +66419,12 @@
     "borrowed": [
       "birth_place",
       "birth_year",
+      "ethnicity",
       "occupation",
       "party"
     ],
     "birth_place": "Buljarica, Paštrovići",
+    "ethnicity": "Crnogorac",
     "occupation": "radnik",
     "party": "KPJ",
     "other_sources": [
@@ -66448,6 +66440,19 @@
         "pdf_y_end": 283.0,
         "unit_detail": "3. četa",
         "rank": "borac",
+        "unit_file": "4-proleterska-soldiers.json"
+      },
+      {
+        "soldier_id": "0040001665",
+        "name": "Šoljaga Laze Stevo",
+        "additional_info": "zvani Primorac; … čete 1. bataljona, rođen 1906, …, Budva, radnik, Crnogorac, u NOB od 1941, član KPJ od 1935, krajem rata obaveštajni oficir bataljona.",
+        "pdf_file": "borci-sutjeske-4-proleterska.pdf",
+        "pdf_page": 86,
+        "pdf_x": 122.6,
+        "pdf_y": 277.5,
+        "pdf_x_end": 262.4,
+        "pdf_y_end": 330.9,
+        "pdf_x_left": 121.4,
         "unit_file": "4-proleterska-soldiers.json"
       }
     ]
@@ -67231,7 +67236,6 @@
     "birth_place": "Kubasi, Kotor",
     "ethnicity": "Crnogorac",
     "death_type": "poginuo",
-    "death_date": "1944",
     "death_place": "Bijela Gora",
     "from_columns": [
       "death_type",
@@ -67260,7 +67264,8 @@
     ],
     "former_ids": [
       "0122916132"
-    ]
+    ],
+    "death_date": "11.1944"
   },
   {
     "soldier_id": "0102900021",

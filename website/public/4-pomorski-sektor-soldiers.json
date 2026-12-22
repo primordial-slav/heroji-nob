@@ -21268,7 +21268,6 @@
     "birth_year": "1911",
     "death_type": "poginuo",
     "death_date": "03.09.1944",
-    "death_place": "kod Drašnica",
     "birth_place": "Drašnice, Makarska",
     "pdf_page": 58,
     "pdf_y": 230.6,
@@ -21276,7 +21275,8 @@
     "pdf_y_end": 280.5,
     "pdf_file": "4-pomorski-sektor.pdf",
     "pdf_x_end": 405.5,
-    "soldier_id": "0168001180"
+    "soldier_id": "0168001180",
+    "death_place": "Drašnice"
   },
   {
     "last_name": "Glumac",
@@ -21334,7 +21334,7 @@
       "ethnicity"
     ],
     "death_date": "10.1944",
-    "death_place": "u Neum",
+    "death_place": "Neum",
     "ethnicity": "Hrvat",
     "birth_year": "1926",
     "variants": {
@@ -39109,7 +39109,21 @@
         "pdf_y": 395.2,
         "pdf_x_end": 441.8,
         "pdf_y_end": 419.1,
+        "unit_detail": "2. četa, 2. bataljon",
+        "rank": "borac",
         "since": "1942-10-03",
+        "unit_file": "2-dalmatinska-soldiers.json"
+      },
+      {
+        "soldier_id": "0007101358",
+        "name": "Lučev Antin Ante",
+        "additional_info": "borac 2. čete 2. bataljona, rođen 1914, Prvić Luka, Šibenik, stolar, Hrvat, u NOB od maja 1942. godine, član KPJ.",
+        "pdf_file": "borci-sutjeske-2-dalmatinska.pdf",
+        "pdf_page": 42,
+        "pdf_x": 4.9,
+        "pdf_y": 226.6,
+        "pdf_x_end": 170.2,
+        "pdf_y_end": 268.2,
         "unit_file": "2-dalmatinska-soldiers.json"
       }
     ],
@@ -46221,7 +46235,6 @@
     "birth_year": "1897",
     "death_type": "poginuo",
     "death_date": "10.01.1945",
-    "death_place": "u Splitu",
     "birth_place": "Jezera, Murter",
     "pdf_page": 59,
     "pdf_y": 328.8,
@@ -46231,6 +46244,7 @@
     "pdf_x_end": 368.2,
     "soldier_id": "0168002594",
     "occupation": "mornar",
+    "death_place": "Split",
     "other_sources": [
       {
         "soldier_id": "9206002708",
@@ -62536,7 +62550,6 @@
     "birth_year": "1909",
     "death_type": "poginuo",
     "death_date": "01.04.1945",
-    "death_place": "kod mjesta Vojsko (Trnovski Gozd)",
     "birth_place": "Novo Mesto",
     "pdf_page": 60,
     "pdf_y": 383.8,
@@ -62560,6 +62573,7 @@
       }
     ],
     "unit_detail": "štab IV POS-a",
+    "death_place": "Vojsko, Trnovski Gozd, Slovenija",
     "birth_date": "26.01.1909"
   },
   {
@@ -66826,7 +66840,7 @@
       ],
       "death": [
         {
-          "date": "1944",
+          "date": "12.1944",
           "place": "Šibenik"
         }
       ]
@@ -70451,8 +70465,6 @@
     "full_name": "Turel Janeza Ivan",
     "additional_info": "r. 1922, Sempeter, Gorica; borac 1. bataljona mornaričke pješadije IV POS-a, poginuo 4. aprila 1945. prilikom napada na Novalju na o. Pagu.",
     "birth_year": "1922",
-    "death_type": "poginuo",
-    "death_date": "1945",
     "birth_place": "Sempeter, Gorica",
     "pdf_page": 61,
     "pdf_y": 231.4,
@@ -70463,6 +70475,8 @@
     "soldier_id": "0168003978",
     "rank": "borac",
     "unit_detail": "1. bataljon",
+    "death_type": "poginuo",
+    "death_date": "04.04.1945",
     "death_place": "na Novalju na o. Pagu"
   },
   {

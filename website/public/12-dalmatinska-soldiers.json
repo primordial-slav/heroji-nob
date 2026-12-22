@@ -1076,7 +1076,7 @@
     "soldier_id": "0050000026",
     "birth_place": "Gornjeg Sela, Šolta",
     "death_type": "poginuo",
-    "death_place": "u Supetru od granate njemačke haubice",
+    "death_place": "Supetar",
     "rank": "bolničarka",
     "unit_detail": "1. četa, 4. bataljon"
   },
@@ -4467,7 +4467,7 @@
     "soldier_id": "0050000108",
     "birth_place": "Marina, Trogir",
     "death_type": "poginuo",
-    "death_place": "u Supetru od granate haubice",
+    "death_place": "Supetar",
     "rank": "borac",
     "unit_detail": "1. četa, 4. bataljon"
   },
@@ -6255,9 +6255,9 @@
     ],
     "soldier_id": "0050000150",
     "death_type": "poginuo",
-    "death_place": "u Komiži . nesretnim slučajem",
     "rank": "borac",
     "unit_detail": "četa za vezu",
+    "death_place": "Komiža",
     "other_sources": [
       {
         "soldier_id": "9021015638",
@@ -7439,7 +7439,8 @@
     "soldier_id": "0050000177",
     "death_type": "poginuo",
     "rank": "borac",
-    "unit_detail": "3. četa, 2. bataljon"
+    "unit_detail": "3. četa, 2. bataljon",
+    "death_place": "u Kosterni"
   },
   {
     "last_name": "Marinić",
@@ -8926,7 +8927,7 @@
     ],
     "soldier_id": "0050000209",
     "death_type": "poginuo",
-    "death_place": "kod Crnog Jezera s Nijemcima",
+    "death_place": "kod Crnog Jezera",
     "rank": "bolničarka",
     "unit_detail": "2. četa, 4. bataljon",
     "other_sources": [
@@ -11375,7 +11376,7 @@
     "soldier_id": "0050000263",
     "birth_place": "Dubrave, Šibenik",
     "death_type": "poginuo",
-    "death_place": "za Sv. Kuzam",
+    "death_place": "Sveti Kuzam",
     "rank": "borac",
     "unit_detail": "2. četa",
     "other_sources": [
@@ -14351,7 +14352,7 @@
     "soldier_id": "0050000333",
     "birth_place": "Makinaca, Kočevje, Slovenija",
     "death_type": "poginuo",
-    "death_place": "za Sv. Kuzam",
+    "death_place": "Sveti Kuzam",
     "rank": "desetar",
     "unit_detail": "2. četa"
   },
@@ -14912,9 +14913,9 @@
     "soldier_id": "0050000345",
     "birth_place": "Šestanovac",
     "death_type": "poginuo",
-    "death_place": "u Komiži od njemačkog bombardiranja",
     "rank": "borac",
-    "unit_detail": "2. četa, 3. bataljon"
+    "unit_detail": "2. četa, 3. bataljon",
+    "death_place": "Komiža"
   },
   {
     "last_name": "Čoković",
@@ -15066,13 +15067,28 @@
         "pdf_x_end": 385.1,
         "pdf_x_left": 26.3,
         "unit_file": "1-dalmatinska-soldiers.json"
+      },
+      {
+        "soldier_id": "0036100928",
+        "name": "Đapić Marko",
+        "additional_info": "borac 1. bataljona, oden u Biteliću, Sinj, zemljoradnik, Srbin, u NOB od 1942, poginuo na Braču septembra 1944. godine.",
+        "pdf_file": "borci-sutjeske-1-dalmatinska.pdf",
+        "pdf_page": 18,
+        "pdf_x": 15.8,
+        "pdf_y": 447.9,
+        "pdf_x_end": 170.3,
+        "pdf_y_end": 489.5,
+        "pdf_x_left": 12.0,
+        "unit_file": "1-dalmatinska-soldiers.json"
       }
     ],
     "ethnicity": "Srbin",
     "borrowed": [
       "birth_year",
-      "ethnicity"
+      "ethnicity",
+      "occupation"
     ],
+    "occupation": "zemljoradnik",
     "birth_year": "1915"
   },
   {
@@ -15522,7 +15538,7 @@
     "soldier_id": "0050000358",
     "birth_place": "Spliske Brač",
     "death_type": "poginuo",
-    "death_place": "kod Selaca čisteći mine",
+    "death_place": "kod Selaca",
     "rank": "vodnik",
     "unit_detail": "četa za vezu"
   },

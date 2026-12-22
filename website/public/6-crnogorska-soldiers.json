@@ -1701,7 +1701,10 @@
     "occupation": "zemljoradnik",
     "rank": "borac",
     "unit_detail": "2. četa, 3. bataljon",
-    "pdf_x_end": 468.3
+    "pdf_x_end": 468.3,
+    "death_type": "poginuo",
+    "death_date": "24.01.1945",
+    "death_place": "Goražde"
   },
   {
     "last_name": "Drašković",
@@ -1777,11 +1780,14 @@
     "pdf_y_end": 335.9,
     "pdf_file": "6-crnogorska.pdf",
     "soldier_id": "0106000044",
-    "birth_place": "Radović",
+    "birth_place": "Bare, Donja Morača",
     "pdf_x_end": 468.5,
     "occupation": "domaćica",
     "rank": "borac",
     "unit_detail": "1. bataljon",
+    "death_type": "poginuo",
+    "death_date": "29.04.1944",
+    "death_place": "Mali Garač, Danilovgrad",
     "other_sources": [
       {
         "soldier_id": "9035005427",
@@ -1803,15 +1809,7 @@
         "source_page": 698,
         "ref_book": "kolasin"
       }
-    ],
-    "death_type": "poginuo",
-    "borrowed": [
-      "death_date",
-      "death_place",
-      "death_type"
-    ],
-    "death_date": "1944",
-    "death_place": "Danilovgrad"
+    ]
   },
   {
     "last_name": "Dubljević",
@@ -6324,7 +6322,6 @@
     "pdf_file": "6-crnogorska.pdf",
     "soldier_id": "0106000147",
     "death_type": "poginuo",
-    "death_date": "1945",
     "rank": "obavještajni oficir",
     "unit_detail": "1. bataljon",
     "pdf_x_end": 461.5,
@@ -6372,7 +6369,16 @@
         "unit_file": "5-proleterska-soldiers.json"
       }
     ],
-    "party": "KPJ 1943"
+    "party": "KPJ 1943",
+    "death_date": "01.1945",
+    "variants": {
+      "death": [
+        {
+          "date": "04.1945",
+          "place": "Goražde"
+        }
+      ]
+    }
   },
   {
     "last_name": "Perović",
@@ -7634,7 +7640,15 @@
     "ethnicity": "Crnogorac",
     "borrowed": [
       "ethnicity"
-    ]
+    ],
+    "variants": {
+      "death": [
+        {
+          "date": "1945",
+          "place": "Goražde, Sarajevo"
+        }
+      ]
+    }
   },
   {
     "last_name": "Savović",
@@ -7929,7 +7943,7 @@
       "death": [
         {
           "date": "01.1944",
-          "place": "Čevo"
+          "place": "između Murina i Brodareva (dolina Lima)"
         }
       ]
     }

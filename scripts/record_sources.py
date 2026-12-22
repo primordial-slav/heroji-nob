@@ -455,6 +455,73 @@ def column_facts(o: dict) -> dict | None:
     return out
 
 
+# ── a biography's day or month of death ─────────────────────────────────────
+# books of biographies whose dates of death stand in their entries as the parser read them, each date that a card lacks
+# read by hand against its text: they go before a bare year, as a column book's day does (the user's "yes, if exact date",
+# 2026-11-23; board 93). Šibenik's: "Poginuo je u srpnju 1944. godine" had shown the census's "1944", since the field
+# reader doesn't know every form of the book's dates; the 696 cards they could change read on 2026-12-14 (parse_sibenik.DEATHS holds
+# those the parser had wrong). Only the date and, where the record has none, how he died; never the place
+DATED_BOOKS = {'sibenik-zrtvama-do-pobjede-i-slobode'}
+
+
+BARE_DATE = re.compile(r'(?:(?:\d\d\.)?\d{4})?')             # no date, a year or a month
+
+
+@lru_cache(maxsize=1)
+def _dated_entries() -> dict:
+    """The entries of DATED_BOOKS with a month or a day of death: id -> entry"""
+    import json
+    from match_references import entries_path
+    return {x['soldier_id']: x for book in sorted(DATED_BOOKS)
+            for x in json.loads(entries_path(book).read_text(encoding='utf-8')) if '-' in (x.get('death_date') or '')}
+
+
+def lend_dated(s: dict, code: int, fixed: set, by_id: dict, ex) -> bool:
+    """The month or day of death a DATED_BOOKS entry of the record gives, where the record has no date or a less exact one
+    that agrees with it (a year, or the month of that day; "krajem maja 1943" stays as its book prints it) and no other
+    book of his gives another month or day; fixed: the fields corrections, a family or a hand set. In Borci drugih jedinica the date is the
+    record's own (its books are its entries), elsewhere borrowed"""
+    if 'death_date' in fixed or no_death_lent(s) or not BARE_DATE.fullmatch(s.get('death_date') or ''):
+        return False
+    held = [o.get('soldier_id') or '' for o in s.get('other_sources', ())]
+    if code in OSTALI_CODES:
+        held += sorted(own_entry_ids((s.get('former_ids') or [s['soldier_id']])[0]))
+    mine, best = date_parts(s.get('death_date') or ''), None
+    for e in (_dated_entries().get(i) for i in held):
+        if not e:
+            continue
+        y, mo, *day = (int(x) for x in e['death_date'].split('-'))
+        theirs = (y, mo, (day[0], day[0]) if day else None)
+        if precision(theirs) > max(precision(mine), precision(best and best[0])) and not dates_differ(mine, theirs):
+            best = theirs, e
+    if not best:
+        return False
+    (y, mo, day), e = best
+    others = [o for o in s.get('other_sources', ()) if o.get('soldier_id') != e['soldier_id']]
+    for f in sources({**s, 'other_sources': others}, by_id, ex):
+        theirs = date_parts(f.get('death_date') or '')
+        if precision(theirs) > 1 and dates_differ(best[0], theirs):
+            return False
+    new = {'death_date': day_form((y, mo, day and day[0]))}
+    if not s.get('death_type') and e.get('death_type') and 'death_type' not in fixed:
+        new['death_type'] = e['death_type']
+    for k, v in new.items():
+        if code in OSTALI_CODES:
+            s[k] = v
+        else:
+            borrow(s, k, v)
+    return True
+
+
+def lend_dates(soldiers: list[dict], by_id: dict, manual: dict, family: dict) -> int:
+    """lend_dated on each record; how many. Run over every unit before `apply`, whose "ili" compares the deaths of
+    linked records, so the units' order changes nothing"""
+    ex = structured.get_extractor()
+    return sum(lend_dated(s, structured.read_code(s, int(s['soldier_id'][:4])),
+                          {*manual.get(s['soldier_id'], ()), *family.get(s['soldier_id'], ()), *(s.get('manual_fields') or ())},
+                          by_id, ex) for s in soldiers)
+
+
 # ── what the books say otherwise ────────────────────────────────────────────
 def fold(text: str) -> str:
     return ''.join(c for c in unicodedata.normalize('NFD', (text or '').lower()) if not unicodedata.combining(c))

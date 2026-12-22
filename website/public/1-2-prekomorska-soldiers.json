@@ -230,7 +230,7 @@
       "death": [
         {
           "date": "15.12.1944",
-          "place": "Drvar"
+          "place": "Grabovo, Vukovar"
         }
       ]
     }
@@ -906,7 +906,7 @@
     "birth_place": "Buje, Postojna",
     "death_type": "poginuo",
     "death_date": "1944",
-    "death_place": "Bosna",
+    "death_place": "Mrkonjić Grad",
     "pdf_page": 1,
     "pdf_y": 541.6,
     "pdf_x": 170.3,
@@ -2478,7 +2478,7 @@
     "additional_info": "r. 4. 12. 1926 (Gročana—Trst), p. 29. 5. 1944 (Bosna), pogrešan",
     "birth_year": "1926",
     "birth_place": "Gročana, Trst",
-    "death_type": "poginuo",
+    "death_type": "nestao",
     "death_date": "29.05.1944",
     "death_place": "Bosna",
     "pdf_page": 3,
@@ -3241,7 +3241,6 @@
     "additional_info": "r. ? (Šibenik), p. 1944 (Drvar)",
     "birth_place": "Šibenik",
     "death_type": "poginuo",
-    "death_date": "1944",
     "death_place": "Drvar",
     "pdf_page": 4,
     "pdf_y": 219.5,
@@ -3275,9 +3274,11 @@
     "ethnicity": "Hrvat",
     "borrowed": [
       "birth_year",
+      "death_date",
       "ethnicity"
     ],
-    "birth_year": "1910"
+    "birth_year": "1910",
+    "death_date": "25.05.1944"
   },
   {
     "last_name": "Jurada",
@@ -5856,7 +5857,7 @@
     "birth_place": "Dolnja Košana, Postojna",
     "death_type": "poginuo",
     "death_date": "1944",
-    "death_place": "Bosna",
+    "death_place": "Petrovo Polje, Travnik",
     "pdf_page": 5,
     "pdf_y": 608.8,
     "pdf_x": 151.3,
@@ -11012,7 +11013,15 @@
     ],
     "ethnicity": "Slovenac",
     "occupation": "zemljoradnik",
-    "birth_date": "04.11.1924"
+    "birth_date": "04.11.1924",
+    "variants": {
+      "death": [
+        {
+          "date": "18.06.1944",
+          "place": "Vitreuša, Prozor"
+        }
+      ]
+    }
   },
   {
     "last_name": "Žigante",
@@ -11811,9 +11820,9 @@
     "birth_place": "Lećevišta",
     "occupation": "zemljoradnik",
     "death_type": "poginuo",
-    "death_date": "1943",
     "death_place": "Mrkonjić Grad",
-    "rank": "borac"
+    "rank": "borac",
+    "death_date": "12.1943"
   },
   {
     "soldier_id": "0144900024",
@@ -11963,7 +11972,10 @@
     "birth_place": "Slatina",
     "occupation": "pravnik",
     "rank": "komandir čete",
-    "party": "KPJ"
+    "party": "KPJ",
+    "death_type": "poginuo",
+    "death_date": "početkom 1944",
+    "death_place": "Mrkonjić Grad"
   },
   {
     "soldier_id": "0144900017",

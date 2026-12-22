@@ -21817,7 +21817,7 @@
       "ethnicity"
     ],
     "death_date": "1944",
-    "death_place": "Ž. Vrh na Položa"
+    "death_place": "Ž. Vrh"
   },
   {
     "last_name": "Kavs",
@@ -23966,15 +23966,22 @@
         "unit_file": "braciceva-soldiers.json"
       }
     ],
-    "ethnicity": "Slovenac",
+    "death_date": "06.10.1944",
     "borrowed": [
       "death_date",
+      "death_place",
       "ethnicity"
     ],
-    "death_date": "1943",
+    "death_place": "Pohorje",
+    "ethnicity": "Slovenac",
     "variants": {
       "born": [
         "1925"
+      ],
+      "death": [
+        {
+          "date": "1943"
+        }
       ]
     }
   },

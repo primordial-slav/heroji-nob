@@ -454,38 +454,25 @@
     "pdf_x_end": 357.1,
     "other_sources": [
       {
-        "soldier_id": "9212001038",
-        "name": "Augustinčić Marijan",
-        "additional_info": "Njemačka partizanska četa „Ernest Telman“: u četu došao krajem decembra 1943. Poginuo u martu 1944. pred selom Lukavcem, u patroli koja je išla pred četom.",
-        "pdf_file": "telmanovci.pdf",
-        "pdf_page": 40,
-        "pdf_x": 302.3,
-        "pdf_y": 321.0,
-        "pdf_x_end": 338.0,
-        "pdf_y_end": 341.1,
-        "pdf_rects": [
-          [
-            302.3,
-            321.0,
-            338.0,
-            331.2
-          ],
-          [
-            93.4,
-            330.9,
-            146.7,
-            341.1
-          ]
-        ],
-        "ref_book": "telmanovci"
-      },
-      {
         "soldier_id": "9021005583",
         "name": "Augustinović (Marijan) Marijan",
         "additional_info": "rođen 1925, Koritna (Djakovo). Hrvat, poginuo 1944. u NOBu, Podr.slatina",
         "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/Hrv.pdf#page=245",
         "source_page": 245,
         "ref_book": "zrtve-rata-1964-hrv"
+      },
+      {
+        "soldier_id": "0173000038",
+        "name": "Augustinčić Marijan",
+        "additional_info": "u četu došao krajem decembra 1943. Poginuo u martu 1944. pred selom Lukavcem, u patroli koja je išla pred četom.",
+        "pdf_file": "telmanovci.pdf",
+        "pdf_page": 40,
+        "pdf_x": 92.2,
+        "pdf_y": 261.0,
+        "pdf_x_end": 339.5,
+        "pdf_y_end": 371.6,
+        "rank": "borac",
+        "unit_file": "ernst-telman-soldiers.json"
       }
     ],
     "ethnicity": "Hrvat",
@@ -2645,10 +2632,10 @@
         "additional_info": "Uz njemačku partizansku četu „Ernest Telman“: borac Brodske brigade. U napadu na bunkere u Podravskoj Slatini, aprila 1944, istakla se među najhrabrijima.",
         "pdf_file": "telmanovci.pdf",
         "pdf_page": 51,
-        "pdf_x": 153.2,
-        "pdf_y": 134.5,
-        "pdf_x_end": 223.6,
-        "pdf_y_end": 144.7,
+        "pdf_x": 76.9,
+        "pdf_y": 74.5,
+        "pdf_x_end": 322.5,
+        "pdf_y_end": 165.4,
         "ref_book": "telmanovci"
       }
     ]
@@ -3655,37 +3642,26 @@
     "death_date": "08.03.1944",
     "unit_detail": "3. četa, 2. bataljon",
     "pdf_x_end": 338.4,
-    "other_sources": [
-      {
-        "soldier_id": "9212001039",
-        "name": "Delipura Pavle",
-        "additional_info": "Njemačka partizanska četa „Ernest Telman“: Italijan porijeklom iz Tirola, najbolji izviđač čete, poznat po sluhu. U četu došao krajem decembra 1943. Poginuo u martu 1944. pred selom Lukavcem, na čelu patrole.",
-        "pdf_file": "telmanovci.pdf",
-        "pdf_page": 40,
-        "pdf_x": 294.3,
-        "pdf_y": 330.9,
-        "pdf_x_end": 338.2,
-        "pdf_y_end": 350.9,
-        "pdf_rects": [
-          [
-            294.3,
-            330.9,
-            338.2,
-            341.1
-          ],
-          [
-            93.9,
-            340.7,
-            124.1,
-            350.9
-          ]
-        ],
-        "ref_book": "telmanovci"
-      }
+    "ethnicity": "Italijan",
+    "borrowed": [
+      "death_place",
+      "ethnicity"
     ],
     "death_place": "Lukavac, Podravska Slatina",
-    "borrowed": [
-      "death_place"
+    "other_sources": [
+      {
+        "soldier_id": "0173000039",
+        "name": "Delipura Pavle",
+        "additional_info": "Italijan porijeklom iz Tirola, najbolji izviđač čete, poznat po sluhu. U četu došao krajem decembra 1943. Poginuo u martu 1944. pred selom Lukavcem, na čelu patrole.",
+        "pdf_file": "telmanovci.pdf",
+        "pdf_page": 40,
+        "pdf_x": 92.2,
+        "pdf_y": 261.0,
+        "pdf_x_end": 339.5,
+        "pdf_y_end": 371.6,
+        "rank": "izviđač",
+        "unit_file": "ernst-telman-soldiers.json"
+      }
     ]
   },
   {
@@ -4585,10 +4561,10 @@
         "additional_info": "Uz njemačku partizansku četu „Ernest Telman“: iz Ratne dopisne službe Našice–Valpovo. Krajem juna 1944. upućen u četu „Ernest Telman“, ali se radije vratio u svoju staru jedinicu i s njom u oktobru učestvovao u oslobođenju Beograda. Poginuo mjesec dana kasnije u Bosni, nedaleko od Zvornika.",
         "pdf_file": "telmanovci.pdf",
         "pdf_page": 60,
-        "pdf_x": 264.3,
-        "pdf_y": 365.4,
-        "pdf_x_end": 308.6,
-        "pdf_y_end": 375.9,
+        "pdf_x": 84.6,
+        "pdf_y": 344.7,
+        "pdf_x_end": 332.4,
+        "pdf_y_end": 416.3,
         "ref_book": "telmanovci"
       }
     ]
@@ -5246,7 +5222,6 @@
     "pdf_file": "25-brodska-poginuli.pdf",
     "soldier_id": "0030000229",
     "death_type": "poginuo",
-    "death_date": "1945",
     "unit_detail": "prateća četa",
     "pdf_x_end": 355.6,
     "other_sources": [
@@ -5264,7 +5239,8 @@
     ],
     "ethnicity": "Hrvat",
     "rank": "komandir čete",
-    "death_place": "Slovenija"
+    "death_place": "Slovenija",
+    "death_date": "08.1945"
   },
   {
     "last_name": "Graonić",
@@ -7242,30 +7218,17 @@
     "pdf_x_end": 330.6,
     "other_sources": [
       {
-        "soldier_id": "9212001042",
+        "soldier_id": "0173000042",
         "name": "Kantazan Ervin",
-        "additional_info": "Njemačka partizanska četa „Ernest Telman“: iz sela Bukovice. Poginuo 12. februara 1944. u selu Vrhovci Gradski, od granate.",
+        "additional_info": "iz sela Bukovice. Poginuo 12. februara 1944. u selu Vrhovci Gradski, od granate.",
         "pdf_file": "telmanovci.pdf",
         "pdf_page": 43,
-        "pdf_x": 273.8,
-        "pdf_y": 378.2,
-        "pdf_x_end": 324.1,
-        "pdf_y_end": 398.2,
-        "pdf_rects": [
-          [
-            273.8,
-            378.2,
-            324.1,
-            388.4
-          ],
-          [
-            80.2,
-            388.0,
-            104.3,
-            398.2
-          ]
-        ],
-        "ref_book": "telmanovci"
+        "pdf_x": 78.5,
+        "pdf_y": 357.5,
+        "pdf_x_end": 325.4,
+        "pdf_y_end": 477.9,
+        "rank": "borac",
+        "unit_file": "ernst-telman-soldiers.json"
       }
     ]
   },
@@ -7422,22 +7385,27 @@
         "ref_book": "zrtve-rata-1964-hrv"
       },
       {
-        "soldier_id": "9212001012",
+        "soldier_id": "0173000012",
         "name": "Kaucman Ervin",
-        "additional_info": "Njemačka partizanska četa „Ernest Telman“: politički komesar čete poslije brata Ota. Mašinski tehničar, skojevac, radio u Zagrebu. U partizanima od 1943. Poginuo 12. februara 1944. u selu Vrhovci Gradski, kad je granata pogodila kuću u kojoj je bila komanda čete.",
+        "additional_info": "politički komesar čete poslije brata Ota. Mašinski tehničar, skojevac, radio u Zagrebu. U partizanima od 1943. Poginuo 12. februara 1944. u selu Vrhovci Gradski, kad je granata pogodila kuću u kojoj je bila komanda čete.",
         "pdf_file": "telmanovci.pdf",
         "pdf_page": 44,
-        "pdf_x": 94.4,
-        "pdf_y": 422.8,
-        "pdf_x_end": 157.0,
-        "pdf_y_end": 432.3,
-        "ref_book": "telmanovci"
+        "pdf_x": 93.4,
+        "pdf_y": 421.8,
+        "pdf_x_end": 340.4,
+        "pdf_y_end": 433.3,
+        "rank": "politički komesar čete",
+        "unit_file": "ernst-telman-soldiers.json"
       }
     ],
-    "ethnicity": "ostalo",
+    "occupation": "mašinski tehničar",
     "borrowed": [
-      "ethnicity"
-    ]
+      "ethnicity",
+      "occupation",
+      "party"
+    ],
+    "party": "SKOJ",
+    "ethnicity": "ostalo"
   },
   {
     "last_name": "Kaucman",
@@ -7463,26 +7431,33 @@
     "pdf_x_end": 331.9,
     "other_sources": [
       {
-        "soldier_id": "9212001011",
-        "name": "Kaucman Oto",
-        "additional_info": "Njemačka partizanska četa „Ernest Telman“: politički komesar čete. Metalostrugar u tvornici vagona u Slavonskom Brodu, sindikalista i skojevac. U partizane otišao početkom marta 1943, u Osamnaestu brigadu, gdje je bio politički delegat voda i sekretar bataljonskog biroa SKOJ-a. Poginuo 28. novembra 1943. u borbi s tenkovima kod ceste Našice – Podravska Slatina: poveo je veći dio čete preko Vojlovice i ostao na njenoj obali da ga štiti. Imao je dvadeset godina.",
-        "pdf_file": "telmanovci.pdf",
-        "pdf_page": 30,
-        "pdf_x": 176.4,
-        "pdf_y": 415.8,
-        "pdf_x_end": 272.9,
-        "pdf_y_end": 426.3,
-        "ref_book": "telmanovci"
-      },
-      {
         "soldier_id": "9021042574",
         "name": "Kavcman (Ivan) Oto",
         "additional_info": "rođen 1923, Slavonski Brod. ostalo, poginuo 1943. u NOBu, Mikleuš",
         "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/Hrv.pdf#page=2043",
         "source_page": 2043,
         "ref_book": "zrtve-rata-1964-hrv"
+      },
+      {
+        "soldier_id": "0173000011",
+        "name": "Kaucman Oto",
+        "additional_info": "politički komesar čete. Metalostrugar u tvornici vagona u Slavonskom Brodu, sindikalista i skojevac. U partizane otišao početkom marta 1943, u Osamnaestu brigadu, gdje je bio politički delegat voda i sekretar bataljonskog biroa SKOJ-a. Poginuo 28. novembra 1943. u borbi s tenkovima kod ceste Našice – Podravska Slatina: poveo je veći dio čete preko Vojlovice i ostao na njenoj obali da ga štiti. Imao je dvadeset godina.",
+        "pdf_file": "telmanovci.pdf",
+        "pdf_page": 30,
+        "pdf_x": 77.0,
+        "pdf_y": 414.8,
+        "pdf_x_end": 342.7,
+        "pdf_y_end": 506.0,
+        "rank": "politički komesar čete",
+        "unit_file": "ernst-telman-soldiers.json"
       }
-    ]
+    ],
+    "occupation": "metalostrugar",
+    "borrowed": [
+      "occupation",
+      "party"
+    ],
+    "party": "SKOJ"
   },
   {
     "last_name": "Kiš",
@@ -7540,6 +7515,14 @@
         "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/Voj.pdf#page=29",
         "source_page": 29,
         "ref_book": "zrtve-rata-1964-voj"
+      },
+      {
+        "soldier_id": "9215084010",
+        "name": "Kiš Ferenc",
+        "additional_info": "Kiš Ferenc (1905–1945), prvoborac, partizanski komandant. Rođen je u Novoj Bukovici (Slavonija); kao radnik učestvovao je u predratnom sindikalnom pokretu u Virovitici i Zagrebu. Učesnik NOR-a je od 1941. godine. Bio je intendant Sedamnaeste slavonske narodnooslobodilačke udarne brigade, te komandant partizanskog bataljona «Šandor Petefi», koji je osnovan u Slavoniji avgusta 1943. od pripadnika mađarske nacionalne manjine. Bataljon je na svom borbenom putu, s Kišom na čelu, prešao oko 2.000 kilometara. Kada je, potkraj 1944, osnovana Petnaesta vojvođanska narodnooslobodilačka udarna brigada «Šandor Petefi», Kiš je postao njen komandant. Poginuo je u toku borbi za likvidaciju mostobrana na levoj obali Drave, 20. marta 1945. godine.",
+        "source_url": "https://biblioteka.poreklo.rs/ResCarta/jsp/RcWebImageViewer.jsp?doc_id=e78b302b-ac77-4bc4-85e5-0e8b39cdfe79/00000001/00000001/00005965&pg_seq=84",
+        "source_page": 84,
+        "ref_book": "ulice-zrenjanina"
       }
     ],
     "ethnicity": "Mađar",
@@ -9760,16 +9743,17 @@
     "pdf_x_end": 331.1,
     "other_sources": [
       {
-        "soldier_id": "9212001048",
+        "soldier_id": "0173000048",
         "name": "Magić Ante",
-        "additional_info": "Njemačka partizanska četa „Ernest Telman“: zamjenik komesara čete, od članova komande jedini nepovrijeđen u selu Vrhovci Gradski 12. februara 1944.",
+        "additional_info": "zamjenik komesara čete, od članova komande jedini nepovrijeđen u selu Vrhovci Gradski 12. februara 1944.",
         "pdf_file": "telmanovci.pdf",
         "pdf_page": 44,
-        "pdf_x": 123.5,
-        "pdf_y": 454.6,
-        "pdf_x_end": 178.8,
-        "pdf_y_end": 465.1,
-        "ref_book": "telmanovci"
+        "pdf_x": 70.4,
+        "pdf_y": 443.3,
+        "pdf_x_end": 339.8,
+        "pdf_y_end": 466.1,
+        "rank": "zamjenik komesara čete",
+        "unit_file": "ernst-telman-soldiers.json"
       }
     ]
   },
@@ -11117,24 +11101,10 @@
         "additional_info": "Uz njemačku partizansku četu „Ernest Telman“: borac Brodske brigade. U napadu na bunkere u Podravskoj Slatini, aprila 1944, istakao se među najhrabrijima.",
         "pdf_file": "telmanovci.pdf",
         "pdf_page": 51,
-        "pdf_x": 295.6,
-        "pdf_y": 134.5,
-        "pdf_x_end": 320.8,
-        "pdf_y_end": 154.5,
-        "pdf_rects": [
-          [
-            295.6,
-            134.5,
-            320.8,
-            144.7
-          ],
-          [
-            78.4,
-            144.3,
-            165.0,
-            154.5
-          ]
-        ],
+        "pdf_x": 76.9,
+        "pdf_y": 74.5,
+        "pdf_x_end": 322.5,
+        "pdf_y_end": 165.4,
         "ref_book": "telmanovci"
       }
     ],
@@ -12190,7 +12160,8 @@
     "death_type": "nestao",
     "death_date": "29.12.1943",
     "rank": "borac",
-    "pdf_x_end": 328.9
+    "pdf_x_end": 328.9,
+    "death_place": "Pleternica"
   },
   {
     "last_name": "Nedić",
@@ -13371,10 +13342,10 @@
         "additional_info": "Uz njemačku partizansku četu „Ernest Telman“: borac Brodske brigade. U napadu na bunkere u Podravskoj Slatini, aprila 1944, istakao se među najhrabrijima.",
         "pdf_file": "telmanovci.pdf",
         "pdf_page": 51,
-        "pdf_x": 169.6,
-        "pdf_y": 144.3,
-        "pdf_x_end": 239.2,
-        "pdf_y_end": 154.5,
+        "pdf_x": 76.9,
+        "pdf_y": 74.5,
+        "pdf_x_end": 322.5,
+        "pdf_y_end": 165.4,
         "ref_book": "telmanovci"
       }
     ]
@@ -13416,16 +13387,17 @@
     "pdf_x_end": 354.5,
     "other_sources": [
       {
-        "soldier_id": "9212001040",
+        "soldier_id": "0173000040",
         "name": "Petković Stevo",
-        "additional_info": "Njemačka partizanska četa „Ernest Telman“: komandir čete od kraja januara 1944, do tada zamjenik komandira čete u Osamnaestoj brigadi. Lakše ranjen 12. februara 1944. u selu Vrhovci Gradski. Poslije rata oficir JNA, živio u Beogradu.",
+        "additional_info": "komandir čete od kraja januara 1944, do tada zamjenik komandira čete u Osamnaestoj brigadi. Lakše ranjen 12. februara 1944. u selu Vrhovci Gradski. Poslije rata oficir JNA, živio u Beogradu.",
         "pdf_file": "telmanovci.pdf",
         "pdf_page": 43,
-        "pdf_x": 161.8,
-        "pdf_y": 486.4,
-        "pdf_x_end": 228.9,
-        "pdf_y_end": 496.6,
-        "ref_book": "telmanovci"
+        "pdf_x": 78.7,
+        "pdf_y": 387.0,
+        "pdf_x_end": 325.4,
+        "pdf_y_end": 507.5,
+        "rank": "komandir čete",
+        "unit_file": "ernst-telman-soldiers.json"
       }
     ]
   },
@@ -13644,14 +13616,7 @@
     "pdf_y_end": 92.1,
     "pdf_file": "25-brodska-poginuli.pdf",
     "soldier_id": "0030000595",
-    "birth_place": "Družetić",
-    "death_type": "poginuo",
-    "death_date": "1945",
-    "unit_detail": "3. četa, 2. bataljon",
     "pdf_x_end": 354.5,
-    "ethnicity": "Srbin",
-    "occupation": "zemljoradnik",
-    "death_place": "Pučila, Bijeljina",
     "other_sources": [
       {
         "soldier_id": "9025013335",
@@ -13670,20 +13635,6 @@
         "ref_book": "koceljeva"
       },
       {
-        "soldier_id": "0027000654",
-        "name": "Petrović B Živorad",
-        "additional_info": "(1925, Mladenovac). U NOVJ od 19. XII 1944, poginuo 28. III 1945. kod Špionice, Gradačac, kao borac 2. bataljona.",
-        "pdf_file": "14-srpska.pdf",
-        "pdf_page": 60,
-        "pdf_x": 62.2,
-        "pdf_y": 295.8,
-        "pdf_x_end": 342.6,
-        "pdf_y_end": 322.7,
-        "unit_detail": "2. bataljon",
-        "rank": "borac",
-        "unit_file": "14-srpska-soldiers.json"
-      },
-      {
         "soldier_id": "0034000735",
         "name": "Petrović B Živorad",
         "additional_info": "borac 3. bataljona, rođen 1925. u Družetiću, Šabac, Srbin, zemljoradnik, poginuo 2. 2. 1945, Pučila, Bijeljina.",
@@ -13698,15 +13649,21 @@
         "unit_file": "21-slavonska-soldiers.json"
       }
     ],
+    "birth_place": "Družetić",
+    "death_type": "poginuo",
+    "death_date": "1945",
+    "unit_detail": "3. četa, 2. bataljon",
+    "ethnicity": "Srbin",
+    "borrowed": [
+      "death_place",
+      "ethnicity",
+      "occupation"
+    ],
+    "occupation": "zemljoradnik",
+    "death_place": "Pučila, Bijeljina",
     "variants": {
       "born": [
         "1924"
-      ],
-      "death": [
-        {
-          "date": "28.03.1945",
-          "place": "Špionici, Gradačac"
-        }
       ]
     }
   },
@@ -15934,7 +15891,10 @@
     "soldier_id": "0030000701",
     "birth_place": "Badovinci",
     "unit_detail": "3. četa, 1. bataljon",
-    "pdf_x_end": 358.2
+    "pdf_x_end": 358.2,
+    "death_type": "poginuo",
+    "death_date": "17.02.1945",
+    "death_place": "Modran, Bijeljina"
   },
   {
     "last_name": "Siklić",
@@ -17771,30 +17731,17 @@
         "ref_book": "zrtve-rata-1964-hrv"
       },
       {
-        "soldier_id": "9212001045",
+        "soldier_id": "0173000045",
         "name": "Tot Stjepan",
-        "additional_info": "Njemačka partizanska četa „Ernest Telman“: Mađar iz sela Dobrovića. Poginuo 12. februara 1944. u selu Vrhovci Gradski, od granate.",
+        "additional_info": "Mađar iz sela Dobrovića. Poginuo 12. februara 1944. u selu Vrhovci Gradski, od granate.",
         "pdf_file": "telmanovci.pdf",
         "pdf_page": 43,
-        "pdf_x": 288.8,
-        "pdf_y": 397.9,
-        "pdf_x_end": 323.8,
-        "pdf_y_end": 417.9,
-        "pdf_rects": [
-          [
-            288.8,
-            397.9,
-            323.8,
-            408.1
-          ],
-          [
-            80.2,
-            407.7,
-            98.1,
-            417.9
-          ]
-        ],
-        "ref_book": "telmanovci"
+        "pdf_x": 79.0,
+        "pdf_y": 377.2,
+        "pdf_x_end": 325.4,
+        "pdf_y_end": 497.6,
+        "rank": "borac",
+        "unit_file": "ernst-telman-soldiers.json"
       }
     ],
     "ethnicity": "Mađar",
@@ -18205,10 +18152,10 @@
         "additional_info": "Uz njemačku partizansku četu „Ernest Telman“: borac Brodske brigade. U napadu na bunkere u Podravskoj Slatini, aprila 1944, istakao se među najhrabrijima.",
         "pdf_file": "telmanovci.pdf",
         "pdf_page": 51,
-        "pdf_x": 227.0,
-        "pdf_y": 134.5,
-        "pdf_x_end": 292.1,
-        "pdf_y_end": 144.7,
+        "pdf_x": 76.9,
+        "pdf_y": 74.5,
+        "pdf_x_end": 322.5,
+        "pdf_y_end": 165.4,
         "ref_book": "telmanovci"
       }
     ]
@@ -19242,7 +19189,8 @@
     "death_type": "poginuo",
     "death_date": "07.05.1945",
     "unit_detail": "1. bataljon",
-    "pdf_x_end": 328.2
+    "pdf_x_end": 328.2,
+    "death_place": "Zagreb"
   },
   {
     "last_name": "Vorzič",
@@ -20750,16 +20698,17 @@
         "ref_book": "zrtve-rata-1964-hrv"
       },
       {
-        "soldier_id": "9212001046",
+        "soldier_id": "0173000046",
         "name": "Đurišić Svetozar",
-        "additional_info": "Njemačka partizanska četa „Ernest Telman“: poginuo 12. februara 1944. u selu Vrhovci Gradski, od granate.",
+        "additional_info": "poginuo 12. februara 1944. u selu Vrhovci Gradski, od granate.",
         "pdf_file": "telmanovci.pdf",
         "pdf_page": 43,
-        "pdf_x": 124.6,
-        "pdf_y": 417.5,
-        "pdf_x_end": 202.3,
-        "pdf_y_end": 427.7,
-        "ref_book": "telmanovci"
+        "pdf_x": 78.7,
+        "pdf_y": 387.0,
+        "pdf_x_end": 325.4,
+        "pdf_y_end": 507.5,
+        "rank": "borac",
+        "unit_file": "ernst-telman-soldiers.json"
       }
     ],
     "ethnicity": "Srbin",

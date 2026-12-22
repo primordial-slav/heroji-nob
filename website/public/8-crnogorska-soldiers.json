@@ -1310,8 +1310,8 @@
     "soldier_id": "0038000031",
     "pdf_x_end": 423.5,
     "death_type": "poginuo",
-    "death_date": "1944",
     "death_place": "Čakovci",
+    "death_date": "17.12.1944",
     "other_sources": [
       {
         "soldier_id": "9014002264",
@@ -1345,7 +1345,7 @@
     "birth_place": "Mala Kruševica",
     "occupation": "zemljoradnik",
     "death_type": "poginuo",
-    "death_date": "1945",
+    "death_date": "20.04.1945",
     "death_place": "Burići",
     "other_sources": [
       {
@@ -2052,6 +2052,9 @@
     "birth_place": "Ljubinje",
     "occupation": "zemljoradnik",
     "pdf_x_end": 495.0,
+    "death_type": "poginuo",
+    "death_date": "18.01.1945",
+    "death_place": "Čakovci",
     "other_sources": [
       {
         "soldier_id": "9013004720",
@@ -3421,6 +3424,9 @@
     "rank": "politički komesar",
     "pdf_x_end": 450.8,
     "pdf_x_left": 89.1,
+    "death_type": "poginuo",
+    "death_date": "09.04.1945",
+    "death_place": "Burići",
     "other_sources": [
       {
         "soldier_id": "9014002298",
@@ -3986,7 +3992,7 @@
     "pdf_x_end": 453.4,
     "occupation": "zemljoradnik",
     "death_type": "poginuo",
-    "death_date": "1945",
+    "death_date": "10.04.1945",
     "death_place": "Burići",
     "other_sources": [
       {
@@ -5230,10 +5236,10 @@
     "pdf_file": "8-crnogorska.pdf",
     "soldier_id": "0038000120",
     "birth_place": "Kuršumlijska Banja",
-    "death_type": "poginuo",
-    "death_date": "1945",
     "pdf_x_end": 453.4,
     "occupation": "zemljoradnik",
+    "death_type": "poginuo",
+    "death_date": "18.04.1945",
     "death_place": "Pleternica"
   },
   {
@@ -6108,12 +6114,12 @@
     "pdf_y_end": 211.3,
     "pdf_file": "8-crnogorska.pdf",
     "soldier_id": "0038000142",
+    "pdf_x_end": 489.0,
     "birth_place": "Tabanovići",
     "occupation": "stolar",
     "death_type": "poginuo",
     "death_date": "07.04.1945",
     "death_place": "Burići",
-    "pdf_x_end": 489.0,
     "other_sources": [
       {
         "soldier_id": "9014002390",
@@ -6138,23 +6144,8 @@
         "pdf_x_end": 298.0,
         "pdf_y_end": 360.6,
         "ref_book": "u-rovovima-srema-poginuli"
-      },
-      {
-        "soldier_id": "0049010314",
-        "name": "Ilić Dragutin Živorad",
-        "additional_info": "1926, Osipaonica, Smederevo, SRS, Srbin, zemljoradnik, u NOB od 5. 12. 1944, u brigadi od 6. 1. 1945, borac.",
-        "pdf_file": "15-majevicka-spisak.pdf",
-        "pdf_page": 16,
-        "pdf_x": 9.9,
-        "pdf_y": 371.0,
-        "pdf_x_end": 366.8,
-        "pdf_y_end": 388.4,
-        "rank": "borac",
-        "since": "1945-01-06",
-        "unit_file": "15-majevicka-soldiers.json"
       }
-    ],
-    "ethnicity": "Srbin"
+    ]
   },
   {
     "last_name": "Isailović",
@@ -6912,6 +6903,9 @@
     "soldier_id": "0038000158",
     "birth_place": "Valjevo",
     "pdf_x_end": 489.8,
+    "death_type": "poginuo",
+    "death_date": "12.12.1944",
+    "death_place": "Čakovci",
     "other_sources": [
       {
         "soldier_id": "9013004743",
@@ -7443,6 +7437,9 @@
         "unit_file": "3-krajiska-proleterska-soldiers.json"
       }
     ],
+    "death_type": "poginuo",
+    "death_date": "01.1945",
+    "death_place": "Nemci",
     "variants": {
       "born": [
         "1923"
@@ -7463,11 +7460,11 @@
     "pdf_y_end": 293.1,
     "pdf_file": "8-crnogorska.pdf",
     "soldier_id": "0038000175",
-    "death_type": "poginuo",
-    "death_date": "1944",
     "rank": "zamenik komandira čete",
     "pdf_x_end": 457.3,
     "birth_place": "Komani",
+    "death_type": "poginuo",
+    "death_date": "12.04.1944",
     "death_place": "na Mokrom Dolu"
   },
   {
@@ -8501,6 +8498,9 @@
     "soldier_id": "0038000200",
     "occupation": "radnik",
     "pdf_x_end": 493.2,
+    "death_type": "poginuo",
+    "death_date": "04.04.1945",
+    "death_place": "Jamena",
     "other_sources": [
       {
         "soldier_id": "9014002440",
@@ -9764,7 +9764,10 @@
     "pdf_y_end": 315.5,
     "pdf_file": "8-crnogorska.pdf",
     "soldier_id": "0038000226",
-    "pdf_x_end": 450.3
+    "pdf_x_end": 450.3,
+    "death_type": "poginuo",
+    "death_date": "07.01.1945",
+    "death_place": "Negoslavci"
   },
   {
     "last_name": "Krstić",
@@ -10310,6 +10313,14 @@
         "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/Crg.pdf#page=208",
         "source_page": 208,
         "ref_book": "zrtve-rata-1964-crg"
+      },
+      {
+        "soldier_id": "9128000055",
+        "name": "Lasica Vilotije Radovan",
+        "additional_info": "Iz porodice Lasica: Radovan Vilotijev, član SKOJ-a od ljeta 1941, a početkom 1942. postao član Komunističke partije. Učesnik je u 13-tojulskom ustanku i u oslobođenju Šavnika 22. jula 1941. godine. Učestvovao u Pljevaljskoj bici, a od početka 1942. do kraja maja iste godine bio borac Durmitorskog odreda. Od početka februara 1944. bio borac Osme crnogorske brigade. Poginuo u maju iste godine kod Brodareva.",
+        "source_url": "https://biblioteka.poreklo.rs/ResCarta/jsp/RcWebImageViewer.jsp?doc_id=55e279d0-448d-4fab-84e8-84b9d0c27681/00000001/00000001/00006845&pg_seq=145",
+        "source_page": 131,
+        "ref_book": "grabovica"
       }
     ],
     "ethnicity": "Crnogorac",
@@ -16369,19 +16380,19 @@
     "fathers_name": "Milija",
     "full_name": "Mitrović Milije Milan",
     "additional_info": "iz Lukova, zemljoradnik, u brigadi od novembra 1944, poginuo 17. januara 1945. kod Grabova.",
-    "birth_year": "1926",
+    "birth_year": "",
     "pdf_page": 21,
     "pdf_y": 176.9,
     "pdf_x": 103.0,
     "pdf_y_end": 193.8,
     "pdf_file": "8-crnogorska.pdf",
     "soldier_id": "0038000378",
+    "pdf_x_end": 459.6,
     "occupation": "zemljoradnik",
+    "birth_place": "Lukovo",
     "death_type": "poginuo",
     "death_date": "17.01.1945",
     "death_place": "Grabovo",
-    "pdf_x_end": 459.6,
-    "birth_place": "Lukavica, Lazarevac",
     "other_sources": [
       {
         "soldier_id": "9014002608",
@@ -16406,47 +16417,8 @@
         "pdf_x_end": 229.8,
         "pdf_y_end": 703.9,
         "ref_book": "u-rovovima-srema-poginuli"
-      },
-      {
-        "soldier_id": "0006004570",
-        "name": "Mitrović Miloja Milan",
-        "additional_info": "1926. Lukavica, Lazarevac. Poginuo 13. III 1945.",
-        "pdf_file": "13-proleterska-spisak.pdf",
-        "pdf_page": 63,
-        "pdf_x": 130.1,
-        "pdf_y": 593.7,
-        "pdf_x_end": 301.9,
-        "pdf_y_end": 610.1,
-        "unit_file": "13-proleterska-soldiers.json"
-      },
-      {
-        "soldier_id": "0123001152",
-        "name": "Mitrović Miloša Milan",
-        "additional_info": "rođen 1925. u Kupiniku, Plandište, Srbin, pekarski radnik, u NOB od 5. 9. 1944, u brigadi od 25. 10. 1944, 2. četa, 3. bataljon, borac, nestao u borbi 17. 1. 45. kod Sotina (Vukovar)",
-        "pdf_file": "1-krajiska.pdf",
-        "pdf_page": 65,
-        "pdf_x": 112.8,
-        "pdf_y": 401.5,
-        "pdf_x_end": 471.7,
-        "pdf_y_end": 426.3,
-        "unit_detail": "2. četa, 3. bataljon",
-        "rank": "borac",
-        "since": "1944-10-25",
-        "unit_file": "1-krajiska-soldiers.json"
       }
-    ],
-    "ethnicity": "Srbin",
-    "variants": {
-      "born": [
-        "1925"
-      ],
-      "death": [
-        {
-          "date": "13.03.1945",
-          "place": "Grabovo"
-        }
-      ]
-    }
+    ]
   },
   {
     "last_name": "Mitrović",
@@ -20170,12 +20142,12 @@
     "pdf_y_end": 644.6,
     "pdf_file": "8-crnogorska.pdf",
     "soldier_id": "0038000465",
+    "pdf_x_end": 480.0,
     "birth_place": "Paljuvi",
     "occupation": "zemljoradnik",
     "death_type": "poginuo",
     "death_date": "10.04.1945",
     "death_place": "Burići",
-    "pdf_x_end": 480.0,
     "other_sources": [
       {
         "soldier_id": "9014002698",
@@ -20200,33 +20172,6 @@
         "pdf_x_end": 416.5,
         "pdf_y_end": 466.2,
         "ref_book": "u-rovovima-srema-poginuli"
-      },
-      {
-        "soldier_id": "0001009496",
-        "name": "Petrović Ilije Spasoje",
-        "additional_info": "1924, Draškova Kutina, Niš, Srbija, zemljoradnik, u NOB od novembra 1944, u brigadi od novembra 1944, IV bataljon, borac",
-        "pdf_file": "prva-proleterska-3.pdf",
-        "pdf_page": 57,
-        "pdf_x": 49.3,
-        "pdf_y": 408.0,
-        "pdf_x_end": 356.6,
-        "pdf_y_end": 439.6,
-        "unit_detail": "4. bataljon",
-        "rank": "borac",
-        "since": "1944-11",
-        "unit_file": "prva-proleterska-soldiers.json"
-      },
-      {
-        "soldier_id": "0001301379",
-        "name": "Petrović Ilije Spasoje",
-        "additional_info": "Zemljoradnik, rođen 1924, Draškova Kutina, Gadžin Han. U NOB od oktobra 1944. godine.",
-        "pdf_file": "beogradski-bataljon.pdf",
-        "pdf_page": 41,
-        "pdf_x": 60.7,
-        "pdf_y": 368.1,
-        "pdf_y_end": 404.2,
-        "pdf_x_end": 213.9,
-        "unit_file": "prva-proleterska-soldiers.json"
       }
     ]
   },
@@ -21426,6 +21371,7 @@
     "death_date": "1945",
     "pdf_x_end": 372.8,
     "occupation": "zemljoradnik",
+    "death_place": "Stara Pazova",
     "other_sources": [
       {
         "soldier_id": "9014002715",
@@ -26595,6 +26541,9 @@
     "birth_place": "Bajevac",
     "occupation": "zemljoradnik",
     "pdf_x_end": 455.1,
+    "death_type": "poginuo",
+    "death_date": "18.01.1945",
+    "death_place": "Čakovci",
     "other_sources": [
       {
         "soldier_id": "9013004803",
@@ -27891,9 +27840,9 @@
     "soldier_id": "0038000643",
     "birth_place": "Suvodol, Sjenica",
     "occupation": "zemljoradnik",
-    "death_type": "poginuo",
-    "death_date": "1944",
     "pdf_x_end": 495.1,
+    "death_type": "poginuo",
+    "death_date": "12.04.1944",
     "death_place": "kod Gornjih Sela"
   },
   {
@@ -28650,11 +28599,11 @@
     "pdf_file": "8-crnogorska.pdf",
     "soldier_id": "0038000662",
     "occupation": "zemljoradnik",
-    "death_type": "poginuo",
-    "death_date": "1944",
     "rank": "vodnik, komandir voda",
     "pdf_x_end": 453.0,
     "birth_place": "Kujava, Danilovgrad",
+    "death_type": "poginuo",
+    "death_date": "22.04.1944",
     "death_place": "Obrov, Bijelo Polje",
     "other_sources": [
       {
@@ -29629,9 +29578,9 @@
     "birth_place": "Paljuvi",
     "occupation": "zemljoradnik",
     "death_type": "poginuo",
-    "death_date": "1944",
     "pdf_x_end": 455.2,
     "death_place": "Matora šuma",
+    "death_date": "03.12.1944",
     "other_sources": [
       {
         "soldier_id": "9014002327",
@@ -30447,6 +30396,9 @@
     "birth_place": "Peć",
     "occupation": "službenik",
     "pdf_x_end": 491.1,
+    "death_type": "poginuo",
+    "death_date": "12.1944",
+    "death_place": "na Gajića parceli",
     "other_sources": [
       {
         "soldier_id": "9014002344",
@@ -32473,8 +32425,9 @@
     "birth_place": "Lučnice, Bobani",
     "occupation": "đak",
     "death_type": "poginuo",
-    "death_date": "1945",
-    "rank": "borac"
+    "rank": "borac",
+    "death_date": "04.1945",
+    "death_place": "Sremski front"
   },
   {
     "soldier_id": "0038900012",

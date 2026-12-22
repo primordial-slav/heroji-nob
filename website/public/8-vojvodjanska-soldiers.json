@@ -2367,8 +2367,8 @@
     "pdf_file": "8-vojvodjanska.pdf",
     "soldier_id": "0078000080",
     "death_date": "03.1945",
-    "death_place": "u Bar. Petrovom Sel",
-    "pdf_x_end": 352.8
+    "pdf_x_end": 352.8,
+    "death_place": "Bar. Petrovo Selo"
   },
   {
     "last_name": "Bešlić",
@@ -2420,7 +2420,7 @@
     "pdf_file": "8-vojvodjanska.pdf",
     "soldier_id": "0078000082",
     "death_date": "09.03.1945",
-    "death_place": "u Belom Manastiru u MSB od zadobijenih rana",
+    "death_place": "u Belom Manastiru u MSB",
     "pdf_x_end": 351.7
   },
   {
@@ -3908,7 +3908,7 @@
     "soldier_id": "0078000138",
     "death_date": "10.03.1945",
     "pdf_x_end": 345.6,
-    "death_place": "Baranjsko Petrovo Selo",
+    "death_place": "Beremend",
     "other_sources": [
       {
         "soldier_id": "9027009840",
@@ -4854,7 +4854,7 @@
       "death": [
         {
           "date": "13.04.1945",
-          "place": "Aleksandrovac"
+          "place": "Drava"
         }
       ]
     }
@@ -10761,9 +10761,9 @@
     "pdf_file": "8-vojvodjanska.pdf",
     "soldier_id": "0078000358",
     "pdf_x_end": 346.5,
-    "death_date": "21.11.1944",
-    "death_place": "Kazuk",
     "death_type": "poginuo",
+    "death_date": "25.01.1945",
+    "death_place": "Čađavica",
     "other_sources": [
       {
         "soldier_id": "0111010511",
@@ -10779,7 +10779,15 @@
         "rank": "borac",
         "unit_file": "51-divizija-soldiers.json"
       }
-    ]
+    ],
+    "variants": {
+      "death": [
+        {
+          "date": "21.11.1944",
+          "place": "Kazuk"
+        }
+      ]
+    }
   },
   {
     "last_name": "Janković",
@@ -16028,7 +16036,7 @@
     "pdf_x_end": 347.1,
     "death_type": "poginuo",
     "death_date": "1945",
-    "death_place": "Slavonija",
+    "death_place": "Gornji Daruvar",
     "rank": "borac",
     "other_sources": [
       {
@@ -19814,7 +19822,7 @@
     "pdf_file": "8-vojvodjanska.pdf",
     "soldier_id": "0078000655",
     "death_date": "01.1945",
-    "death_place": "Baranja",
+    "death_place": "Batina",
     "pdf_x_end": 353.5,
     "other_sources": [
       {
@@ -19927,7 +19935,9 @@
     "pdf_y_end": 457.3,
     "pdf_file": "8-vojvodjanska.pdf",
     "soldier_id": "0078000658",
-    "pdf_x_end": 353.6
+    "pdf_x_end": 353.6,
+    "death_date": "20.01.1945",
+    "death_place": "Suhomlaka"
   },
   {
     "last_name": "Orlović",
@@ -20918,8 +20928,6 @@
     "pdf_file": "8-vojvodjanska.pdf",
     "soldier_id": "0078000691",
     "pdf_x_end": 351.3,
-    "death_place": "N. Bezdan",
-    "death_date": "06.03.1945",
     "other_sources": [
       {
         "soldier_id": "9027000455",
@@ -20957,10 +20965,20 @@
       }
     ],
     "death_type": "poginuo",
+    "death_date": "07.03.1945",
+    "death_place": "Novi Bezdan",
     "ethnicity": "Srbin",
     "borrowed": [
       "ethnicity"
-    ]
+    ],
+    "variants": {
+      "death": [
+        {
+          "date": "06.03.1945",
+          "place": "Novi Bezdan"
+        }
+      ]
+    }
   },
   {
     "last_name": "Pejić",
@@ -22268,8 +22286,9 @@
     "pdf_y_end": 518.3,
     "pdf_file": "8-vojvodjanska.pdf",
     "soldier_id": "0078000732",
-    "death_place": "kod Bakše, pust",
-    "pdf_x_end": 344.2
+    "death_place": "Bakša, Mađarska",
+    "pdf_x_end": 344.2,
+    "death_date": "18.02.1945"
   },
   {
     "last_name": "Poljaković",
@@ -25066,7 +25085,6 @@
     "additional_info": "rođ. 1915, Subotica, poginuo u Baranji marta 1945.",
     "birth_year": "1915",
     "birth_place": "Subotica",
-    "death_type": "poginuo",
     "pdf_page": 37,
     "pdf_y": 440.6,
     "pdf_x": 49.7,
@@ -25074,7 +25092,8 @@
     "pdf_file": "8-vojvodjanska.pdf",
     "soldier_id": "0078000829",
     "pdf_x_end": 341.2,
-    "death_date": "04.1945",
+    "death_type": "poginuo",
+    "death_date": "03.1945",
     "death_place": "Baranja",
     "other_sources": [
       {
@@ -25090,7 +25109,15 @@
         "unit_detail": "8. vojvođanska brigada",
         "unit_file": "51-divizija-soldiers.json"
       }
-    ]
+    ],
+    "variants": {
+      "death": [
+        {
+          "date": "04.1945",
+          "place": "Baranja"
+        }
+      ]
+    }
   },
   {
     "soldier_id": "0078009003",
@@ -25509,8 +25536,8 @@
     "pdf_file": "8-vojvodjanska.pdf",
     "soldier_id": "0078000841",
     "pdf_x_end": 347.6,
-    "death_date": "19.11.1944",
     "death_type": "poginuo",
+    "death_date": "20.11.1944",
     "death_place": "Kazuk",
     "other_sources": [
       {
@@ -25543,7 +25570,7 @@
     "variants": {
       "death": [
         {
-          "date": "20.11.1944",
+          "date": "19.11.1944",
           "place": "Kazuk"
         }
       ]
@@ -25793,7 +25820,7 @@
     "soldier_id": "0078000849",
     "death_date": "20.04.1945",
     "pdf_x_end": 346.6,
-    "death_place": "Dobrovica",
+    "death_place": "Brezovljani",
     "other_sources": [
       {
         "soldier_id": "9027002139",
@@ -25820,7 +25847,15 @@
     "ethnicity": "Srbin",
     "borrowed": [
       "ethnicity"
-    ]
+    ],
+    "variants": {
+      "death": [
+        {
+          "date": "20.04.1945",
+          "place": "Dobrovica"
+        }
+      ]
+    }
   },
   {
     "last_name": "Stanišić",
@@ -27682,7 +27717,9 @@
     "pdf_y_end": 196.2,
     "pdf_file": "8-vojvodjanska.pdf",
     "soldier_id": "0078000908",
-    "pdf_x_end": 339.1
+    "pdf_x_end": 339.1,
+    "death_date": "30.03.1945",
+    "death_place": "Stapar"
   },
   {
     "last_name": "Tomašev",
@@ -28460,7 +28497,7 @@
     "death_date": "23.11.1944",
     "rank": "borac",
     "pdf_x_end": 345.4,
-    "death_place": "Lug",
+    "death_place": "Kneževi Vinogradi",
     "other_sources": [
       {
         "soldier_id": "0111000539",
@@ -28480,7 +28517,7 @@
       "death": [
         {
           "date": "20.11.1944",
-          "place": "Lug"
+          "place": "Kneževi Vinogradi"
         }
       ]
     }
@@ -29174,7 +29211,7 @@
     "pdf_y_end": 183.9,
     "pdf_file": "8-vojvodjanska.pdf",
     "soldier_id": "0078000958",
-    "death_date": "1944",
+    "death_date": "26.11.1944",
     "rank": "desetar",
     "pdf_x_end": 339.6,
     "death_place": "Lug",
@@ -29461,7 +29498,7 @@
     "pdf_file": "8-vojvodjanska.pdf",
     "soldier_id": "0078000968",
     "pdf_x_end": 339.9,
-    "death_date": "30.11.1944",
+    "death_date": "20.11.1944",
     "death_place": "Drava",
     "rank": "borac",
     "other_sources": [
@@ -29491,7 +29528,15 @@
         "pdf_x_end": 366.7,
         "unit_file": "51-divizija-soldiers.json"
       }
-    ]
+    ],
+    "variants": {
+      "death": [
+        {
+          "date": "30.11.1944",
+          "place": "Drava"
+        }
+      ]
+    }
   },
   {
     "last_name": "Vojnić",
@@ -32953,7 +32998,7 @@
     "death_date": "28.11.1944",
     "rank": "borac",
     "pdf_x_end": 344.5,
-    "death_place": "Belje",
+    "death_place": "Bilje",
     "other_sources": [
       {
         "soldier_id": "0111000634",

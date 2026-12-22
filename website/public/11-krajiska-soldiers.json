@@ -4982,7 +4982,6 @@
     "additional_info": "rođ. 1925. Glamočani. Stupila u NOV 1943. u novembru. Poginula u novembru 1943. na Bos. Gradišku.",
     "birth_year": "1925",
     "death_type": "poginuo",
-    "death_date": "1943",
     "pdf_page": 19,
     "pdf_y": 218.4,
     "pdf_x": 90.1,
@@ -4992,7 +4991,8 @@
     "birth_place": "Glamočani, Laktaši",
     "soldier_id": "0107000198",
     "pdf_x_end": 354.4,
-    "pdf_x_left": 73.0
+    "pdf_x_left": 73.0,
+    "death_date": "11.1943"
   },
   {
     "last_name": "Janjuz",
@@ -5060,7 +5060,6 @@
     "additional_info": "rođ. 1925. Glamočani. Stupio u NOV februara 1944. Poginuo u januaru 1945. kod Prijedora.",
     "birth_year": "1925",
     "death_type": "poginuo",
-    "death_date": "1945",
     "pdf_page": 19,
     "pdf_y": 166.3,
     "pdf_x": 90.1,
@@ -5070,7 +5069,8 @@
     "birth_place": "Glamočani, Laktaši",
     "soldier_id": "0107000202",
     "pdf_x_end": 354.3,
-    "pdf_x_left": 73.3
+    "pdf_x_left": 73.3,
+    "death_date": "01.1945"
   },
   {
     "last_name": "Janjuš",
@@ -6275,7 +6275,6 @@
     "additional_info": "rođ. 1928. Glamočani. Stupio u NOV avgusta 1943. Poginuo u maju 1944. kod Ramići — Tunjice.",
     "birth_year": "1928",
     "death_type": "poginuo",
-    "death_date": "1944",
     "pdf_page": 19,
     "pdf_y": 183.6,
     "pdf_x": 90.1,
@@ -6286,6 +6285,7 @@
     "soldier_id": "0107000251",
     "pdf_x_end": 354.2,
     "pdf_x_left": 73.3,
+    "death_date": "05.1944",
     "other_sources": [
       {
         "soldier_id": "9022020777",
@@ -8847,56 +8847,21 @@
     "fathers_name": "N",
     "full_name": "Mijić N Dušan",
     "additional_info": "rođ. u s. Ahmatovići, Srbin, zemlj. Stupio u NOV 1941. Poginuo 13. VII. 1944. u s. Dragotinja.",
-    "birth_year": "1919",
-    "occupation": "zemljoradnik",
-    "death_type": "poginuo",
-    "death_date": "13.07.1944",
+    "birth_year": "",
     "pdf_page": 9,
     "pdf_y": 405.4,
     "pdf_x": 92.1,
     "pdf_y_end": 423.1,
     "pdf_file": "11-krajiska-poginuli.pdf",
-    "death_place": "Dragotinja",
-    "birth_place": "Ahmatovići, Bosanski Novi",
     "soldier_id": "0107000345",
-    "ethnicity": "Srbin",
     "pdf_x_end": 351.3,
     "pdf_x_left": 70.5,
-    "other_sources": [
-      {
-        "soldier_id": "0014000620",
-        "name": "Mijić N Dušan",
-        "additional_info": "rođen s. Podgomila 1919, Cazin, poginuo aprila 1944, u Sloveniji, komandant bataljona u 27. Slovenačkoj brigadi.",
-        "pdf_file": "8-krajiska.pdf",
-        "pdf_page": 35,
-        "pdf_x": 66.3,
-        "pdf_y": 158.5,
-        "pdf_x_end": 346.6,
-        "pdf_y_end": 175.7,
-        "rank": "komandant bataljona",
-        "unit_file": "8-krajiska-soldiers.json"
-      },
-      {
-        "soldier_id": "0014010589",
-        "name": "Mijić N Dušan",
-        "additional_info": "rođen s. Podgomila 1919, Cazin, poginuo aprila 1944, u Sloveniji, komandant bataljona u 27. slovenačkoj brigadi.",
-        "pdf_file": "8-krajiska-sjecanja-poginuli.pdf",
-        "pdf_page": 15,
-        "pdf_x": 109.9,
-        "pdf_y": 225.7,
-        "pdf_y_end": 251.1,
-        "pdf_x_end": 391.8,
-        "unit_file": "8-krajiska-soldiers.json"
-      }
-    ],
-    "variants": {
-      "death": [
-        {
-          "date": "04.1944",
-          "place": "Dragotinja"
-        }
-      ]
-    }
+    "ethnicity": "Srbin",
+    "death_type": "poginuo",
+    "death_date": "13.07.1944",
+    "death_place": "Dragotinja",
+    "birth_place": "Ahmatovići, Bosanski Novi",
+    "occupation": "zemljoradnik"
   },
   {
     "last_name": "Mijić",
@@ -17465,7 +17430,9 @@
       "0122960649"
     ],
     "rank": "borac",
-    "birth_place": "Piskavica"
+    "birth_place": "Piskavica",
+    "death_type": "poginuo",
+    "death_date": "1944"
   },
   {
     "soldier_id": "0107900012",
@@ -17658,7 +17625,9 @@
       "0122960709"
     ],
     "rank": "borac",
-    "birth_place": "Piskavica"
+    "birth_place": "Piskavica",
+    "death_type": "poginuo",
+    "death_date": "1944"
   },
   {
     "soldier_id": "0107900061",
@@ -17936,7 +17905,9 @@
       "0122960688"
     ],
     "rank": "borac",
-    "birth_place": "Piskavica"
+    "birth_place": "Piskavica",
+    "death_type": "poginuo",
+    "death_date": "1945"
   },
   {
     "soldier_id": "0107900002",
@@ -17953,7 +17924,9 @@
       "0122960687"
     ],
     "rank": "borac",
-    "birth_place": "Piskavica"
+    "birth_place": "Piskavica",
+    "death_type": "poginuo",
+    "death_date": "1944"
   },
   {
     "soldier_id": "0107900035",
@@ -18225,7 +18198,9 @@
       "0122960701"
     ],
     "rank": "borac",
-    "birth_place": "Piskavica"
+    "birth_place": "Piskavica",
+    "death_type": "poginuo",
+    "death_date": "1944"
   },
   {
     "soldier_id": "0107900069",
@@ -18325,9 +18300,6 @@
     "source_page": 42,
     "birth_place": "Niševići, Prijedor",
     "ethnicity": "Srbin",
-    "death_type": "poginuo",
-    "death_date": "1944",
-    "death_place": "Bosanski Novi",
     "from_columns": [
       "death_type",
       "death_date",
@@ -18345,7 +18317,17 @@
     "former_ids": [
       "0122960772"
     ],
-    "rank": "borac"
+    "rank": "borac",
+    "death_type": "poginuo",
+    "death_date": "1945",
+    "variants": {
+      "death": [
+        {
+          "date": "1944",
+          "place": "Bosanski Novi"
+        }
+      ]
+    }
   },
   {
     "soldier_id": "0107900053",
@@ -18379,7 +18361,9 @@
       "0122960715"
     ],
     "rank": "borac",
-    "birth_place": "Piskavica"
+    "birth_place": "Piskavica",
+    "death_type": "poginuo",
+    "death_date": "1944"
   },
   {
     "soldier_id": "0107900050",
@@ -18532,7 +18516,9 @@
       "0122960771"
     ],
     "rank": "borac",
-    "birth_place": "Niševići"
+    "birth_place": "Niševići",
+    "death_type": "poginuo",
+    "death_date": "1944"
   },
   {
     "soldier_id": "0107900045",
@@ -18685,7 +18671,9 @@
       "0122960712"
     ],
     "rank": "borac",
-    "birth_place": "Piskavica"
+    "birth_place": "Piskavica",
+    "death_type": "poginuo",
+    "death_date": "1944"
   },
   {
     "soldier_id": "0107900049",

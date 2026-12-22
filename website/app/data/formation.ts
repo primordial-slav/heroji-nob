@@ -37,6 +37,10 @@ export const formation: Record<string, Formation> = {
     date: '1943-10-30', place: 'Hvar', source: 'https://znaci.org/00003/652.pdf',
     note: 'Pribilović, Četvrti pomorski obalni sektor Mornarice NOVJ: „Štab IV pomorskog obalnog sektora uspostavljen je, odnosno počeo je djelovati 30. oktobra 1943. u Hvaru“; do nove podele obale 10. novembra 1943. zvao se III POS (Prilog IX, str. 484).',
   },
+  'ernst-telman': {
+    date: '1943-08-15', place: 'Slatinski Drenovac', source: 'https://znaci.org/00001/127.pdf',
+    note: 'Redžić, Telmanovci, str. 7: „Četa »Ernest Telman« formirana je 15. avgusta 1943. u selu Slatinskom Drenovcu, dijelu zvanom Đuričići, nedaleko od Podravske Slatine“; „od 14. novembra 1944. godine četa »Ernest Telman« prestala je da postoji“ (str. 63).',
+  },
   'viski-bataljon': {
     date: '1944-01', place: 'Vis', source: 'https://znaci.org/00003/804.pdf',
     note: 'Huljić, Vis 1941-1945, str. 539: „Viški dobrovoljački bataljon formiran je siječnja 1944. god. radi pojačanja obrambenih snaga na otoku. Rasformiran je koncem travnja 1944. godine“.',

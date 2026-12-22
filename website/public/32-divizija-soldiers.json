@@ -89225,7 +89225,7 @@
     "variants": {
       "death": [
         {
-          "date": "1944"
+          "date": "02.1944"
         }
       ]
     }
@@ -96665,24 +96665,10 @@
         "additional_info": "Uz njemačku partizansku četu „Ernest Telman“: ranjen 28. novembra 1943. u borbi s tenkovima kod ceste Našice – Podravska Slatina. Narodni heroj.",
         "pdf_file": "telmanovci.pdf",
         "pdf_page": 35,
-        "pdf_x": 302.2,
-        "pdf_y": 403.5,
-        "pdf_x_end": 326.0,
-        "pdf_y_end": 424.1,
-        "pdf_rects": [
-          [
-            302.2,
-            403.5,
-            326.0,
-            414.0
-          ],
-          [
-            82.7,
-            413.6,
-            117.9,
-            424.1
-          ]
-        ],
+        "pdf_x": 81.7,
+        "pdf_y": 382.4,
+        "pdf_x_end": 327.9,
+        "pdf_y_end": 435.2,
         "ref_book": "telmanovci"
       },
       {
@@ -104119,7 +104105,7 @@
       "death_date",
       "death_place"
     ],
-    "death_place": "Borbe ludbreg"
+    "death_place": "Ludbreg"
   },
   {
     "last_name": "Borovnik",
@@ -138511,6 +138497,10 @@
     "death_date": "1944",
     "pdf_x_end": 442.4,
     "birth_place": "Vojakovec, Križevci",
+    "death_place": "Bilogora, Jakopovac",
+    "borrowed": [
+      "death_place"
+    ],
     "other_sources": [
       {
         "soldier_id": "0058000500",
@@ -197118,6 +197108,10 @@
         {
           "date": "1943",
           "place": "Leskovac kod lu"
+        },
+        {
+          "date": "02.1943",
+          "place": "Ludbreg"
         }
       ]
     }
@@ -210251,7 +210245,7 @@
       {
         "soldier_id": "0058001132",
         "name": "Katalenić Augusta Viktor",
-        "additional_info": "r. 1924; Gornje Jesenje, Krapina; u KPO od 1942; poginuo na Kalniku u Iipnju 1943.",
+        "additional_info": "r. 1924; Gornje Jesenje, Krapina; u KPO od 1942; poginuo na Kalniku u lipnju 1943.",
         "pdf_file": "kalnicki-odred.pdf",
         "pdf_page": 34,
         "pdf_x": 136.0,
@@ -210263,10 +210257,22 @@
       }
     ],
     "party": "SKOJ",
-    "death_place": "na Kalniku u Iipnju",
+    "death_place": "Kalnik",
     "borrowed": [
       "death_place"
-    ]
+    ],
+    "variants": {
+      "death": [
+        {
+          "date": "1944",
+          "place": "Našice"
+        },
+        {
+          "date": "06.1943",
+          "place": "Kalnik"
+        }
+      ]
+    }
   },
   {
     "last_name": "Katalina",
@@ -279693,7 +279699,15 @@
         "since": "1944-01",
         "unit_file": "kalnicki-odred-soldiers.json"
       }
-    ]
+    ],
+    "variants": {
+      "death": [
+        {
+          "date": "05.1945",
+          "place": "Ivanec, Varaždin"
+        }
+      ]
+    }
   },
   {
     "last_name": "Matočec",
@@ -302402,6 +302416,10 @@
     "birth_place": "Varaždin",
     "party": "SKOJ",
     "ethnicity": "Hrvat",
+    "death_place": "Bilogora",
+    "borrowed": [
+      "death_place"
+    ],
     "other_sources": [
       {
         "soldier_id": "0058001951",
@@ -316931,10 +316949,18 @@
         "unit_file": "kalnicki-odred-soldiers.json"
       }
     ],
-    "death_place": "Pakrac",
+    "death_place": "Ludbreg",
     "borrowed": [
       "death_place"
-    ]
+    ],
+    "variants": {
+      "death": [
+        {
+          "date": "1944",
+          "place": "Pakrac"
+        }
+      ]
+    }
   },
   {
     "soldier_id": "0035113921",
@@ -400506,50 +400532,16 @@
     "full_name": "Uzelac Mile Nikola",
     "additional_info": "r. 1922, s. kod Otočca, Gospić, Srbin, radnik, NOV 1944.",
     "birth_year": "1922",
-    "unit_detail": "udarna brigada Braća Radić",
     "pdf_page": 82,
     "pdf_y": 209.5,
     "pdf_x": 110.2,
     "pdf_y_end": 225.9,
     "pdf_file": "32-divizija-borci.pdf",
     "soldier_id": "0035111239",
+    "pdf_x_end": 261.9,
     "ethnicity": "Srbin",
     "occupation": "radnik",
-    "pdf_x_end": 261.9,
-    "birth_place": "Počitelj",
-    "borrowed": [
-      "birth_place",
-      "death_date",
-      "death_place",
-      "death_type"
-    ],
-    "death_type": "poginuo",
-    "death_date": "1943",
-    "death_place": "kod Glamoča u Bosni",
-    "other_sources": [
-      {
-        "soldier_id": "0118900050",
-        "name": "Uzelac Milana Nikola",
-        "additional_info": "Počitelj, općina Medak: 1922, seljak, Srbin. Stupio u NOV 1942, borac Omladinske čete 2. bat. 3. brig. 6. div. Poginuo kod Glamoča u Bosni 1943.",
-        "pdf_file": "hak-20-gospic-perusic.pdf",
-        "pdf_page": 42,
-        "pdf_x": 233.3,
-        "pdf_y": 482.1,
-        "pdf_x_end": 407.6,
-        "pdf_y_end": 525.1,
-        "unit_detail": "2. bataljon, omladinska četa",
-        "rank": "borac",
-        "unit_file": "3-licka-soldiers.json"
-      },
-      {
-        "soldier_id": "9005000116",
-        "name": "Uzelac Milana Nikola",
-        "additional_info": "1922, seljak, Srbin. Stupio u NOV 1942, borac Omladinske čete 2. bat. 3. brig. 6. div. Poginuo kod Glamoča u Bosni 1943.",
-        "source_url": "https://biblioteka.poreklo.rs/ResCarta/jsp/RcWebImageViewer.jsp?doc_id=0fa57049-5775-4da5-a8e6-fb3d1a4ecdad/00000001/00000001/00000261&pg_seq=451",
-        "source_page": 441,
-        "unit_file": "3-licka-soldiers.json"
-      }
-    ]
+    "unit_detail": "udarna brigada Braća Radić"
   },
   {
     "last_name": "Uzelac",
@@ -407899,10 +407891,10 @@
         "additional_info": "Uz njemačku partizansku četu „Ernest Telman“: radio u bolnici u Vukovaru, zatim u Zagrebu. Početkom 1943. preko svojih veza odveo Fridriha Junga iz Zagreba na slobodnu teritoriju u Moslavini.",
         "pdf_file": "telmanovci.pdf",
         "pdf_page": 22,
-        "pdf_x": 138.0,
-        "pdf_y": 145.2,
-        "pdf_x_end": 219.8,
-        "pdf_y_end": 155.4,
+        "pdf_x": 83.8,
+        "pdf_y": 114.7,
+        "pdf_x_end": 331.8,
+        "pdf_y_end": 225.3,
         "role": "activist",
         "ref_book": "telmanovci"
       }
@@ -423599,13 +423591,11 @@
     "pdf_x_end": 451.8,
     "birth_place": "Kapelski Vrh, Klanjec",
     "death_type": "poginuo",
-    "borrowed": [
-      "death_date",
-      "death_place",
-      "death_type"
-    ],
     "death_date": "1945",
     "death_place": "Gorice",
+    "borrowed": [
+      "death_place"
+    ],
     "variants": {
       "born": [
         "1919"
@@ -434683,7 +434673,9 @@
     "ethnicity": "Srbin",
     "occupation": "poljoprivrednik",
     "pdf_x_end": 438.2,
-    "birth_place": "Mikleuška, Čazma"
+    "birth_place": "Mikleuška, Čazma",
+    "death_type": "poginuo",
+    "death_date": "1945"
   },
   {
     "last_name": "Čuk",
@@ -437930,7 +437922,7 @@
     "variants": {
       "death": [
         {
-          "date": "1944",
+          "date": "12.1944",
           "place": "Garešnica"
         }
       ]
@@ -446203,7 +446195,7 @@
       "death": [
         {
           "date": "1944",
-          "place": "Lepoglava borba"
+          "place": "Lepoglava"
         }
       ]
     }

@@ -5745,8 +5745,9 @@
     "soldier_id": "0076000241",
     "birth_place": "Novi Sad",
     "occupation": "đak",
-    "death_date": "1945",
     "pdf_x_end": 327.4,
+    "death_date": "08.02.1945",
+    "death_place": "Lisičine",
     "other_sources": [
       {
         "soldier_id": "9027003858",
@@ -5759,10 +5760,8 @@
     ],
     "ethnicity": "Srbin",
     "borrowed": [
-      "death_place",
       "ethnicity"
-    ],
-    "death_place": "Lisičina"
+    ]
   },
   {
     "last_name": "Grujić",
@@ -6361,7 +6360,6 @@
     "full_name": "Ignjatović Sime Jovan",
     "additional_info": "ratar, rođen 1925, Brestač — Srem, pogiginuo 28. IX 1944. u s. Čokešina",
     "birth_year": "1925",
-    "death_type": "poginuo",
     "pdf_page": 37,
     "pdf_y": 346.4,
     "pdf_x": 77.6,
@@ -6372,8 +6370,6 @@
     "pdf_x_end": 356.8,
     "ethnicity": "Srbin",
     "occupation": "zemljoradnik",
-    "death_date": "1944",
-    "death_place": "Drina",
     "other_sources": [
       {
         "soldier_id": "9027004769",
@@ -6397,7 +6393,10 @@
         "rank": "vodnik",
         "unit_file": "2-vojvodjanska-soldiers.json"
       }
-    ]
+    ],
+    "death_type": "poginuo",
+    "death_date": "28.09.1944",
+    "death_place": "Čokešina"
   },
   {
     "last_name": "Ignjatović",
@@ -10154,9 +10153,9 @@
     "pdf_file": "4-vojvodjanska.pdf",
     "soldier_id": "0076000423",
     "birth_place": "Platićevo, Srem",
-    "death_date": "1945",
-    "death_place": "I. V . na Karauli",
-    "pdf_x_end": 358.4
+    "pdf_x_end": 358.4,
+    "death_date": "01.05.1945",
+    "death_place": "Karaula"
   },
   {
     "last_name": "Klicin",
@@ -11254,9 +11253,10 @@
     "soldier_id": "0076000464",
     "occupation": "zemljoradnik",
     "death_type": "poginuo",
-    "death_date": "1944",
     "rank": "desetar",
-    "pdf_x_end": 346.8
+    "pdf_x_end": 346.8,
+    "death_date": "28.02.1944",
+    "death_place": "Ravnje"
   },
   {
     "last_name": "Kovačević",
@@ -11577,9 +11577,9 @@
     "soldier_id": "0076000474",
     "birth_place": "Ogar, Srem",
     "occupation": "berberin",
-    "death_date": "1944",
-    "death_place": "II. VI . u S. Pandure",
-    "pdf_x_end": 358.6
+    "pdf_x_end": 358.6,
+    "death_date": "11.06.1944",
+    "death_place": "u S. Pandure"
   },
   {
     "last_name": "Kozarski",
@@ -12057,8 +12057,9 @@
     "pdf_file": "4-vojvodjanska.pdf",
     "soldier_id": "0076000491",
     "birth_place": "Vrbić, Srbija",
-    "death_date": "1945",
-    "pdf_x_end": 328.6
+    "pdf_x_end": 328.6,
+    "death_date": "16.01.1945",
+    "death_place": "Čađavica"
   },
   {
     "last_name": "Krstanović",
@@ -15085,6 +15086,14 @@
         "ref_book": "narodni-heroji-1982"
       },
       {
+        "soldier_id": "9214279040",
+        "name": "Milanović Marko",
+        "additional_info": "MILANOVIĆ Marko (Dicmo, Sinj, 1919 – Grabovac, 1944), mehaničar, radio u ratnom vazduhoplovstvu predratne Jugoslavije. Avgusta 1941. godine pristupio je Drugom šumadijskom partizanskom odredu i postao komandir čete. Sa srpskim jedinicama prelazi u Bosnu i marta 1942. godine postaje komandant II proleterske brigade.",
+        "source_url": "https://biblioteka.poreklo.rs/ResCarta/jsp/RcWebImageViewer.jsp?doc_id=6b106046-9636-495b-a1d2-ee797e7c60e3/00000001/00000001/00007956&pg_seq=279",
+        "source_page": 277,
+        "ref_book": "ulice-beograda"
+      },
+      {
         "soldier_id": "0018000957",
         "name": "Milanović Miška Marko",
         "additional_info": "rođen 1919, Dicmo, Sinj, stupio u NOVJ 1941, zamenik i komandant brigade, poginuo 1944. kod Obrenovca.",
@@ -17499,6 +17508,14 @@
         "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/Srb.pdf#page=1183",
         "source_page": 1183,
         "ref_book": "zrtve-rata-1964-srb"
+      },
+      {
+        "soldier_id": "9214291030",
+        "name": "Novaković Stanko",
+        "additional_info": "NOVAKOVIĆ Stanko (Surčin, 1925 – Kupinovo, 1943), učesnik rata od 1942. godine, gine u Kupinovu u borbi sa Nemcima.",
+        "source_url": "https://biblioteka.poreklo.rs/ResCarta/jsp/RcWebImageViewer.jsp?doc_id=6b106046-9636-495b-a1d2-ee797e7c60e3/00000001/00000001/00007956&pg_seq=291",
+        "source_page": 289,
+        "ref_book": "ulice-beograda"
       }
     ],
     "ethnicity": "Srbin",
@@ -17512,7 +17529,7 @@
     "birth_year": "1924",
     "death_type": "poginuo",
     "death_date": "1943",
-    "death_place": "BiH"
+    "death_place": "Kupinovo"
   },
   {
     "last_name": "Nuosan",
@@ -23218,10 +23235,11 @@
     "soldier_id": "0076000967",
     "occupation": "zemljoradnik",
     "death_type": "poginuo",
-    "death_date": "1944",
     "rank": "borac",
     "pdf_x_end": 364.1,
     "birth_place": "Vojka (Srem)",
+    "death_date": "16.02.1944",
+    "death_place": "Morović",
     "other_sources": [
       {
         "soldier_id": "9027009686",
@@ -23235,11 +23253,9 @@
     "ethnicity": "Srbin",
     "borrowed": [
       "birth_year",
-      "death_place",
       "ethnicity"
     ],
-    "birth_year": "1915",
-    "death_place": "Moravice"
+    "birth_year": "1915"
   },
   {
     "last_name": "Stefanov",
@@ -23841,7 +23857,15 @@
         "rank": "borac",
         "unit_file": "3-vojvodjanska-soldiers.json"
       }
-    ]
+    ],
+    "variants": {
+      "death": [
+        {
+          "date": "1943",
+          "place": "Istočna Bosna"
+        }
+      ]
+    }
   },
   {
     "last_name": "Stojković",
@@ -29691,7 +29715,6 @@
     "birth_place": "Bosut, Sremska Mitrovica",
     "ethnicity": "Srbin",
     "death_type": "poginuo",
-    "death_date": "1945",
     "death_place": "Kod zagreba",
     "from_columns": [
       "death_type",
@@ -29711,7 +29734,8 @@
       "0122961697"
     ],
     "occupation": "zemljoradnik",
-    "rank": "komandir čete, potporučnik"
+    "rank": "komandir čete, potporučnik",
+    "death_date": "08.05.1945"
   },
   {
     "soldier_id": "0076900002",
