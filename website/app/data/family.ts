@@ -887,8 +887,10 @@ export const familyContributions: FamilyContribution[] = [
     photo: '0122961379-1.jpg',
     photoCaption: 'U kasnijim godinama',
     pieces: [{ kind: 'photo', file: '0122961379-2.jpg', caption: 'S porodicom' }],
-    text: 'U partizane je stupio 1943, kao vrlo mlad. Učestvovao je u oslobađanju Dalmacije i Trsta. Posle rata upućen je u školu za milicionere, ali je izbačen zbog nediscipline. Iz Bosne se preselio u Vojvodinu, u selo Orlovat, sa ženom, njenim sestrama i prvim detetom.',
-    from: 'D. Kovač, unuk',
+    // his second form of 2026-12-22 11:18 (text yes, name no): life after the war, died 2005, so the note goes unsigned; its
+    // photo is the same picture, closer (the portrait stays); its birth year 1925 (the first form's 1927) waits for the family
+    text: 'U partizane je stupio 1943, kao vrlo mlad. Učestvovao je u oslobađanju Dalmacije i Trsta. Posle rata pošao je u školu za milicionere, ali je izbačen zbog nediscipline. Nastavio je da živi u selu u okolini Foče, oženio se i dobio prvog sina, a 1955. godine se sa suprugom, sinom i sestrama svoje supruge preselio u Orlovat kod Zrenjanina. Tamo je dobio još dva sina i kćer. Živeo je od običnih seoskih poslova. Preminuo je 2005.',
+    from: 'iz porodične arhive',
     date: '2026-11',
   },
   {
@@ -1463,6 +1465,7 @@ export const familyContributions: FamilyContribution[] = [
   {
     soldierId: '0035109359', // Radotović (the book's "Radatović") Milana Stevo, 32. zagorska: his granddaughter's form and error report
     // of 2026-11-25 08:54, 08:57 (text yes, name no; Porodična arhiva 9990000089; rows by 317474)
+    photo: '0035109359-1.jpg', // his portrait in uniform, from her mail of 2026-12-22 (a reply to our letter)
     text: 'Umro je 1982. Prezime mu nije Radatović, nego Radotović, a rodom je iz Tvrde Reke.',
     from: 'iz porodične arhive',
     date: '2026-11',
