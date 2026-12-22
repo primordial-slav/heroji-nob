@@ -37788,7 +37788,7 @@
       "death": [
         {
           "date": "01.1943",
-          "place": "Duvno"
+          "place": "Mandino Selo, Prozor"
         }
       ]
     }
@@ -42231,15 +42231,7 @@
         "ref_book": "zrtve-rata-1964-hrv"
       }
     ],
-    "birth_date": "01.10.1919",
-    "variants": {
-      "death": [
-        {
-          "date": "1944",
-          "place": "Livno"
-        }
-      ]
-    }
+    "birth_date": "01.10.1919"
   },
   {
     "last_name": "Križan",
@@ -50454,15 +50446,7 @@
         "source_page": 1322,
         "ref_book": "zrtve-rata-1964-hrv"
       }
-    ],
-    "variants": {
-      "death": [
-        {
-          "date": "1943",
-          "place": "Klobuk ljubuški"
-        }
-      ]
-    }
+    ]
   },
   {
     "last_name": "Marasović",
@@ -63781,7 +63765,15 @@
         "unit_file": "1-dalmatinska-soldiers.json"
       }
     ],
-    "death_place": "Gacko"
+    "death_place": "Gacko",
+    "variants": {
+      "death": [
+        {
+          "date": "1943",
+          "place": "Vakuf"
+        }
+      ]
+    }
   },
   {
     "last_name": "Ordulj-Aničić",
@@ -83879,7 +83871,7 @@
         },
         {
           "date": "16.04.1945",
-          "place": "Kutjevo, Slavonska Požega"
+          "place": "Sapna, Gorjani, Đakovo"
         }
       ]
     }
@@ -112984,21 +112976,25 @@
     "first_name": "Bencijon",
     "fathers_name": "Jakov",
     "full_name": "Kaveson Jakova Bencijon",
-    "additional_info": "Jevreji Jugoslavije, učesnici NOR: Kaveson Jakova Bencijon, krojač iz Sarajeva, rođen 1909. Po dolasku ustaša na vlast prebegao Split, odakle je stupio septembra 1943. u NOV. Borac u Mosorskom partizanskom odredu. U borbi sa Nemcima ranjen i po izlečenju radio u krojačkoj radionici XXVI dalmatinske divizije VIII korpusa na Visu. Krajem 1944. upućen u Italiju na lečenje zbog depresivnog stanja, ali je u bolnici u Taranto Izvršio samoubistvo. Kr>vo-on Davida Hana, krojačica iz Sarajeva, rođena 1920. u Drugoj polovini 1941. otišla za Kalinovik sa namerom da se uključi u Kalinovački partizanski odred. Međutim, neki četnički elementi, koji su se uvukli u odred vratili su je za Sarajevo, jer im »kaputaš « nisu potrebni. Po povratku u Sarajevo uhvaćena od ustaša i odvedena u logor, gde je ubijena 1942.",
+    "additional_info": "Jevreji Jugoslavije, učesnici NOR: Kaveson Jakova Bencijon, krojač iz Sarajeva, rođen 1909. Po dolasku ustaša na vlast prebegao Split, odakle je stupio septembra 1943. u NOV. Borac u Mosorskom partizanskom odredu. U borbi sa Nemcima ranjen i po izlečenju radio u krojačkoj radionici XXVI dalmatinske divizije VIII korpusa na Visu. Krajem 1944. upućen u Italiju na lečenje zbog depresivnog stanja, ali je u bolnici u Taranto Izvršio samoubistvo.",
     "birth_year": "1909",
     "pdf_file": "jevreji-jugoslavije-ucesnici-nor.pdf",
     "pdf_page": 101,
     "pdf_x": 140.4,
     "pdf_y": 591.2,
     "pdf_x_end": 308.5,
-    "pdf_y_end": 686.6,
+    "pdf_y_end": 648.1,
+    "death_type": "umro",
+    "death_place": "Taranto",
+    "manual_fields": [
+      "death_place",
+      "death_type"
+    ],
     "former_ids": [
       "0122928581"
     ],
     "occupation": "krojač",
     "birth_place": "Sarajevo",
-    "death_type": "ubijen",
-    "death_date": "1942",
     "rank": "borac"
   },
   {
@@ -113086,13 +113082,19 @@
     "pdf_y": 447.3,
     "pdf_x_end": 469.4,
     "pdf_y_end": 496.9,
+    "death_date": "krajem 1943",
+    "death_place": "Livno",
+    "manual_fields": [
+      "death_date",
+      "death_place"
+    ],
     "former_ids": [
       "0122929212"
     ],
     "birth_place": "Split",
+    "death_type": "poginuo",
     "rank": "komesar čete",
-    "party": "KPJ",
-    "death_type": "poginuo"
+    "party": "KPJ"
   },
   {
     "soldier_id": "0148900016",

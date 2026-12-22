@@ -28931,7 +28931,15 @@
         "source_page": 1241,
         "ref_book": "zrtve-rata-1964-srb"
       }
-    ]
+    ],
+    "variants": {
+      "death": [
+        {
+          "date": "1944",
+          "place": "Ovčar banja"
+        }
+      ]
+    }
   },
   {
     "last_name": "Nikolić",
@@ -30687,15 +30695,7 @@
         "source_page": 1240,
         "ref_book": "zrtve-rata-1964-srb"
       }
-    ],
-    "variants": {
-      "death": [
-        {
-          "date": "1944",
-          "place": "Kozjak"
-        }
-      ]
-    }
+    ]
   },
   {
     "last_name": "Pavić",
@@ -43997,7 +43997,7 @@
       "death": [
         {
           "date": "19.07.1943",
-          "place": "Javor Planina"
+          "place": "Orahovica, Prača"
         }
       ]
     }
@@ -47507,8 +47507,33 @@
         "source_url": "https://biblioteka.poreklo.rs/ResCarta/jsp/RcWebImageViewer.jsp?doc_id=6b106046-9636-495b-a1d2-ee797e7c60e3/00000001/00000001/00007956&pg_seq=130",
         "source_page": 128,
         "ref_book": "ulice-beograda"
+      },
+      {
+        "soldier_id": "9002000298",
+        "name": "Đurić Đurđa Mihailo",
+        "additional_info": "Rođen je 12. decembra 1917. u selu Gornje Vodičevo kod Bosanskog Novog, Bosna i Hercegovina. … Narodnim herojem proglašen je 9. septembra 1942. godine.",
+        "source_url": "https://biblioteka.poreklo.rs/ResCarta/jsp/RcWebImageViewer.jsp?doc_id=6b106046-9636-495b-a1d2-ee797e7c60e3/00000001/00000001/00007644&pg_seq=234",
+        "source_page": 230,
+        "ref_book": "narodni-heroji-1982"
+      },
+      {
+        "soldier_id": "9001000262",
+        "name": "Đurić Mihailo",
+        "additional_info": "Rođen kod Dobrinju. Bosanska Krajina. Bosna i Hercegovina. Radnik. Član KPJ. U NOB stupio 1941 . Poginuo 1942 godine kod Vrhpolja. Za narodnog heroja prOg/ašen 9-IX-1942.",
+        "source_url": "https://biblioteka.poreklo.rs/ResCarta/jsp/RcWebImageViewer.jsp?doc_id=6b106046-9636-495b-a1d2-ee797e7c60e3/00000001/00000001/00001279&pg_seq=222",
+        "source_page": 200,
+        "ref_book": "zbornik-heroja-1957"
+      },
+      {
+        "soldier_id": "9022008517",
+        "name": "Đurić (Đurađ) Mihailo",
+        "additional_info": "rođen 1917, Gornje Vodičevo (Bosanski Novi). Srbin, poginuo 1942. u NOBu, Vrpolje",
+        "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/BiH.pdf#page=884",
+        "source_page": 884,
+        "ref_book": "zrtve-rata-1964-bih"
       }
-    ]
+    ],
+    "birth_date": "12.12.1917"
   },
   {
     "last_name": "Đurić",
@@ -48835,7 +48860,7 @@
     "ethnicity": "Musliman",
     "death_type": "poginuo",
     "death_date": "23.11.1943",
-    "death_place": "Tuzla",
+    "death_place": "između Trnova i Sarajeva",
     "from_columns": [
       "death_type",
       "death_date",
@@ -48942,6 +48967,7 @@
     "birth_place": "Tuzla",
     "ethnicity": "Musliman",
     "death_type": "poginuo",
+    "death_date": "11.1944",
     "death_place": "Zvornik",
     "from_columns": [
       "death_type",
@@ -48961,7 +48987,6 @@
       "0122909055"
     ],
     "unit_detail": "2. bataljon",
-    "death_date": "11.1944",
     "variants": {
       "born": [
         "1912"
@@ -48989,8 +49014,8 @@
     ],
     "death_type": "poginuo",
     "death_date": "proljeće 1944",
-    "birth_place": "Baković, Fojnica",
     "death_place": "Goražde",
+    "birth_place": "Baković, Fojnica",
     "birth_date": "09.02.1913"
   },
   {
@@ -49562,7 +49587,7 @@
     "ethnicity": "Musliman",
     "death_type": "poginuo",
     "death_date": "13.02.1944",
-    "death_place": "Kukovice, Rogatica",
+    "death_place": "Rogatica",
     "from_columns": [
       "death_type",
       "death_date",
@@ -49603,8 +49628,8 @@
     "birth_place": "Bukinje, Tuzla",
     "death_type": "poginuo",
     "death_date": "08.02.1944",
-    "unit_detail": "2. bataljon",
-    "death_place": "Kopito, Sokolac"
+    "death_place": "Kopito, Sokolac",
+    "unit_detail": "2. bataljon"
   },
   {
     "soldier_id": "0024900071",
@@ -49625,6 +49650,7 @@
     "birth_place": "Husino, Tuzla",
     "ethnicity": "ostalo",
     "death_type": "poginuo",
+    "death_date": "04.1945",
     "death_place": "Babina Greda",
     "from_columns": [
       "death_type",
@@ -49642,7 +49668,6 @@
     "former_ids": [
       "0122909196"
     ],
-    "death_date": "04.1945",
     "birth_date": "28.09.1909"
   },
   {
@@ -49752,9 +49777,9 @@
     ],
     "birth_place": "Tuzla",
     "death_type": "poginuo",
-    "party": "SKOJ",
     "death_date": "12.1943",
-    "death_place": "Romanija"
+    "death_place": "Romanija",
+    "party": "SKOJ"
   },
   {
     "soldier_id": "0024900027",
@@ -50069,9 +50094,9 @@
     "birth_place": "Tuzla",
     "death_type": "poginuo",
     "death_date": "12.1944",
+    "death_place": "Derventa",
     "rank": "mitraljezac",
-    "unit_detail": "3. četa, 3. bataljon",
-    "death_place": "Derventa"
+    "unit_detail": "3. četa, 3. bataljon"
   },
   {
     "soldier_id": "0024900057",
@@ -50427,9 +50452,9 @@
     ],
     "birth_place": "Bileća",
     "death_type": "poginuo",
-    "unit_detail": "3. četa, 2. bataljon",
     "death_date": "12.1943",
-    "death_place": "Crna Rijeka, Jahorina"
+    "death_place": "Crna Rijeka, Jahorina",
+    "unit_detail": "3. četa, 2. bataljon"
   },
   {
     "soldier_id": "0024900115",
@@ -50597,14 +50622,14 @@
     "birth_place": "Tuzla",
     "death_type": "poginuo",
     "death_date": "20.02.1944",
+    "death_place": "u Gornjim Bobovcima kod Vareša",
     "occupation": "učenica",
-    "death_place": "Vareš",
     "rank": "bolničarka",
     "variants": {
       "death": [
         {
           "date": "20.12.1943",
-          "place": "Vareš"
+          "place": "u Gornjim Bobovcima kod Vareša"
         }
       ]
     }
@@ -50650,6 +50675,7 @@
     "birth_place": "Dobrnja, Tuzla",
     "ethnicity": "Musliman",
     "death_type": "poginuo",
+    "death_date": "05.1944",
     "death_place": "Sandžak",
     "from_columns": [
       "death_type",
@@ -50668,7 +50694,6 @@
     "former_ids": [
       "0122909397"
     ],
-    "death_date": "05.1944",
     "variants": {
       "death": [
         {
@@ -50720,6 +50745,7 @@
     "birth_place": "Tuzla",
     "ethnicity": "Srbin",
     "death_type": "umro",
+    "death_date": "07.1944",
     "death_place": "na Sjemeću kod Rogatice",
     "from_columns": [
       "death_type",
@@ -50739,8 +50765,7 @@
       "0122909419"
     ],
     "rank": "borac",
-    "party": "SKOJ",
-    "death_date": "07.1944"
+    "party": "SKOJ"
   },
   {
     "soldier_id": "0024900032",
@@ -50832,6 +50857,9 @@
     "pdf_x_left": 15.9,
     "birth_place": "Pranjani, Gornji Milanovac",
     "ethnicity": "Srbin",
+    "death_type": "poginuo",
+    "death_date": "10.12.1944",
+    "death_place": "Drina, Zvornik",
     "from_columns": [
       "death_type",
       "death_date",
@@ -50851,9 +50879,6 @@
     ],
     "occupation": "zemljoradnik",
     "rank": "borac",
-    "death_type": "poginuo",
-    "death_date": "10.12.1944",
-    "death_place": "Drina, Zvornik",
     "variants": {
       "death": [
         {
@@ -51266,7 +51291,7 @@
     "ethnicity": "Musliman",
     "death_type": "poginuo",
     "death_date": "1944",
-    "death_place": "Kopaonik",
+    "death_place": "Kragujevac, Republika Srbija",
     "from_columns": [
       "death_type",
       "death_date",
@@ -51289,7 +51314,7 @@
       "death": [
         {
           "date": "1944",
-          "place": "Kragujevac, Republika Srbija"
+          "place": "Kopaonik"
         }
       ]
     }
@@ -51316,8 +51341,8 @@
     "birth_place": "Lastva, Trebinje",
     "death_type": "poginuo",
     "death_date": "08.08.1944",
-    "unit_detail": "2. bataljon",
     "death_place": "u selu Brzeću",
+    "unit_detail": "2. bataljon",
     "birth_date": "08.11.1912"
   },
   {
@@ -51354,13 +51379,16 @@
     "birth_year": "1921",
     "source_url": "https://biblioteka.poreklo.rs/ResCarta/jsp/RcWebImageViewer.jsp?doc_id=a6202620-b210-4465-8bdc-5bcf4cbe8c24/00000001/00000001/00002204&pg_seq=168",
     "source_page": 165,
+    "death_place": "Slavonski Brod",
+    "manual_fields": [
+      "death_place"
+    ],
     "former_ids": [
       "0122926979"
     ],
     "birth_place": "Zubetincš",
     "death_type": "poginuo",
-    "death_date": "1945",
-    "death_place": "u Slavonskom Epany"
+    "death_date": "1945"
   },
   {
     "soldier_id": "0024900018",
@@ -51476,9 +51504,9 @@
     ],
     "death_type": "poginuo",
     "death_date": "07.01.1944",
+    "death_place": "Trnovo, Romanija",
     "unit_detail": "3. četa, 3. bataljon",
     "birth_place": "Tuzla",
-    "death_place": "Trnovo, Romanija",
     "birth_date": "01.12.1920"
   },
   {
@@ -51996,8 +52024,8 @@
     "birth_place": "Tuzla",
     "death_type": "poginuo",
     "death_date": "05.01.1944",
-    "unit_detail": "1. bataljon",
-    "death_place": "u selu Kunosići kod Vareša"
+    "death_place": "u selu Kunosići kod Vareša",
+    "unit_detail": "1. bataljon"
   },
   {
     "soldier_id": "0024900098",
@@ -52019,7 +52047,7 @@
     "ethnicity": "Musliman",
     "death_type": "poginuo",
     "death_date": "1945",
-    "death_place": "Zavoj kod bihać",
+    "death_place": "Bihać",
     "from_columns": [
       "death_type",
       "death_date",
@@ -52125,9 +52153,9 @@
     ],
     "birth_place": "Pasci, Tuzla",
     "death_type": "poginuo",
-    "unit_detail": "2. bataljon",
     "death_date": "12.1944",
-    "death_place": "Čelić, Pukiš, Ratkovići, Majevica"
+    "death_place": "Čelić, Pukiš, Ratkovići, Majevica",
+    "unit_detail": "2. bataljon"
   },
   {
     "soldier_id": "0024900099",
@@ -52609,8 +52637,8 @@
     "birth_place": "Tuzla",
     "death_type": "poginuo",
     "death_date": "krajem 1943",
-    "unit_detail": "VI istočnobosanska brigada",
     "death_place": "Krivaja",
+    "unit_detail": "VI istočnobosanska brigada",
     "birth_date": "12.02.1927"
   },
   {
@@ -52657,8 +52685,8 @@
     "birth_place": "Lukavac",
     "death_type": "poginuo",
     "death_date": "12.1943",
-    "unit_detail": "1. bataljon",
     "death_place": "Rogatica",
+    "unit_detail": "1. bataljon",
     "birth_date": "03.04.1924"
   },
   {
@@ -52798,8 +52826,8 @@
     ],
     "death_type": "poginuo",
     "death_date": "10.1944",
-    "birth_place": "Kreka, Tuzla",
     "death_place": "na Vidovoj kosi, kod Čačka, Republika Srbija",
+    "birth_place": "Kreka, Tuzla",
     "birth_date": "26.05.1926"
   },
   {

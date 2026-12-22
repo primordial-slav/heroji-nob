@@ -14650,15 +14650,7 @@
       "ethnicity",
       "occupation"
     ],
-    "occupation": "radnik",
-    "variants": {
-      "death": [
-        {
-          "date": "08.06.1943",
-          "place": "Vrbnica"
-        }
-      ]
-    }
+    "occupation": "radnik"
   },
   {
     "last_name": "Jovašević",
@@ -15352,15 +15344,7 @@
     "death_type": "nestao",
     "death_date": "08.06.1943",
     "death_place": "Sutjeska",
-    "rank": "borac",
-    "variants": {
-      "death": [
-        {
-          "date": "08.06.1943",
-          "place": "Vrbnica"
-        }
-      ]
-    }
+    "rank": "borac"
   },
   {
     "last_name": "Kalojević",
@@ -34389,6 +34373,10 @@
     "birth_date": "10.1923",
     "variants": {
       "death": [
+        {
+          "date": "1944",
+          "place": "Bjelo Polje"
+        },
         {
           "date": "18.03.1944",
           "place": "Rijeka, srez Priboj"
@@ -55418,25 +55406,7 @@
     "birth_place": "Beograd",
     "death_type": "ubijen",
     "death_date": "21.11.1941",
-    "death_place": "u Ovčar Banji"
-  },
-  {
-    "soldier_id": "0126900042",
-    "last_name": "Ber",
-    "middle_name": "",
-    "first_name": "Stevan",
-    "fathers_name": "",
-    "full_name": "Ber Stevan",
-    "additional_info": "Spisak poginulih lekara (Sanitetska služba u NOR-u, knj. IV): 10. BER STEVAN, ginekolog iz Čačka, rođen 1909. u Bečkereku (Zrenjanin). U NOVJ od septembra 1941. Lekar u Čačanskom partizanskom odredu. Poginuo 21. oktobra 1941. u Jarčujaku kod Kraljeva.",
-    "birth_year": "1909",
-    "source_url": "https://znaci.org/00001/199_15.htm",
-    "former_ids": [
-      "0122938786"
-    ],
-    "birth_place": "Bečkerek (Zrenjanin)",
-    "death_type": "poginuo",
-    "death_date": "21.10.1941",
-    "death_place": "Jarčujak, Kraljevo"
+    "death_place": "Ovčar Banja"
   },
   {
     "soldier_id": "0126900026",
@@ -55812,12 +55782,12 @@
     ],
     "birth_place": "Glumač",
     "occupation": "studentkinja medicine",
-    "rank": "referent saniteta",
-    "unit_detail": "2. bataljon; 2. proleterska brigada",
-    "party": "KPJ",
     "death_type": "streljan",
     "death_date": "početkom 1944",
     "death_place": "Foča",
+    "rank": "referent saniteta",
+    "unit_detail": "2. bataljon; 2. proleterska brigada",
+    "party": "KPJ",
     "ethnicity": "Srpkinja",
     "borrowed": [
       "ethnicity"
@@ -55944,19 +55914,55 @@
     "last_name": "Jevtović",
     "middle_name": "",
     "first_name": "Milanka",
-    "fathers_name": "",
+    "fathers_name": "Dragoljub",
     "full_name": "Jevtović Milanka",
     "additional_info": "Poginuli u aprilskom ratu 1941, NOB-i, streljani i umrli u fašističkim logorima: Jevtović Milanka – Mila, učenica. Rođena je 18. decembra 1917. godine u Mrčilevcima. Završila je Državnu trgovačku akademiju 1938. godine. Bila je jedan od organizatora kružoka za izučavanje marksističke literature M organizator brojnih akcija naprednih đaka Škole. Posle završene Državne trgovačke akademije zaposlila se u Privilegovanoj agrarnoj banci M učlanila u BOTIČ, gde je vrlo brzo postala jedan od najaktivnijih članova sindikata. Zbog političkog rada ubrzo je otpuštena iz službe. Upisala se na Ekonomoko–komercijalnu visoku školu oktobra 1938. godine i odmah povezala s naprednim studentskim pokretom. Često je sa Vladimirom Perićem držala sastanke i govore u Školi, a birana je i za člana uprave Udruženja studenata koje je bilo u rukama komunista. Posle okupacije, kao član borbenih grupa, učestvovala je u akcijama paljenja garaža, štampe, sakupljanju oružja i sanitetskog materijala. Specijalna policija ju je uhapsila, ali nije uspela od nje da iznudi nikakvo priznanje. Po izlasku iz zatvora Danasa/1 u Čačanski partizanski odred „Dragiša Mišović\" u kome je bila politički komesar. Zbog slabog zdravstvenog stanja, poslata je u pozadinu. Sa jednim drugom i drugaricom smeštena je u bunker koji se nalazio u šumi kraj sela Velerece, Četnici su jula 1944. uspeli da otkriju partizansko sklonište. Milanka je tom prilikom poginula.",
     "birth_year": "1917",
     "source_url": "https://biblioteka.poreklo.rs/ResCarta/jsp/RcWebImageViewer.jsp?doc_id=961e23a3-6026-49b1-9716-5ea2ff7b8ea7/00000001/00000001/00008734&pg_seq=193",
     "source_page": 189,
+    "death_type": "poginuo",
+    "death_date": "05.07.1944",
+    "death_place": "Velereč, Gornji Milanovac",
+    "birth_place": "Mrčajevci, Čačak",
+    "ethnicity": "Srpkinja",
+    "from_columns": [
+      "death_type",
+      "death_date",
+      "death_place"
+    ],
+    "other_sources": [
+      {
+        "soldier_id": "9214311020",
+        "name": "Jevtović Milanka",
+        "additional_info": "JEVTOVIĆ Milanka, student Više komercijalne škole. Bila član Ulične ćelije KPJ na I reonu 1941. godine, rukovodila radom SKOJ-a. Godine 1942. dobila lažna dokumenta i otišla u odred. Poginula.",
+        "source_url": "https://biblioteka.poreklo.rs/ResCarta/jsp/RcWebImageViewer.jsp?doc_id=6b106046-9636-495b-a1d2-ee797e7c60e3/00000001/00000001/00007956&pg_seq=311",
+        "source_page": 309
+      },
+      {
+        "soldier_id": "9213100023",
+        "name": "Jevtović Milanka",
+        "additional_info": "Jevtović, Milanka; rođena 1917. u Mrčajevcima (kod Čačka), poginula 5. VII 1944. u Velereči (kod Gornjeg Milanovca).",
+        "source_url": "https://biblioteka.poreklo.rs/ResCarta/jsp/RcWebImageViewer.jsp?doc_id=18488981-0d51-4527-ad32-08edf60e8a02/00000001/00000001/00002715&pg_seq=621",
+        "source_page": 572
+      },
+      {
+        "soldier_id": "9025005687",
+        "name": "Jevtović (Dragoljub) Milanka",
+        "additional_info": "rođena 1918, Beograd-Vodžovac i Lekino (Beograd Vodžovac). Srpkinja, poginula 1944. u NOBu, G.milanovac",
+        "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/Srb.pdf#page=230",
+        "source_page": 230
+      }
+    ],
     "former_ids": [
       "0122959928"
     ],
-    "birth_place": "Mrčilevcima",
     "occupation": "učenica",
-    "death_type": "poginuo",
-    "rank": "politički komesar"
+    "rank": "politički komesar",
+    "variants": {
+      "born": [
+        "1918"
+      ]
+    }
   },
   {
     "soldier_id": "0126900005",
@@ -56901,7 +56907,7 @@
     "birth_place": "Vilusi, Nikšić",
     "death_type": "poginuo",
     "death_date": "08.1943",
-    "death_place": "Jelica",
+    "death_place": "Jelica, Čačak",
     "from_columns": [
       "death_type",
       "death_date",

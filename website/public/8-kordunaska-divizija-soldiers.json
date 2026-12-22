@@ -53677,7 +53677,15 @@
     "ethnicity": "Srbin",
     "borrowed": [
       "ethnicity"
-    ]
+    ],
+    "variants": {
+      "death": [
+        {
+          "date": "1943",
+          "place": "Drenovača, Lika"
+        }
+      ]
+    }
   },
   {
     "last_name": "Miljević",
@@ -75793,7 +75801,15 @@
     "ethnicity": "Srbin",
     "borrowed": [
       "ethnicity"
-    ]
+    ],
+    "variants": {
+      "death": [
+        {
+          "date": "1943",
+          "place": "Drenovača"
+        }
+      ]
+    }
   },
   {
     "last_name": "Relja",
@@ -79216,7 +79232,15 @@
     "ethnicity": "Srbin",
     "borrowed": [
       "ethnicity"
-    ]
+    ],
+    "variants": {
+      "death": [
+        {
+          "date": "1943",
+          "place": "Drenovača"
+        }
+      ]
+    }
   },
   {
     "last_name": "Selak",
@@ -109353,7 +109377,7 @@
     "ethnicity": "Srbin",
     "death_type": "poginuo",
     "death_date": "05.06.1944",
-    "death_place": "kod Belaja u blizini Barilovića",
+    "death_place": "Belaj, Barilović",
     "from_columns": [
       "death_type",
       "death_date",
@@ -111529,11 +111553,11 @@
     "birth_place": "Tržić Tounjski",
     "ethnicity": "Srbin",
     "occupation": "seljak",
-    "rank": "obavještajni oficir",
-    "unit_detail": "omladinska četa; Zumberački partizanski odred",
     "death_type": "poginuo",
     "death_date": "06.06.1943",
     "death_place": "kod Tounja",
+    "rank": "obavještajni oficir",
+    "unit_detail": "omladinska četa; Zumberački partizanski odred",
     "variants": {
       "death": [
         {
@@ -112169,9 +112193,9 @@
     "ethnicity": "Srbin",
     "occupation": "seljak",
     "death_type": "poginuo",
-    "rank": "komesar čete",
     "death_date": "07.04.1945",
-    "death_place": "Primišlje"
+    "death_place": "Primišlje",
+    "rank": "komesar čete"
   },
   {
     "soldier_id": "0060900266",
@@ -113826,10 +113850,10 @@
     "ethnicity": "Srbin",
     "occupation": "seljak",
     "death_type": "poginuo",
-    "rank": "zamjenik komesara čete",
-    "party": "KPJ 1943",
     "death_date": "01.02.1944",
-    "death_place": "Plaški"
+    "death_place": "Plaški",
+    "rank": "zamjenik komesara čete",
+    "party": "KPJ 1943"
   },
   {
     "soldier_id": "0060900380",
@@ -113921,7 +113945,7 @@
     "ethnicity": "Srbin",
     "death_type": "poginuo",
     "death_date": "15.02.1943",
-    "death_place": "Drenovača",
+    "death_place": "Drenovača, Lika",
     "from_columns": [
       "death_type",
       "death_date",
@@ -114005,8 +114029,8 @@
     "occupation": "seljak",
     "death_type": "poginuo",
     "death_date": "22.06.1946",
-    "rank": "borac",
-    "death_place": "Karlovac"
+    "death_place": "Karlovac",
+    "rank": "borac"
   },
   {
     "soldier_id": "0060900124",
@@ -115738,8 +115762,8 @@
     ],
     "birth_place": "Tuzla",
     "death_type": "poginuo",
-    "death_place": "u selu Ahovu, na području Velike Kladuše",
     "death_date": "05.1944",
+    "death_place": "u selu Ahovu, na području Velike Kladuše",
     "birth_date": "28.11.1922"
   },
   {
@@ -115885,6 +115909,46 @@
     ],
     "former_ids": [
       "0122908573"
+    ],
+    "occupation": "seljak",
+    "rank": "borac"
+  },
+  {
+    "soldier_id": "0060900395",
+    "last_name": "Stipanović",
+    "middle_name": "Nikole",
+    "first_name": "Nikola",
+    "fathers_name": "Nikola",
+    "full_name": "Stipanović Nikole Nikola",
+    "additional_info": "Marindol, općina Duga Resa: 1927, seljak, Srbin. Stupio u NOV 17. 2. 1943, borac 1. brig. 8. div., a zatim jurišnog bat. 18. div. Ranjen pri napadu na Štampetov most, prevezen u bolnicu na Rogu, a zatim u Bari u Italiju, gdje mu se gubi trag.",
+    "birth_year": "1927",
+    "pdf_file": "hak-15-duga-resa.pdf",
+    "pdf_page": 13,
+    "pdf_x": 209.5,
+    "pdf_y": 292.8,
+    "pdf_x_end": 373.9,
+    "pdf_y_end": 362.1,
+    "birth_place": "Marindol, Črnomelj",
+    "ethnicity": "Srbin",
+    "death_type": "poginuo",
+    "death_date": "1944",
+    "death_place": "Stampetov most",
+    "from_columns": [
+      "death_type",
+      "death_date",
+      "death_place"
+    ],
+    "other_sources": [
+      {
+        "soldier_id": "9020001470",
+        "name": "Stipanovič (Nikola) Nikola",
+        "additional_info": "rođen 1927, Marindol (Črnomelj). Srbin, poginuo 1944. u NOBu, Stampetov most",
+        "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/Slo.pdf#page=64",
+        "source_page": 64
+      }
+    ],
+    "former_ids": [
+      "0122974655"
     ],
     "occupation": "seljak",
     "rank": "borac"
@@ -116667,7 +116731,7 @@
     "occupation": "seljak",
     "death_type": "poginuo",
     "death_date": "jesen 1942",
-    "death_place": "u Lici",
+    "death_place": "Lika",
     "rank": "borac"
   },
   {

@@ -26193,12 +26193,6 @@
     "variants": {
       "born": [
         "1925"
-      ],
-      "death": [
-        {
-          "date": "1943",
-          "place": "Kozjak"
-        }
       ]
     }
   },
@@ -67651,6 +67645,14 @@
         "pdf_y_end": 375.6,
         "unit_detail": "4. bataljon",
         "rank": "borac",
+        "unit_file": "soldiers.json"
+      },
+      {
+        "soldier_id": "9139000179",
+        "name": "Varićak Đure Jovo",
+        "additional_info": "Poginuli kao pripadnici Narodnooslobodilačkog pokreta (partizani) 1941–1945., Mlakva: Varićak Đure Jovo, r. 14.10.1906. u Mlakvi. Srbin, zemljoradnik. Stupio u nov 1942. Poginuo 1943. kod Knina u borbi protiv četnika kao borac 4. bataljona, 1. brigade, 6. divizije.",
+        "source_url": "https://biblioteka.poreklo.rs/ResCarta/jsp/RcWebImageViewer.jsp?doc_id=a6202620-b210-4465-8bdc-5bcf4cbe8c24/00000001/00000001/00000467&pg_seq=588",
+        "source_page": 584,
         "unit_file": "soldiers.json"
       },
       {
@@ -215277,6 +215279,29 @@
     "rank": "borac"
   },
   {
+    "soldier_id": "0003900264",
+    "last_name": "Atijas",
+    "middle_name": "",
+    "first_name": "Moric-Branko",
+    "fathers_name": "",
+    "full_name": "Atijas Moric-Branko",
+    "additional_info": "Jevreji Jugoslavije, učesnici NOR: Atijas dr Moric-Branko, lekar iz Bugojna, rođen 1912. Medicinski fakultet završio 1938. u Beogradu. Po dolasku ustaša na vlast uključen u sastav ekipe za suzbijanje endemskog sifilisa Bugojnu. U NOV od avgusta 1943. Bio je na sledećim dužnostima: referent saniteta 3. brigade 1. proleterske divizije; lekar u bolnici I korpusa; refer. saniteta 2. brigade VI divizije; upravnik bolnice V korpusa u Šipragama; refer. saniteta Prnjavorskog vojnog područja.",
+    "birth_year": "1912",
+    "pdf_file": "jevreji-jugoslavije-ucesnici-nor.pdf",
+    "pdf_page": 20,
+    "pdf_x": 106.3,
+    "pdf_y": 230.4,
+    "pdf_x_end": 273.3,
+    "pdf_y_end": 554.2,
+    "former_ids": [
+      "0122974679"
+    ],
+    "occupation": "lekar",
+    "birth_place": "Bugojno",
+    "rank": "referent saniteta",
+    "pdf_x_left": 103.7
+  },
+  {
     "soldier_id": "0003900110",
     "last_name": "Babić",
     "middle_name": "Paje",
@@ -215823,7 +215848,7 @@
     "occupation": "seljak",
     "death_type": "poginuo",
     "death_date": "proljeće 1942",
-    "death_place": "u Širokoj Kuli",
+    "death_place": "Široka Kula",
     "rank": "borac"
   },
   {
@@ -215933,7 +215958,7 @@
     "birth_place": "Nebljusi, Donji Lapac",
     "ethnicity": "Srbin",
     "death_type": "poginuo",
-    "death_date": "1943",
+    "death_date": "04.1944",
     "death_place": "Selište",
     "from_columns": [
       "death_type",
@@ -215958,7 +215983,8 @@
     "variants": {
       "death": [
         {
-          "date": "04.1944"
+          "date": "1943",
+          "place": "Selište"
         }
       ]
     }
@@ -216166,7 +216192,7 @@
     "occupation": "seljak",
     "death_type": "poginuo",
     "death_date": "proljeće 1943",
-    "death_place": "u Brušanima",
+    "death_place": "Brušani",
     "rank": "borac",
     "unit_detail": "2. bataljon"
   },
@@ -217535,7 +217561,7 @@
     "birth_place": "Donji Vaganac, Ličko Petrovo Selo",
     "death_type": "poginuo",
     "death_date": "02.1943",
-    "death_place": "Drenovača, Bihać",
+    "death_place": "Drenovača",
     "from_columns": [
       "death_type",
       "death_date",
@@ -220402,7 +220428,7 @@
     "ethnicity": "Srbin",
     "death_type": "poginuo",
     "death_date": "10.10.1943",
-    "death_place": "D. Lapac",
+    "death_place": "Dnopolje",
     "from_columns": [
       "death_type",
       "death_date",
@@ -221129,7 +221155,7 @@
     "occupation": "seljanka",
     "death_type": "poginuo",
     "death_date": "jesen 1943",
-    "death_place": "kod Gospića",
+    "death_place": "Gospić",
     "rank": "borac",
     "unit_detail": "2. bataljon",
     "party": "SKOJ 1942"
@@ -222102,10 +222128,10 @@
     "ethnicity": "Srbin",
     "occupation": "seljak",
     "death_type": "poginuo",
-    "rank": "borac",
-    "unit_detail": "1. bataljon",
     "death_date": "25.05.1944",
-    "death_place": "Drvar"
+    "death_place": "Drvar",
+    "rank": "borac",
+    "unit_detail": "1. bataljon"
   },
   {
     "soldier_id": "0003900104",

@@ -121,6 +121,15 @@ TRADE = re.compile(r'(?:zemljo|poljo|građ|ugos|trg\.|ptt|stud|učen|đak|rad(?:
 TRADE_AFTER_STOP = r'(?:Zemljoradnik|Radnik|Radnica|Student|Učenik|Đak|Seljak|Domaćica|Činovnik|Službenik|Trgovac)\b'
 
 
+def own_name(place: str, s: dict) -> bool:
+    """A birthplace that is the man's own name: an entry that opens with it gives the reader its first words ("BELIĆ
+    Stevan, ličnost iz ...", "Bajić, Branko; ubijen 1942.", "Markušev Svetislav: komesar ..."). His whole surname first,
+    then his given name: a village named after a family alone ("Bajići") stays (2026-12-22)"""
+    words = lambda v: re.findall(r'[^\W\d_]+', (v or '').lower())                              # noqa: E731
+    last, first, there = words(s.get('last_name')), words(s.get('first_name')), words(place)
+    return bool(last and first and there[:len(last)] == last and first[0] in there[len(last):])
+
+
 def clean_birthplace(value: str) -> str:
     """A birthplace without the words of the bio its reader took along: a trade after the place, after a comma, a
     full stop or a space ("Hvar, ugos.", "Kučevo. student prava", "Crna Trava građevinski radnik"), a word cut at a
@@ -2498,6 +2507,8 @@ def read_all(ex: Extractor, s: dict, code: int, told: dict | None = None) -> dic
                 continue            # the bios tell the death in a story: "poginula Plana", "Tako se ugasio ..." are no places
             if k != 'rank' and e.get('pdf_file') in NAME_LISTS | ROSTERS:
                 continue            # a list's heading is no birthplace: only the duty after a name is read
+            if k == 'birth_place' and own_name(v, s):
+                continue            # the name the entry opens with: another of his entries may still name the place
             if k == 'birth_place' and e.get('pdf_file') in AREA_HEADINGS:
                 continue            # the heading names the list's area, not his village
             if k == 'birth_place' and from_heading:
@@ -2546,7 +2557,7 @@ def read_all(ex: Extractor, s: dict, code: int, told: dict | None = None) -> dic
             del got['death_place']
     if got.get('birth_place'):
         got['birth_place'] = clean_birthplace(got['birth_place'])
-        if not got['birth_place']:
+        if not got['birth_place'] or own_name(got['birth_place'], s):
             del got['birth_place']
     if unit_code != code and got.get('unit_detail'):
         got['unit_detail'] = unit_on_its_page(got['unit_detail'], unit_code)

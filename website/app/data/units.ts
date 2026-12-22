@@ -16,7 +16,7 @@ export const units: Unit[] = [
     nameEn: '1st Lika Proletarian Brigade "Marko Orešković"',
     description: 'Formirana 8. jula 1942. kod vrela Mrežnice. Uz njih i borci brigade iz drugih knjiga.',
     image: '/images/prva-licka-brigada.jpg',
-    soldierCount: 10028,
+    soldierCount: 10026,
     dataFile: '/soldiers.json',
     pdfFiles: ['/pdfs/prva-licka-proleterska.pdf']
   },
@@ -26,7 +26,7 @@ export const units: Unit[] = [
     nameEn: '1st Proletarian People\'s Liberation Assault Brigade',
     description: 'Formirana 21. decembra 1941. Uz njih i borci brigade iz drugih knjiga.',
     image: '/images/prva-proleterska-brigada.jpg',
-    soldierCount: 16819,
+    soldierCount: 16826,
     dataFile: '/prva-proleterska-soldiers.json',
     pdfFiles: ['/pdfs/prva-proleterska-1.pdf', '/pdfs/prva-proleterska-2.pdf', '/pdfs/prva-proleterska-3.pdf', '/pdfs/borci-sutjeske-prva-proleterska.pdf', '/pdfs/prva-proleterska-stroj-u-rudom.pdf', '/pdfs/beogradski-bataljon.pdf', '/pdfs/dalmatinci-prva-proleterska.pdf', '/pdfs/crnogorski-bataljon.pdf', '/pdfs/rudarska-ceta.pdf', '/pdfs/prva-proleterska-dopunski.pdf', '/pdfs/prva-proleterska-garibaldi.pdf']
   },
@@ -36,7 +36,7 @@ export const units: Unit[] = [
     nameEn: '10th Slovenian People\'s Liberation Assault Brigade "Ljubljana"',
     description: 'Formirana 11. septembra 1943.',
     image: '/images/ljubljanska-brigada.jpg',
-    soldierCount: 3175,
+    soldierCount: 3177,
     dataFile: '/ljubljanska-soldiers.json',
     pdfFiles: ['/pdfs/ljubljanska-brigada.pdf']
   },
@@ -46,7 +46,7 @@ export const units: Unit[] = [
     nameEn: '2nd Lika Proletarian Brigade',
     description: 'Formirana 18. avgusta 1942. u Laudonovom gaju. Poginuli, umrli i nestali borci, oni koji su preživeli rat, i starešine štaba brigade i bataljona. Uz njih i borci brigade iz drugih knjiga.',
     image: '/images/druga_licka.jpg',
-    soldierCount: 7663,
+    soldierCount: 7664,
     dataFile: '/druga-licka-soldiers.json',
     pdfFiles: ['/pdfs/druga-licka-spisak.pdf', '/pdfs/druga-licka-sjecanja-prezivjeli.pdf', '/pdfs/druga-licka-sjecanja-poginuli.pdf', '/pdfs/druga-licka-staresine.pdf']
   },
@@ -56,7 +56,7 @@ export const units: Unit[] = [
     nameEn: '3rd Proletarian (Sandžak) Brigade',
     description: 'Formirana 5. juna 1942. Spisak je sa dana kad je brigada formirana. Uz njega i borci brigade iz drugih knjiga.',
     image: '/images/treca-proleterska-brigada.jpg',
-    soldierCount: 2616,
+    soldierCount: 2615,
     dataFile: '/treca-proleterska-soldiers.json',
     pdfFiles: ['/pdfs/treca-proleterska-brigada.pdf', '/pdfs/treca-proleterska-poginuli-knj3.pdf', '/pdfs/treca-proleterska-formiranje.pdf', '/pdfs/borci-sutjeske-treca-proleterska.pdf']
   },
@@ -76,7 +76,7 @@ export const units: Unit[] = [
     nameEn: '2nd Dalmatian Proletarian Assault Brigade',
     description: 'Formirana 3. oktobra 1942. Borci brigade i štabovi i komande brigade, bataljona i četa. Uz njih i borci brigade iz drugih knjiga.',
     image: '/images/2-dalmatinska-brigada.jpg',
-    soldierCount: 5933,
+    soldierCount: 5932,
     dataFile: '/2-dalmatinska-soldiers.json',
     pdfFiles: ['/pdfs/2-dalmatinska-proleterska.pdf', '/pdfs/borci-sutjeske-2-dalmatinska.pdf', '/pdfs/2-dalmatinska-stabovi.pdf']
   },
@@ -96,7 +96,7 @@ export const units: Unit[] = [
     nameEn: '1st Vojvodina Brigade',
     description: 'Formirana 11. aprila 1943. u Brđanima na Majevici. Borci brigade. Uz njih i borci brigade iz drugih knjiga.',
     image: '/images/prva-vojvodjanska-brigada.jpg',
-    soldierCount: 1612,
+    soldierCount: 1614,
     dataFile: '/prva-vojvodjanska-soldiers.json',
     pdfFiles: ['/pdfs/prva-vojvodjanska.pdf']
   },
@@ -106,7 +106,7 @@ export const units: Unit[] = [
     nameEn: '5th Krajina (Kozara) Assault Brigade',
     description: 'Formirana 23. septembra 1942. na Kozari. Poginuli, nestali i umrli borci i starešine. Uz njih i borci brigade iz drugih knjiga.',
     image: '/images/peta-kozaracka-brigada.jpg',
-    soldierCount: 1038,
+    soldierCount: 1039,
     dataFile: '/5-kozaracka-soldiers.json',
     pdfFiles: ['/pdfs/5-kozaracka.pdf']
   },
@@ -116,7 +116,7 @@ export const units: Unit[] = [
     nameEn: '2nd Vojvodina Assault Brigade',
     description: 'Formirana 20. aprila 1943. na Majevici. Borci i starešine od formiranja do kraja rata. Uz njih i borci brigade iz drugih knjiga.',
     image: '/images/druga-vojvodjanska-brigada.jpg',
-    soldierCount: 2162,
+    soldierCount: 2163,
     dataFile: '/2-vojvodjanska-soldiers.json',
     pdfFiles: ['/pdfs/2-vojvodjanska.pdf']
   },
@@ -146,7 +146,7 @@ export const units: Unit[] = [
     nameEn: '4th Krajina Assault Brigade',
     description: 'Formirana 9. septembra 1942. u Tičevu kod Bosanskog Grahova. Poginuli, umrli i nestali borci i starešine. Uz njih i borci brigade iz drugih knjiga.',
     image: '/images/cetvrta-krajiska-brigada.jpg',
-    soldierCount: 1795,
+    soldierCount: 1794,
     dataFile: '/4-krajiska-soldiers.json',
     pdfFiles: ['/pdfs/4-krajiska.pdf']
   },
@@ -276,7 +276,7 @@ export const units: Unit[] = [
     nameEn: '14th Serbian Assault Brigade',
     description: 'Formirana 17. juna 1944. u Ribarima kod Đunisa. Poginuli borci i starešine Niškog odreda i 14. srpske brigade. Uz njih i borci brigade iz drugih knjiga.',
     image: '/images/14-srpska-brigada.jpg',
-    soldierCount: 1051,
+    soldierCount: 1052,
     dataFile: '/14-srpska-soldiers.json',
     pdfFiles: ['/pdfs/14-srpska.pdf']
   },
@@ -286,7 +286,7 @@ export const units: Unit[] = [
     nameEn: '7th Montenegrin Youth Brigade',
     description: 'Formirana 30. decembra 1943. u Kolašinu. Poginuli borci brigade. Uz njih i borci brigade iz drugih knjiga.',
     image: '/images/7-crnogorska-omladinska-brigada.jpg',
-    soldierCount: 625,
+    soldierCount: 624,
     dataFile: '/7-crnogorska-soldiers.json',
     pdfFiles: ['/pdfs/7-crnogorska-omladinska.pdf', '/pdfs/7-crnogorska-zbornik-poginuli.pdf']
   },
@@ -386,7 +386,7 @@ export const units: Unit[] = [
     nameEn: '8th Montenegrin Brigade',
     description: 'Formirana 25. februara 1944. u Beranama. Poginuli borci i starešine, i dopunski spisak poginulih iz Uba. Uz njih i borci brigade iz drugih knjiga.',
     image: '/images/8-crnogorska-brigada.jpg',
-    soldierCount: 782,
+    soldierCount: 781,
     dataFile: '/8-crnogorska-soldiers.json',
     pdfFiles: ['/pdfs/8-crnogorska.pdf']
   },
@@ -396,7 +396,7 @@ export const units: Unit[] = [
     nameEn: '2nd Proletarian Brigade',
     description: 'Formirana 1. marta 1942. u Čajniču. Poginuli, umrli i nestali borci, po mestu i danu pogibije, od Sutjeske do Sremskog fronta. Uz njih i borci brigade iz drugih knjiga.',
     image: '/images/druga-proleterska-brigada.jpg',
-    soldierCount: 2326,
+    soldierCount: 2327,
     dataFile: '/druga-proleterska-soldiers.json',
     pdfFiles: ['/pdfs/druga-proleterska.pdf', '/pdfs/borci-sutjeske-druga-proleterska.pdf', '/pdfs/pozega-cete.pdf']
   },
@@ -406,7 +406,7 @@ export const units: Unit[] = [
     nameEn: '4th Proletarian Montenegrin Brigade',
     description: 'Formirana 10. juna 1942. Borci na dan formiranja i u bici na Sutjesci, starešine brigade i narodni heroji, i borci i starešine poginuli od 1942. do 1945. Uz njih i borci brigade iz drugih knjiga.',
     image: '/images/4-proleterska-brigada.jpg',
-    soldierCount: 4077,
+    soldierCount: 4067,
     dataFile: '/4-proleterska-soldiers.json',
     pdfFiles: ['/pdfs/borci-sutjeske-4-proleterska.pdf', '/pdfs/4-proleterska-poginuli.pdf', '/pdfs/4-proleterska-formiranje.pdf']
   },
@@ -426,7 +426,7 @@ export const units: Unit[] = [
     nameEn: '6th East Bosnian Proletarian Brigade',
     description: 'Formirana 2. avgusta 1942. u Šekovićima kod Vlasenice. Borci brigade u bici na Sutjesci, maja i juna 1943. Uz njih i borci brigade iz drugih knjiga.',
     image: '/images/6-istocnobosanska-brigada.jpg',
-    soldierCount: 1257,
+    soldierCount: 1253,
     dataFile: '/6-istocnobosanska-soldiers.json',
     pdfFiles: ['/pdfs/borci-sutjeske-6-istocnobosanska.pdf', '/pdfs/6-istocnobosanska-dopuna.pdf']
   },
@@ -456,7 +456,7 @@ export const units: Unit[] = [
     nameEn: '8th Banija Brigade',
     description: 'Formirana 7. septembra 1942. u Obljaju kod Gline. Borci brigade u bici na Sutjesci, maja i juna 1943, poginuli i umrli borci brigade i komandni sastav. Uz njih i borci brigade iz drugih knjiga.',
     image: '/images/8-banijska-brigada.jpg',
-    soldierCount: 1627,
+    soldierCount: 1625,
     dataFile: '/8-banijska-soldiers.json',
     pdfFiles: ['/pdfs/borci-sutjeske-8-banijska.pdf', '/pdfs/8-banijska-poginuli.pdf', '/pdfs/8-banijska-kadar.pdf']
   },
@@ -466,7 +466,7 @@ export const units: Unit[] = [
     nameEn: '3rd Dalmatian Brigade',
     description: 'Formirana 12. novembra 1942. u Vrbi kod Sinja. Borci brigade u bici na Sutjesci, maja i juna 1943. Uz njih i borci brigade iz drugih knjiga.',
     image: '/images/3-dalmatinska-brigada.jpg',
-    soldierCount: 1578,
+    soldierCount: 1576,
     dataFile: '/3-dalmatinska-soldiers.json',
     pdfFiles: ['/pdfs/borci-sutjeske-3-dalmatinska.pdf', '/pdfs/3-dalmatinska-poginuli.pdf']
   },
@@ -476,7 +476,7 @@ export const units: Unit[] = [
     nameEn: '9th Dalmatian Division',
     description: 'Formirana 11. februara 1943. od 3, 4. i 5. dalmatinske brigade, rasformirana u aprilu iste godine. Poginuli i nestali borci divizije od februara do aprila 1943. Uz njih i borci divizije iz drugih knjiga.',
     image: '/images/9-dalmatinska-divizija.jpg',
-    soldierCount: 570,
+    soldierCount: 569,
     dataFile: '/9-dalmatinska-divizija-soldiers.json',
     pdfFiles: ['/pdfs/9-dalmatinska-divizija.pdf']
   },
@@ -526,7 +526,7 @@ export const units: Unit[] = [
     nameEn: '3rd Macedonian Brigade',
     description: 'Formirana 26. februara 1944. u selu Žegljane kod Kumanova. Poginuli borci. Uz njih i borci brigade iz drugih knjiga.',
     image: '/images/3-makedonska-brigada.jpg',
-    soldierCount: 235,
+    soldierCount: 236,
     dataFile: '/3-makedonska-soldiers.json',
     pdfFiles: ['/pdfs/3-makedonska.pdf']
   },
@@ -546,7 +546,7 @@ export const units: Unit[] = [
     nameEn: '11th Dalmatian Brigade',
     description: 'Formirana 2. oktobra 1943. na Biokovu. Poginuli, nestali i preživeli borci i starešine štabova i komandi. Uz njih i borci brigade iz drugih knjiga.',
     image: '/images/11-dalmatinska-brigada.jpg',
-    soldierCount: 3570,
+    soldierCount: 3569,
     dataFile: '/11-dalmatinska-soldiers.json',
     pdfFiles: ['/pdfs/11-dalmatinska.pdf', '/pdfs/zene-11-dalmatinska.pdf', '/pdfs/11-dalmatinska-stabovi.pdf']
   },
@@ -586,7 +586,7 @@ export const units: Unit[] = [
     nameEn: '3rd Vojvodina Brigade',
     description: 'Formirana 15. maja 1943. u Sremu. Poginuli borci i starešine, oni čija je sudbina ostala neutvrđena, i preživeli. Uz njih i borci brigade iz drugih knjiga.',
     image: '/images/3-vojvodjanska-brigada.jpg',
-    soldierCount: 4256,
+    soldierCount: 4258,
     dataFile: '/3-vojvodjanska-soldiers.json',
     pdfFiles: ['/pdfs/3-vojvodjanska.pdf']
   },
@@ -616,7 +616,7 @@ export const units: Unit[] = [
     nameEn: '8th Kordun Division',
     description: 'Formirana 22. novembra 1942. u Crevarskoj Strani na Petrovoj gori. Štabovi divizije, brigada i bataljona i poginuli borci divizije. Uz njih i borci divizije iz drugih knjiga.',
     image: '/images/8-kordunaska-divizija.jpg',
-    soldierCount: 3144,
+    soldierCount: 3145,
     dataFile: '/8-kordunaska-divizija-soldiers.json',
     pdfFiles: ['/pdfs/8-kordunaska-divizija.pdf', '/pdfs/8-kordunaska-divizija-kadar.pdf']
   },
@@ -626,7 +626,7 @@ export const units: Unit[] = [
     nameEn: 'Cankar Brigade',
     description: 'Formirana 28. septembra 1942. kod Lapinja na Kočevskom. Štabovi brigade i bataljona, poginuli i preživeli borci.',
     image: '/images/cankarjeva-brigada.jpg',
-    soldierCount: 2903,
+    soldierCount: 2906,
     dataFile: '/cankarjeva-soldiers.json',
     pdfFiles: ['/pdfs/cankarjeva.pdf', '/pdfs/cankarjeva-kader.pdf']
   },
@@ -636,7 +636,7 @@ export const units: Unit[] = [
     nameEn: 'Gubec Brigade',
     description: 'Formirana 4. septembra 1942. kod Trebelnog iznad Mokronoga. Štabovi brigade i bataljona, poginuli i preživeli borci.',
     image: '/images/gubceva-brigada.jpg',
-    soldierCount: 3002,
+    soldierCount: 3003,
     dataFile: '/gubceva-soldiers.json',
     pdfFiles: ['/pdfs/gubceva.pdf', '/pdfs/gubceva-kader.pdf']
   },
@@ -656,7 +656,7 @@ export const units: Unit[] = [
     nameEn: 'Gradnik Brigade',
     description: 'Formirana u aprilu 1943. na Golobaru kod Bovca. Poginuli borci i ostali borci brigade, njen štab i narodni heroji.',
     image: '/images/gradnikova-brigada.jpg',
-    soldierCount: 3635,
+    soldierCount: 3650,
     dataFile: '/gradnikova-soldiers.json',
     pdfFiles: ['/pdfs/gradnikova.pdf', '/pdfs/gradnikova-kader.pdf']
   },
@@ -666,7 +666,7 @@ export const units: Unit[] = [
     nameEn: 'Zidanšek Brigade',
     description: 'Formirana 8. januara 1944. kod Svetog Primoža na Pohorju. Štab brigade, borci brigade, poginuli i preživeli.',
     image: '/images/zidanskova-brigada.jpg',
-    soldierCount: 1151,
+    soldierCount: 1158,
     dataFile: '/zidanskova-soldiers.json',
     pdfFiles: ['/pdfs/zidanskova.pdf', '/pdfs/zidanskova-kader.pdf']
   },
@@ -706,7 +706,7 @@ export const units: Unit[] = [
     nameEn: 'Bračič Brigade',
     description: 'Formirana 23. septembra 1943. u Kneževoj Njivi u Loškoj dolini. Poginuli i preživeli borci.',
     image: '/images/braciceva-brigada.jpg',
-    soldierCount: 2205,
+    soldierCount: 2207,
     dataFile: '/braciceva-soldiers.json',
     pdfFiles: ['/pdfs/braciceva.pdf']
   },
@@ -716,7 +716,7 @@ export const units: Unit[] = [
     nameEn: 'Tomšič Brigade',
     description: 'Formirana 16. jula 1942. na Cesti na Kočevskom. Borci jedinica iz kojih je nastala i borci brigade do kraja rata. Uz njih i borci brigade iz drugih knjiga.',
     image: '/images/tomsiceva-brigada.jpg',
-    soldierCount: 5946,
+    soldierCount: 5960,
     dataFile: '/tomsiceva-soldiers.json',
     pdfFiles: ['/pdfs/tomsiceva-2.pdf', '/pdfs/tomsiceva-3.pdf', '/pdfs/tomsiceva-4.pdf', '/pdfs/tomsiceva-1.pdf']
   },
@@ -856,7 +856,7 @@ export const units: Unit[] = [
     nameEn: '13th Vojvodina Brigade',
     description: 'Formirana 14. oktobra 1944. u Kikindi. Borci brigade, poimence.',
     image: '/images/13-vojvodjanska-brigada.jpg',
-    soldierCount: 2750,
+    soldierCount: 2752,
     dataFile: '/13-vojvodjanska-soldiers.json',
     pdfFiles: ['/pdfs/13-vojvodjanska.pdf']
   },
@@ -1256,7 +1256,7 @@ export const units: Unit[] = [
     nameEn: '3rd Lika Proletarian Brigade',
     description: 'Formirana 9. septembra 1942. u Mogoriću kod Gospića kao 9. brigada Hrvatske. Poginuli, umrli i nestali borci brigade i njeni narodni heroji. Uz njih i borci brigade iz drugih knjiga.',
     image: '/images/3-licka-brigada.jpg',
-    soldierCount: 1406,
+    soldierCount: 1405,
     dataFile: '/3-licka-soldiers.json',
     pdfFiles: []
   },
@@ -1296,7 +1296,7 @@ export const units: Unit[] = [
     nameEn: '1st Krajina Proletarian Assault Brigade',
     description: 'Formirana 21. maja 1942. u Lamoviti kod Prijedora. Poginuli, umrli i nestali borci brigade. Uz njih i borci brigade iz drugih knjiga.',
     image: '/images/1-krajiska-brigada.jpg',
-    soldierCount: 2190,
+    soldierCount: 2191,
     dataFile: '/1-krajiska-soldiers.json',
     pdfFiles: ['/pdfs/1-krajiska.pdf']
   },
@@ -1326,7 +1326,7 @@ export const units: Unit[] = [
     nameEn: 'Čačak Partisan Detachment “Dr Dragiša Mišović”',
     description: 'Formiran 6. jula 1941. u Kulinovcima kod Čačka. Pali borci odreda, po krajevima i selima. Uz njih i borci odreda iz drugih knjiga.',
     image: '/images/cacanski-odred.jpg',
-    soldierCount: 1348,
+    soldierCount: 1347,
     dataFile: '/cacanski-odred-soldiers.json',
     pdfFiles: ['/pdfs/cacanski-odred.pdf']
   },
@@ -1376,7 +1376,7 @@ export const units: Unit[] = [
     nameEn: 'Šercer Brigade',
     description: 'Formirana 6. oktobra 1942. na Mokrcu. Dobrovoljci do kraja februara 1943. i poginuli do kraja 1943, po mestu i danu pogibije.',
     image: '/images/sercerjeva-brigada.jpg',
-    soldierCount: 638,
+    soldierCount: 663,
     dataFile: '/sercerjeva-soldiers.json',
     pdfFiles: ['/pdfs/sercerjeva.pdf']
   },
@@ -1386,7 +1386,7 @@ export const units: Unit[] = [
     nameEn: 'Kosovel Brigade',
     description: 'Formirana 23. septembra 1943. na Krasu. Poginuli, nestali i umrli od rana, i komandni kadar brigade i bataljona.',
     image: '/images/kosovelova-brigada.jpg',
-    soldierCount: 583,
+    soldierCount: 605,
     dataFile: '/kosovelova-soldiers.json',
     pdfFiles: ['/pdfs/kosovelova.pdf']
   },
@@ -1547,7 +1547,7 @@ export const units: Unit[] = [
     nameEn: 'Fighters of other units',
     description: 'Borci iz spomen-knjiga, hronika sela i zbornika narodnih heroja čija jedinica još nije na sajtu.',
     image: '/images/ostali-borci.jpg',
-    soldierCount: 72908,
+    soldierCount: 73174,
     dataFile: '/ostali-borci.json',
     pdfFiles: []
   },
@@ -1558,7 +1558,7 @@ export const units: Unit[] = [
     nameEn: 'Fighters of other units – Slovenia',
     description: 'Poginuli i umrli borci iz popisa žrtava rata iz 1964, sa područja Slovenije, čija jedinica još nije na sajtu.',
     image: '/images/ostali-borci.jpg',
-    soldierCount: 14638,
+    soldierCount: 14641,
     dataFile: '/ostali-borci-slovenija.json',
     pdfFiles: []
   },
@@ -1569,7 +1569,7 @@ export const units: Unit[] = [
     nameEn: 'Fighters of other units – Croatia',
     description: 'Poginuli i umrli borci iz popisa žrtava rata iz 1964, sa područja Hrvatske, čija jedinica još nije na sajtu.',
     image: '/images/ostali-borci.jpg',
-    soldierCount: 48202,
+    soldierCount: 48201,
     dataFile: '/ostali-borci-hrvatska.json',
     pdfFiles: []
   },
@@ -1580,7 +1580,7 @@ export const units: Unit[] = [
     nameEn: 'Fighters of other units – Bosnia and Herzegovina',
     description: 'Poginuli i umrli borci iz popisa žrtava rata iz 1964, sa područja Bosne i Hercegovine, čija jedinica još nije na sajtu.',
     image: '/images/ostali-borci.jpg',
-    soldierCount: 29036,
+    soldierCount: 29042,
     dataFile: '/ostali-borci-bih.json',
     pdfFiles: []
   },
@@ -1591,7 +1591,7 @@ export const units: Unit[] = [
     nameEn: 'Fighters of other units – Montenegro',
     description: 'Poginuli i umrli borci iz popisa žrtava rata iz 1964, sa područja Crne Gore, čija jedinica još nije na sajtu.',
     image: '/images/ostali-borci.jpg',
-    soldierCount: 3961,
+    soldierCount: 3952,
     dataFile: '/ostali-borci-crna-gora.json',
     pdfFiles: []
   },
@@ -1613,7 +1613,7 @@ export const units: Unit[] = [
     nameEn: 'Fighters of other units – Serbia',
     description: 'Poginuli i umrli borci iz popisa žrtava rata iz 1964, sa područja uže Srbije, čija jedinica još nije na sajtu.',
     image: '/images/ostali-borci.jpg',
-    soldierCount: 30697,
+    soldierCount: 30661,
     dataFile: '/ostali-borci-srbija.json',
     pdfFiles: []
   },
@@ -1635,7 +1635,7 @@ export const units: Unit[] = [
     nameEn: 'Fighters of other units – Vojvodina',
     description: 'Poginuli i umrli borci iz popisa žrtava rata iz 1964, sa područja Vojvodine, čija jedinica još nije na sajtu.',
     image: '/images/ostali-borci.jpg',
-    soldierCount: 9405,
+    soldierCount: 9398,
     dataFile: '/ostali-borci-vojvodina.json',
     pdfFiles: []
   }

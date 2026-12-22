@@ -51171,7 +51171,7 @@
       },
       {
         "soldier_id": "0056000578",
-        "name": "Gutman Frida",
+        "name": "Gutman Fradela Frida",
         "additional_info": "dr; major NOV, načelnik saniteta brigade, poginula u borbi sa četnicima 24. septembra 1944. godine, kod Klupa na Borju.",
         "pdf_file": "14-srednjobosanska.pdf",
         "pdf_page": 8,
@@ -53472,6 +53472,14 @@
         "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/Crg.pdf#page=217",
         "source_page": 217,
         "ref_book": "zrtve-rata-1964-crg"
+      },
+      {
+        "soldier_id": "9160000185",
+        "name": "Milačić Novakova Milosava",
+        "additional_info": "Poginuli Kuči u NOR-u 1941-1945: borci i starješine: Milačić Novakova Milosava, 1925. Brskut, 8. 1944. Murina.",
+        "source_url": "https://biblioteka.poreklo.rs/ResCarta/jsp/RcWebImageViewer.jsp?doc_id=324db83c-42bd-429c-80fc-afea5cb62257/00000001/00000001/00003507&pg_seq=891",
+        "source_page": 890,
+        "ref_book": "kuci"
       }
     ],
     "death_place": "Murino",
@@ -57303,10 +57311,6 @@
         {
           "date": "1943",
           "place": "Vrbica"
-        },
-        {
-          "date": "1942",
-          "place": "Vrbnica"
         }
       ]
     }
@@ -58331,7 +58335,7 @@
     "birth_place": "Nudo, Nikšić",
     "death_type": "poginuo",
     "death_date": "04.1943",
-    "death_place": "Plana, Bileća",
+    "death_place": "Plane, Bileća",
     "from_columns": [
       "death_type",
       "death_date",
@@ -58372,7 +58376,7 @@
     "birth_place": "Bandići, Danilovgrad",
     "death_type": "poginuo",
     "death_date": "jesen 1943",
-    "death_place": "Man. Morača",
+    "death_place": "Morača",
     "from_columns": [
       "death_type",
       "death_date",
@@ -58416,6 +58420,7 @@
     "birth_place": "Mandino Selo, Duvno",
     "ethnicity": "Srbin",
     "death_type": "poginuo",
+    "death_date": "04.1943",
     "death_place": "Prozor",
     "from_columns": [
       "death_type",
@@ -58435,7 +58440,6 @@
       "0122961150"
     ],
     "rank": "borac",
-    "death_date": "04.1943",
     "variants": {
       "born": [
         "1923"
@@ -58491,6 +58495,7 @@
     "birth_place": "Mandino Selo, Duvno",
     "ethnicity": "Srbin",
     "death_type": "poginuo",
+    "death_date": "05.1943",
     "from_columns": [
       "death_type",
       "death_date"
@@ -58507,9 +58512,8 @@
     "former_ids": [
       "0122961152"
     ],
-    "rank": "borac",
-    "death_date": "05.1943",
-    "death_place": "Sutjeska"
+    "death_place": "Sutjeska",
+    "rank": "borac"
   },
   {
     "soldier_id": "0041900006",
@@ -58842,9 +58846,9 @@
     "pdf_y_end": 340.7,
     "birth_place": "Dragova Luka, Nikšić",
     "ethnicity": "Crnogorac",
-    "death_type": "poginuo",
-    "death_date": "1943",
-    "death_place": "Jajce, Bosna",
+    "death_type": "umro",
+    "death_date": "06.01.1943",
+    "death_place": "u Skender–Vakufu",
     "from_columns": [
       "death_type",
       "death_date",
@@ -59423,11 +59427,11 @@
     "former_ids": [
       "0122961161"
     ],
-    "rank": "borac",
-    "birth_place": "Baljci",
     "death_type": "poginuo",
     "death_date": "04.1943",
-    "death_place": "Piva"
+    "death_place": "Piva",
+    "rank": "borac",
+    "birth_place": "Baljci"
   },
   {
     "soldier_id": "0041900035",
@@ -59503,11 +59507,11 @@
     "former_ids": [
       "0122961158"
     ],
-    "rank": "borac",
-    "birth_place": "Baljci",
     "death_type": "poginuo",
     "death_date": "1943",
-    "death_place": "Sutjeska"
+    "death_place": "Sutjeska",
+    "rank": "borac",
+    "birth_place": "Baljci"
   },
   {
     "soldier_id": "0041900156",
@@ -59655,9 +59659,9 @@
     "birth_place": "Beograd",
     "death_type": "poginuo",
     "death_date": "04.1943",
+    "death_place": "Crna Gora",
     "rank": "borac",
-    "unit_detail": "Korčulanski partizanski odred",
-    "death_place": "Crna Gora"
+    "unit_detail": "Korčulanski partizanski odred"
   },
   {
     "soldier_id": "0041900121",
@@ -59829,9 +59833,9 @@
     "occupation": "zemljoradnik",
     "death_type": "poginuo",
     "death_date": "03.05.1945",
+    "death_place": "Duga Resa",
     "rank": "borac",
-    "unit_detail": "3. bataljon",
-    "death_place": "Duga Resa"
+    "unit_detail": "3. bataljon"
   },
   {
     "soldier_id": "0041900205",
@@ -60306,33 +60310,6 @@
     ],
     "occupation": "službenik",
     "unit_detail": "2. bataljon"
-  },
-  {
-    "soldier_id": "0041900180",
-    "last_name": "Janetić",
-    "middle_name": "Steve",
-    "first_name": "Momčilo",
-    "fathers_name": "Stevo",
-    "full_name": "Janetić Steve Momčilo",
-    "additional_info": "Spisak poginulih i umrlih boraca narodnooslobodilačkog rata opštine Teslić: r. 1921, Teslić, Srbin, radnik, borac 5 crnogorske brigade od 15. 12. 1942, poginuo 14. 6. 1943. na Sutjesci",
-    "birth_year": "1921",
-    "pdf_file": "teslic-u-nob-borci.pdf",
-    "pdf_page": 39,
-    "pdf_x": 37.9,
-    "pdf_y": 299.7,
-    "pdf_x_end": 390.3,
-    "pdf_y_end": 333.2,
-    "pdf_x_left": 37.9,
-    "former_ids": [
-      "0122942447"
-    ],
-    "ethnicity": "Srbin",
-    "occupation": "radnik",
-    "birth_place": "Teslić",
-    "death_type": "poginuo",
-    "death_date": "14.06.1943",
-    "death_place": "Sutjeska",
-    "rank": "borac"
   },
   {
     "soldier_id": "0041900067",
@@ -60840,11 +60817,11 @@
     "former_ids": [
       "0122961139"
     ],
-    "rank": "borac",
-    "birth_place": "Rašćani",
     "death_type": "poginuo",
     "death_date": "06.1943",
-    "death_place": "Sutjeska, Tjentište"
+    "death_place": "Sutjeska, Tjentište",
+    "rank": "borac",
+    "birth_place": "Rašćani"
   },
   {
     "soldier_id": "0041900191",
@@ -61183,8 +61160,8 @@
     "birth_place": "Brestica, Nikšić",
     "ethnicity": "Crnogorac",
     "death_type": "poginuo",
-    "death_date": "05.1945",
-    "death_place": "Zagreb, bolnica",
+    "death_date": "04.1945",
+    "death_place": "Sremski front",
     "from_columns": [
       "death_type",
       "death_date",
@@ -61229,7 +61206,11 @@
       "born": [
         "1922"
       ]
-    }
+    },
+    "family_fields": [
+      "death_date",
+      "death_place"
+    ]
   },
   {
     "soldier_id": "0041900069",
@@ -61716,11 +61697,11 @@
     "former_ids": [
       "0122961162"
     ],
-    "rank": "borac",
-    "birth_place": "Baljci",
     "death_type": "poginuo",
     "death_date": "05.1943",
-    "death_place": "Sutjeska"
+    "death_place": "Sutjeska",
+    "rank": "borac",
+    "birth_place": "Baljci"
   },
   {
     "soldier_id": "0041900161",
@@ -62528,6 +62509,9 @@
     "pdf_x_left": 38.2,
     "birth_place": "Sukobin, Ulcinj",
     "ethnicity": "Albanac",
+    "death_type": "poginuo",
+    "death_date": "10.03.1945",
+    "death_place": "kod Trnova u Bosna",
     "from_columns": [
       "death_type",
       "death_date",
@@ -62557,9 +62541,6 @@
       "0122924732"
     ],
     "unit_detail": "2. bataljon",
-    "death_type": "poginuo",
-    "death_date": "10.03.1945",
-    "death_place": "kod Trnova u Bosna",
     "variants": {
       "death": [
         {
@@ -63525,7 +63506,7 @@
     "ethnicity": "Crnogorac",
     "death_type": "poginuo",
     "death_date": "25.02.1943",
-    "death_place": "Konjic",
+    "death_place": "Neretva, Konjic",
     "from_columns": [
       "death_type",
       "death_date",
@@ -64276,8 +64257,8 @@
     "occupation": "tehničar",
     "death_type": "poginuo",
     "death_date": "17.03.1945",
-    "party": "KPJ",
-    "death_place": "Trnovo, Sarajevo"
+    "death_place": "Trnovo, Sarajevo",
+    "party": "KPJ"
   },
   {
     "soldier_id": "0041900193",
@@ -64419,6 +64400,69 @@
     ]
   },
   {
+    "soldier_id": "0041900215",
+    "last_name": "Šaranović",
+    "middle_name": "Mihaila",
+    "first_name": "Milovan",
+    "fathers_name": "Mihailo",
+    "full_name": "Šaranović Mihaila Milovan",
+    "additional_info": "Spomenica crnogorskim antifašistima 1941-1945, Danilovgrad: godina rođenja 1910; mjesto rođenja Potkraj Š; godina smrti 1943; mjesto pogibije Slovenija",
+    "birth_year": "1910",
+    "pdf_file": "spomenica-crnogorskim-antifasistima.pdf",
+    "pdf_page": 118,
+    "pdf_x": 103.2,
+    "pdf_y": 237.8,
+    "pdf_x_end": 505.9,
+    "pdf_y_end": 246.8,
+    "birth_place": "Maribor, Maribor-Center",
+    "ethnicity": "Crnogorac",
+    "death_type": "poginuo",
+    "death_date": "31.07.1943",
+    "death_place": "Žužemberk",
+    "from_columns": [
+      "death_type",
+      "death_date",
+      "death_place"
+    ],
+    "other_sources": [
+      {
+        "soldier_id": "9001001008",
+        "name": "Šaranović Milovan",
+        "additional_info": "Rođen 2Q-IX-1913 u Podkraju, Dani/ovgrad, Crna Gora. Oficir. Član KPJ od aprila 1942. U NOB stupio 1941. Poginuo 31-VII-1943 u Žužemberku. Za narodnog heroja proglašen 25-X-1943.",
+        "source_url": "https://biblioteka.poreklo.rs/ResCarta/jsp/RcWebImageViewer.jsp?doc_id=6b106046-9636-495b-a1d2-ee797e7c60e3/00000001/00000001/00001279&pg_seq=782",
+        "source_page": 760
+      },
+      {
+        "soldier_id": "9002001114",
+        "name": "Šaranović Mihaila Milovan",
+        "additional_info": "Rođen je 20. septembra 1910. godine u selu Potkraj, Danilovgrad, Crna Gora. … Narodnim herojem proglašen je 25. oktobra 1943. godine.",
+        "source_url": "https://biblioteka.poreklo.rs/ResCarta/jsp/RcWebImageViewer.jsp?doc_id=6b106046-9636-495b-a1d2-ee797e7c60e3/00000001/00000001/00007645&pg_seq=243",
+        "source_page": 239
+      },
+      {
+        "soldier_id": "9214141030",
+        "name": "Šaranović Milovan",
+        "additional_info": "ŠARANOVIĆ Milovan (Danilovgrad, 1913–1943), oficir, narodni heroj. Gimnaziju učio u Danilovgradu i Podgorici. Vojnu akademiju završio u Beogradu. Bio je komandir čete, komandant bataljona u V crnogorskoj brigadi. Posle borbe kroz Bosnu postavljen za zamenika komandanta V crnogorske brigade. Upućen u Sloveniju u pomoć slovenačkim partizanima, a 1943. godine postao načelnik Glavnog štaba za Sloveniju.",
+        "source_url": "https://biblioteka.poreklo.rs/ResCarta/jsp/RcWebImageViewer.jsp?doc_id=6b106046-9636-495b-a1d2-ee797e7c60e3/00000001/00000001/00007956&pg_seq=141",
+        "source_page": 139
+      },
+      {
+        "soldier_id": "9020008001",
+        "name": "Šaranović (Mihailo) Milovan",
+        "additional_info": "rođen 1910, Maribor (del) (Maribor-Center). Crnogorac, poginuo 1943. u NOBu, Novo mesto",
+        "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/Slo.pdf#page=287",
+        "source_page": 287
+      }
+    ],
+    "former_ids": [
+      "0122021114"
+    ],
+    "occupation": "oficir",
+    "rank": "komandir čete, komandant bataljona",
+    "party": "KPJ 1942",
+    "birth_date": "20.09.1910"
+  },
+  {
     "soldier_id": "0041900081",
     "last_name": "Savić",
     "middle_name": "Pere",
@@ -64432,11 +64476,11 @@
     "former_ids": [
       "0122961128"
     ],
-    "rank": "borac",
-    "birth_place": "Eminovo Selo",
     "death_type": "poginuo",
     "death_date": "03.1943",
-    "death_place": "Bileća"
+    "death_place": "Bileća",
+    "rank": "borac",
+    "birth_place": "Eminovo Selo"
   },
   {
     "soldier_id": "0041900080",
@@ -64452,11 +64496,11 @@
     "former_ids": [
       "0122961127"
     ],
-    "rank": "borac",
-    "birth_place": "Eminovo Selo",
     "death_type": "poginuo",
     "death_date": "02.1943",
     "death_place": "Nevesinje",
+    "rank": "borac",
+    "birth_place": "Eminovo Selo",
     "other_sources": [
       {
         "soldier_id": "9022016123",
@@ -64629,11 +64673,11 @@
     "former_ids": [
       "0122961130"
     ],
-    "rank": "borac",
-    "birth_place": "Mokronoge",
     "death_type": "poginuo",
     "death_date": "06.1944",
-    "death_place": "Donji Vakuf"
+    "death_place": "Donji Vakuf",
+    "rank": "borac",
+    "birth_place": "Mokronoge"
   },
   {
     "soldier_id": "0041900077",
@@ -64741,11 +64785,11 @@
     "former_ids": [
       "0122961133"
     ],
-    "rank": "borac",
-    "birth_place": "Oplećani",
     "death_type": "poginuo",
     "death_date": "03.1943",
-    "death_place": "Nevesinje"
+    "death_place": "Nevesinje",
+    "rank": "borac",
+    "birth_place": "Oplećani"
   },
   {
     "soldier_id": "0041900084",
@@ -64761,11 +64805,11 @@
     "former_ids": [
       "0122961132"
     ],
-    "rank": "borac",
-    "birth_place": "Oplećani",
     "death_type": "poginuo",
     "death_date": "03.1943",
-    "death_place": "Crna Gora"
+    "death_place": "Crna Gora",
+    "rank": "borac",
+    "birth_place": "Oplećani"
   },
   {
     "soldier_id": "0041900126",
@@ -65114,7 +65158,7 @@
     "last_name": "Ućukalo",
     "middle_name": "Mlade",
     "first_name": "Miško",
-    "fathers_name": "Mlade",
+    "fathers_name": "Mlado",
     "full_name": "Ućukalo Mlade Miško",
     "additional_info": "Poginuli Srbi iz Duvna u NOR-u 1941–1945, Oplećani: 25. Ućukalo Mlade Miško, 1916, 03.1943.  _jubuša–Duvno borac 5. proleterske brig..",
     "birth_year": "1916",
@@ -65123,11 +65167,11 @@
     "former_ids": [
       "0122961134"
     ],
-    "rank": "borac",
-    "birth_place": "Oplećani",
     "death_type": "poginuo",
     "death_date": "03.1943",
-    "death_place": "Ljubuša, Duvno"
+    "death_place": "Ljubuša, Duvno",
+    "rank": "borac",
+    "birth_place": "Oplećani"
   },
   {
     "soldier_id": "0041900047",
@@ -65199,31 +65243,11 @@
     "former_ids": [
       "0122961164"
     ],
-    "rank": "borac",
-    "birth_place": "Baljci",
     "death_type": "poginuo",
     "death_date": "05.1942",
-    "death_place": "Pakline, Duvno"
-  },
-  {
-    "soldier_id": "0041900091",
-    "last_name": "Velimir",
-    "middle_name": "Vukana",
-    "first_name": "Risto",
-    "fathers_name": "Vukan",
-    "full_name": "Velimir Vukana Risto",
-    "additional_info": "Poginuli Srbi iz Duvna u NOR-u 1941–1945, Baljci: 80. Velimir Vukana Risto, 1912, 06—1943. Tjentište—Sutjeska borac 5. proleterske brig..",
-    "birth_year": "1912",
-    "source_url": "https://biblioteka.poreklo.rs/ResCarta/jsp/RcWebImageViewer.jsp?doc_id=a6066c5f-b991-4ae6-a91a-8680f563062a/00000001/00000001/00003619&pg_seq=330",
-    "source_page": 423,
-    "former_ids": [
-      "0122961159"
-    ],
+    "death_place": "Pakline, Duvno",
     "rank": "borac",
-    "birth_place": "Baljci",
-    "death_type": "poginuo",
-    "death_date": "06.1943",
-    "death_place": "Sutjeska, Tjentište"
+    "birth_place": "Baljci"
   },
   {
     "soldier_id": "0041900011",
@@ -65928,6 +65952,77 @@
     "rank": "borac"
   },
   {
+    "soldier_id": "0041900214",
+    "last_name": "Vujošević",
+    "middle_name": "Ilijin",
+    "first_name": "Zarija",
+    "fathers_name": "Ilija",
+    "full_name": "Vujošević Ilijin Zarija",
+    "additional_info": "Spomenica crnogorskim antifašistima 1941-1945, Podgorica: godina rođenja 1903; mjesto rođenja Mataguži Zeta; godina smrti 1943; mjesto pogibije Konjic",
+    "birth_year": "1903",
+    "pdf_file": "spomenica-crnogorskim-antifasistima.pdf",
+    "pdf_page": 338,
+    "pdf_x": 61.6,
+    "pdf_y": 208.4,
+    "pdf_x_end": 450.2,
+    "pdf_y_end": 217.6,
+    "birth_place": "Ivanje, Nikšić",
+    "ethnicity": "Crnogorac",
+    "death_type": "poginuo",
+    "death_date": "03.1943",
+    "death_place": "Konjic",
+    "from_columns": [
+      "death_type",
+      "death_date",
+      "death_place"
+    ],
+    "other_sources": [
+      {
+        "soldier_id": "9001001141",
+        "name": "Vujošević Zarija",
+        "additional_info": "Rođen 20-III-1903 u Matagužu. Titograd (Podgorica), Crna Gora. Žandarm. Član KPJ od 1942. U NOB stupio 1941. Poginuo marta 1943 kod Konjica. Za narodnoe heroja proglašen 30-IV-1943.",
+        "source_url": "https://biblioteka.poreklo.rs/ResCarta/jsp/RcWebImageViewer.jsp?doc_id=6b106046-9636-495b-a1d2-ee797e7c60e3/00000001/00000001/00001279&pg_seq=884",
+        "source_page": 862
+      },
+      {
+        "soldier_id": "9002001263",
+        "name": "Vujošević Ilije Zarija",
+        "additional_info": "Rođen je 20. marta 1903. godine u Matagužima, Zeta, Podgorica, Crna Gora.",
+        "source_url": "https://biblioteka.poreklo.rs/ResCarta/jsp/RcWebImageViewer.jsp?doc_id=6b106046-9636-495b-a1d2-ee797e7c60e3/00000001/00000001/00007645&pg_seq=346",
+        "source_page": 342
+      },
+      {
+        "soldier_id": "9214260010",
+        "name": "Vujošević Zarija",
+        "additional_info": "VUJOŠEVIĆ Zarija (Mataguži, Podgorica, 1903 – Konjic, 1943), žandarm. Po odsluženju vojnog roka stupio u žandarmeriju. Prvih dana ustanka u Crnoj Gori stupio u partizane. Istakao se hrabrošću. Bio je borac V crnogorske proleterske brigade. Posle niza podviga postavljen je za komandanta 1. čete IV bataljona pomenute brigade. Poginuo je u borbama za Konjic. Narodni heroj.",
+        "source_url": "https://biblioteka.poreklo.rs/ResCarta/jsp/RcWebImageViewer.jsp?doc_id=6b106046-9636-495b-a1d2-ee797e7c60e3/00000001/00000001/00007956&pg_seq=260",
+        "source_page": 258
+      },
+      {
+        "soldier_id": "9160000004",
+        "name": "Vujošević Ilijin Zarija",
+        "additional_info": "Poginuli Kuči u NOR-u 1941-1945: narodni heroji: Vujošević Ilijin Zarija, 20. 3. 1903. g. Mataguži, 1943. g. Konjic..",
+        "source_url": "https://biblioteka.poreklo.rs/ResCarta/jsp/RcWebImageViewer.jsp?doc_id=324db83c-42bd-429c-80fc-afea5cb62257/00000001/00000001/00003507&pg_seq=887",
+        "source_page": 886
+      },
+      {
+        "soldier_id": "9023004012",
+        "name": "Vujošević (Ilja) Zarija",
+        "additional_info": "rođen 1903, Ivanje (Nikšić). Crnogorac, poginuo 1943. u NOBu, Konjic",
+        "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/Crg.pdf#page=117",
+        "source_page": 117
+      }
+    ],
+    "former_ids": [
+      "0122011141"
+    ],
+    "occupation": "žandarm",
+    "rank": "borac",
+    "unit_detail": "1. četa, 4. bataljon",
+    "party": "KPJ 1942",
+    "birth_date": "20.03.1903"
+  },
+  {
     "soldier_id": "0041900100",
     "last_name": "Vujučić",
     "middle_name": "Ristova",
@@ -66273,6 +66368,7 @@
     "birth_place": "Eminovo Selo, Duvno",
     "ethnicity": "Srbin",
     "death_type": "poginuo",
+    "death_date": "02.1943",
     "death_place": "Nevesinje",
     "from_columns": [
       "death_type",
@@ -66291,8 +66387,7 @@
     "former_ids": [
       "0122961129"
     ],
-    "rank": "borac",
-    "death_date": "02.1943"
+    "rank": "borac"
   },
   {
     "soldier_id": "0041900144",

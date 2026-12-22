@@ -1484,7 +1484,7 @@ export const familyContributions: FamilyContribution[] = [
     date: '2026-11',
   },
   {
-    soldierId: '0036900010', // Perera-Matić Davida Izidor, 1. dalmatinska: a reader's form of 2026-11-25 08:24 (A. Krstulović) with his photo
+    soldierId: '0040001041', // Perera-Matić Davida Izidor, 4. proleterska (0036900010 before the rebuild of 2026-12-22): a reader's form of 2026-11-25 08:24 (A. Krstulović) with his photo
     photo: '0036900010-1.jpg',
     from: 'A. Krstulović',
     origin: 'visitor', // a reader, no relation given (the lead, 2026-11-28: non-family notes carry origin 'visitor')
@@ -2106,7 +2106,7 @@ export const familyContributions: FamilyContribution[] = [
     date: '2026-12',
   },
   {
-    soldierId: '0122974241', // Murn Alojz of Milwaukee and Podgrad, Porodična arhiva 9990000146: his son's missing-fighter form of 2026-12-10
+    soldierId: '0070900014', // Murn Alojz of Milwaukee and Podgrad, Tomšičeva (0122974241 before 2026-12-22), Porodična arhiva 9990000146: his son's missing-fighter form of 2026-12-10
     // 00:07 (text and photos yes, name no), four photos, the coloured copy left out; not the Tomšičeva's Murn Alojz of Mirna Peč
     photo: '0122974241-1.jpg',
     photoCaption: 'U partizanskoj uniformi',
@@ -2150,7 +2150,7 @@ export const familyContributions: FamilyContribution[] = [
     date: '2026-12',
   },
   {
-    soldierId: '0133021314', // Džalto Mate Perica of Livno (the census's Pero; Porodična arhiva 9990000151, same_as 9022021314): his grandson's
+    soldierId: '0122974738', // Džalto Mate Perica of Livno (0133021314 before 2026-12-22; the census's Pero; Porodična arhiva 9990000151, same_as 9022021314): his grandson's
     // form of 2026-12-16 15:46 (text and name yes, no photo); his son is Tomislav 0112000105 of the Vrhovni štab. His words, his ijekavica
     text: 'U mladosti HSS-ovac, zatim jedan od prijeratnih sekretara KPJ, vlasnik krojačkog obrta i član KUD-a Dinara u glazbenoj i dramskoj sekciji. Poslije ubistva Stjepana Radića bio je politički zatvorenik u Kraljevini Jugoslaviji. Pod ustaškom okupacijom djelovao je u Livnu u organizaciji pokreta otpora. U jesen 1943. uhapšen je i odveden u koncentracijski logor Jasenovac, gdje je u proljeće 1944. ubijen. Nosilac Partizanske spomenice. Pravo ime mu nije bilo Pero, nego Perica.',
     from: 'D. Vidović, unuk',
@@ -2207,6 +2207,28 @@ export const familyContributions: FamilyContribution[] = [
     // name yes); the place of death patched, Pleternica for the census's "Pokternica"
     text: 'Otac Đurica došao je po njegove ostatke kako bi ga pokopao u Kikindi.',
     from: 'I. Pavlov, unuk',
+    date: '2026-12',
+  },
+  {
+    soldierId: '0070900015', // Medved Jože Maksimiljan "Bojan" of Šentvid pri Stični, Tomšičeva, Porodična arhiva 9990000152:
+    // Dr. T. Teropšič's biography of 2026-12-17 (publish whole or in extracts; the family's written consent), his Slovene, cut
+    photo: '9990000152-1.jpg',
+    photoFrom: 'Arhiv družine Medved',
+    photoCaption: 'Maksimiljan Medved, foto portret.',
+    text: 'Maksimiljan Medved, za prijatelje Maks, se je rodil 15. oktobra 1923 v Št. Vidu pri Stični, v številni kmečki družini mami Karolini Jereb in očetu Jožetu Medvedu. Šolanje je nadaljeval na moški realni gimnaziji v Ljubljani. Obiskoval je tudi glasbeno šolo in lepo igral na harmoniko. Bil je napredno usmerjen in se zelo zgodaj povezal z Osvobodilno fronto Slovenskega naroda. Ob kapitulaciji jugoslovanske kraljeve vojske je zbiral odvrženo orožje in zaboje streliva. Vse zbrano je januarja 1942 predal partizanom. V letu 1942 so ga aretirali italijanski karabinjeri, ga zaprli in tudi kmalu izpustili. Leta 1943 je maturiral. Ob kapitulaciji Italije leta 1943 je vstopil v Loško partizansko brigado. Njegovi soborci so ga poznali pod partizanskim imenom Bojan. Ob jesenski nemški ofenzivi leta 1943 je bil pri Cerkniškem jezeru težko ranjen v nogo. Po ozdravitvi je postal borec Tomšičeve brigade, s katero je prišel konec leta 1943 v Brkine. Januarja 1944 so Bojana poslali v Slovensko Istro, da bi pomagal pri delu z mladino, ki ga je hitro vzljubila. Lepo je igral harmoniko in rad je prepeval pesmi. Mladino je učil partizanskih pesmi in krajših iger. Bojana so vključili v okrožni komite SKOJ za Južno Primorsko. Kmalu nato je bil postavljen za sekretarja SKOJa Srednjeprimorskega okrožja. Na Krasu je nadaljeval delo med mladimi Kraševci. Tu je padel 1. decembra 1944 v spopadu z italijanskimi fašisti v Pliskovici, v občini Sežana. Preden se je mrtev zgrudil, je zavpil »Smrt fašizmu.« Mrtvega so naložili na kmečki voz in odpeljali v Koprivo pred fašistično postojanko. Zvečer je mladina Koprive odpeljala voz in priljubljenega voditelja Bojana pokopala na vaškem pokopališču. Leta 1969 mu je bilo posmrtno podeljeno priznanje ob 25. letnici ustanovitve Srednjeprimorskega okrožja.',
+    from: 'dr Tomaž Teropšič, vojni istoričar',
+    origin: 'visitor',
+    date: '2026-12',
+  },
+  {
+    soldierId: '0122974740', // Medved Jože Anton "Tone", born in Ljubljana, Porodična arhiva 9990000153: the same mail
+    photo: '9990000153-1.jpg',
+    photoFrom: 'Arhiv družine Medved',
+    photoCaption: 'Anton Medved, foto portret oficirja Jugoslovanske armade, 1946.',
+    pieces: [{ kind: 'photo', file: '9990000153-2.jpg', caption: 'Anton Medved, foto portret, 1957.' }],
+    text: 'Anton Medved, za prijatelje Tone, se je rodil 6. januarja 1927 v Ljubljani, v številni kmečki družini mami Karolini Jereb in očetu Jožetu Medvedu. Osnovno šolo je končal v Št. Vidu pri Stični v Sloveniji. Septembra 1943 so ga mobilizirali v Narodnoosvobodilno vojsko in partizanske odrede Slovenije (NOV in POS). Bil je v komandi mesta Stična – Grosuplje. Nato je bil dejaven v Dolenjskem partizanskem odredu, kjer je bil mitraljezec in nato vodnik zaščitnega voda. Bojeval se je proti nemškemu, nacističnemu okupatorju. Njegov starejši brat Maksimiljan Medved – Bojan je bil prav tako partizan. Padel je 1. decembra 1944 v spopadu z italijanskimi fašisti v občini Sežana. Tone je po 2. svetovni vojni bil v Korpusu narodne obrambe Jugoslavije (KNOJ), kjer so ga sprejeli v Komunistično partijo Jugoslavije. Konec leta 1948 se je v Ljubljani zaposlil na Državnem sekretariatu za notranje zadeve LRS. Leta 1966 je bil imenovan za načelnika oddelka za notranje zadeve Skupščine občine Sevnica. Leta 1980 je sklenil delovno razmerje v Upravi javne varnosti v Krškem kot načelnik oddelka za zatiranje kriminalitete in se na tem delovnem mestu upokojil leta 1982. Umrl je 23. julija 1988 v Ljubljani. Za svoje delo je Anton Medved prejel red zaslug za narod III. stopnje Socialistične federativne republike Jugoslavije, medaljo za hrabrost SFRJ in red zaslug za narod s srebrno zvezdo SFRJ (1976).',
+    from: 'dr Tomaž Teropšič, vojni istoričar',
+    origin: 'visitor',
     date: '2026-12',
   },
 ]

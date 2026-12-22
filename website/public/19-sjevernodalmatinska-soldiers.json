@@ -37042,8 +37042,8 @@
     "occupation": "zemljoradnik",
     "death_type": "poginuo",
     "death_date": "04.10.1943",
-    "rank": "borac",
-    "death_place": "Skradin"
+    "death_place": "Skradin",
+    "rank": "borac"
   },
   {
     "soldier_id": "0079900038",
@@ -37137,8 +37137,8 @@
     "ethnicity": "Hrvat",
     "death_type": "poginuo",
     "death_date": "11.1944",
-    "rank": "borac",
-    "death_place": "Banjevci, Stankovci"
+    "death_place": "Banjevci, Stankovci",
+    "rank": "borac"
   },
   {
     "soldier_id": "0079900208",
@@ -37555,7 +37555,7 @@
     "occupation": "ribar",
     "death_type": "poginuo",
     "death_date": "12.1943",
-    "death_place": "kod Livna u istoj jedinici"
+    "death_place": "Livno"
   },
   {
     "soldier_id": "0079900283",
@@ -37766,7 +37766,7 @@
     "ethnicity": "Hrvat",
     "death_type": "poginuo",
     "death_date": "krajem travnja 1945",
-    "death_place": "Benkovac",
+    "death_place": "na Grobničkom polju",
     "from_columns": [
       "death_type",
       "death_date",
@@ -37896,8 +37896,8 @@
     "ethnicity": "Hrvat",
     "occupation": "zemljoradnik",
     "death_type": "poginuo",
-    "rank": "puškomitraljezac",
-    "death_place": "Rupa, Skradin"
+    "death_place": "Rupa, Skradin",
+    "rank": "puškomitraljezac"
   },
   {
     "soldier_id": "0079900290",
@@ -38170,8 +38170,8 @@
     "occupation": "zemljoradnik",
     "death_type": "poginuo",
     "death_date": "proljeće 1944",
-    "rank": "borac",
-    "death_place": "Bukovica"
+    "death_place": "Bukovica",
+    "rank": "borac"
   },
   {
     "soldier_id": "0079900297",
@@ -39733,8 +39733,8 @@
       "0122970996"
     ],
     "occupation": "naučnik-mehaničar",
-    "rank": "borac",
-    "death_place": "Lika, Gračac"
+    "death_place": "Lika, Gračac",
+    "rank": "borac"
   },
   {
     "soldier_id": "0079900331",
@@ -40613,7 +40613,7 @@
     "ethnicity": "Hrvat",
     "death_type": "poginuo",
     "death_date": "10.06.1944",
-    "death_place": "Karin",
+    "death_place": "Karin, Obrovac",
     "from_columns": [
       "death_type",
       "death_date",
@@ -40693,8 +40693,8 @@
     "ethnicity": "Hrvat",
     "death_type": "poginuo",
     "death_date": "krajem 1943",
-    "rank": "vodnik",
-    "death_place": "Karin, Obrovac"
+    "death_place": "Karin, Obrovac",
+    "rank": "vodnik"
   },
   {
     "soldier_id": "0079900361",
@@ -40987,7 +40987,7 @@
     "ethnicity": "Hrvat",
     "death_type": "poginuo",
     "death_date": "11.1943",
-    "death_place": "Na vrljiki",
+    "death_place": "Vrlika",
     "from_columns": [
       "death_type",
       "death_date",
@@ -41615,7 +41615,7 @@
     "occupation": "seljak",
     "death_type": "poginuo",
     "death_date": "proljeće 1944",
-    "death_place": "kod Kistanja",
+    "death_place": "Kistanje",
     "rank": "borac",
     "unit_detail": "4. bataljon, 5. brigada",
     "birth_place": "Vrace, Gračac"
@@ -41988,8 +41988,8 @@
       "0122971199"
     ],
     "occupation": "krojačka radnica",
-    "rank": "borac",
-    "death_place": "Zaton"
+    "death_place": "Zaton",
+    "rank": "borac"
   },
   {
     "soldier_id": "0079900372",
@@ -42010,7 +42010,7 @@
     "ethnicity": "Hrvat",
     "death_type": "poginuo",
     "death_date": "06.1944",
-    "death_place": "Danilo Biranj",
+    "death_place": "Danilo Kraljice",
     "from_columns": [
       "death_type",
       "death_date",
@@ -42517,9 +42517,9 @@
     "occupation": "zemljoradnik",
     "death_type": "poginuo",
     "death_date": "30.03.1944",
+    "death_place": "kod Perušića u Lici",
     "rank": "borac",
-    "unit_detail": "1. primorska četa, 2. bataljon, 3. brigada",
-    "death_place": "kod Perušića u Lici"
+    "unit_detail": "1. primorska četa, 2. bataljon, 3. brigada"
   },
   {
     "soldier_id": "0079900378",
@@ -42752,7 +42752,7 @@
     "ethnicity": "Hrvat",
     "death_type": "poginuo",
     "death_date": "1943",
-    "death_place": "Livno, Bosna",
+    "death_place": "Golubić, Strmica, Knin",
     "from_columns": [
       "death_type",
       "death_date",
@@ -42771,7 +42771,15 @@
       "0122971317"
     ],
     "occupation": "pomorac",
-    "rank": "borac"
+    "rank": "borac",
+    "variants": {
+      "death": [
+        {
+          "date": "1943",
+          "place": "Livno, Bosna"
+        }
+      ]
+    }
   },
   {
     "soldier_id": "0079900386",
@@ -44679,7 +44687,7 @@
     "ethnicity": "Hrvat",
     "death_type": "poginuo",
     "death_date": "11.1944",
-    "death_place": "Knin",
+    "death_place": "Pađeni, Knin",
     "from_columns": [
       "death_type",
       "death_date",
@@ -44757,7 +44765,7 @@
     "last_name": "Klarić",
     "middle_name": "Dunka",
     "first_name": "Milan",
-    "fathers_name": "Dunka",
+    "fathers_name": "Dunko",
     "full_name": "Klarić Dunka Milan",
     "additional_info": "rođen 1910. u Šibeniku, bravar-mehaničar, Hrvat. U trenutku kapitulacije Italije stupa u NOV u 19. diviziju. Poginuo je krajem 1943. godine u borbama protiv Nijemaca nedaleko od Kistanja, kao borac 5. brigade te divizije.",
     "birth_year": "1910",
@@ -44788,8 +44796,8 @@
       "0122971739"
     ],
     "occupation": "bravar-mehaničar",
-    "rank": "borac",
-    "death_place": "Kistanje"
+    "death_place": "Kistanje",
+    "rank": "borac"
   },
   {
     "soldier_id": "0079900434",
@@ -44954,7 +44962,7 @@
     "ethnicity": "Hrvat",
     "death_type": "poginuo",
     "death_date": "12.1943",
-    "death_place": "Livno, Bosna",
+    "death_place": "Popina, Lika",
     "from_columns": [
       "death_type",
       "death_date",
@@ -44975,10 +44983,6 @@
     "occupation": "učenik",
     "variants": {
       "death": [
-        {
-          "date": "12.1943",
-          "place": "Popina, Lika"
-        },
         {
           "date": "1944",
           "place": "Livno, Bosna"
@@ -45867,7 +45871,7 @@
     "ethnicity": "Hrvat",
     "death_type": "poginuo",
     "death_date": "12.1944",
-    "death_place": "Strmica",
+    "death_place": "Strmica, Knin",
     "from_columns": [
       "death_type",
       "death_date",
@@ -45891,7 +45895,7 @@
       "death": [
         {
           "date": "1943",
-          "place": "Strmica"
+          "place": "Strmica, Knin"
         }
       ]
     }
@@ -46102,7 +46106,7 @@
     "ethnicity": "Srbin",
     "occupation": "zemljoradnik",
     "death_type": "poginuo",
-    "death_place": "kod Međara",
+    "death_place": "Međare",
     "rank": "borac"
   },
   {
@@ -46220,8 +46224,8 @@
     "occupation": "zemljoradnik",
     "death_type": "poginuo",
     "death_date": "03.1944",
-    "rank": "mitraljezac",
-    "death_place": "Benkovac"
+    "death_place": "Benkovac",
+    "rank": "mitraljezac"
   },
   {
     "soldier_id": "0079900466",
@@ -48609,7 +48613,7 @@
     "ethnicity": "Srbin",
     "death_type": "poginuo",
     "death_date": "jesen 1943",
-    "death_place": "Krupa, Dalmacija",
+    "death_place": "Krupa",
     "from_columns": [
       "death_type",
       "death_date",
@@ -49032,8 +49036,8 @@
       "0122972250"
     ],
     "occupation": "zemljoradnik",
-    "rank": "borac",
     "death_place": "Lika",
+    "rank": "borac",
     "variants": {
       "death": [
         {
@@ -49473,7 +49477,7 @@
     "ethnicity": "Hrvat",
     "occupation": "zemljoradnik",
     "death_type": "poginuo",
-    "death_place": "u Bukovici"
+    "death_place": "Bukovica"
   },
   {
     "soldier_id": "0079900245",
@@ -49800,8 +49804,8 @@
     "occupation": "zemljoradnik",
     "death_type": "poginuo",
     "death_date": "06.1944",
-    "rank": "borac",
-    "death_place": "Vrane, Biograd n/m"
+    "death_place": "Vrane, Biograd n/m",
+    "rank": "borac"
   },
   {
     "soldier_id": "0079900512",
@@ -49862,7 +49866,7 @@
     "ethnicity": "Hrvat",
     "death_type": "poginuo",
     "death_date": "09.1944",
-    "death_place": "Klis",
+    "death_place": "Benkovac",
     "from_columns": [
       "death_type",
       "death_date",
@@ -49882,10 +49886,6 @@
     ],
     "variants": {
       "death": [
-        {
-          "date": "09.1944",
-          "place": "Benkovac"
-        },
         {
           "date": "1943",
           "place": "Klis"
@@ -50098,9 +50098,9 @@
     "occupation": "zemljoradnik",
     "death_type": "poginuo",
     "death_date": "11.1943",
+    "death_place": "kod Kovče, kod Vodica",
     "rank": "borac",
-    "unit_detail": "4. bataljon, 5. brigada",
-    "death_place": "kod Kovče, kod Vodica"
+    "unit_detail": "4. bataljon, 5. brigada"
   },
   {
     "soldier_id": "0079900520",
@@ -50125,7 +50125,7 @@
     "occupation": "zemljoradnik",
     "death_type": "poginuo",
     "death_date": "24.10.1943",
-    "death_place": "kod Vrane nedaleko od Biograda n/m"
+    "death_place": "Vrane, Biograd n/m"
   },
   {
     "soldier_id": "0079900521",
@@ -51248,9 +51248,9 @@
     "occupation": "zemljoradnik",
     "death_type": "poginuo",
     "death_date": "11.1944",
+    "death_place": "Pađeni, Knin",
     "rank": "borac",
-    "unit_detail": "1. bataljon, 5. brigada",
-    "death_place": "Pađeni, Knin"
+    "unit_detail": "1. bataljon, 5. brigada"
   },
   {
     "soldier_id": "0079900167",
@@ -51291,7 +51291,15 @@
     ],
     "occupation": "seljak",
     "rank": "borac",
-    "unit_detail": "1. bataljon, 5. brigada"
+    "unit_detail": "1. bataljon, 5. brigada",
+    "variants": {
+      "death": [
+        {
+          "date": "1943",
+          "place": "Drenovača, Hrvatska"
+        }
+      ]
+    }
   },
   {
     "soldier_id": "0079900051",
@@ -51609,7 +51617,7 @@
     "ethnicity": "Hrvat",
     "death_type": "poginuo",
     "death_date": "1944",
-    "death_place": "Gobluća",
+    "death_place": "kod Guduče, kod sela Rasline",
     "from_columns": [
       "death_type",
       "death_date",
@@ -51981,9 +51989,9 @@
       "0122972597"
     ],
     "occupation": "radnik",
+    "death_place": "Karin",
     "rank": "puškomitraljezac",
     "unit_detail": "2. bataljon, 6. brigada",
-    "death_place": "Karin",
     "variants": {
       "born": [
         "1920"
@@ -52204,7 +52212,7 @@
     "occupation": "zemljoradnik",
     "death_type": "poginuo",
     "death_date": "06.1944",
-    "death_place": "kod Polače nedaleko od Benkovca",
+    "death_place": "Polača, Benkovac",
     "rank": "borac"
   },
   {
@@ -52811,7 +52819,7 @@
     "ethnicity": "Hrvat",
     "death_type": "poginuo",
     "death_date": "06.1944",
-    "death_place": "Dobra voda Pris",
+    "death_place": "Vrane, Biograd",
     "from_columns": [
       "death_type",
       "death_date",
@@ -52834,8 +52842,8 @@
     "variants": {
       "death": [
         {
-          "date": "06.1944",
-          "place": "Vrane, Biograd"
+          "date": "1944",
+          "place": "Dobra voda Pris"
         }
       ]
     }
@@ -53063,8 +53071,8 @@
     "occupation": "zemljoradnik",
     "death_type": "poginuo",
     "death_date": "10.1944",
-    "rank": "borac",
-    "death_place": "Zadar"
+    "death_place": "Zadar",
+    "rank": "borac"
   },
   {
     "soldier_id": "0079900607",
@@ -53160,6 +53168,7 @@
     "ethnicity": "Hrvat",
     "death_type": "poginuo",
     "death_date": "02.1944",
+    "death_place": "U Lici",
     "from_columns": [
       "death_type",
       "death_date",
@@ -53178,8 +53187,7 @@
       "0122972652"
     ],
     "occupation": "zemljoradnik",
-    "rank": "delegat voda",
-    "death_place": "kod Široke Kule u Lici"
+    "rank": "delegat voda"
   },
   {
     "soldier_id": "0079900568",
@@ -53279,8 +53287,8 @@
     "birth_place": "Bičine",
     "death_type": "poginuo",
     "death_date": "1946",
-    "rank": "borac",
-    "death_place": "Poličnik, Zadar"
+    "death_place": "Poličnik, Zadar",
+    "rank": "borac"
   },
   {
     "soldier_id": "0079900017",
@@ -53567,7 +53575,7 @@
     "occupation": "radnik",
     "death_type": "poginuo",
     "death_date": "07.05.1945",
-    "death_place": "na Ćićariji u završnim borbama za oslobođenje Istre",
+    "death_place": "na Ćićariji",
     "rank": "komandir voda"
   },
   {
@@ -55153,6 +55161,10 @@
     "pdf_y": 481.5,
     "pdf_x_end": 509.4,
     "pdf_y_end": 575.4,
+    "death_place": "Doljani, Lika",
+    "manual_fields": [
+      "death_place"
+    ],
     "former_ids": [
       "0122972965"
     ],
@@ -55160,8 +55172,7 @@
     "ethnicity": "Hrvat",
     "occupation": "zemljoradnik",
     "death_type": "poginuo",
-    "death_date": "11.1943",
-    "death_place": "Doljani, Lika"
+    "death_date": "11.1943"
   },
   {
     "soldier_id": "0079900631",
@@ -55510,11 +55521,11 @@
     "ethnicity": "Hrvat",
     "occupation": "zemljoradnik",
     "death_type": "poginuo",
+    "death_place": "Aržano, Sinj",
     "rank": "borac",
     "unit_detail": "1. primorska četa, 6. brigada",
     "party": "KPJ",
-    "death_date": "11.1943",
-    "death_place": "Aržano, Sinj"
+    "death_date": "11.1943"
   },
   {
     "soldier_id": "0079900052",
@@ -55773,7 +55784,7 @@
     "occupation": "zemljoradnik",
     "death_type": "poginuo",
     "death_date": "04.1945",
-    "death_place": "na Katarini za oslobođenje Rijeke",
+    "death_place": "Katarina",
     "rank": "borac"
   },
   {
@@ -55825,8 +55836,8 @@
     "birth_place": "Prvić-Šepurina",
     "ethnicity": "Hrvat",
     "death_type": "umro",
-    "rank": "bolničar",
-    "death_date": "krajem 1944"
+    "death_date": "krajem 1944",
+    "rank": "bolničar"
   },
   {
     "soldier_id": "0079900645",

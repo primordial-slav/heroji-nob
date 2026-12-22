@@ -209,6 +209,10 @@
     "variants": {
       "death": [
         {
+          "date": "1944",
+          "place": "Zelengora"
+        },
+        {
           "date": "07.1944",
           "place": "na Breševu, Sanski Most"
         }
@@ -53754,12 +53758,6 @@
     "variants": {
       "born": [
         "1920"
-      ],
-      "death": [
-        {
-          "date": "1942",
-          "place": "Tičevo b. graho"
-        }
       ]
     }
   },
@@ -60609,9 +60607,9 @@
     ],
     "occupation": "zemljoradnik",
     "death_type": "poginuo",
-    "birth_place": "Kesići, Bosansko Grahovo",
     "death_date": "krajem 1942",
-    "death_place": "Ključ"
+    "death_place": "Ključ",
+    "birth_place": "Kesići, Bosansko Grahovo"
   },
   {
     "soldier_id": "0011900048",
@@ -61111,7 +61109,6 @@
     "former_ids": [
       "0122939906"
     ],
-    "birth_place": "Bucalo Vuje Mirko",
     "occupation": "sezonski radnik",
     "death_type": "poginuo",
     "death_date": "10.1942",
@@ -61337,32 +61334,51 @@
     "death_place": "Užice"
   },
   {
-    "soldier_id": "0011900087",
+    "soldier_id": "0011900139",
     "last_name": "Divac",
-    "middle_name": "Borisav",
-    "first_name": "Rasko",
-    "fathers_name": "Borisav",
-    "full_name": "Divac Borisav Rasko",
-    "additional_info": "Učesnici narodnooslobodilačkog pokreta iz Mileševskog sreza poginuli u toku Drugog svetskog rata, Ivanje: Divac Borisav Rasko, zemljoradnik, rođen 1926. godine u Divcima. Stupio u KNOJ početkom 1945. godine. Nastradao nesrećnim slučajem 8. oktobra 1945. godine u Stranjanima Livac Vasilija Vitomir, zemljoradnik, rođen 1922. godine u Sopotnici. Stupio u Četvrtu krajišku brigadu septembra 1943. godine. Poginuo ujesen 1944. godine u borbi protiv četnika.",
-    "birth_year": "1926",
+    "middle_name": "Vasilija",
+    "first_name": "Vitomir",
+    "fathers_name": "Vasilije",
+    "full_name": "Divac Vasilija Vitomir",
+    "additional_info": "Učesnici narodnooslobodilačkog pokreta iz Mileševskog sreza poginuli u toku Drugog svetskog rata, Ivanje: Divac Vasilija Vitomir, zemljoradnik, rođen 1922. godine u Sopotnici. Stupio u Četvrtu krajišku brigadu septembra 1943. godine. Poginuo ujesen 1944. godine u borbi protiv četnika.",
+    "birth_year": "1922",
     "source_url": "https://biblioteka.poreklo.rs/ResCarta/jsp/RcWebImageViewer.jsp?doc_id=16413af8-faa0-473d-b37a-f6c31262ee55/00000001/00000001/00007006&pg_seq=159",
     "source_page": 168,
+    "birth_place": "Sopotnica, Prijepolje",
+    "ethnicity": "Srbin",
+    "death_type": "poginuo",
+    "death_date": "jesen 1944",
+    "death_place": "Pljevlja",
+    "from_columns": [
+      "death_type",
+      "death_date",
+      "death_place"
+    ],
     "other_sources": [
       {
-        "soldier_id": "9187060004",
-        "name": "Divac Borisava Rasko",
-        "additional_info": "Poginuli borci narodnooslobodilačkog rata, Ivanje: Divac Borisava Rasko",
+        "soldier_id": "9025026356",
+        "name": "Divac (Vasilije) Vitomir",
+        "additional_info": "rođen 1925, Sopotnica (Prijepolje). Srbin, poginuo 1944. u NOBu, Pljevlja",
+        "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/Srb.pdf#page=1032",
+        "source_page": 1032
+      },
+      {
+        "soldier_id": "9187060005",
+        "name": "Divac Vasilija Vitomir",
+        "additional_info": "Poginuli borci narodnooslobodilačkog rata, Ivanje: Divac Vasilija Vitomir",
         "source_url": "https://biblioteka.poreklo.rs/ResCarta/jsp/RcWebImageViewer.jsp?doc_id=b6ed63f4-83a8-458b-80d7-1d3dff4a056f/00000001/00000001/00003164&pg_seq=443",
         "source_page": 444
       }
     ],
     "former_ids": [
-      "0122958498"
+      "0122968323"
     ],
-    "birth_place": "Divci",
     "occupation": "zemljoradnik",
-    "death_type": "poginuo",
-    "death_date": "jesen 1944"
+    "variants": {
+      "born": [
+        "1925"
+      ]
+    }
   },
   {
     "soldier_id": "0011900088",
@@ -61998,7 +62014,6 @@
     "former_ids": [
       "0122940200"
     ],
-    "birth_place": "Ivegić Ilije Ilija",
     "death_type": "poginuo",
     "death_date": "20.10.1944",
     "death_place": "Beograd",
@@ -62667,7 +62682,7 @@
     "first_name": "Dušan",
     "fathers_name": "Đurđije",
     "full_name": "Lučić Đurđije Dušan",
-    "additional_info": "Učesnici narodnooslobodilačkog pokreta iz Mileševskog sreza poginuli u toku Drugog svetskog rata, Ivanje: Lučić Đurđije Dušan, zemljoradnik, rođen 1920. godine u Sopotnici, Stupio u Mileševski odred oktobra 1943. godine, zatim prešao u Četvrtu krajišku brigadu i poginuo u Srsima kod Kuršumlije u borbi protiv NeMaCa. 30. drčelić Vula Milun, stolarski radnik, rođen 1913. godine u Koševinama. Stupio u Mileševsku četu oktobra 1941. godine. Prvi borac-pitomac iz Mileševskog sreza u oficirskoj školi pri Vrhovnom štabu NOV u Bihaću. Poginuo kao komandant bataljona Pete sandžačke brigade 2. novembra 1944. godine na Tetaji, Drenova u borbi protiv Nemaca.",
+    "additional_info": "Učesnici narodnooslobodilačkog pokreta iz Mileševskog sreza poginuli u toku Drugog svetskog rata, Ivanje: Lučić Đurđije Dušan, zemljoradnik, rođen 1920. godine u Sopotnici, Stupio u Mileševski odred oktobra 1943. godine, zatim prešao u Četvrtu krajišku brigadu i poginuo u Srsima kod Kuršumlije u borbi protiv NeMaCa.",
     "birth_year": "1920",
     "source_url": "https://biblioteka.poreklo.rs/ResCarta/jsp/RcWebImageViewer.jsp?doc_id=16413af8-faa0-473d-b37a-f6c31262ee55/00000001/00000001/00007006&pg_seq=161",
     "source_page": 170,
@@ -62687,7 +62702,6 @@
     "occupation": "zemljoradnik",
     "death_type": "poginuo",
     "death_place": "u Srsima kod Kuršumlije",
-    "rank": "komandant bataljona",
     "unit_detail": "Mileševski odred; Peta sandžačka brigada"
   },
   {
@@ -62927,7 +62941,7 @@
     "ethnicity": "Srbin",
     "death_type": "poginuo",
     "death_date": "03.06.1944",
-    "death_place": "Krće, Pljevalja",
+    "death_place": "Krće, Pljevlja",
     "from_columns": [
       "death_type",
       "death_date",
@@ -63430,7 +63444,6 @@
     "former_ids": [
       "0122939970"
     ],
-    "birth_place": "Raduj Ko Nikole",
     "occupation": "radnik",
     "death_type": "poginuo",
     "death_date": "25.05.1944",
@@ -64076,11 +64089,11 @@
       "0122940053"
     ],
     "occupation": "zemljoradnik",
-    "birth_place": "Tičevo, Bosansko Grahovo",
-    "party": "KPJ",
     "death_type": "poginuo",
     "death_date": "15.06.1944",
-    "death_place": "Istočna Bosna"
+    "death_place": "Istočna Bosna",
+    "birth_place": "Tičevo, Bosansko Grahovo",
+    "party": "KPJ"
   },
   {
     "soldier_id": "0011900103",
@@ -64106,25 +64119,6 @@
     "death_type": "poginuo",
     "death_date": "14.04.1945",
     "rank": "borac"
-  },
-  {
-    "soldier_id": "0011900077",
-    "last_name": "Vujičić",
-    "middle_name": "Bože",
-    "first_name": "Nikola",
-    "fathers_name": "Božo",
-    "full_name": "Vujičić Bože Nikola",
-    "additional_info": "Vujičić Bože Nikola, rođen 1924., zemljoradnik. Stupio 1941. u bataljon „Starac Vujadin. Poginuo januara 1943. kod Livna. 741. zagorac Pere Božo, rođen 1924., zemljoradnik. Stupio septembra 1942. u IV Krajišku brigadu. Poginuo 1943. u selu Ramići – Sanski Most.",
-    "birth_year": "1924",
-    "source_url": "https://biblioteka.poreklo.rs/ResCarta/jsp/RcWebImageViewer.jsp?doc_id=b6ed63f4-83a8-458b-80d7-1d3dff4a056f/00000001/00000001/00010313&pg_seq=725",
-    "source_page": 696,
-    "former_ids": [
-      "0122940271"
-    ],
-    "occupation": "zemljoradnik",
-    "death_type": "poginuo",
-    "death_date": "01.1943",
-    "birth_place": "Donji Kazanci, Bosansko Grahovo"
   },
   {
     "soldier_id": "0011900065",

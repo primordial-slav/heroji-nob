@@ -19421,11 +19421,11 @@
     ],
     "birth_place": "Šahovići",
     "occupation": "zemljoradnik",
-    "rank": "borac",
-    "unit_detail": "3. bataljon",
     "death_type": "poginuo",
     "death_date": "03.07.1944",
-    "death_place": "Lim"
+    "death_place": "Lim",
+    "rank": "borac",
+    "unit_detail": "3. bataljon"
   },
   {
     "soldier_id": "0098900082",
@@ -19593,7 +19593,7 @@
     "occupation": "zemljoradnik",
     "death_type": "poginuo",
     "death_date": "04.04.1944",
-    "death_place": "Trnovice, Pljevalja",
+    "death_place": "Trnovice, Pljevlja",
     "rank": "borac",
     "unit_detail": "2. bataljon",
     "party": "SKOJ"
@@ -19616,7 +19616,7 @@
     "occupation": "radnik",
     "death_type": "poginuo",
     "death_date": "27.12.1943",
-    "death_place": "Gornje Selo, Pljevalja",
+    "death_place": "Gornje Selo, Pljevlja",
     "rank": "borac",
     "unit_detail": "4. bataljon",
     "party": "SKOJ"
@@ -19685,9 +19685,9 @@
     "occupation": "zemljoradnik",
     "death_type": "poginuo",
     "death_date": "03.06.1944",
+    "death_place": "Pljevlja",
     "rank": "borac",
-    "party": "KPJ",
-    "death_place": "Pljevlja"
+    "party": "KPJ"
   },
   {
     "soldier_id": "0098900096",
@@ -19708,7 +19708,7 @@
     "birth_place": "Meljak, Pljevlja",
     "death_type": "poginuo",
     "death_date": "04.1944",
-    "death_place": "Pliješevina, Pljevalja",
+    "death_place": "Pliješevina, Pljevlja",
     "from_columns": [
       "death_type",
       "death_date",
@@ -19796,8 +19796,8 @@
     "birth_place": "Dapsiće",
     "death_type": "poginuo",
     "death_date": "1944",
-    "rank": "politički delegat",
-    "death_place": "na Limu, u Rupom"
+    "death_place": "na Limu, u Rupom",
+    "rank": "politički delegat"
   },
   {
     "soldier_id": "0098900008",
@@ -19818,6 +19818,46 @@
     "rank": "politički komesar čete",
     "unit_detail": "2. četa, 2. bataljon",
     "party": "KPJ 1937"
+  },
+  {
+    "soldier_id": "0098900122",
+    "last_name": "Ćirić",
+    "middle_name": "Filipa",
+    "first_name": "Rozmir",
+    "fathers_name": "Filip",
+    "full_name": "Ćirić Filipa Rozmir",
+    "additional_info": "Balta Berplovac: rođen 1923. u Balta Berilovcu, zemljoradnik. Poginuo kao pripadnik 4. sandžačke brigade 37. Divizije, u borbi protiv Nemaca, 8. marta 1945. godine, u selu Mea-uhu.",
+    "birth_year": "1923",
+    "source_url": "https://biblioteka.poreklo.rs/ResCarta/jsp/RcWebImageViewer.jsp?doc_id=a6202620-b210-4465-8bdc-5bcf4cbe8c24/00000001/00000001/00002204&pg_seq=64",
+    "source_page": 61,
+    "birth_place": "Balta Berilovac, Kalna",
+    "ethnicity": "Srbin",
+    "death_type": "poginuo",
+    "death_date": "08.03.1945",
+    "death_place": "u selu Mea-uhu",
+    "from_columns": [
+      "death_type",
+      "death_date",
+      "death_place"
+    ],
+    "other_sources": [
+      {
+        "soldier_id": "9025012272",
+        "name": "Ćirić (Filip) Rozmir",
+        "additional_info": "rođen 1924, Balta Berilovac (Kalna). Srbin, poginuo 1945. u NOBu, Sandžak",
+        "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/Srb.pdf#page=458",
+        "source_page": 458
+      }
+    ],
+    "former_ids": [
+      "0122974330"
+    ],
+    "occupation": "zemljoradnik",
+    "variants": {
+      "born": [
+        "1924"
+      ]
+    }
   },
   {
     "soldier_id": "0098900075",
@@ -19966,7 +20006,8 @@
     "birth_place": "Zaton, Bijelo Polje",
     "ethnicity": "Crnogorac",
     "death_type": "poginuo",
-    "death_place": "Meljak, Pljevalja",
+    "death_date": "12.1943",
+    "death_place": "Meljak, Pljevlja",
     "from_columns": [
       "death_type",
       "death_date",
@@ -19995,7 +20036,6 @@
     "rank": "borac",
     "unit_detail": "2. bataljon",
     "party": "SKOJ",
-    "death_date": "12.1943",
     "variants": {
       "born": [
         "1924"
@@ -20003,7 +20043,7 @@
       "death": [
         {
           "date": "1944",
-          "place": "Meljak, Pljevalja"
+          "place": "Meljak, Pljevlja"
         },
         {
           "date": "1944",
@@ -20213,7 +20253,7 @@
     "occupation": "zemljoradnik",
     "death_type": "poginuo",
     "death_date": "26.06.1944",
-    "death_place": "Šljivansko, Pljevalja",
+    "death_place": "Šljivansko, Pljevlja",
     "rank": "vodnik",
     "unit_detail": "3. bataljon",
     "party": "KPJ"
@@ -20392,7 +20432,7 @@
     "occupation": "zemljoradnik",
     "death_type": "poginuo",
     "death_date": "21.02.1945",
-    "death_place": "na Mišjaku, kod Goražda",
+    "death_place": "Mišjak, Goražde",
     "rank": "borac",
     "unit_detail": "2. bataljon",
     "party": "KPJ"
@@ -20488,7 +20528,7 @@
     "birth_place": "Ljutići, Pljevlja",
     "death_type": "poginuo",
     "death_date": "08.1944",
-    "death_place": "Mijajlovica",
+    "death_place": "na Mihajlovici, Pljevlja",
     "from_columns": [
       "death_type",
       "death_date",
@@ -20533,6 +20573,7 @@
     "birth_place": "Zaton, Bijelo Polje",
     "death_type": "poginuo",
     "death_date": "31.03.1944",
+    "death_place": "Krće, Pljevlja",
     "from_columns": [
       "death_type",
       "death_date",
@@ -20552,8 +20593,7 @@
     ],
     "occupation": "zemljoradnik",
     "rank": "borac",
-    "party": "KPJ",
-    "death_place": "Krće, Pljevlja"
+    "party": "KPJ"
   },
   {
     "soldier_id": "0098900088",
@@ -20631,7 +20671,7 @@
     "occupation": "zemljoradnik",
     "death_type": "poginuo",
     "death_date": "11.04.1944",
-    "death_place": "Vlahovići, Pljevalja",
+    "death_place": "Vlahovići, Pljevlja",
     "rank": "borac",
     "party": "KPJ"
   },
@@ -20717,7 +20757,7 @@
     "birth_place": "Bijelo Polje",
     "death_type": "poginuo",
     "death_date": "krajem decembra 1943",
-    "death_place": "Šumani, Pljevalja",
+    "death_place": "Šumani, Pljevlja",
     "rank": "borac"
   },
   {
@@ -20737,6 +20777,7 @@
     "pdf_y_end": 520.0,
     "birth_place": "Grančarevo, Bijelo Polje",
     "death_type": "umro",
+    "death_date": "05.1944",
     "from_columns": [
       "death_type",
       "death_date"
@@ -20754,8 +20795,7 @@
       "0122913082"
     ],
     "occupation": "đak",
-    "rank": "komesar čete",
-    "death_date": "05.1944"
+    "rank": "komesar čete"
   },
   {
     "soldier_id": "0098900035",
@@ -20797,10 +20837,10 @@
     "occupation": "domaćica",
     "death_type": "poginuo",
     "death_date": "15.08.1944",
+    "death_place": "Nova Varoš",
     "rank": "bolničarka",
     "unit_detail": "1. bataljon",
-    "party": "KPJ",
-    "death_place": "Nova Varoš"
+    "party": "KPJ"
   },
   {
     "soldier_id": "0098900036",
@@ -20958,7 +20998,7 @@
     "occupation": "zemljoradnik",
     "death_type": "poginuo",
     "death_date": "22.03.1944",
-    "death_place": "Krće, Pljevalja",
+    "death_place": "Krće, Pljevlja",
     "rank": "borac",
     "unit_detail": "1. bataljon"
   },
@@ -21025,7 +21065,7 @@
     "ethnicity": "Crnogorac",
     "death_type": "poginuo",
     "death_date": "27.12.1943",
-    "death_place": "Gornje Selo, Pljevalja",
+    "death_place": "Gornje Selo, Pljevlja",
     "from_columns": [
       "death_type",
       "death_date",
@@ -21222,9 +21262,9 @@
     "birth_place": "Obrov",
     "occupation": "zemljoradnik",
     "death_type": "poginuo",
-    "rank": "borac",
     "death_date": "01.1944",
-    "death_place": "Pljevlja"
+    "death_place": "Pljevlja",
+    "rank": "borac"
   },
   {
     "soldier_id": "0098900109",
@@ -21520,6 +21560,7 @@
     "birth_place": "Grab, Bijelo Polje",
     "death_type": "poginuo",
     "death_date": "12.04.1944",
+    "death_place": "Vlahovići, Pljevlja",
     "from_columns": [
       "death_type",
       "death_date",
@@ -21539,8 +21580,7 @@
     ],
     "occupation": "zemljoradnik",
     "rank": "borac",
-    "unit_detail": "2. bataljon",
-    "death_place": "Vlahovići, Pljevlja"
+    "unit_detail": "2. bataljon"
   },
   {
     "soldier_id": "0098900048",
@@ -21559,10 +21599,10 @@
     "birth_place": "Zagon",
     "occupation": "zemljoradnik",
     "death_type": "poginuo",
+    "death_date": "08.1944",
     "death_place": "Pribojska Banja",
     "rank": "borac",
-    "party": "KPJ",
-    "death_date": "08.1944"
+    "party": "KPJ"
   },
   {
     "soldier_id": "0098900049",
@@ -21581,7 +21621,7 @@
     "occupation": "domaćica",
     "death_type": "umro",
     "death_date": "30.08.1944",
-    "death_place": "Pljevalja",
+    "death_place": "Pljevlja",
     "rank": "bolničarka"
   },
   {
@@ -21795,10 +21835,10 @@
     "occupation": "zemljoradnik",
     "death_type": "poginuo",
     "death_date": "08.02.1944",
+    "death_place": "Pljevlja",
     "rank": "politički komesar čete",
     "unit_detail": "2. bataljon",
-    "party": "KPJ",
-    "death_place": "Pljevlja"
+    "party": "KPJ"
   },
   {
     "soldier_id": "0098900052",
@@ -21818,7 +21858,7 @@
     "occupation": "zemljoradnik",
     "death_type": "poginuo",
     "death_date": "20.03.1944",
-    "death_place": "Šljivansko, Pljevalja",
+    "death_place": "Šljivansko, Pljevlja",
     "rank": "vodnik",
     "unit_detail": "1. bataljon",
     "party": "KPJ"
@@ -21881,10 +21921,10 @@
     "birth_place": "Morača",
     "occupation": "radnik",
     "death_type": "poginuo",
+    "death_date": "05.1945",
     "rank": "desetar, vodnik, komandir čete",
     "unit_detail": "4. bataljon",
-    "party": "KPJ 1941",
-    "death_date": "05.1945"
+    "party": "KPJ 1941"
   },
   {
     "soldier_id": "0098900053",
@@ -21926,25 +21966,6 @@
     "death_type": "umro",
     "death_date": "01.1945",
     "rank": "borac"
-  },
-  {
-    "soldier_id": "0098900110",
-    "last_name": "Rančić",
-    "middle_name": "Milorada",
-    "first_name": "Časlav",
-    "fathers_name": "Milorad",
-    "full_name": "Rančić Milorada Časlav",
-    "additional_info": "Balta Berplovac: rođen 1923.52 u Balta Berilovcu, zemljoradnik. Poginuo kao pripadnik 37. Divizij e, u borbi protiv Nemaca. u Sandžaku, januara 1945. \"ćirić Filipa Rozmir (22), rođen 1923. u Balta Berilovcu. zemljoradnik. Poginuo kao pripadnik 4. sandžačke brigade 37. Divizije. u borbi protiv Nemaca, 8 Mama 1945. godine, y selu Mea-uhu.",
-    "birth_year": "1923",
-    "source_url": "https://biblioteka.poreklo.rs/ResCarta/jsp/RcWebImageViewer.jsp?doc_id=a6202620-b210-4465-8bdc-5bcf4cbe8c24/00000001/00000001/00002204&pg_seq=64",
-    "source_page": 61,
-    "former_ids": [
-      "0122926824"
-    ],
-    "birth_place": "Balta Berplovac",
-    "occupation": "zemljoradnik",
-    "death_type": "poginuo",
-    "death_date": "01.1945"
   },
   {
     "soldier_id": "0098900054",
@@ -22132,7 +22153,7 @@
     "occupation": "radnik",
     "death_type": "poginuo",
     "death_date": "26.05.1944",
-    "death_place": "Kakmuži, Pljevalja",
+    "death_place": "Pljevlja",
     "rank": "borac",
     "unit_detail": "3. bataljon",
     "party": "KPJ"
@@ -22571,7 +22592,7 @@
     "occupation": "radnik",
     "death_type": "poginuo",
     "death_date": "05.05.1944",
-    "death_place": "u Šulama, kod Pljevalja",
+    "death_place": "u Šulama, Pljevlja",
     "rank": "borac",
     "unit_detail": "4. bataljon"
   },
@@ -22731,6 +22752,7 @@
     "ethnicity": "Crnogorac",
     "death_type": "poginuo",
     "death_date": "1944",
+    "death_place": "Ljuće , Pljevlj",
     "from_columns": [
       "death_type",
       "death_date",
@@ -22751,7 +22773,6 @@
     "occupation": "zemljoradnik",
     "rank": "borac",
     "party": "KPJ 1944",
-    "death_place": "Pljevlja",
     "variants": {
       "born": [
         "1920"
@@ -22889,7 +22910,7 @@
     "occupation": "zemljoradnik",
     "death_type": "poginuo",
     "death_date": "30.12.1943",
-    "death_place": "Vlahovići, Pljevalja",
+    "death_place": "Vlahovići, Pljevlja",
     "rank": "komandir čete",
     "unit_detail": "3. bataljon",
     "party": "KPJ"
@@ -22911,6 +22932,7 @@
     "pdf_y_end": 413.9,
     "birth_place": "Lepenac, Bijelo Polje",
     "death_type": "poginuo",
+    "death_date": "04.1944",
     "death_place": "Đavolje Lazi",
     "from_columns": [
       "death_type",
@@ -22931,8 +22953,7 @@
     ],
     "occupation": "zemljoradnik",
     "rank": "borac",
-    "unit_detail": "3. bataljon",
-    "death_date": "04.1944"
+    "unit_detail": "3. bataljon"
   },
   {
     "soldier_id": "0098900028",

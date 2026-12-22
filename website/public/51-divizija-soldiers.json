@@ -11873,7 +11873,15 @@
         "rank": "borac",
         "unit_file": "7-vojvodjanska-soldiers.json"
       }
-    ]
+    ],
+    "variants": {
+      "death": [
+        {
+          "date": "14.11.1944",
+          "place": "Dunav"
+        }
+      ]
+    }
   },
   {
     "last_name": "Milanov",
@@ -17146,7 +17154,15 @@
     ],
     "death_date": "21.11.1944",
     "death_place": "Dunav",
-    "ethnicity": "ostalo"
+    "ethnicity": "ostalo",
+    "variants": {
+      "death": [
+        {
+          "date": "1944",
+          "place": "Zmajevac, Batina"
+        }
+      ]
+    }
   },
   {
     "last_name": "Sarić",
@@ -17440,7 +17456,15 @@
         "unit_file": "8-vojvodjanska-soldiers.json"
       }
     ],
-    "unit_detail": "8. vojvođanska brigada"
+    "unit_detail": "8. vojvođanska brigada",
+    "variants": {
+      "death": [
+        {
+          "date": "20.11.1944",
+          "place": "Dunav"
+        }
+      ]
+    }
   },
   {
     "last_name": "Sikirić",
@@ -68837,7 +68861,7 @@
     "birth_place": "Subotica",
     "death_type": "poginuo",
     "death_date": "12.1944",
-    "death_place": "Mala Darda",
+    "death_place": "M. Darda",
     "rank": "borac",
     "pdf_x_end": 349.9,
     "other_sources": [
@@ -74459,9 +74483,9 @@
     ],
     "birth_place": "Dabovci",
     "death_type": "poginuo",
+    "death_date": "10.1944",
     "death_place": "Prnjavor",
-    "rank": "borac",
-    "death_date": "10.1944"
+    "rank": "borac"
   },
   {
     "soldier_id": "0111900012",

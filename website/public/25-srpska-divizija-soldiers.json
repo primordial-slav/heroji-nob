@@ -3723,7 +3723,15 @@
       "birth_year",
       "ethnicity"
     ],
-    "birth_year": "1925"
+    "birth_year": "1925",
+    "variants": {
+      "death": [
+        {
+          "date": "1945",
+          "place": "Duge njive, BiH"
+        }
+      ]
+    }
   },
   {
     "last_name": "Dolić",
@@ -32571,14 +32579,17 @@
     "birth_year": "1920",
     "source_url": "https://biblioteka.poreklo.rs/ResCarta/jsp/RcWebImageViewer.jsp?doc_id=a6202620-b210-4465-8bdc-5bcf4cbe8c24/00000001/00000001/00002204&pg_seq=292",
     "source_page": 289,
+    "death_place": "Vlasenica",
+    "manual_fields": [
+      "death_place"
+    ],
     "former_ids": [
       "0122927171"
     ],
     "birth_place": "Svrljiška Topla",
     "occupation": "zemljoradnik",
     "death_type": "poginuo",
-    "death_date": "01.1945",
-    "death_place": "Na Vlasenici"
+    "death_date": "01.1945"
   },
   {
     "soldier_id": "0019900045",
@@ -33607,7 +33618,7 @@
     "birth_place": "Ancincu",
     "death_type": "poginuo",
     "death_date": "02.1945",
-    "death_place": "Bosna"
+    "death_place": "kod sela Koeiuh u Bosni"
   },
   {
     "soldier_id": "0019900003",
@@ -33663,6 +33674,7 @@
     "birth_place": "Beograd",
     "ethnicity": "Crnogorac",
     "death_type": "poginuo",
+    "death_date": "09.1944",
     "death_place": "na Radanu",
     "from_columns": [
       "death_type",
@@ -33687,8 +33699,7 @@
     ],
     "former_ids": [
       "0122923313"
-    ],
-    "death_date": "09.1944"
+    ]
   },
   {
     "soldier_id": "0019900071",
