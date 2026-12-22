@@ -1509,8 +1509,11 @@ def move_to_units(recs: list[dict], ids: dict[str, str]) -> tuple[dict, dict, Co
     entries_of = defaultdict(list)
     for e, rid in ids.items():
         entries_of[rid].append(e)
+    # the next free number of each unit's range: past those the registry holds and those a redirect still uses, whose
+    # address must go on opening the man who had it (0069900001, Šuković Venjko's, was given to Grejan Maks, 2026-12-22)
+    redirected = {**(json.loads(MOVED.read_text(encoding='utf-8')) if MOVED.exists() else {}), **MERGED_IDS}
     nxt = {}
-    for v in registry_.values():
+    for v in [*registry_.values(), *(k for k in redirected if int(k[4:]) >= UNIT_FIRST)]:
         nxt[int(v[:4])] = max(nxt.get(int(v[:4]), UNIT_FIRST), int(v[4:]) + 1)
     moved, keep, why, taken_ids = defaultdict(list), [], Counter(), set()
     for r in recs:
