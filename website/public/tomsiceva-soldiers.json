@@ -86912,14 +86912,14 @@
     "last_name": "Kolar",
     "middle_name": "",
     "first_name": "Stane",
-    "fathers_name": "",
+    "fathers_name": "Ivan",
     "full_name": "Kolar Stane",
     "additional_info": "dr.; * 1903 Gornja Radgona † 1944 Rakitovec (ŠT.D.)",
     "birth_year": "1903",
     "birth_place": "Gornja Radgona",
     "death_type": "poginuo",
     "death_date": "23.03.1944",
-    "death_place": "Rakitovec (ŠT.D.)",
+    "death_place": "Češnjice, Blagovica, Domžale",
     "pdf_page": 19,
     "pdf_y": 332.2,
     "pdf_x": 134.5,
@@ -86930,8 +86930,14 @@
     "birth_date": "14.02.1903",
     "family_fields": [
       "birth_date",
-      "death_date"
+      "death_date",
+      "death_place",
+      "fathers_name",
+      "occupation",
+      "rank"
     ],
+    "occupation": "lekar",
+    "rank": "referent saniteta 14. divizije",
     "other_sources": [
       {
         "soldier_id": "9057000088",
@@ -86939,7 +86945,26 @@
         "additional_info": "Spisak poginulih lekara (Sanitetska služba u NOR-u, knj. IV): 88. KOLAR STANE, iz Lubljane, rođen 1903. u Radgoni. Od septembra 1943. referent saniteta 14. divizije. Poginuo 23. marta 1944. kod Gornjeg Rakitovca.",
         "source_url": "https://znaci.org/00001/199_15.htm",
         "ref_book": "sanitetska-sluzba-lekari"
+      },
+      {
+        "soldier_id": "9020006099",
+        "name": "Kolar (Ivan) Stanislav",
+        "additional_info": "rođen 1903, Ljubljana Del (Ljubljana-Center). Slovenac, poginuo 1944. u NOBu, G.rakitovec",
+        "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/Slo.pdf#page=217",
+        "source_page": 217,
+        "ref_book": "zrtve-rata-1964-slo"
+      },
+      {
+        "soldier_id": "9990000155",
+        "name": "Kolar Ivan Stane",
+        "additional_info": "Rođen 14. februara 1903. u Gornjoj Radgoni. Vojni lekar u Bihaću i Ljubljani. U NOB od septembra 1943; od kraja 1943. referent saniteta 14. divizije. Poginuo 23. marta 1944. u mestu Češnjice iznad Blagovice kod Domžala.",
+        "source_url": "porodica:9990000155",
+        "ref_book": "porodicna-arhiva"
       }
+    ],
+    "ethnicity": "Slovenac",
+    "borrowed": [
+      "ethnicity"
     ]
   },
   {
