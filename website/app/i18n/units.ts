@@ -12,11 +12,11 @@ import { unitDescriptionIn, unitNameIn, unitShortNameIn, type UnitText } from '.
 const sl: Record<string, UnitText> = {
   'prva-licka-brigada': {
     name: 'Prva liška proletarska brigada "Marko Orešković"',
-    description: 'Ustanovljena 8. julija 1942 pri izviru Mrežnice. Poleg njih še borci brigade iz drugih knjig.',
+    description: 'Ustanovljena 8. julija 1942 pri izviru Mrežnice. Borci brigade iz njene in iz drugih knjig.',
   },
   'prva-proleterska-brigada': {
     name: 'Prva proletarska narodnoosvobodilna udarna brigada',
-    description: 'Ustanovljena 21. decembra 1941. Poleg njih še borci brigade iz drugih knjig.',
+    description: 'Ustanovljena 21. decembra 1941. Borci brigade iz njene in iz drugih knjig.',
   },
   'ljubljanska-brigada': {
     name: '10. slovenska narodnoosvobodilna udarna brigada "Ljubljanska"',
@@ -769,11 +769,11 @@ const sl: Record<string, UnitText> = {
 const mk: Record<string, UnitText> = {
   'prva-licka-brigada': {
     name: 'Прва личка пролетерска бригада "Марко Орешковиќ"',
-    description: 'Формирана на 8 јули 1942 кај изворот на Мрежница. Покрај нив и борците на бригадата од други книги.',
+    description: 'Формирана на 8 јули 1942 кај изворот на Мрежница. Борците на бригадата од нејзината и од други книги.',
   },
   'prva-proleterska-brigada': {
     name: 'Прва пролетерска народноослободителна ударна бригада',
-    description: 'Формирана на 21 декември 1941. Покрај нив и борците на бригадата од други книги.',
+    description: 'Формирана на 21 декември 1941. Борците на бригадата од нејзината и од други книги.',
   },
   'ljubljanska-brigada': {
     name: '10-та словенечка народноослободителна ударна бригада "Љубљанска"',
@@ -1530,11 +1530,11 @@ const mk: Record<string, UnitText> = {
 const en: Record<string, UnitText> = {
   'prva-licka-brigada': {
     name: '1st Lika Proletarian Brigade "Marko Orešković"',
-    description: 'Formed on 8 July 1942 at the source of the Mrežnica. Also fighters of the brigade named in other books.',
+    description: 'Formed on 8 July 1942 at the source of the Mrežnica. The brigade’s fighters, from its own book and from others.',
   },
   'prva-proleterska-brigada': {
     name: '1st Proletarian People’s Liberation Assault Brigade',
-    description: 'Formed on 21 December 1941. Also fighters of the brigade named in other books.',
+    description: 'Formed on 21 December 1941. The brigade’s fighters, from its own books and from others.',
   },
   'ljubljanska-brigada': {
     name: '10th Slovene People’s Liberation Assault Brigade "Ljubljanska"',

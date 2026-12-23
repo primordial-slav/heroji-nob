@@ -94,10 +94,10 @@ export default function SoldierResults({ results, showUnit, onSelect, scrollTarg
                 ) : (
                   <button type="button" className="link-button" onClick={undated.onToggle}>{t.results.undated(undated.count)}</button>
                 )}
-          {firstNear >= 0 && <> <span>· {t.results.similar(count - firstNear, firstNear > 0)}</span></>}
               </span>
             </>
           )}
+          {firstNear >= 0 && <> <span>· {t.results.similar(count - firstNear, firstNear > 0)}</span></>}
           {totalPages > 1 && <> <span>· {t.results.pageOf(page, totalPages)}</span></>}
         </p>
         <div className="results-tools">
