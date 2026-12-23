@@ -2234,6 +2234,22 @@ export const familyContributions: FamilyContribution[] = [
     origin: 'visitor',
     date: '2026-12',
   },
+  {
+    soldierId: '0060001655', // Pekeč Milivoja Nikola of Begovo Brdo, 8. kordunaška divizija: J. Eror's error form of 2026-12-10 02:10
+    // (a visitor, not of his family); only the surname, as the user chose on 2026-12-23 ("eror": some)
+    text: 'Otac Milivoj prezivao se Bastaja; deca rođena pre crkvenog venčanja nosila su majčino prezime.',
+    from: 'J. Eror',
+    origin: 'visitor',
+    date: '2026-12',
+  },
+  {
+    soldierId: '0132042919', // Paulić Franje Mićo of Batnoga (census part Hrvatska): J. Eror's error form of 2026-12-10 02:05, from
+    // Milan Prica's memories; only how he fell, as the user chose on 2026-12-23 ("eror": some): what he was before he joined is left out
+    text: 'Poginuo je kod Plaškog u borbi protiv četnika.',
+    from: 'J. Eror',
+    origin: 'visitor',
+    date: '2026-12',
+  },
 ]
 
 export function contributionsFor(soldierId: string, otherIds: (string | undefined)[] = []): FamilyContribution[] {

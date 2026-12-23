@@ -38,6 +38,13 @@ A new rule the user gives goes here, with its date and the user's words.
 
 - **Permissions.** "Objava sadržaja: Ne": only the facts are corrected. Without "Objava imena": the note goes up unsigned,
   "iz porodične arhive". A mailed form has no permission lines: facts and an unsigned note (until rule 4 below is live).
+  **A fighter in no book, sent with "Ne" to both**: he gets a card at once, a Porodična arhiva entry with the form's bare
+  facts (name, father, birth, unit, fate, as written), no note and nothing that names the sender (the user, 2026-12-23,
+  "no-no": facts; Bajc Franc 9990000156, Miranović Pavle 9990000157, as Kostadinović Đorđe before them). Before it, Fleković
+  was left out.
+- **A visitor's memories** of men not of his family: what he was before he joined the partisans (an ustaša, a domobran),
+  second-hand and in no book, stays off the card; a surname's story and how he fell go in, as "Od posetilaca" (the user,
+  2026-12-23, "eror": J. Eror's Pekeč and Paulić in, Cindrić not).
 - **Credit**: initial + surname + relation ("F. Adžić, rođak"); a correction's reason names the family ("Form <date>,
   family (<credit>): ...").
 - **The family wins** and stands alone on the card, no "ili <book>"; "ili" only where books disagree and no family spoke.
