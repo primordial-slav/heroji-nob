@@ -2266,6 +2266,9 @@ HEROES_1982 = [
     # (surname, given name and father), the entry holds no other photo, and the photo has a portrait's shape. Checked on
     # contact sheets (women's entries show women; a group photo and a drawing left out) and, the rule itself, against
     # the portraits the site already had from other sources for 80 sampled heroes (the same man each time).
+    # Five rows had the photo of the life before or after theirs (Jelić, Ivić twice, Marković Borivoje, Popović Tomica,
+    # Marinković Ivan), mended 2026-12-23: a photo belongs to the last heading before it, column by column (at x about
+    # 24, 115 and 206), and one that stands before a page's first heading to the life that goes on from the page before.
     # record, the book's entry, volume, PDF page, the photo's box, why
     ('0001001257', '9002000151', '977', 124, (214.5, 142.8, 298.7, 253.6), "the record holds the entry: Bubalo Đure Nikola, born ?"),
     ('0001002380', '9002000264', '977', 211, (112.8, 313.1, 196.0, 422.0), "the record holds the entry: Dugalić Obrena Momčilo (Momo), born 1918"),
@@ -2635,7 +2638,7 @@ HEROES_1982 = [
     ('0039101267', '9002000295', '977', 232, (209.2, 161.2, 293.7, 271.6), 'the record holds the entry: Đurašinović Jovana Vojin (Kostja), born 1919'),
     ('0125000388', '9002000580', '977', 438, (121.0, 171.8, 206.4, 279.4), 'the record holds the entry: Kujundžić Đorđa Maksim, born 1923'),
     ('0110000997', '9002000648', '977', 491, (207.3, 125.7, 277.3, 233.2), 'the record holds the entry: Manić Milana Milivoje (Mile albanta), born 1901'),
-    ('0110001046', '9002000664', '977', 504, (28.8, 30.7, 113.2, 142.0), 'the record holds the entry: Marković Stanimira Borivoje (Bora), born 1907'),
+    ('0110001046', '9002000664', '977', 502, (27.8, 151.5, 112.2, 260.0), 'the record holds the entry: Marković Stanimira Borivoje (Bora), born 1907'),
     ('0110001384', '9002000799', '977', 590, (215.0, 147.8, 298.5, 257.2), 'the record holds the entry: Munjas Milan, born 1923'),
     ('0110002321', '9002001268', '978', 349, (106.6, 147.8, 189.1, 253.4), 'the record holds the entry: Vukadinović Lazara Vukadin, born 1915'),
     ('0163000163', '9002000721', '977', 540, (27.8, 160.3, 113.2, 270.6), 'the record holds the entry: Midžić Muharema Esad, born 1917'),
@@ -2679,7 +2682,7 @@ HEROES_1982 = [
     # stands inside the entry's own text, a line of it above and below (checked against the pass's 303: 183 of them, all the same)
     ('0036011710', '9002000965', '978', 146, (205.4, 159.3, 286.9, 264.9), 'the record holds the entry: Radević Radovana Petar, born 1918'),
     ('0043001411', '9002001112', '978', 243, (15.4, 154.5, 98.8, 263.9), 'the record holds the entry: Šakotić Ćetka Radovan, born 1906'),
-    ('0079010027', '9002000937', '978', 123, (106.5, 151.6, 190.0, 258.2), 'the record holds the entry: Popović Jovana Tomica, born 1915'),
+    ('0079010027', '9002000937', '978', 124, (25.5, 159.0, 108.0, 265.0), 'the record holds the entry: Popović Jovana Tomica, born 1915'),
     ('0007004544', '9002001016', '978', 178, (204.4, 157.4, 286.0, 263.0), 'the record holds the entry: Roje Ivana Ante, born 1914'),
     ('0118000661', '9002000962', '978', 145, (17.3, 139.2, 101.8, 245.7), 'the record holds the entry: Radaković Stojana Lazo, born 1913'),
     ('0040030005', '9002000041', '977', 56, (215.0, 320.6, 298.5, 423.4), 'the record holds the entry: Bajković Jovana Filip, born 1910'),
@@ -2764,8 +2767,8 @@ HEROES_1982 = [
     # for Božović, Majić for Matić, Albapiari for Albahari, Kubić for Ćubić), paired by hand on what the row names; the photo by
     # the two rules or, where they decided nothing, read from the page (the photo inside the entry's own text)
     ('0015000028', '9002000141', '977', 118, (121.9, 116.1, 208.3, 227.5), 'by hand: Breulj Ivana Tomo (Vuja), born 1916; the father, the birth year, the nickname agree; the photo by the rules'),
-    ('0124000302', '9002000395', '977', 307, (112.3, 141.1, 197.7, 251.4), 'by hand: Ivić Đure Antonije, born 1919; the birth year, the birthplace agree; the photo by the rules'),
-    ('0048011115', '9002000395', '977', 307, (112.3, 141.1, 197.7, 251.4), 'by hand: Ivić Đure Antonije, born 1919; the birth year, the birthplace agree; the photo by the rules'),
+    ('0124000302', '9002000395', '977', 308, (27.2, 315.2, 111.7, 425.0), 'by hand: Ivić Đure Antonije, born 1919; the birth year, the birthplace agree; the photo by the rules'),
+    ('0048011115', '9002000395', '977', 308, (27.2, 315.2, 111.7, 425.0), 'by hand: Ivić Đure Antonije, born 1919; the birth year, the birthplace agree; the photo by the rules'),
     ('0049000106', '9002000393', '977', 306, (215.0, 141.1, 299.4, 252.4), 'by hand: Ivanović Todora Vojo, born 1914; the birth year, the birthplace agree; the photo by the rules'),
     ('0049010354', '9002000415', '977', 322, (214.0, 186.2, 298.5, 289.8), 'by hand: Janković Mila Veljko, born 1911; the father, the birth year, the birthplace agree; the photo by the rules'),
     ('0046000580', '9002000080', '977', 80, (27.8, 314.8, 113.2, 425.2), 'by hand: Bilobrk Andrije Ante, born 1919; the father, the birth year, the birthplace agree; the photo by the rules'),
@@ -2947,7 +2950,8 @@ HEROES_1982_ENTRIES = [
     ('9002000620', '977', 466, (28.8, 315.8, 114.2, 423.2), 'LOZOVINA Luke JO SIP MOSOR'),
     ('9002000622', '977', 467, (117.1, 313.8, 203.4, 422.3), 'LUKIĆ Jovana DOJČiN'),
     ('9002000623', '977', 468, (23.0, 134.4, 107.5, 243.8), 'LUKIĆ Cvljatlna SIMO'),
-    ('9002000658', '977', 498, (215.0, 330.2, 295.6, 422.3), 'MARINKOVIĆ M arke JOVAN'),
+    ('9002000658', '977', 498, (28.6, 315.8, 113.0, 423.2), 'MARINKOVIĆ Josipa IVAN SLAVKO'),
+    ('9002000659', '977', 498, (214.5, 315.2, 296.2, 423.5), 'MARINKOVIĆ Marka JOVAN IVO'),
     ('9002000679', '977', 513, (23.0, 148.8, 103.6, 258.2), 'MARUŠIĆ Antona DARKO'),
     ('9002000686', '977', 518, (121.9, 137.2, 207.3, 245.7), 'MAŠERA Frana SERGEJ'),
     ('9002000690', '977', 520, (215.0, 137.2, 298.5, 247.6), 'MATEJKA Antona EVGEN'),
