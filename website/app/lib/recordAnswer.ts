@@ -9,6 +9,7 @@ import { recordsPath, wherePath } from './dataFiles'
 import { isRecordId, placeIn, type WhereShard } from './recordAddress'
 import { recordFacts } from './recordFacts'
 import { sourceOf } from './recordSources'
+import { forSearchEngines } from './searchEngines'
 import { RECORD_PARAM, decorationsOf, entriesOf, recordPath } from './records'
 import type { Soldier } from './types'
 
@@ -29,8 +30,8 @@ const KEPT = DEV ? 'no-store' : 'public, max-age=300, s-maxage=31536000'
 const KEPT_MISSING = DEV ? 'no-store' : 'public, max-age=300, s-maxage=86400'
 const LONGEST_DESCRIPTION = 300
 
-// Not for search engines yet: names are found from Google only when that is decided (public/robots.txt keeps the
-// polite ones away, and this the rest out of the results)
+// Search engines may show only the cards lib/searchEngines.ts lets in: app/robots.ts keeps the polite ones off the rest,
+// and this keeps the rest out of the results
 const NOT_INDEXED = { 'X-Robots-Tag': 'noindex' }
 
 const esc = (text: string) => text.replace(/[&<>"']/g, (c) => `&#${c.charCodeAt(0)};`)
@@ -153,7 +154,9 @@ function page(shell: string, soldier: Soldier, unit: Unit, lang: Lang, origin: s
     .replace(SLOT, () => html)
 }
 
-const htmlHeaders = (cache: string) => ({ 'Content-Type': 'text/html; charset=utf-8', 'Cache-Control': cache, ...NOT_INDEXED })
+const htmlHeaders = (cache: string, indexed = false) => ({
+  'Content-Type': 'text/html; charset=utf-8', 'Cache-Control': cache, ...(indexed ? {} : NOT_INDEXED),
+})
 
 async function noSuchRecord(origin: string, lang: Lang, id: string): Promise<Response> {
   const html = withLanguageLinks(await shellOf(origin, lang), id)
@@ -179,7 +182,8 @@ export async function recordAnswer(request: NextRequest, lang: Lang, id: string)
     unit = units.find((u) => u.id === place.unit)
     const soldier = unit && (await sliceOf(origin, unit.id, place.part)).find((r) => r.soldier_id === id)
     if (!unit || !soldier) return await noSuchRecord(origin, lang, id)
-    return new Response(page(await shellOf(origin, lang), soldier, unit, lang, origin), { headers: htmlHeaders(KEPT) })
+    const indexed = lang === 'sr' && forSearchEngines(soldier)
+    return new Response(page(await shellOf(origin, lang), soldier, unit, lang, origin), { headers: htmlHeaders(KEPT, indexed) })
   } catch (error) {
     console.error(`/borac/${id}:`, error)
     const older = unit ? `/units/${unit.id}?${RECORD_PARAM}=${id}` : '/'

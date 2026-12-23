@@ -276,6 +276,12 @@ export const sr = {
     trst: (woman: boolean) => `${woman ? 'Učestvovala' : 'Učestvovao'} je u borbama za Trst, aprila i maja 1945.`,
     /** The battle of the Sutjeska (lib/warEvents.ts): everyone Borci Sutjeske lists */
     sutjeska: (woman: boolean) => `${woman ? 'Učestvovala' : 'Učestvovao'} je u bici na Sutjesci, maja i juna 1943.`,
+    /** ... and the small children it lists, who marched with their mothers (the event whole, since the Cyrillic marks a
+     *  string it is given) */
+    sutjeskaChild: (e: WarEvent, woman: boolean) => {
+      const where = { brigada: 'brigadu', bolnica: 'Centralnu bolnicu', stab: 'Vrhovni štab' }[e.child ?? 'brigada']
+      return `${woman ? 'Bila' : 'Bio'} je dete uz ${where} u bici na Sutjesci, maja i juna 1943.`
+    },
     /** "Petrović Milan. Prva lička proleterska brigada, Rajko Šarenac (ur.), str. 42. Knjiga boraca, zapis 0002000042." */
     citation: (name: string, where: string, page: number | null, id: string) =>
       `${name}. ${where}${page != null ? `, str. ${page}` : ''}. Knjiga boraca, zapis ${id}.`,
@@ -505,6 +511,26 @@ export const sr = {
     loadFailedText: 'Proverite internet vezu i osvežite stranu.',
     noneTitle: (q: string) => `Nema boraca za „${q}“ u ovoj jedinici`,
     noneText: 'Pokušajte samo prezime, ili potražite na [početnoj strani] u svim jedinicama.',
+  },
+
+  /** The Prva proleterska's men on the Igman march, /mapa/igman */
+  igmanPage: {
+    title: 'Igmanski marš',
+    description: 'Borci Prve proleterske brigade koji su u noći 27. na 28. januara 1942. prešli Igman, po bataljonima.',
+    /** The link under the brigade's description on its page */
+    link: 'Igmanski marš: spisak boraca koji su prešli Igman',
+    lead: 'U noći 27. na 28. januara 1942. brigada je od Grabljive Njive prešla Sarajevsko polje, prugu i most na Bosni kod Reljeva i Igman do Presjenice: 19 časova hoda, na mrazu od oko 30 stepeni ispod nule. U koloni su bili 1. bataljon u prethodnici, 2. bataljon, 5. bataljon i sanitet, a 3. bataljon u zaštitnici, sa štabom brigade. Mraz je iz stroja izbacio 158 boraca; šest promrzlih umrlo je posle marša, najviše od tetanusa u bolnici u Foči.',
+    how: 'Kako je spisak sastavljen: borci koji su 21. decembra 1941. stajali u stroju u Rudom u tim bataljonima, bez 3. čete 2. bataljona i Užičke čete 5. bataljona (bile su s Vrhovnim štabom na Jahorini, kao i 4. i 6. bataljon), i bez onih koji su poginuli pre marša, na Pjenovcu i Bijelim Vodama. Posavska četa 6. bataljona bila je sa 5. bataljonom na Pjenovcu; knjiga je ne pominje u koloni, ali je njen borac Avram Pijade umro u Foči posle marša, pa su njeni borci posebno. Ko je u brigadu došao posle Ruda, ili je do marša bio ranjen ili upućen drugde, stroj ne kaže, zato je spisak približan; od kasnijih su tu samo oni čiji zapis pominje marš. Izvor: Miloš Vuksanović, Prva proleterska brigada (1981), poglavlja „Igmanski marš“ i „Liječenje promrzlih Igmanaca“, i spisak boraca brigade.',
+    show: 'Prikaži',
+    filters: {
+      svi: 'Svi', mars: 'Zapis pominje marš', umrli: 'Umrli posle marša', rat: 'Poginuli ili umrli kasnije u ratu',
+      ziv: 'Preživeli rat',
+    },
+    groups: {
+      stab: 'Štab i sanitet brigade', 1: '1. bataljon (prethodnica)', 2: '2. bataljon, bez 3. čete',
+      5: '5. bataljon, bez Užičke čete', 3: '3. bataljon (zaštitnica)',
+      posavska: 'Posavska četa 6. bataljona, sa 5. bataljonom', kasnije: 'Došli posle Ruda',
+    },
   },
 
   /** The Jedinice page, /jedinice: every unit under the year it was formed */

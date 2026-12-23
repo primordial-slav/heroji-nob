@@ -29,6 +29,8 @@ interface UnitPageClientProps {
 }
 
 const NO_SOLDIERS: Soldier[] = []
+// Its page leads to the list of its men on the Igman march (views/IgmanPage.tsx)
+const IGMAN_UNIT = 'prva-proleterska-brigada'
 // The photo runs across the whole window, a little wider than it (.unit-hero-photo)
 const HERO_SIZES = '104vw'
 
@@ -132,6 +134,9 @@ export default function UnitPageClient({ unit, firstPage, total }: UnitPageClien
           <div>
             <h1>{unitText.name(unit)}</h1>
             <p className="unit-hero-desc">{unitText.description(unit)}</p>
+            {unit.id === IGMAN_UNIT && (
+              <p className="unit-hero-more"><Link href={to('/mapa/igman')}>{t.igmanPage.link}</Link></p>
+            )}
           </div>
         </div>
       </section>

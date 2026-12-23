@@ -54,7 +54,8 @@ export default function RecordPage() {
     <>
       {/* Filled by the route as it answers; the page must not empty it, so the text stays under the dialog */}
       <div id="record-plain" dangerouslySetInnerHTML={LEFT_AS_IT_IS} suppressHydrationWarning />
-      {trouble && (
+      {/* With the record's text in the page, a search that didn't answer needs no message: the reader has what it says */}
+      {trouble && !(trouble === 'failed' && document.querySelector('#record-plain h1')) && (
         <div className="container card-page">
           <div className="empty">
             <h2>{trouble === 'missing' ? t.card.missingTitle : t.card.failedTitle}</h2>

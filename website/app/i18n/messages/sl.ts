@@ -238,6 +238,10 @@ export const sl: Messages = {
     srem: (woman: boolean) => `${woman ? 'Borila' : 'Boril'} se je na sremski fronti 1944–1945.`,
     trst: (woman: boolean) => `${woman ? 'Sodelovala' : 'Sodeloval'} je v bojih za Trst aprila in maja 1945.`,
     sutjeska: (woman: boolean) => `${woman ? 'Sodelovala' : 'Sodeloval'} je v bitki na Sutjeski maja in junija 1943.`,
+    sutjeskaChild: (e: WarEvent, woman: boolean) => {
+      const where = { brigada: 'z brigado', bolnica: 's Centralno bolnišnico', stab: 'z Vrhovnim štabom' }[e.child ?? 'brigada']
+      return `Kot otrok je ${woman ? 'bila' : 'bil'} ${where} v bitki na Sutjeski maja in junija 1943.`
+    },
     citation: (name: string, where: string, page: number | null, id: string) =>
       `${name}. ${where}${page != null ? `, str. ${page}` : ''}. Knjiga borcev, zapis ${id}.`,
   },
@@ -457,6 +461,24 @@ export const sl: Messages = {
     loadFailedText: 'Preverite internetno povezavo in osvežite stran.',
     noneTitle: (q: string) => `Za »${q}« v tej enoti ni zadetkov`,
     noneText: 'Poskusite samo s priimkom ali pa iščite po vseh enotah na [začetni strani].',
+  },
+
+  igmanPage: {
+    title: 'Igmanski marš',
+    description: 'Borci Prve proletarske brigade, ki so v noči s 27. na 28. januar 1942 prešli Igman, po bataljonih.',
+    link: 'Igmanski marš: seznam borcev, ki so prešli Igman',
+    lead: 'V noči s 27. na 28. januar 1942 je brigada od Grabljive Njive prešla Sarajevsko polje, železniško progo in most čez Bosno pri Reljevu ter Igman do Presjenice: 19 ur hoje v mrazu okoli 30 stopinj pod ničlo. V koloni so bili 1. bataljon v predhodnici, 2. bataljon, 5. bataljon in saniteta, 3. bataljon pa v zaščitnici, s štabom brigade. Mraz je iz vrst izločil 158 borcev; šest premrzlih je po maršu umrlo, največ zaradi tetanusa v bolnišnici v Foči.',
+    how: 'Kako je seznam sestavljen: borci, ki so bili 21. decembra 1941 v teh bataljonih postrojeni v Rudem, brez 3. čete 2. bataljona in Užiške čete 5. bataljona (bili sta z Vrhovnim štabom na Jahorini, tako kot 4. in 6. bataljon) in brez tistih, ki so padli pred maršem, na Pjenovcu in v Bijelih Vodah. Posavska četa 6. bataljona je bila s 5. bataljonom na Pjenovcu; knjiga je v koloni ne omenja, vendar je njen borec Avram Pijade po maršu umrl v Foči, zato so njeni borci navedeni posebej. Kdo je v brigado prišel po Rudem ali je bil do marša ranjen ali poslan drugam, zbor v Rudem ne pove, zato je seznam približen; od poznejših so tu le tisti, katerih zapis omenja marš. Vir: Miloš Vuksanović, Prva proleterska brigada (1981), poglavji »Igmanski marš« in »Liječenje promrzlih Igmanaca«, ter seznam borcev brigade.',
+    show: 'Pokaži',
+    filters: {
+      svi: 'Vsi', mars: 'Zapis omenja marš', umrli: 'Umrli po maršu', rat: 'Padli ali umrli pozneje v vojni',
+      ziv: 'Preživeli vojno',
+    },
+    groups: {
+      stab: 'Štab in saniteta brigade', 1: '1. bataljon (predhodnica)', 2: '2. bataljon, brez 3. čete',
+      5: '5. bataljon, brez Užiške čete', 3: '3. bataljon (zaščitnica)',
+      posavska: 'Posavska četa 6. bataljona, s 5. bataljonom', kasnije: 'Prišli po Rudem',
+    },
   },
 
   unitsPage: {

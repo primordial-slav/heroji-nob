@@ -241,6 +241,10 @@ export const en: Messages = {
     srem: (woman: boolean) => `${woman ? 'She' : 'He'} fought on the Syrmian Front, 1944–1945.`,
     trst: (woman: boolean) => `${woman ? 'She' : 'He'} took part in the fighting for Trieste, April–May 1945.`,
     sutjeska: (woman: boolean) => `${woman ? 'She' : 'He'} took part in the Battle of the Sutjeska, May–June 1943.`,
+    sutjeskaChild: (e: WarEvent, woman: boolean) => {
+      const where = { brigada: 'the brigade', bolnica: 'the Central Hospital', stab: 'the Supreme Headquarters' }[e.child ?? 'brigada']
+      return `${woman ? 'She' : 'He'} was a child with ${where} at the Battle of the Sutjeska, May–June 1943.`
+    },
     citation: (name: string, where: string, page: number | null, id: string) =>
       `${name}. ${where}${page != null ? `, p. ${page}` : ''}. Knjiga boraca, record ${id}.`,
   },
@@ -460,6 +464,24 @@ export const en: Messages = {
     loadFailedText: 'Check your internet connection and reload the page.',
     noneTitle: (q: string) => `No one found for ‘${q}’ in this unit`,
     noneText: 'Try the surname alone, or search every unit from the [home page].',
+  },
+
+  igmanPage: {
+    title: 'The Igman March',
+    description: 'The Partisans of the 1st Proletarian Brigade who crossed Mount Igman on the night of 27–28 January 1942, by battalion.',
+    link: 'The Igman March: the Partisans who crossed the mountain',
+    lead: 'On the night of 27–28 January 1942 the brigade marched from Grabljiva Njiva across the plain of Sarajevo, the railway and the bridge over the Bosna at Reljevo, and over Mount Igman to Presjenica: 19 hours on foot, at about 30 degrees below zero. The 1st Battalion led the column, followed by the 2nd and 5th Battalions and the medical unit, with the 3rd Battalion and the brigade’s staff as the rearguard. The cold put 158 Partisans out of action; six of them died after the march, most of tetanus in the hospital at Foča.',
+    how: 'How the list was put together: the Partisans who stood in the ranks of these battalions at Rudo on 21 December 1941, without the 3rd Company of the 2nd Battalion and the Užice Company of the 5th (they were with the Supreme Headquarters on Mount Jahorina, as were the 4th and 6th Battalions), and without those who fell before the march, at Pjenovac and Bijele Vode. The Posavina Company of the 6th Battalion was with the 5th at Pjenovac; the book doesn’t name it in the column, but one of its men, Avram Pijade, died at Foča after the march, so its men are listed apart. The line-up at Rudo doesn’t say who joined the brigade later, or who had been wounded or sent elsewhere before the march, so the list is approximate; of those who came later, only the ones whose entry mentions the march are here. Source: Miloš Vuksanović, Prva proleterska brigada (1981), the chapters ‘Igmanski marš’ and ‘Liječenje promrzlih Igmanaca’, and the brigade’s roll.',
+    show: 'Show',
+    filters: {
+      svi: 'All', mars: 'Entry mentions the march', umrli: 'Died after the march', rat: 'Fell or died later in the war',
+      ziv: 'Survived the war',
+    },
+    groups: {
+      stab: 'Brigade staff and medical unit', 1: '1st Battalion (vanguard)', 2: '2nd Battalion, without its 3rd Company',
+      5: '5th Battalion, without the Užice Company', 3: '3rd Battalion (rearguard)',
+      posavska: 'Posavina Company of the 6th Battalion, with the 5th', kasnije: 'Joined after Rudo',
+    },
   },
 
   unitsPage: {

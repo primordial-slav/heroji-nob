@@ -13,6 +13,8 @@ export interface GeneratedPages {
   counts: Record<string, number>
   /** The Galerija's portraits */
   gallery: GalleryItem[]
+  /** The records whose cards search engines may show (lib/searchEngines.ts), by id */
+  forSearchEngines: string[]
 }
 
 const shared = globalThis as unknown as { generatedPages?: { mtime: number; pages: GeneratedPages } }

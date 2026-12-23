@@ -4,7 +4,7 @@ import { messagesFor } from './index'
 
 // The site's own address, so a shared link's preview and the language links are absolute: Vercel's production
 // domain when built there, else the local server
-const SITE_URL = new URL(process.env.VERCEL_PROJECT_PRODUCTION_URL
+export const SITE_URL = new URL(process.env.VERCEL_PROJECT_PRODUCTION_URL
   ? `https://${process.env.VERCEL_PROJECT_PRODUCTION_URL}` : 'http://localhost:3000')
 // The home band's photograph in the red (scripts/make_site_icons.py), shown when a link is shared
 const SHARE_IMAGE = { url: '/og.jpg', width: 1200, height: 630 }

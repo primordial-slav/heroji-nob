@@ -118,4 +118,6 @@ export interface WarEvent {
   b?: number
   c?: number
   s?: 'stab' | 'sanitet' | 'odeljenje' | 'hirurska' | 'bstab' | 'bsanitet' | 'posavska'
+  /** sutjeska only: a small child who was with the brigade, the Centralna bolnica or the Vrhovni štab, not a fighter */
+  child?: 'brigada' | 'bolnica' | 'stab'
 }

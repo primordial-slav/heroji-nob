@@ -9,7 +9,10 @@ soldier_id -> [WarEvent, ...] in the order they happened, which scripts/prepare-
     front, October 1944 - April 1945), trst (the fighting for Trieste, April-May 1945): the same, by TEXT_EVENTS.
   - sutjeska: the battle of the Sutjeska, May and June 1943: every man an entry of Viktor Kučan's Borci Sutjeske holds
     (borci-sutjeske-<unit>.pdf), his own, merged into his record, or his record's in another unit he is linked to.
-    The book is the roll of everyone in the battle, so it is sure.
+    The book is the roll of everyone in the battle, so it is sure. It lists the small children who marched with their
+    mothers too: one whose entry opens with "dete", "dečak" or "devojčica" gets `child` (CHILD), and his card says he
+    was a child with the brigade, not that he took part in the battle (the user, 2026-12-23). A courier or a fighter of
+    eleven ("kurir-dečak", "borac-dečak") took part.
 
     python scripts/make_war_events.py           # after the units' records change (a merge, a link, a new unit);
                                                 # it also writes those units' life events again (each event a step)
@@ -78,6 +81,23 @@ SENTENCE_NEEDS = {'drvar': (re.compile(r'desant|drvarsk', re.I), re.compile(r'19
 NOT_THERE = {'0047000297': {'sutjeska'}}      # Nožinić Mićo died of typhus on the Neretva (his grandson, 2026-12-14)
 
 
+# a small child with a unit at the Sutjeska: what his entry, the book's or his brigade's, calls him first, after a
+# nickname ("zvana Šanja; devojčica u intendanturi brigade")
+CHILD = re.compile(r'^\s*(?:zvan[ai]?\s+[^;]{1,40};\s*)?(?:dete|dijete|dečak|dječak|devojčica|djevojčica)\b', re.I)
+CENTRAL_HOSPITAL, SUPREME_STAFF = 117, 112      # the units that are no brigade: the sentence names what he was with
+
+
+def child_with(s: dict, code: int) -> str:
+    """What a small child was with ('brigada', 'bolnica', 'stab'), '' for a fighter"""
+    texts = [e.get('additional_info') or '' for e in [s] + list(s.get('other_sources') or [])]
+    own = next((t for t in texts if CHILD.search(t)), '')
+    if not own:
+        return ''
+    if code == CENTRAL_HOSPITAL or re.search(r'Centraln\w+ bolnic', own):
+        return 'bolnica'
+    return 'stab' if code == SUPREME_STAFF else 'brigada'
+
+
 def at_event(s: dict, rx: re.Pattern, kind: str = '') -> bool:
     own, need = SENTENCE_NEEDS.get(kind, (None, None))
     for e in [s] + list(s.get('other_sources') or []):
@@ -125,7 +145,12 @@ def main():
                 found.append('sutjeska')
             found = [k for k in found if k not in NOT_THERE.get(s['soldier_id'], ())]
             for kind in sorted(found, key=EVENT_ORDER.index):
-                events.setdefault(s['soldier_id'], []).append({'e': kind, 'sure': True})
+                event = {'e': kind, 'sure': True}
+                child = child_with(s, code) if kind == 'sutjeska' else ''
+                if child:
+                    event['child'] = child
+                    counts['children'] += 1
+                events.setdefault(s['soldier_id'], []).append(event)
                 counts[kind] += 1
         path = OUT / name
         had = path.exists()
@@ -140,7 +165,7 @@ def main():
             extract_life_events._war_cache.pop(code, None)
             lines = extract_life_events.write_events({code: (name, soldiers)})
             counts['lines'] += lines.get(name, 0)
-    print(', '.join(f'{k} {counts[k]}' for k in EVENT_ORDER) + f", in {len(written)} unit files ({OUT.relative_to(ROOT)}); "
+    print(', '.join(f'{k} {counts[k]}' for k in EVENT_ORDER) + f" ({counts['children']} of them children), in {len(written)} unit files ({OUT.relative_to(ROOT)}); "
           f"life lines rewritten for those units: {counts['lines']} soldiers")
 
 

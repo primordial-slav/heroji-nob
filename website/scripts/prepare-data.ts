@@ -10,6 +10,7 @@ import {
 } from '@/app/lib/dataFiles'
 import type { WhereShard } from '@/app/lib/recordAddress'
 import { wartimeDeath } from '@/app/lib/deathDay'
+import { forSearchEngines } from '@/app/lib/searchEngines'
 import { GENERATED_DIR, PAGES_FILE, type GeneratedPages } from '@/app/lib/generated'
 import { PLACES_FILE, VEZ_FILE, placeSplit } from '@/app/lib/placeFiles'
 import { PLACE_CHUNK_BYTES } from '@/app/lib/relations'
@@ -288,7 +289,8 @@ function writePortraitPeople(files: Soldier[][]) {
 }
 
 // What the pages read while they are built: each unit's count and its list's first records (views/unitPage.tsx), and
-// the Galerija's portraits, each knowing which slice of its unit's records holds the soldier (views/GalleryPage.tsx).
+// the Galerija's portraits, each knowing which slice of its unit's records holds the soldier (views/GalleryPage.tsx),
+// and the cards search engines may show (app/robots.ts, app/sitemap.ts).
 // A man with a portrait under several records (one in each unit or book that prints him) is shown once, by the record
 // `same` names. A family's photo shows too, as his record shows it, in place of his book's portrait (the user,
 // 2026-12-04): his books' portraits then stay out under every record of his.
@@ -308,7 +310,11 @@ function writePages(files: Soldier[][]) {
       gallery.push({ id: s.soldier_id, name: s.full_name, unit: unit.id, part, file: portrait.f })
     }
   }))
-  const pages: GeneratedPages = { counts: Object.fromEntries(units.map((unit, u) => [unit.id, files[u].length])), gallery }
+  const pages: GeneratedPages = {
+    counts: Object.fromEntries(units.map((unit, u) => [unit.id, files[u].length])),
+    gallery,
+    forSearchEngines: files.flatMap((soldiers) => soldiers.filter(forSearchEngines).map((s) => s.soldier_id)),
+  }
   writeJson(path.join(root, PAGES_FILE), pages)
 }
 

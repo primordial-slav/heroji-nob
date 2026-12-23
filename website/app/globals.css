@@ -973,6 +973,11 @@ body:not(:has(section.masthead)) header.masthead::after {
   line-height: 1.5;
 }
 
+.unit-hero-more {
+  margin-top: var(--space-2);
+  line-height: 1.5;
+}
+
 .unit-hero-photo[src*="pdf-thumbs"] {
   order: 0;
   align-self: flex-start;
