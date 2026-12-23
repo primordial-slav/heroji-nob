@@ -622,6 +622,15 @@ TWO_MEN = [
                                  'census\'s Savić (Miloš) Savo of Kosjerovo (Laktaši), killed at Doboj; his census entry is '
                                  'Eminovo Selo\'s'),
 ]
+# the narodni heroj Kovačević Blagoja Sava of Nudo (Grahovo), commander of the 3. udarna divizija, fallen on the Sutjeska
+# on 13. 6. 1943 (0041000572), is neither Sanski Most's Kovačević Joše Sava of Predojevića Glavica, b. 1905, a farmer of
+# a labour battalion alive on 15. 5. 1945, nor the census's Kovačević (Nepoznat) Sava of Novi Sad, b. 1904, dead at Novi
+# Sad in 1945: references 294418/294419 had put them on his card ("ili 1945, Novi Sad"; the lead, 2026-12-23); each of
+# the two against every entry of the hero's record
+TWO_MEN += [(a, b, 'not the narodni heroj Kovačević Blagoja Sava (0041000572; 2026-12-23)')
+            for a in ('9042005487', '9027003902')
+            for b in ('9001000501', '9002000554', '9035007801', '9081000019', '9080000358', '9089000170', '9115000039',
+                      '9214272030', '9215146010')]
 TWO_MEN_PAIRS = {frozenset(p[:2]) for p in TWO_MEN}
 
 
