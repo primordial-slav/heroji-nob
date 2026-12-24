@@ -1,6 +1,7 @@
 import fs from 'fs'
 import path from 'path'
 import type { GalleryItem } from '@/app/views/GalleryClient'
+import type { UnitFace } from './faces'
 
 // Server only: what scripts/prepare-data.ts writes to generated/ (in .gitignore) for the pages to read while they are
 // built, so they don't read every unit's data file themselves
@@ -15,6 +16,10 @@ export interface GeneratedPages {
   gallery: GalleryItem[]
   /** The records whose cards search engines may show (lib/searchEngines.ts), by id */
   forSearchEngines: string[]
+  /** The letters each unit's surnames start with, in order (lib/surnameLetters.ts) */
+  letters: Record<string, string[]>
+  /** The units with enough photos: how many, and the first of them (lib/unitFaces.ts) */
+  faces: Record<string, { total: number; first: UnitFace[] }>
 }
 
 const shared = globalThis as unknown as { generatedPages?: { mtime: number; pages: GeneratedPages } }

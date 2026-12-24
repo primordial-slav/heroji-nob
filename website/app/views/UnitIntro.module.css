@@ -1,0 +1,173 @@
+/* A unit's page between its search and its list: its people's photos, the books its list comes from, the letters */
+.part {
+  margin-top: var(--space-5);
+}
+
+.title {
+  padding-bottom: var(--space-2);
+  border-bottom: 1px solid var(--rule);
+  font-family: var(--font-name);
+  font-size: var(--step-1);
+  font-weight: 400;
+}
+
+.faces {
+  display: grid;
+  grid-template-columns: repeat(8, minmax(0, 1fr));
+  gap: var(--space-4) var(--space-3);
+  margin-top: var(--space-4);
+  list-style: none;
+}
+
+.face {
+  display: block;
+  color: var(--ink);
+  text-decoration: none;
+}
+
+.face img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 3 / 4;
+  object-fit: cover;
+  object-position: 50% 30%;
+  background: var(--surface-sunk);
+  filter: var(--photo-filter);
+}
+
+.name,
+.duty {
+  display: block;
+  font-size: var(--step--1);
+  line-height: 1.3;
+  overflow-wrap: anywhere;
+}
+
+.name {
+  margin-top: var(--space-2);
+  font-family: var(--font-name);
+}
+
+.duty {
+  /* two lines: some entries give every duty he had */
+  display: -webkit-box;
+  overflow: hidden;
+  margin-top: 0.125rem;
+  color: var(--ink-muted);
+  font-size: 0.75rem;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 2;
+}
+
+.face:hover .name,
+.face:focus-visible .name {
+  color: var(--red-ink);
+}
+
+.more {
+  margin-top: var(--space-4);
+  font-size: var(--step--1);
+}
+
+.phoneOnly {
+  display: none;
+}
+
+.books {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 20rem), 1fr));
+  gap: 0 var(--space-5);
+  list-style: none;
+}
+
+.books li {
+  display: grid;
+  grid-template-columns: 2.75rem minmax(0, 1fr);
+  gap: var(--space-3);
+  align-items: center;
+  padding-block: var(--space-3);
+  border-bottom: 1px solid var(--rule);
+}
+
+.books img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 3 / 4;
+  object-fit: cover;
+  object-position: top;
+  border: 1px solid var(--rule);
+  background: var(--surface);
+}
+
+.book {
+  color: var(--ink);
+  font-family: var(--font-name);
+  font-size: var(--step-0);
+  line-height: 1.3;
+  text-decoration: none;
+}
+
+.book:hover,
+.book:focus-visible {
+  color: var(--red-ink);
+}
+
+.author {
+  color: var(--ink-muted);
+  font-size: var(--step--1);
+}
+
+.letters {
+  display: flex;
+  flex-wrap: wrap;
+  margin-block: var(--space-6) var(--space-4);
+  border-block: 1px solid var(--rule);
+}
+
+.letters button {
+  min-width: 2.25rem;
+  min-height: 2.25rem;
+  padding: 0 var(--space-2);
+  border: 0;
+  background: none;
+  color: var(--ink);
+  font-family: var(--font-name);
+  font-size: var(--step-0);
+  cursor: pointer;
+}
+
+.letters button:hover {
+  color: var(--red-ink);
+}
+
+.letters .chosen,
+.letters .chosen:hover {
+  background: var(--red);
+  color: var(--on-red);
+}
+
+@media (max-width: 50rem) {
+  .faces {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 640px) {
+  .faces {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+  /* two rows of three (FACES_ON_PHONE); the rest with the button */
+  .row li:nth-child(n + 7) {
+    display: none;
+  }
+
+  .phoneOnly {
+    display: inline;
+  }
+
+  .letters button {
+    min-width: 2.75rem;
+    min-height: 2.75rem;
+  }
+}

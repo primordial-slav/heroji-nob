@@ -6,11 +6,14 @@ import portraitIndex from '@/app/data/portrait-index.json'
 import { RAIL_IDS } from '@/app/lib/homePictures'
 import { FAMILY_PHOTO_IDS, familyPhotoOf } from '@/app/lib/railPhotos'
 import {
-  DATA_DIR, PORTRAIT_PEOPLE_PATH, RECORDS_PER_PART, onThisDayPath, placesChunkPath, placesOfPath, recordsPath, wherePath,
+  DATA_DIR, PORTRAIT_PEOPLE_PATH, RECORDS_PER_PART, facesPath, onThisDayPath, placesChunkPath, placesOfPath, recordsPath, wherePath,
 } from '@/app/lib/dataFiles'
 import type { WhereShard } from '@/app/lib/recordAddress'
 import { wartimeDeath } from '@/app/lib/deathDay'
 import { forSearchEngines } from '@/app/lib/searchEngines'
+import { FACES_FIRST, FACES_ON_PHONE } from '@/app/lib/faces'
+import { allFaces } from '@/app/lib/unitFaces'
+import { lettersOf } from '@/app/lib/surnameLetters'
 import { GENERATED_DIR, PAGES_FILE, type GeneratedPages } from '@/app/lib/generated'
 import { PLACES_FILE, VEZ_FILE, placeSplit } from '@/app/lib/placeFiles'
 import { PLACE_CHUNK_BYTES } from '@/app/lib/relations'
@@ -290,7 +293,7 @@ function writePortraitPeople(files: Soldier[][]) {
 
 // What the pages read while they are built: each unit's count and its list's first records (views/unitPage.tsx), and
 // the Galerija's portraits, each knowing which slice of its unit's records holds the soldier (views/GalleryPage.tsx),
-// and the cards search engines may show (app/robots.ts, app/sitemap.ts).
+// and the cards search engines may show (app/robots.ts, app/sitemap.ts), and each unit's letters and faces.
 // A man with a portrait under several records (one in each unit or book that prints him) is shown once, by the record
 // `same` names. A family's photo shows too, as his record shows it, in place of his book's portrait (the user,
 // 2026-12-04): his books' portraits then stay out under every record of his.
@@ -310,10 +313,16 @@ function writePages(files: Soldier[][]) {
       gallery.push({ id: s.soldier_id, name: s.full_name, unit: unit.id, part, file: portrait.f })
     }
   }))
+  // the faces a unit's page opens with; all of them in a file of their own where the page shows only the first
+  const faces = allFaces(files)
+  fs.rmSync(path.dirname(publicFile(facesPath('x'))), { recursive: true, force: true })
+  for (const [id, all] of faces) if (all.length > FACES_ON_PHONE) writeJson(publicFile(facesPath(id)), all)
   const pages: GeneratedPages = {
     counts: Object.fromEntries(units.map((unit, u) => [unit.id, files[u].length])),
     gallery,
     forSearchEngines: files.flatMap((soldiers) => soldiers.filter(forSearchEngines).map((s) => s.soldier_id)),
+    letters: Object.fromEntries(units.map((unit, u) => [unit.id, lettersOf(files[u], unit.id)])),
+    faces: Object.fromEntries([...faces].map(([id, all]) => [id, { total: all.length, first: all.slice(0, FACES_FIRST) }])),
   }
   writeJson(path.join(root, PAGES_FILE), pages)
 }

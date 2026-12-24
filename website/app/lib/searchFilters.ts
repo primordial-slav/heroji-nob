@@ -1,5 +1,6 @@
 import { units } from '@/app/data/units'
 import { normalizeForSearch } from './diacritics'
+import { letterOf, readLetter, slovene } from './surnameLetters'
 import type { Soldier } from './types'
 
 // Narrowing a search down to one soldier among many with the same name: birth year, a place in the entry,
@@ -25,9 +26,12 @@ export interface SearchFilters {
   fate: Fate | ''
   /** Every query word must be a whole word of the name or the entry */
   wholeWords: boolean
+  /** A unit's page only: the surnames of one letter ('' for all); chosen from A to Ž over the list, not in the filters'
+   * row, so filterCount leaves it out */
+  letter: string
 }
 
-export const NO_FILTERS: SearchFilters = { year: '', range: 0, withoutYear: true, place: '', unit: '', fate: '', wholeWords: false }
+export const NO_FILTERS: SearchFilters = { year: '', range: 0, withoutYear: true, place: '', unit: '', fate: '', wholeWords: false, letter: '' }
 
 export const RANGES = [0, 2, 5]
 
@@ -40,7 +44,7 @@ export const FATES: { value: Fate; types: string[] }[] = [
 
 const PARAM = {
   query: 'q', year: 'godina', range: 'raspon', withoutYear: 'bezgodine', place: 'mesto', unit: 'jedinica', fate: 'sudbina',
-  wholeWords: 'cele',
+  wholeWords: 'cele', letter: 'slovo',
 } as const
 
 export const birthYear = (year: string) => (/^\d{4}$/.test(year.trim()) ? Number(year.trim()) : null)
@@ -81,7 +85,7 @@ export function applyFilters(list: Soldier[], filters: SearchFilters, withUnit =
   const fate = FATES.find((f) => f.value === filters.fate)
   // Matched at the start of a word of the entry, so "Gračac" also finds "u Gračacu"
   const place = words(filters.place)
-  if (year === null && !unitName && !fate && !place) return list
+  if (year === null && !unitName && !fate && !place && !filters.letter) return list
 
   return list.filter((soldier) => {
     if (unitName && soldier.unit !== unitName && !soldier.also_units?.includes(unitName)) return false
@@ -91,6 +95,7 @@ export function applyFilters(list: Soldier[], filters: SearchFilters, withUnit =
       if (Number.isNaN(born) ? !filters.withoutYear : Math.abs(born - year) > filters.range) return false
     }
     if (place && !entryWords(soldier).includes(` ${place}`)) return false
+    if (filters.letter && letterOf(soldier.last_name, slovene(units.find((u) => u.name === soldier.unit)?.id ?? '')) !== filters.letter) return false
     return true
   })
 }
@@ -109,6 +114,7 @@ export function readSearch(params: URLSearchParams): { query: string; filters: S
       unit: units.some((u) => u.id === params.get(PARAM.unit)) ? params.get(PARAM.unit)! : '',
       fate: FATES.some((f) => f.value === fate) ? (fate as Fate) : '',
       wholeWords: params.get(PARAM.wholeWords) === '1',
+      letter: readLetter(params.get(PARAM.letter)),
     },
   }
 }
@@ -125,6 +131,7 @@ export function writeSearch(url: URL, query: string, filters: SearchFilters, wit
     [PARAM.unit, withUnit ? filters.unit : ''],
     [PARAM.fate, filters.fate],
     [PARAM.wholeWords, filters.wholeWords ? '1' : ''],
+    [PARAM.letter, withUnit ? '' : filters.letter],
   ]
   for (const [key, value] of values) {
     if (value) url.searchParams.set(key, value)

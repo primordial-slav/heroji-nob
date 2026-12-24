@@ -464,6 +464,12 @@ export const en: Messages = {
     loadFailedText: 'Check your internet connection and reload the page.',
     noneTitle: (q: string) => `No one found for ‘${q}’ in this unit`,
     noneText: 'Try the surname alone, or search every unit from the [home page].',
+    faces: 'Partisans’ photographs',
+    allFaces: (x: number) => `Show all (${n(x)})`,
+    fewerFaces: 'Show fewer',
+    books: 'Where this roll comes from',
+    letters: 'Surnames by letter',
+    everyone: 'All',
   },
 
   igmanPage: {

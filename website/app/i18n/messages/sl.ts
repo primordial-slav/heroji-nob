@@ -461,6 +461,12 @@ export const sl: Messages = {
     loadFailedText: 'Preverite internetno povezavo in osvežite stran.',
     noneTitle: (q: string) => `Za »${q}« v tej enoti ni zadetkov`,
     noneText: 'Poskusite samo s priimkom ali pa iščite po vseh enotah na [začetni strani].',
+    faces: 'Fotografije borcev',
+    allFaces: (x: number) => `Pokaži vse (${n(x)})`,
+    fewerFaces: 'Pokaži manj',
+    books: 'Od kod je seznam',
+    letters: 'Priimki po črkah',
+    everyone: 'Vsi',
   },
 
   igmanPage: {

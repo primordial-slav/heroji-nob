@@ -8,6 +8,7 @@ import { createSoldierIndex, mergeHits, searchFields, searchSoldiers, type Searc
 import { decodeRow, eachListedOnce, encodeKinRow, encodeRow, type IndexRow } from './searchIndex'
 import { deathDay, subunitPath } from './relations'
 import { FATES, birthYear, entryWords, narrows, placeNeedle, type SearchFilters } from './searchFilters'
+import { compareNames, letterOf, slovene } from './surnameLetters'
 import type { Soldier } from './types'
 
 // Server only: the search that app/api/search/route.ts answers, over every unit's soldiers at once, so a page asks
@@ -42,6 +43,9 @@ export interface SearchData {
   born: Float64Array
   deathType: Uint16Array
   deathTypes: string[]
+  /** What the letters over a unit's list read: the letter his surname starts with (letters) */
+  letter: Uint8Array
+  letters: string[]
 }
 
 /** `make`'s value, made the first time it is asked for */
@@ -83,10 +87,18 @@ export function buildSearchData(read: (unit: Unit) => Soldier[]): SearchData {
     const k = deathTypes.indexOf(type)
     return k >= 0 ? k : deathTypes.push(type) - 1
   })
+  const letters: string[] = []
+  const inSlovene = units.map((unit) => slovene(unit.id))
+  const letter = Uint8Array.from(all, (soldier, i) => {
+    const first = letterOf(soldier.last_name, inSlovene[unitAt[i]])
+    const k = letters.indexOf(first)
+    return k >= 0 ? k : letters.push(first) - 1
+  })
   return {
     index: createSoldierIndex(all.map(searchFields)),
     unitAt, position, away, also, rows: Buffer.concat(texts), rowAt, unitStart,
     filterText: once(() => Buffer.concat(filterTexts)), filterAt, born, deathType, deathTypes,
+    letter, letters,
   }
 }
 
@@ -96,7 +108,7 @@ const ARRAYS = {
   key: Float64Array, key2: Float64Array, nameAt: Int32Array, names: Int32Array, entryAt: Int32Array,
   entries: Int32Array, nameWords: Int32Array, entryWords: Int32Array, unitOf: Int32Array,
   unitAt: Uint16Array, position: Int32Array, away: Uint8Array, rowAt: Int32Array, unitStart: Int32Array,
-  filterAt: Int32Array, born: Float64Array, deathType: Uint16Array,
+  filterAt: Int32Array, born: Float64Array, deathType: Uint16Array, letter: Uint8Array,
 } as const
 type ArrayName = keyof typeof ARRAYS
 
@@ -106,6 +118,7 @@ interface Header {
   unitWords: string[][]
   also: [number, string[]][]
   deathTypes: string[]
+  letters: string[]
   arrays: Record<ArrayName, [offset: number, length: number]>
 }
 
@@ -115,10 +128,11 @@ export function writeSearchData(dir: string, data: SearchData) {
     key: index.key, key2: index.key2, nameAt: index.nameAt, names: index.names, entryAt: index.entryAt,
     entries: index.entries, nameWords: index.nameWords, entryWords: index.entryWords, unitOf: index.unitOf,
     unitAt: data.unitAt, position: data.position, away: data.away, rowAt: data.rowAt, unitStart: data.unitStart,
-    filterAt: data.filterAt, born: data.born, deathType: data.deathType,
+    filterAt: data.filterAt, born: data.born, deathType: data.deathType, letter: data.letter,
   }
   const header: Header = {
     size: index.size, words: index.words, unitWords: index.unitWords, also: [...data.also], deathTypes: data.deathTypes,
+    letters: data.letters,
     arrays: {} as Header['arrays'],
   }
   // Each array starts at a multiple of 8 bytes, so it can be read where it lies
@@ -169,6 +183,7 @@ export function readSearchData(dir: string): SearchData {
     rows: zlib.gunzipSync(fs.readFileSync(path.join(dir, 'rows.bin.gz'))), rowAt: get('rowAt'), unitStart: get('unitStart'),
     filterText: once(() => zlib.gunzipSync(fs.readFileSync(path.join(dir, 'filters.bin.gz')))), filterAt: get('filterAt'),
     born: get('born'), deathType: get('deathType'), deathTypes: header.deathTypes,
+    letter: get('letter'), letters: header.letters,
   }
 }
 
@@ -181,11 +196,14 @@ function filterTest(data: SearchData, filters: SearchFilters, withUnit: boolean)
   const unitName = withUnit && filters.unit ? units.find((u) => u.id === filters.unit)?.name : undefined
   const fate = FATES.find((f) => f.value === filters.fate)
   const needle = placeNeedle(filters.place)
-  if (year === null && !unitName && !fate && !needle) return null
+  // a letter only a unit's page asks for, among that unit's names
+  const letter = !withUnit && filters.letter ? data.letters.indexOf(filters.letter) : null
+  if (year === null && !unitName && !fate && !needle && letter === null) return null
   const fateTypes = fate ? new Set(fate.types.map((type) => data.deathTypes.indexOf(type))) : null
   // A place is looked for in every soldier's text at once
   const named = needle ? namingPlace(data, needle) : null
   return (i) => {
+    if (letter !== null && data.letter[i] !== letter) return false
     if (unitName && units[data.unitAt[i]].name !== unitName && !data.also.get(i)?.includes(unitName)) return false
     if (fateTypes && !fateTypes.has(data.deathType[i])) return false
     if (year !== null && (Number.isNaN(data.born[i]) ? !filters.withoutYear : Math.abs(data.born[i] - year) > filters.range)) return false
@@ -292,6 +310,18 @@ function searchList(data: SearchData, query: string, filters: SearchFilters, uni
   return listed
 }
 
+/** Soldiers in the order of their names: the surname, then the name, then the father's */
+function byName(data: SearchData, soldiers: number[]): number[] {
+  const names = new Map(soldiers.map((i) => {
+    const { last_name, first_name, middle_name } = decodeRow(JSON.parse(rowOf(data, i)) as IndexRow, '')
+    return [i, [last_name, first_name, middle_name ?? '']] as const
+  }))
+  return [...soldiers].sort((a, b) => {
+    const [x, y] = [names.get(a)!, names.get(b)!]
+    return compareNames(x[0], y[0]) || compareNames(x[1], y[1]) || compareNames(x[2], y[2]) || a - b
+  })
+}
+
 function runSearch(data: SearchData, typed: string, filters: SearchFilters, unit?: number): Listed {
   const home = unit === undefined
   const inScope = home ? (i: number) => !data.away[i] : (i: number) => data.unitAt[i] === unit
@@ -325,6 +355,9 @@ function runSearch(data: SearchData, typed: string, filters: SearchFilters, unit
     nearFrom = listed.slice(0, nearFrom).filter(keep).length
     listed = listed.filter(keep)
   }
+  // A letter's names in the order of names: a unit's list goes book after book, so a man of the second book would
+  // stand after every name of the first
+  if (!home && !typed && filters.letter) listed = byName(data, listed)
   // A birth year drops the entries that print none; the results line offers them ("još 273 bez godine rođenja").
   // Kept, they come after those born in the year (or near it), among the names found and again among the similar ones
   let undated = 0

@@ -511,6 +511,13 @@ export const sr = {
     loadFailedText: 'Proverite internet vezu i osvežite stranu.',
     noneTitle: (q: string) => `Nema boraca za „${q}“ u ovoj jedinici`,
     noneText: 'Pokušajte samo prezime, ili potražite na [početnoj strani] u svim jedinicama.',
+    /** The page opens with the unit's photos, then where its list comes from, then the names, by letter if wanted */
+    faces: 'Fotografije boraca',
+    allFaces: (x: number) => `Prikaži sve (${n(x)})`,
+    fewerFaces: 'Prikaži manje',
+    books: 'Odakle je spisak',
+    letters: 'Prezimena po slovu',
+    everyone: 'Svi',
   },
 
   /** The Prva proleterska's men on the Igman march, /mapa/igman */

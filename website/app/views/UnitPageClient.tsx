@@ -19,6 +19,8 @@ import SearchFilters, { FilterToggle, ShareSearch } from '@/app/components/Searc
 import { birthYear, NO_FILTERS, filterCount, readSearch, writeSearch } from '@/app/lib/searchFilters'
 import { useLang, useLocalePath, useT, useUnitText } from '@/app/i18n/LangContext'
 import RichText from '@/app/i18n/RichText'
+import type { UnitFace } from '@/app/lib/faces'
+import UnitIntro, { UnitLetters, type UnitBook } from './UnitIntro'
 
 interface UnitPageClientProps {
   unit: Unit
@@ -26,6 +28,12 @@ interface UnitPageClientProps {
   firstPage: Soldier[]
   /** How many soldiers the list has */
   total: number
+  /** The unit's photos, where it has enough of them: how many, and the first */
+  faces?: { total: number; first: UnitFace[] }
+  /** The letters its surnames start with */
+  letters: string[]
+  /** What its list comes from */
+  books: UnitBook[]
 }
 
 const NO_SOLDIERS: Soldier[] = []
@@ -34,7 +42,7 @@ const IGMAN_UNIT = 'prva-proleterska-brigada'
 // The photo runs across the whole window, a little wider than it (.unit-hero-photo)
 const HERO_SIZES = '104vw'
 
-export default function UnitPageClient({ unit, firstPage, total }: UnitPageClientProps) {
+export default function UnitPageClient({ unit, firstPage, total, faces, letters, books }: UnitPageClientProps) {
   usePreloadSoldierModal()
   const lang = useLang()
   const unitText = useUnitText()
@@ -60,7 +68,7 @@ export default function UnitPageClient({ unit, firstPage, total }: UnitPageClien
     setPerPage(size)
   }
   // The whole list's first page is in the page itself
-  const onFirstPage = !searchTerm.trim() && !filtersSet && page === 1 && perPage === PAGE_SIZES[0]
+  const onFirstPage = !searchTerm.trim() && !filtersSet && !filters.letter && page === 1 && perPage === PAGE_SIZES[0]
 
   // The server searches the unit's soldiers and sends a page of them (useServerSearch)
   const server = useServerSearch({ query: searchTerm, filters, page, perPage, unit: unit.id, enabled: !onFirstPage })
@@ -71,7 +79,9 @@ export default function UnitPageClient({ unit, firstPage, total }: UnitPageClien
     const params = new URLSearchParams(window.location.search)
     const fromAddress = readSearch(params)
     if (fromAddress.query) setSearchTerm(fromAddress.query)
-    setFilters({ ...fromAddress.filters, unit: '' })
+    // a letter lists the whole unit's names; a search looks among all of them
+    const letter = fromAddress.query || filterCount(fromAddress.filters, false) > 0 ? '' : fromAddress.filters.letter
+    setFilters({ ...fromAddress.filters, unit: '', letter })
     if (filterCount(fromAddress.filters, false) > 0) setShowFilters(true)
     setAddressRead(true)
   }, [])
@@ -113,9 +123,15 @@ export default function UnitPageClient({ unit, firstPage, total }: UnitPageClien
   // What the list says
   const found = server.result
   const searching = searchTerm.trim().length > 0
-  const walk = useRecordWalk({ searching: searching || filtersSet, query: searchTerm, filters, unit: unit.id, found, soldierId: selectedSoldier?.soldier_id })
+  const walk = useRecordWalk({ searching: searching || filtersSet || filters.letter !== '', query: searchTerm, filters, unit: unit.id, found, soldierId: selectedSoldier?.soldier_id })
   const count = found?.count ?? 0
   const unfiltered = found?.unfiltered ?? 0
+  // The photos, the books and the letters stand aside for a search's results, as the home page's cards do
+  const browsing = !searching && !filtersSet
+  const search = (words: string) => {
+    setSearchTerm(words)
+    if (filters.letter) setFilters({ ...filters, letter: '' })
+  }
   // The page's own first page shows unless the address asks for a search
   const early = onFirstPage
   // The form for a fighter who is not on the site, where a search here finds no one and under its results, the unit's
@@ -152,7 +168,7 @@ export default function UnitPageClient({ unit, firstPage, total }: UnitPageClien
               className="search-input"
               placeholder={t.unit.placeholder}
               value={searchTerm}
-              onChange={(e) => setSearchTerm(e.target.value)}
+              onChange={(e) => search(e.target.value)}
               maxLength={200}
               autoComplete="off"
               spellCheck={false}
@@ -164,8 +180,13 @@ export default function UnitPageClient({ unit, firstPage, total }: UnitPageClien
               onClick={() => setShowFilters((open) => !open)}
             />
           </div>
-          {showFilters && <SearchFilters id="unit-filters" filters={filters} onChange={setFilters} />}
+          {showFilters && <SearchFilters id="unit-filters" filters={filters} onChange={(changed) => setFilters({ ...changed, letter: '' })} />}
         </div>
+
+        {browsing && <UnitIntro unit={unit} faces={faces} books={books} onOpen={openSoldier} />}
+        {browsing && (
+          <UnitLetters letters={letters} chosen={filters.letter} onChoose={(letter) => setFilters({ ...NO_FILTERS, letter })} />
+        )}
 
         <div id="results">
           {/* A search after an empty result shows the loading rows until its results are in */}

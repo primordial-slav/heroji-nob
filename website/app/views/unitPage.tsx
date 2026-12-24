@@ -1,6 +1,7 @@
 import type { Metadata } from 'next'
 import Link from 'next/link'
 import { units } from '@/app/data/units'
+import { sources } from '@/app/data/sources'
 import UnitPageClient from './UnitPageClient'
 import { ArrowLeftIcon } from '@/app/components/Icons'
 import { messagesFor } from '@/app/i18n'
@@ -42,11 +43,16 @@ export default function UnitPage({ lang, id }: { lang: Lang; id: string }) {
   // The first page of the list is in the page itself, so it shows before the list has loaded: from the unit's first
   // slice of records (scripts/prepare-data.ts), or its data file where that has not been written
   const first = generatedFile<Soldier[]>(recordsPath(unit.id, 0))
-  const total = generatedPages()?.counts[unit.id]
+  const pages = generatedPages()
+  const total = pages?.counts[unit.id]
+  const faces = pages?.faces[unit.id]
+  const letters = pages?.letters[unit.id] ?? []
+  const books = sources.filter((book) => book.brigadeName === unit.name)
+    .map(({ id, title, author, thumbnail }) => ({ id, title, author, thumbnail }))
   if (first && total !== undefined) {
     const firstPage = first.slice(0, FIRST_PAGE).map(({ life_events: _, ...record }) => record)
-    return <UnitPageClient unit={unit} firstPage={firstPage} total={total} />
+    return <UnitPageClient unit={unit} firstPage={firstPage} total={total} faces={faces} letters={letters} books={books} />
   }
   const soldiers = readUnitFile(unit.dataFile)
-  return <UnitPageClient unit={unit} firstPage={soldiers.slice(0, FIRST_PAGE)} total={soldiers.length} />
+  return <UnitPageClient unit={unit} firstPage={soldiers.slice(0, FIRST_PAGE)} total={soldiers.length} faces={faces} letters={letters} books={books} />
 }
