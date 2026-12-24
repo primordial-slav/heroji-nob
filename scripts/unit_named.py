@@ -400,7 +400,11 @@ def mentions(t: str) -> list[tuple]:
             key, n = brigade_by_name(num, words, knoj=bool(KNOJ_TEXT.search(near(m))))
             used.append(m.span())
             if key and key not in site:
-                dsite = {site[('divisions', d)] for d in tb['div_of'].get(key, ()) if ('divisions', d) in site}
+                # by the division's number, not its row in the table: from row 32 on the rows run ahead of the numbers, so
+                # the 53.'s 18. and 19. srednjobosanska stood with the 51. (row 53) and the 33.'s 1. moslavačka with the
+                # 32. (2026-12-24). A number of two divisions (the 51.: Vojvodina's and a Macedonian one) tells nothing
+                nums = tb['knoj_num' if key in tb['knoj'] else 'div_num']
+                dsite = {site[k] for d in tb['div_of'].get(key, ()) if len(nums.get(d, ())) == 1 for k in nums[d] if k in site}
                 if len(tb['div_of'].get(key, ())) == 1 and len(dsite) == 1 and not dsite & STAFF_ONLY:
                     out.append((dsite.pop(), 'division of the brigade by name', m.group(0)))
                     continue
