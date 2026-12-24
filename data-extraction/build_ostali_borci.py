@@ -631,6 +631,17 @@ TWO_MEN += [(a, b, 'not the narodni heroj Kovačević Blagoja Sava (0041000572; 
             for a in ('9042005487', '9027003902')
             for b in ('9001000501', '9002000554', '9035007801', '9081000019', '9080000358', '9089000170', '9115000039',
                       '9214272030', '9215146010')]
+# board 111 (the lead, 2026-12-23): three census entries the left-out batch had joined to another man's record, each kept
+# apart from that record's entries. Pjanović (Marko) Radovan of Orahovac, b. 1885, fell 1944 at Karamevina, is not the
+# 3. proleterska's Pjanović Marka Radovan of Čadinje, b. 1926, dead by accident at Prijepolje on 12. 5. 1945 (0005010861;
+# reference 321485); Đekić (Marko) Stevan, killed by the Ustaše at Maslovare in 1943, is not the Prva proleterska's Đekić
+# Mirka Stevan, fallen at Vitovlje on 10. 1. 1944 (0001002478; 294863); Bedeković (Petar) Andrija, b. 1916, fell 1942 at
+# Krapina, is not the 32. divizija's Bedeković Petra Andrija, b. 1912, in the NOV from 1944, fallen 1945 (0035100532; 295196)
+TWO_MEN += [(a, b, 'not the man of %s (board 111; 2026-12-23)' % rec)
+            for a, rec, others in (('9025026237', '0005010861', ('9187150017', '9113000354')),
+                                   ('9022013863', '0001002478', ('9041000056',)),
+                                   ('9021059756', '0035100532', ('9036000046',)))
+            for b in others]
 TWO_MEN_PAIRS = {frozenset(p[:2]) for p in TWO_MEN}
 
 
