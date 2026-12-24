@@ -621,6 +621,16 @@ TWO_MEN = [
     ('9118000087', '9022020829', 'Savić Miloša Savo of Eminovo Selo (Duvno), killed at Travnik in 1944, is not the '
                                  'census\'s Savić (Miloš) Savo of Kosjerovo (Laktaši), killed at Doboj; his census entry is '
                                  'Eminovo Selo\'s'),
+    # the deeper search of 2026-12-04 took a surname or a given name a letter apart with one father and year for one man,
+    # though no place agreed: a survivor got another man's death (2026-12-24, its 2,439 pairs read for it)
+    ('9064012663', '9022014893', "Lekić Mane Nikola of Dugi Do (Otočac), alive after the war, is not the census's Vekić (Dane) Nikola of Boboljušci (Drvar), fallen in 1944"),
+    ('9064012660', '9021031126', "Lekić Milovana Petar of Dugi Do (Otočac), alive after the war, is not the census's Jekić (Miloš) Petar of Grabovac Banski (Petrinja), dead in 1943"),
+    ('9042000078', '9025021967', "Borković Mile Petar of Bosanski Milanovac (Sanski Most), alive on 15 May 1945, is not the census's Bošković (Mile) Petar of Niš, dead at Niš in 1945"),
+    ('9105001094', '9021018182', "Vučković Nikole Milan of Cvijanović Brdo (Slunj), a colonist after the war, is not the census's Vuković (Nikola) Milan of Cetina (Knin), fallen in 1942"),
+    ('9105001027', '9022009327', "Kukić Đure Dragan of Primišlje (Slunj), a colonist after the war, is not the census's Dukić of Svodna (Bosanski Novi), fallen on Manjača in 1943"),
+    ('9118002015', '9025003348', "Važić Jovin Nikola of Duvno, an officer in the register of the SUBNOR, is not the census's Lazić (Jovan) Nikola of Belgrade, fallen at Slavonska Orahovica in 1943"),
+    ('9042005335', '9022029227', "Praštalo Nikole Mirko of Praštali (Sanski Most), alive on 15 May 1945, is not the census's Praštalo (Nikola) Marko of that village, fallen in 1943"),
+    ('9063020187', '9022026609', "Ćorić Stojana Ranko of Rasavci (Prijedor), dead after the war, is not the census's Ćorić (Stojan) Branko of that village, fallen in 1943"),
 ]
 # the narodni heroj Kovačević Blagoja Sava of Nudo (Grahovo), commander of the 3. udarna divizija, fallen on the Sutjeska
 # on 13. 6. 1943 (0041000572), is neither Sanski Most's Kovačević Joše Sava of Predojevića Glavica, b. 1905, a farmer of

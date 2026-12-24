@@ -25464,6 +25464,11 @@
     "death_type": "umro",
     "death_date": "1959",
     "death_place": "Zagreb",
+    "family_fields": [
+      "death_date",
+      "death_place",
+      "death_type"
+    ],
     "other_sources": [
       {
         "soldier_id": "9990000126",
@@ -25472,11 +25477,6 @@
         "source_url": "porodica:9990000126",
         "ref_book": "porodicna-arhiva"
       }
-    ],
-    "family_fields": [
-      "death_date",
-      "death_place",
-      "death_type"
     ]
   },
   {
@@ -58605,18 +58605,6 @@
         "source_url": "https://www.muzejgenocida.rs/wp-content/uploads/2024/03/Hrv.pdf#page=1333",
         "source_page": 1333,
         "ref_book": "zrtve-rata-1964-hrv"
-      },
-      {
-        "soldier_id": "0007003436",
-        "name": "Milatić Ivana Ivan",
-        "additional_info": "107 10. 1926. Dobrote, Kotor. Hrvat, metalski radnik. U NOV od rujna 1944. u 2. dalm. brigadi.",
-        "pdf_file": "2-dalmatinska-proleterska.pdf",
-        "pdf_page": 116,
-        "pdf_x": 122.7,
-        "pdf_y": 602.9,
-        "pdf_x_end": 447.6,
-        "pdf_y_end": 618.6,
-        "unit_file": "2-dalmatinska-soldiers.json"
       }
     ],
     "death_date": "04.1943",
@@ -69381,29 +69369,7 @@
     "birth_place": "Blato na Cetini, Omiš",
     "ethnicity": "Hrvat",
     "occupation": "radnik",
-    "rank": "borac",
-    "other_sources": [
-      {
-        "soldier_id": "0001009168",
-        "name": "Perišić Luke Marko",
-        "additional_info": "1927, Srbin, zemljoradnik, u NOB od oktobra 1944, u brigadi od oktobra 1944, III bataljon, borac",
-        "pdf_file": "prva-proleterska-3.pdf",
-        "pdf_page": 32,
-        "pdf_x": 61.0,
-        "pdf_y": 439.3,
-        "pdf_x_end": 368.2,
-        "pdf_y_end": 459.8,
-        "unit_detail": "3. bataljon",
-        "rank": "borac",
-        "since": "1944-10",
-        "unit_file": "prva-proleterska-soldiers.json"
-      }
-    ],
-    "variants": {
-      "born": [
-        "1927"
-      ]
-    }
+    "rank": "borac"
   },
   {
     "last_name": "Perišić",
